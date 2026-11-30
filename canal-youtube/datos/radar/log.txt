@@ -1,4 +1,10 @@
-[aviso] Google News es-ES 'GTA 6 modo historia': HTTP Error 429: Too Many Requests
+[aviso] Google News en-US-US 'GTA 6 hidden': HTTP Error 429: Too Many Requests
+[aviso] Google News en-US-US 'GTA 6 walkthrough': HTTP Error 429: Too Many Requests
+[aviso] Google News en-US-US 'GTA 6 how to beat mission': HTTP Error 429: Too Many Requests
+[aviso] Google News pt-BR-BR 'GTA 6 dicas': HTTP Error 429: Too Many Requests
+[aviso] Google News fr-FR 'GTA 6 astuce': HTTP Error 429: Too Many Requests
+[aviso] Google News ja-JP 'GTA 6': HTTP Error 429: Too Many Requests
+[aviso] Google News pl-PL 'GTA 6': HTTP Error 429: Too Many Requests
 [aviso] reddit GTA6: HTTP Error 404: Not Found
 [aviso] reddit GTA: HTTP Error 429: Too Many Requests
 [aviso] reddit gtaonline: HTTP Error 429: Too Many Requests
@@ -7,4 +13,4 @@
 [aviso] Bluesky 'GTA VI': HTTP Error 403: Forbidden
 [aviso] Bluesky 'gta6 secret': HTTP Error 403: Forbidden
 [aviso] Bluesky 'gta6 easter egg': HTTP Error 403: Forbidden
-2224 novedades
+2063 novedades
