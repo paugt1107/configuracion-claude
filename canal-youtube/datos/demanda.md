@@ -1,55 +1,55 @@
-# Qué busca la gente · 17-12 10:22
+# Qué busca la gente · 17-12 21:20
 
 Autocompletado de Google y YouTube (ES, MX, US). Cada frase es algo que la gente YA escribe: úsala como tema y título.
 🆕 = no salía en la pasada anterior (está subiendo).
 
 ## 🚀 En subida en Google Trends (7 días)
 
-- **save garage gta 6** · 550 · ES
-- **manni l perez** · 400 · ES
+- **gta 6 vodka** · 3350 · ES
+- **save garage gta 6** · 400 · ES
 - **actor jason gta 6** · 400 · ES
-- **dylan rourke** · 350 · ES
-- **actriz lucia gta 6** · 300 · ES
-- **gta 6 metacritic** · 250 · ES
-- **gta 6 mods** · 180 · ES
-- **lucia gta 6 vida real** · 170 · ES
-- **coche blindado gta 6** · 90 · ES
+- **actor de jason gta 6** · 350 · ES
+- **dylan rourke** · 300 · ES
+- **actriz lucia gta 6** · 250 · ES
+- **metacritic gta 6** · 200 · ES
+- **mods gta 6** · 200 · ES
+- **lucia gta 6 vida real** · 160 · ES
 - **phoenix 1977 gta 6** · 80 · ES
-- **gta 6 game** · 60 · ES
+- **coche blindado gta 6** · 70 · ES
 - **gta 6 ultimate edition ps5** · 50 · ES
-- **boca de algodon de leonida gta 6** · 50 · ES
-- **portwatch gta 6** · 40 · ES
-- **comprar gta 6 ps5** · 40 · ES
+- **gta 6 game** · 50 · ES
+- **comprar gta 6 ps5** · 50 · ES
+- **portwatch** · 40 · ES
 
-## guía (233)
+## guía (235)
 
 - **gta 6 como pescar** · 68 pts ▶ `es` · 5 fuentes
-- **gta 6 como conseguir el clonador de llaves** · 57 pts ▶ `es` · 4 fuentes
 - **gta 6 como bajar el perfil criminal** · 57 pts ▶ `es` · 4 fuentes
-- **gta 6 como empezar** · 47 pts ▶ `es` · 3 fuentes
-- **gta 6 como robar bancos** · 47 pts ▶ `es` · 3 fuentes
-- **gta 6 como se juega** · 46 pts ▶ `es` · 3 fuentes
-- **gta 6 como sera** · 46 pts ▶ `es` · 3 fuentes
+- **gta 6 como empezar** · 46 pts ▶ `es` · 3 fuentes
+- **gta 6 como se juega** · 45 pts ▶ `es` · 3 fuentes
+- **gta 6 como sera** · 45 pts ▶ `es` · 3 fuentes
 - **gta 6 como se ve** · 44 pts ▶ `es` · 3 fuentes
+- **gta 6 como conseguir el clonador de llaves** · 44 pts ▶ `es` · 3 fuentes
 - **gta 6 como jugar** · 43 pts ▶ `es` · 3 fuentes
 - **gta 6 como comprar coches** · 41 pts ▶ `es` · 3 fuentes
+- 🆕 **gta 6 como ganar dinero** · 38 pts ▶ `es` · 2 fuentes
 - **gta 6 como comprar** · 38 pts ▶ `es` · 2 fuentes
-- 🆕 **gta 6 online tutorial** · 37 pts ▶ `es` · 2 fuentes
+- **gta 6 how to get key cloner** · 38 pts ▶ `en` · 2 fuentes
 
 ## ubicación (103)
 
 - **gta 6 donde comprar** · 68 pts ▶ `es` · 5 fuentes
-- **gta 6 donde comprar mascaras** · 68 pts ▶ `es` · 5 fuentes
-- **gta 6 donde jugar** · 64 pts ▶ `es` · 5 fuentes
+- **gta 6 donde jugar** · 65 pts ▶ `es` · 5 fuentes
+- **gta 6 donde comprar mascaras** · 58 pts ▶ `es` · 4 fuentes
 - **gta 6 donde esta el tacon** · 47 pts ▶ `es` · 3 fuentes
 - **gta 6 donde se podra jugar** · 46 pts ▶ `es` · 3 fuentes
 - **gta 6 donde conseguir dinero** · 43 pts ▶ `es` · 3 fuentes
 - **gta 6 donde vender coches** · 42 pts ▶ `es` · 3 fuentes
-- **gta 6 where to buy masks** · 38 pts ▶ `en` · 2 fuentes
+- **gta 6 donde comprar adrenalina** · 40 pts ▶ `es` · 3 fuentes
+- **gta 6 where to buy masks** · 37 pts ▶ `en` · 2 fuentes
 - **gta 6 donde comprar coches** · 35 pts ▶ `es` · 2 fuentes
 - **gta 6 donde guardar dinero** · 34 pts ▶ `es` · 2 fuentes
 - **gta 6 donde guardar coches** · 31 pts ▶ `es` · 2 fuentes
-- **gta 6 donde vender** · 31 pts ▶ `es` · 2 fuentes
 
 ## secreto (21)
 
@@ -58,15 +58,15 @@ Autocompletado de Google y YouTube (ES, MX, US). Cada frase es algo que la gente
 - **gta 6 secret missions** · 36 pts ▶ `en` · 2 fuentes
 - **gta 6 secret cars** · 35 pts ▶ `en` · 2 fuentes
 - **gta 6 secret ending** · 34 pts ▶ `en` · 2 fuentes
-- **gta 6 bunker secreto** · 26 pts   `es` · 2 fuentes
+- **gta 6 easter egg cars** · 32 pts ▶ `en` · 2 fuentes
+- **gta 6 bunker secreto** · 25 pts   `es` · 2 fuentes
 - **gta 6 secreto de mandy** · 25 pts ▶ `es` · 1 fuentes
-- **gta 6 easter egg update** · 25 pts ▶ `en` · 1 fuentes
-- **gta 6 vice city easter egg** · 25 pts ▶ `es` · 1 fuentes
-- **gta 6 portal secreto** · 24 pts   `es` · 2 fuentes
-- **gta 6 secret outfits** · 22 pts ▶ `en` · 1 fuentes
-- **gta 6 secret car locations** · 21 pts ▶ `en` · 1 fuentes
+- **gta 6 portal secreto** · 23 pts   `es` · 2 fuentes
+- **gta 6 secret outfits** · 23 pts ▶ `en` · 1 fuentes
+- **gta 6 secret bunker** · 22 pts ▶ `en` · 1 fuentes
+- **gta 6 secret car locations** · 20 pts ▶ `en` · 1 fuentes
 
-## truco (35)
+## truco (39)
 
 - **gta 6 trucos** · 68 pts ▶ `es` · 5 fuentes
 - **gta 6 trucos ps5** · 57 pts ▶ `es` · 4 fuentes
@@ -77,11 +77,11 @@ Autocompletado de Google y YouTube (ES, MX, US). Cada frase es algo que la gente
 - **gta 6 truco dinero infinito** · 45 pts ▶ `es` · 3 fuentes
 - **gta 6 truco primera persona** · 43 pts ▶ `es` · 3 fuentes
 - **gta 6 trucos y consejos** · 36 pts ▶ `es` · 2 fuentes
-- **gta 6 trucos xbox series x** · 25 pts   `es` · 2 fuentes
 - **gta 6 truco de nueva zelanda** · 25 pts ▶ `es` · 1 fuentes
 - **gta 6 truco nueva zelanda** · 24 pts   `es` · 2 fuentes
+- **gta 6 truco bolsas** · 24 pts ▶ `es` · 1 fuentes
 
-## dinero (29)
+## dinero (28)
 
 - **gta 6 dinero** · 68 pts ▶ `es` · 5 fuentes
 - **gta 6 dinero infinito** · 68 pts ▶ `es` · 5 fuentes
@@ -94,67 +94,67 @@ Autocompletado de Google y YouTube (ES, MX, US). Cada frase es algo que la gente
 - **gta 6 dinero capitulo 2** · 35 pts ▶ `es` · 2 fuentes
 - **gta 6 money locations** · 35 pts ▶ `en` · 2 fuentes
 - **gta 6 dinero capitulo 1** · 34 pts ▶ `es` · 2 fuentes
-- **gta 6 coche mas rapido** · 32 pts ▶ `es` · 2 fuentes
+- **gta 6 coche mas rapido** · 31 pts ▶ `es` · 2 fuentes
 
 ## lo mejor (23)
 
-- **gta 6 mejor moto** · 46 pts ▶ `es` · 3 fuentes
+- **gta 6 mejor moto** · 48 pts ▶ `es` · 3 fuentes
 - **gta 6 best cars** · 38 pts ▶ `en` · 2 fuentes
+- **gta 6 mejor camioneta** · 36 pts ▶ `es` · 2 fuentes
 - **gta 6 best truck** · 36 pts ▶ `en` · 2 fuentes
 - **gta 6 best motorcycle** · 35 pts ▶ `en` · 2 fuentes
 - **gta 6 mejor configuracion** · 34 pts ▶ `es` · 2 fuentes
-- **gta 6 mejor camioneta** · 33 pts ▶ `es` · 2 fuentes
 - **gta 6 best van** · 33 pts ▶ `en` · 2 fuentes
 - **gta 6 mejor precio** · 28 pts   `es` · 2 fuentes
 - **gta 6 best weapons** · 26 pts ▶ `en` · 1 fuentes
+- 🆕 **gta 6 best moments** · 25 pts ▶ `es` · 1 fuentes
 - **gta 6 best getaway car** · 22 pts ▶ `en` · 1 fuentes
-- 🆕 **gta 6 best settings** · 21 pts ▶ `en` · 1 fuentes
-- 🆕 **gta 6 mejor furgoneta** · 20 pts   `es` · 1 fuentes
+- **gta 6 best settings** · 21 pts ▶ `en` · 1 fuentes
 
-## historia (72)
+## historia (71)
 
 - **gta 6 final bueno** · 67 pts ▶ `es` · 5 fuentes
 - **gta 6 secretos capitulo 1** · 57 pts ▶ `es` · 4 fuentes
-- **gta 6 secretos capitulo 2** · 56 pts ▶ `es` · 4 fuentes
+- **gta 6 secretos capitulo 2** · 55 pts ▶ `es` · 4 fuentes
 - **gta 6 mision mandy** · 47 pts ▶ `es` · 3 fuentes
 - **gta 6 final mission** · 46 pts ▶ `es` · 3 fuentes
 - **gta 6 final capitulo 1** · 45 pts ▶ `es` · 3 fuentes
 - **gta 6 final malo** · 45 pts ▶ `es` · 3 fuentes
-- **gta 6 best ending** · 37 pts ▶ `en` · 2 fuentes
-- 🆕 **gta 6 mision 1** · 36 pts ▶ `es` · 2 fuentes
+- **gta 6 best ending** · 38 pts ▶ `en` · 2 fuentes
+- **gta 6 mision 1** · 36 pts ▶ `es` · 2 fuentes
 - **gta 6 mision final** · 36 pts ▶ `es` · 2 fuentes
-- **gta 6 final reaccion** · 35 pts ▶ `es` · 2 fuentes
-- **gta 6 mision 2** · 33 pts ▶ `es` · 2 fuentes
+- **gta 6 final reaccion** · 34 pts ▶ `es` · 2 fuentes
+- **gta 6 final trailer** · 33 pts ▶ `es` · 2 fuentes
 
-## personaje (45)
+## personaje (43)
 
 - **gta 6 lucia** · 68 pts ▶ `es` · 5 fuentes
 - **gta 6 jason** · 68 pts ▶ `es` · 5 fuentes
 - **gta 6 lucia bikini** · 67 pts ▶ `es` · 5 fuentes
 - **gta 6 jason y lucia** · 67 pts ▶ `es` · 5 fuentes
 - **gta 6 lucia y jason** · 57 pts ▶ `es` · 4 fuentes
+- **gta 6 lucia outfits** · 55 pts ▶ `es` · 4 fuentes
+- **gta 6 jason gordo** · 55 pts ▶ `es` · 4 fuentes
 - **gta 6 jason outfits** · 46 pts ▶ `es` · 3 fuentes
-- **gta 6 lucia shower** · 45 pts ▶ `es` · 3 fuentes
-- **gta 6 jason gordo** · 45 pts ▶ `es` · 3 fuentes
-- **gta 6 lucia outfits** · 44 pts ▶ `es` · 3 fuentes
 - **gta 6 jason y mandy** · 36 pts ▶ `es` · 2 fuentes
 - **gta 6 jason outfit** · 34 pts ▶ `es` · 2 fuentes
-- **gta 6 jason gay** · 33 pts ▶ `es` · 2 fuentes
+- **gta 6 lucia shower** · 33 pts ▶ `es` · 2 fuentes
+- 🆕 **gta 6 jason max muscle** · 33 pts ▶ `es` · 2 fuentes
 
-## online (19)
+## online (23)
 
 - **gta 6 online** · 68 pts ▶ `es` · 5 fuentes
-- **gta 6 online cuando sale** · 57 pts ▶ `es` · 4 fuentes
+- **gta 6 online cuando sale** · 47 pts ▶ `es` · 3 fuentes
 - **gta 6 online pc** · 46 pts ▶ `es` · 3 fuentes
-- **gta 6 online cuando** · 43 pts ▶ `es` · 3 fuentes
-- **gta 6 online ps5** · 42 pts ▶ `es` · 3 fuentes
-- **gta 6 online trailer** · 35 pts ▶ `es` · 2 fuentes
-- **gta 6 online noticias** · 32 pts ▶ `es` · 2 fuentes
-- **gta 6 online precio** · 28 pts   `es` · 2 fuentes
+- **gta 6 online trailer** · 36 pts ▶ `es` · 2 fuentes
+- **gta 6 online cuando** · 34 pts ▶ `es` · 2 fuentes
+- **gta 6 online noticias** · 33 pts ▶ `es` · 2 fuentes
+- **gta 6 online ps5** · 32 pts ▶ `es` · 2 fuentes
 - **gta 6 online tendra crossplay** · 28 pts   `es` · 2 fuentes
 - **gta 6 tendra online** · 28 pts ▶ `es` · 1 fuentes
-- **gta 6 online es multiplataforma** · 26 pts   `es` · 2 fuentes
-- **gta 6 online crossplay** · 25 pts   `es` · 2 fuentes
+- **gta 6 online precio** · 27 pts   `es` · 2 fuentes
+- 🆕 **gta 6 online release date** · 27 pts   `es` · 2 fuentes
+- **gta 6 online es multiplataforma** · 25 pts   `es` · 2 fuentes
 
 ## mods (21)
 
@@ -162,16 +162,16 @@ Autocompletado de Google y YouTube (ES, MX, US). Cada frase es algo que la gente
 - **gta 6 mods ps5** · 56 pts ▶ `es` · 4 fuentes
 - **gta 6 mods mandy** · 54 pts ▶ `es` · 4 fuentes
 - **gta 6 mods for gta 5** · 46 pts ▶ `es` · 3 fuentes
-- **gta 6 mods meme** · 45 pts ▶ `es` · 3 fuentes
-- 🆕 **gta 6 mods ps5 no jailbreak** · 37 pts ▶ `es` · 2 fuentes
-- **gta 6 mods zombie** · 31 pts ▶ `es` · 2 fuentes
+- **gta 6 mods meme** · 44 pts ▶ `es` · 3 fuentes
+- **gta 6 mods vodka** · 37 pts ▶ `es` · 2 fuentes
+- 🆕 **gta 6 mods menu** · 35 pts ▶ `es` · 2 fuentes
 - **gta 6 mods pc** · 29 pts   `es` · 2 fuentes
 - **gta 6 pc** · 28 pts ▶ `es` · 1 fuentes
-- 🆕 **gta 6 mods star wars** · 27 pts ▶ `es` · 1 fuentes
+- 🆕 **gta 6 mods spiderman** · 27 pts ▶ `es` · 1 fuentes
 - **gta 6 en pc** · 27 pts ▶ `es` · 1 fuentes
 - **gta 6 pc vodka** · 27 pts ▶ `es` · 1 fuentes
 
-## otros (411)
+## otros (409)
 
 - **gta 6 secretos** · 68 pts ▶ `es` · 5 fuentes
 - **gta 6 coches** · 68 pts ▶ `es` · 5 fuentes
