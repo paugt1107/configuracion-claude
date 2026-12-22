@@ -6,11 +6,12 @@ Todo queda en entregas/<ID>/. Ver canal-youtube/guiones/PLANTILLA.yaml.
 from __future__ import annotations
 
 import re
+import subprocess
 from pathlib import Path
 
 import yaml
 
-from . import calidad, hookscore_es, misterio, motion, musica, numeros, rutas, sfx, thumbs, visuales, voice
+from . import calidad, hookscore_es, media, misterio, motion, musica, numeros, rutas, sfx, thumbs, visuales, voice
 
 TAGS_BASE = ["#gta6", "#gtavi", "#gta6espanol", "#sabiasque", "#shorts"]
 
@@ -222,6 +223,8 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     for nombre in ("voz.lines.json", "voz.words.json"):  # tiempos reales de la voz (para revisar y ensayar en local)
         if (work / nombre).exists():
             shutil.copy2(work / nombre, out_dir / nombre)
+    voz_sola = ["-i", str(v["audio"]), "-b:a", "96k", str(out_dir / "voz.mp3")]  # la voz sin música: para medir pausas y sincronía
+    subprocess.run([media.require("ffmpeg"), "-y", "-loglevel", "error", *voz_sola], check=True)
     starts = [0.0] + [s["start"] - 0.08 for s in spans[1:]]
     end = spans[-1]["end"] + 0.6
     scenes, creditos_fotos, usadas = [], [], set()

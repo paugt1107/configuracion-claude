@@ -69,8 +69,8 @@ def test_voz_corrida_corta_el_sonido_igual_que_los_tiempos(tmp_path, monkeypatch
     subidas = [i / 100 for i in range(1, len(e)) if e[i] and not e[max(0, i - 8) : i].any()]
     assert len(subidas) == 3
     assert all(abs(s - w["start"]) < 0.06 for s, w in zip(subidas, r["words"]))
-    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.26) < 0.01
-    assert abs(r["words"][2]["start"] - r["words"][1]["end"] - 0.1) < 0.01
+    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - voice.PAUSA_FRASE) < 0.03
+    assert abs(r["words"][2]["start"] - r["words"][1]["end"] - voice.PAUSA_DENTRO) < 0.03
 
 
 def test_con_signos_devuelve_la_puntuacion():

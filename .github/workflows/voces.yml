@@ -5,6 +5,7 @@ on:
     inputs:
       texto: {description: "ruta del .txt (una frase por línea)", required: true}
       voces: {description: "voces edge separadas por espacios", default: "es-ES-AlvaroNeural es-ES-XimenaNeural en-US-AndrewMultilingualNeural en-US-BrianMultilingualNeural fr-FR-RemyMultilingualNeural"}
+      abierta: {description: "también Chatterbox (tarda): si/no", default: "si"}
 permissions:
   contents: write
 jobs:
@@ -47,6 +48,7 @@ jobs:
           git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
           git checkout -q --orphan voces && git rm -rfq . && cp /tmp/voces/* . && git add -- *.mp3 *.json && git commit -q -m "Muestras de voz" && git push -qf origin voces
   abierta:
+    if: github.event.inputs.abierta != 'no'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

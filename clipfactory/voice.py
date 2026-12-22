@@ -269,8 +269,43 @@ def con_signos(texto: str, words: list[dict]) -> list[dict]:
     return out
 
 
+PAUSA_FRASE, PAUSA_DENTRO = 0.26, 0.09  # segundos de silencio que se dejan
+
+
+def recortes(x, sr: int, ws: list[dict]) -> tuple[list[tuple[float, float]], float]:
+    """Tramos de silencio que sobran, medidos en el sonido (no en los tiempos de la voz, que no cuentan la cola de cada palabra).
+    Entre frases deja PAUSA_FRASE; dentro de la frase, comas incluidas, PAUSA_DENTRO. Devuelve (cortes, segundo final)."""
+    import numpy as np
+
+    n = sr // 100
+    e = np.array([np.sqrt((x[i : i + n] ** 2).mean() + 1e-12) for i in range(0, len(x) - n + 1, n)])
+    callado = e < max(np.percentile(e, 95) * 10 ** (-32 / 20), 1e-4)
+    cortes, i, fin = [], 0, len(e) / 100
+    while i < len(e):
+        if not callado[i]:
+            i += 1
+            continue
+        j = i
+        while j < len(e) and callado[j]:
+            j += 1
+        a, b = i / 100, j / 100
+        i = j
+        if j >= len(e):  # cola final
+            fin = min(fin, a + 0.3)
+            break
+        medio = (a + b) / 2
+        antes = [w for w in ws if (w["start"] + w["end"]) / 2 < medio]
+        if not antes:
+            deja = 0.1
+        else:
+            deja = PAUSA_FRASE if antes[-1]["text"][-1:] in ".?!…" else PAUSA_DENTRO
+        if b - a > deja + 0.04:
+            cortes.append((round(a + deja * 0.6, 4), round(b - deja * 0.4, 4)))
+    return cortes, fin
+
+
 def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
-    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Pausas: 0,26 s entre frases y 0,1 s dentro."""
+    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Las pausas se acortan (ver recortes)."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     texto = " ".join(x.strip() for x in lines)
@@ -279,24 +314,7 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
         raw = Path(tmp) / "todo.mp3"
         ws = synth_line(provider, pronunciar(texto), "narracion", raw)
         ws = con_signos(texto, restaurar(ws) if ws else align.align_words(texto, str(raw)))
-        # quita solo lo que SOBRA de cada pausa larga, y mueve los tiempos igual (los subtítulos siguen clavados)
-        dur, cortes = media.duration(str(raw)), []
-        previo, maxp = 0.0, 0.3
-        for w in ws:
-            sobra = w["start"] - previo - (maxp if previo else 0.12)
-            if sobra > 0.03:
-                medio = previo + (maxp / 2 if previo else 0.0)
-                cortes.append((medio, medio + sobra))
-            previo = max(previo, w["end"])
-            # respira al acabar la frase; en medio (comas incluidas) casi no para, para no perder el hilo
-            maxp = 0.26 if w["text"][-1:] in ".?!…" else 0.1
-        fin = min(dur, previo + 0.35)
-
-        def nuevo(t: float) -> float:
-            return round(t - sum(min(t, b) - a for a, b in cortes if t > a), 3)
-
-        ws = [{"text": w["text"], "start": nuevo(w["start"]), "end": nuevo(w["end"])} for w in ws]
-        # corta el SONIDO muestra a muestra (con un fundido de 5 ms en cada unión para que no haga clic)
+        # el SONIDO manda: busca los silencios de verdad y quita lo que sobra; los tiempos se mueven exactamente igual
         import numpy as np
 
         sr = 48000
@@ -305,6 +323,12 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
             check=True, capture_output=True,
         ).stdout  # fmt: skip
         x = np.frombuffer(pcm, np.float32)
+        cortes, fin = recortes(x, sr, ws)
+
+        def nuevo(t: float) -> float:
+            return round(t - sum(min(t, b) - a for a, b in cortes if t > a), 3)
+
+        ws = [{"text": w["text"], "start": nuevo(w["start"]), "end": nuevo(w["end"])} for w in ws]
         bordes = [0.0, *[t for par in cortes for t in par], fin]
         trozos, f = [], int(sr * 0.005)
         for a, b in zip(bordes[::2], bordes[1::2]):
