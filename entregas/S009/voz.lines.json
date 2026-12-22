@@ -1,0 +1,59 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Pierdes siempre en la lotería? Ganar el Gordo es tan raro como apellidarte Pollo.",
+   "start": 0.15,
+   "end": 4.529,
+   "style": "gancho"
+  },
+  {
+   "text": "En serio. En toda España, unas quinientas personas llevan ese apellido, de primero o de segundo.",
+   "start": 4.809,
+   "end": 10.619,
+   "style": "narracion"
+  },
+  {
+   "text": "Eso es una de cada cien mil. Clavado al Gordo.",
+   "start": 10.759,
+   "end": 13.948,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Otra forma de verlo? Coge un dado y saca un seis. Y otro. Así, seis veces seguidas.",
+   "start": 14.088,
+   "end": 21.573,
+   "style": "narracion"
+  },
+  {
+   "text": "Y después lanza una moneda, y que salga cara.",
+   "start": 21.713,
+   "end": 24.034,
+   "style": "narracion"
+  },
+  {
+   "text": "O para a dos desconocidos por la calle: los dos tendrían que cumplir años el mismo día que tú.",
+   "start": 24.174,
+   "end": 28.535,
+   "style": "narracion"
+  },
+  {
+   "text": "Eso ya es más difícil que el Gordo.",
+   "start": 28.675,
+   "end": 30.371,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que si hoy te ha tocado, felicidades: eres más raro que un Pollo con suerte.",
+   "start": 30.511,
+   "end": 34.65,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Conoces a algún Pollo? Etiquétalo.",
+   "start": 34.79,
+   "end": 37.523,
+   "style": "cierre"
+  }
+ ]
+}
