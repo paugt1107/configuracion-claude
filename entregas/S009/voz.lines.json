@@ -2,58 +2,64 @@
  "provider": "edge",
  "lines": [
   {
-   "text": "¿Pierdes siempre en la lotería? Ganar el Gordo es tan raro como apellidarte Pollo.",
-   "start": 0.15,
-   "end": 4.529,
-   "style": "gancho"
-  },
-  {
-   "text": "En serio. En toda España, unas quinientas personas llevan ese apellido, de primero o de segundo.",
-   "start": 4.809,
-   "end": 10.619,
+   "text": "¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.",
+   "start": 0.1,
+   "end": 3.876,
    "style": "narracion"
   },
   {
-   "text": "Eso es una de cada cien mil. Clavado al Gordo.",
-   "start": 10.759,
-   "end": 13.948,
+   "text": "Imagina una bolsa gigante con cien mil bolas, y solo una es la tuya.",
+   "start": 4.326,
+   "end": 7.972,
    "style": "narracion"
   },
   {
-   "text": "¿Otra forma de verlo? Coge un dado y saca un seis. Y otro. Así, seis veces seguidas.",
-   "start": 14.088,
-   "end": 21.573,
+   "text": "Cierras los ojos, metes la mano, y tienes que sacar justo esa.",
+   "start": 8.422,
+   "end": 12.184,
    "style": "narracion"
   },
   {
-   "text": "Y después lanza una moneda, y que salga cara.",
-   "start": 21.713,
-   "end": 24.034,
+   "text": "Pues así de difícil es que te toque el Gordo.",
+   "start": 12.634,
+   "end": 14.778,
    "style": "narracion"
   },
   {
-   "text": "O para a dos desconocidos por la calle: los dos tendrían que cumplir años el mismo día que tú.",
-   "start": 24.174,
-   "end": 28.535,
+   "text": "¿Y qué pinta aquí una gallina? Que es igual de difícil apellidarte Pollo,",
+   "start": 15.228,
+   "end": 19.107,
    "style": "narracion"
   },
   {
-   "text": "Eso ya es más difícil que el Gordo.",
-   "start": 28.675,
-   "end": 30.371,
+   "text": "porque en España, de cada cien mil personas, más o menos solo una se apellida así.",
+   "start": 19.325,
+   "end": 23.692,
    "style": "narracion"
   },
   {
-   "text": "Así que si hoy te ha tocado, felicidades: eres más raro que un Pollo con suerte.",
-   "start": 30.511,
-   "end": 34.65,
+   "text": "¿Tienes un dado en casa? Pues tendrías que sacar un seis, y otro, y otro, hasta seis seguidos,",
+   "start": 24.142,
+   "end": 29.822,
    "style": "narracion"
   },
   {
-   "text": "¿Conoces a algún Pollo? Etiquétalo.",
-   "start": 34.79,
-   "end": 37.523,
-   "style": "cierre"
+   "text": "y después, además, acertar cara o cruz con una moneda.",
+   "start": 30.04,
+   "end": 33.469,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que tranquilo: si nunca te toca, no es mala suerte, es que es casi imposible.",
+   "start": 33.919,
+   "end": 38.368,
+   "style": "narracion"
+  },
+  {
+   "text": "Y si conoces a algún Pollo, mándale este vídeo: es tan raro como un Gordo.",
+   "start": 38.818,
+   "end": 42.889,
+   "style": "narracion"
   }
  ]
 }
