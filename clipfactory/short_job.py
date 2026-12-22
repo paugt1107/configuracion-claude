@@ -113,8 +113,9 @@ def unir_dibujos(scenes: list[dict], words: list[dict], starts: list[float], end
         ini, fin = starts[i], starts[i + 1] if i + 1 < len(starts) else end
         escenas.append(
             {
-                "escena": sc["escena"],
+                "escena": sc.get("escena", ""),
                 "etiqueta": sc.get("etiqueta", ""),
+                **{k: sc[k] for k in ("planos", "num", "dato") if sc.get(k)},
                 "clave": [re.sub(r"[^a-z0-9]", "", numeros._n(str(k))) for k in sc.get("clave") or []],
                 "ini": round(ini, 3),
                 "fin": round(fin, 3),
@@ -122,6 +123,25 @@ def unir_dibujos(scenes: list[dict], words: list[dict], starts: list[float], end
             }
         )
     return [{"kind": "3d", "tipo": "dibujos", "escenas": escenas, "dur": round(end, 3)}]
+
+
+def cortes_de(e: dict) -> list[float]:
+    """Segundo de cada corte de una escena con «planos» (cada plano entra cuando se dice su palabra «en»)."""
+
+    def limpio(x):
+        return re.sub(r"[^a-z0-9]", "", numeros._n(str(x)))
+
+    out = []
+    for p in e.get("planos") or []:
+        en = p.get("en", 0)
+        if isinstance(en, str):
+            veces = [w["a"] for w in e["palabras"] if limpio(w["w"]).startswith(limpio(en)) or (en == "cien" and limpio(w["w"]) == "100000")]
+            if len(veces) < p.get("vez", 1):
+                raise ValueError(f"El plano entra en «{en}», pero esa palabra no se dice en la frase")
+            out.append(veces[p.get("vez", 1) - 1] - 0.08)
+        else:
+            out.append(e["ini"] + float(en))
+    return out
 
 
 def _vuelos(mundo_sc: dict, t0: float) -> list[float]:
@@ -215,6 +235,8 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     estilos = misterio.estilos(lines, escenas) if con_misterio else None
     if spec.get("voz"):  # voz elegida para este vídeo
         voice.EDGE_VOICE = spec["voz"]
+    if spec.get("velocidad"):  # p. ej. "+18%" para vídeos muy rápidos
+        voice.EDGE_STYLE["narracion"] = (spec["velocidad"], voice.EDGE_STYLE["narracion"][1])
     # sin suspense: el guion se narra entero de una tirada (frase a frase se perdía el hilo)
     v = voice.produce(lines, work, provider=provider, styles=estilos, corrida=spec.get("voz_corrida", not con_misterio))
     spans = v["lines"]
@@ -238,7 +260,7 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
                     creditos_fotos.append(r[1])
                     break
         sc["dur"] = round((starts[i + 1] if i + 1 < len(starts) else end) - starts[i], 3)
-        if sc.get("kind") == "real":
+        if sc.get("kind") == "real" or sc.get("planos"):
             from . import real
 
             creditos_fotos += [c for c in real.creditos(sc) if c not in creditos_fotos]
@@ -256,8 +278,11 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
         if sc.get("tipo") == "mundo":
             cues += [(x, "whoosh") for x in _vuelos(sc, t)]
         elif sc.get("tipo") == "dibujos":  # barrido al cambiar de dibujo y un «pop» cuando sale lo importante
-            cues += [(e["ini"], "whoosh") for e in sc["escenas"][1:]]
+            cues += [(e["ini"], "impacto" if e.get("num") and e["num"] != a.get("num") else "whoosh") for a, e in zip(sc["escenas"], sc["escenas"][1:])]
+            cues += [(x, "pop") for e in sc["escenas"] for x in cortes_de(e)[1:]]
             for e in sc["escenas"]:
+                if e.get("planos"):  # con cortes rápidos el «pop» ya va en cada corte
+                    continue
                 claves = [p["a"] for p in e["palabras"] if re.sub(r"[^a-z0-9]", "", numeros._n(p["w"])) in e["clave"]]
                 cues += [(x, "pop") for x in claves if x > e["ini"] + 0.4]
         elif t > 0:

@@ -150,6 +150,36 @@ def _render(spec_json: Path, carpeta: Path, fps: int, n: int, trozos: int) -> No
             raise subprocess.CalledProcessError(p.returncode, "render.mjs")
 
 
+def fotos_reales(escenas: list[dict]) -> dict:
+    """Fotos (y vídeos, a 15 fotogramas/s) de media/reales que usan los planos, incrustadas para el navegador."""
+    import base64
+
+    from . import real
+
+    def url(datos: bytes) -> str:
+        return "data:image/jpeg;base64," + base64.b64encode(datos).decode()
+
+    out: dict = {}
+    ff = [media.require("ffmpeg"), "-y", "-loglevel", "error", "-i"]
+    for p in [p for e in escenas for p in e.get("planos") or [] if p.get("foto") or p.get("video")]:
+        nombre = p.get("foto") or p["video"]
+        if nombre in out:
+            continue
+        with tempfile.TemporaryDirectory(prefix="reales-") as tmp:
+            if p.get("video"):
+                filtro = "fps=15,scale=-2:'min(1280,ih)'"
+                subprocess.run([*ff, str(real.ruta(nombre, ".mp4")), "-t", "4", "-vf", filtro, "-q:v", "4", f"{tmp}/%03d.jpg"], check=True)
+                out[nombre] = [url(f.read_bytes()) for f in sorted(Path(tmp).glob("*.jpg"))]
+            else:
+                filtro = "scale='min(2600,iw)':-2"
+                subprocess.run([*ff, str(real.ruta(nombre)), "-vf", filtro, "-frames:v", "1", "-q:v", "3", f"{tmp}/a.jpg"], check=True)
+                out[nombre] = url((Path(tmp) / "a.jpg").read_bytes())
+        p["foto"] = nombre
+    for p in [p for e in escenas for p in e.get("planos") or [] if p.get("video")]:
+        p["foto"] = p["video"]
+    return out
+
+
 def foto_dibujo(spec: dict, out: Path) -> Path:
     """Un solo fotograma de los dibujos (portadas)."""
     with tempfile.TemporaryDirectory(prefix="dib-") as tmp:
@@ -188,6 +218,7 @@ def clip(spec: dict, dur: float, out: Path, fps: int = 30, crf: int = 19, trozos
         s = preparar_mundo(s)
     if s.get("tipo") == "dibujos":
         s["pagina"] = "dibujos/index.html"
+        s["fotos"] = fotos_reales(s["escenas"])
     if s.get("tipo") not in TIPOS:
         raise ValueError(f"Escena 3D desconocida: {s.get('tipo')} (usa {sorted(TIPOS)})")
     with tempfile.TemporaryDirectory(prefix="e3d-") as tmp:

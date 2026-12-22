@@ -22,5 +22,11 @@ def test_guiones_usan_dibujos_que_existen():
     for f in Path("canal-youtube/guiones").glob("S*.yaml"):
         for e in yaml.safe_load(f.read_text(encoding="utf-8")).get("escenas") or []:
             t = e.get("tarjeta") or {}
-            if t.get("kind") == "dibujo":
-                assert t["escena"] in hay, f"{f.name}: falta el dibujo {t['escena']}"
+            if t.get("kind") != "dibujo":
+                continue
+            planos = t.get("planos") or [{"dibujo": t.get("escena")}]
+            for p in planos:
+                assert p.get("foto") or p.get("video") or p["dibujo"] in hay, f"{f.name}: falta el dibujo {p}"
+            ws = [{"w": w, "a": i, "b": i + 0.9} for i, w in enumerate(e["texto"].replace("cien mil", "100.000").split())]
+            cortes = short_job.cortes_de({"ini": 0, "planos": planos, "palabras": ws})  # falla si una palabra no se dice
+            assert cortes == sorted(cortes), f"{f.name}: planos desordenados en «{e['texto']}»"

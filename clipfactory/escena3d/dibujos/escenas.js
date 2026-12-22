@@ -95,7 +95,54 @@ const E = {
   },
 };
 
-const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo };
+Object.assign(E, {
+  // cabeza que explota: «la última…»
+  cabeza(t, w, d) {
+    const k = muelle(t, 0, 0.4), ex = tramo(t, 0.35, 0.25);
+    return rayos(540, 760, 1400, t * 4, "#fff", 0.5) + gallina({ x: 540 + onda(t, 11) * 7 * (1 - ex), y: 1240 + (1 - k) * 700, s: 1.24, t, habla: habla(t + S0), ojos: "sorpresa", izq: 140 + onda(t, 3) * 10, der: 140 - onda(t, 3) * 10, ceja: 1 }) +
+      (ex > 0 ? g(mv(540, 400, ex * (1 + onda(t, 3) * 0.05)), p("M-190 40 C-280 20 -260 -110 -160 -100 C-150 -200 -10 -220 30 -140 C110 -210 230 -130 190 -50 C270 -20 240 70 160 60 C80 90 -100 90 -190 40Z", C.naranja), p("M-100 10 C-140 -40 -60 -90 -20 -50 C20 -110 110 -70 90 -10 C70 40 -60 40 -100 10Z", C.sol, 0)) : "") + chispas(540, 420, t, 0.4, 16, 520) + chispas(540, 420, t, 0.75, 12, 420);
+  },
+  // tarjeta con el nombre
+  nombre(t, w, d) {
+    const po = w("pollo", 0.5), k = muelle(t, 0, 0.45), z = muelle(t, po - 0.06, 0.4);
+    return rayos(540, 800, 1300, t * 3, "#fff", 0.45) + g(mv(540, 800, k * 1.55, -4 + onda(t, 0.9) * 3), r(-275, -190, 550, 380, 36, "#fff"), `<path d="M-270 -154 a32 32 0 0 1 32 -32 h476 a32 32 0 0 1 32 32 v62 h-540Z" fill="${C.azul}"/>`, txt("HOLA, ME LLAMO", 0, -116, 52, "#fff"), txt("ANA", 0, 0, 92), z > 0 ? g(mv(0, 105, z * (1 + 0.5 * Math.exp(-(t - po) * 9)), -3), txt("POLLO", 0, 42, 132, C.coral)) : "") + chispas(540, 940, t, po, 16, 560);
+  },
+  // seis seises a toda pastilla
+  seises(t, w, d) {
+    const fin = Math.max(0.7, Math.min(d - 0.35, w("seguidos", 0.6) + 0.1)); let o = "", n = 0;
+    for (let i = 0; i < 6; i++) { const a = 0.12 + i * (fin - 0.12) / 5, k = lim((t - a + 0.22) / 0.22), X = 235 + (i % 3) * 300, Y = i < 3 ? 690 : 1010; if (k <= 0) continue; if (k >= 1) n = i + 1; const q = Math.max(0, t - a), pl = k < 1 ? 1 : 1 - 0.22 * Math.exp(-q * 9) * Math.cos(q * 28);
+      o += sombra(X + 10, Y + 122, 120 * k) + dado(X, mez(-150, Y, k * k) - (k >= 1 ? Math.abs(Math.sin(q * 12)) * 46 * Math.exp(-q * 6) : 0), 200, (1 - k) * 200, k < 1 ? 1 + Math.floor(t * 24 + i) % 6 : 6, pl) + (k >= 1 ? chispas(X, Y, t, a, 9, 190) : ""); }
+    return o + (n ? pastilla(`${n}`, 540, 850, 1 + 0.35 * Math.exp(-(t - 0.12 - (n - 1) * (fin - 0.12) / 5) * 8), n === 6 ? C.coral : T, "#fff", 92) : "");
+  },
+  // ¡TÚ!: el elegido entre el público
+  tu(t, w, d) {
+    const k = muelle(t, 0, 0.5); let H = ""; for (let f = 0; f < 6; f++) for (let i = 0; i < 9; i++) H += persona(540 + (i - 4) * 150 + (f % 2) * 60 - 30, 640 + f * 125, 0.6, f * 9 + i + 40, t, {});
+    return `<g opacity=".95">${H}</g><rect width="1080" height="1920" fill="${T}" opacity=".62"/>` + rayos(540, 850, 900, t * 5, C.sol, 0.85) + p(`M-160 ${-60} L330 -60 L760 1250 L320 1250Z`, "rgba(255,246,200,.0)", 0) + persona(540, 930 - Math.abs(onda(t, 1.8)) * 60, 1.75 * k, 3, t, { boca: "abierta", brazo: 1, ropa: C.coral }) + pastilla("¡TÚ!", 800, 520, muelle(t, 0.12, 0.4) * (1 + onda(t, 2.5) * 0.05), C.coral, "#fff", 110) + confeti(t, 0, 50) + `<rect y="1290" width="1080" height="640" fill="${fondoDe("tu")}"/>` + p("M-20 1290 H1100", "none", 10);
+  },
+  // 17 caras seguidas
+  monedas17(t, w, d) {
+    const fin = Math.max(0.8, d - 0.45); let o = "", n = 0, ult = 0;
+    for (let i = 0; i < 17; i++) { const a = 0.05 + (i / 16) ** 0.85 * (fin - 0.05), k = lim((t - a + 0.2) / 0.2), f = i < 5 ? 0 : i < 9 ? 1 : i < 14 ? 2 : 3, base = [0, 5, 9, 14][f], nn = [5, 4, 5, 3][f], X = 540 + (i - base - (nn - 1) / 2) * 200, Y = 520 + f * 190; if (k <= 0) continue; if (k >= 1) { n = i + 1; ult = a; }
+      o += moneda(X, mez(Y - 420, Y, k * k), 84 * (1 + (k >= 1 ? 0.25 * Math.exp(-(t - a) * 9) : 0)), (1 - k) * 1.5, true); }
+    return o + (n ? pastilla(`${n} ${n === 1 ? "CARA" : "CARAS"}`, 540, 1255, 1 + 0.22 * Math.exp(-(t - ult) * 9), n === 17 ? C.coral : T, "#fff", 72) : "") + (n === 17 ? confeti(t, ult, 36) : "");
+  },
+  // tres personas, la misma fecha
+  cumple(t, w, d) {
+    const mi = w("mismo", 0.4), tu = w("tu", 0.85), hoja = (x, y, s, a, meses) => { const gira = t < a, q = Math.max(0, t - a), m = gira ? meses[Math.floor(t * 16) % meses.length] : "14 MAR"; return g(mv(x, y, s * (gira ? 1 : 1 + 0.3 * Math.exp(-q * 8)), onda(t, 0.8, x) * 3), r(-120, -100, 240, 210, 26, "#fff"), `<path d="M-116 -70 a26 26 0 0 1 26 -26 h180 a26 26 0 0 1 26 26 v36 h-232Z" fill="${C.coral}"/>`, txt(m.split(" ")[1], 0, -44, 46, "#fff"), txt(m.split(" ")[0], 0, 78, 112)) + (gira ? "" : chispas(x, y, t, a, 10, 210)); };
+    const M = ["3 ENE", "21 JUL", "9 OCT", "30 ABR", "12 AGO", "27 NOV"], sal = (i) => -Math.abs(onda(t, 1.5, i)) * 24;
+    return rayos(540, 800, 1300, t * 3, "#fff", 0.45) + persona(215, 1060 + sal(0), 0.95, 11, t, { boca: "abierta" }) + persona(865, 1060 + sal(1), 0.95, 25, t, { boca: "abierta" }) + persona(540, 1110 + sal(2), 1.15, 3, t, { boca: "abierta", ropa: C.coral, brazo: tramo(t, tu - 0.2, 0.2) }) + hoja(215, 640, 1, mi, M) + hoja(865, 640, 1, mi + 0.22, M.slice(2)) + hoja(540, 590, 1.12, mi + 0.44, M.slice(1)) + pastilla("TÚ", 540, 1265, muelle(t, tu - 0.05, 0.35), C.sol, T, 60) + (t > mi + 0.6 ? confeti(t, mi + 0.6, 40) : "");
+  },
+  // cierre: la gallina pregunta y señala los comentarios
+  vota(t, w, d) {
+    const co = w("comentarios", 0.75), I = [["1", C.coral], ["2", C.azul], ["3", C.verde], ["4", C.morado], ["5", C.naranja]]; let o = "";
+    I.forEach(([n, f], i) => { const k = muelle(t, 0.08 + i * 0.13, 0.4); o += g(mv(180 + i * 180, 480 + onda(t, 1.4, i * 0.8) * 26, k), c(0, 0, 76, f), txt(n, 0, 34, 98, "#fff")); });
+    const b = muelle(t, co - 0.15, 0.4);
+    return o + gallina({ x: 470, y: 1250, s: 0.98, t, habla: habla(t + S0), mira: [b > 0 ? 0.7 : 0, b > 0 ? 0.4 : -0.9], izq: mez(30 + onda(t, 1.6) * 12, 130, 1 - tramo(t, 0.7, 0.3)), der: mez(130 + onda(t, 2) * 12, 92 + onda(t, 2.4) * 10, tramo(t, co - 0.3, 0.3)), ceja: 1, giro: onda(t, 1) * 3 }) + (b > 0 ? g(mv(850, 900, b, onda(t, 1.4) * 5), p("M-130 -100 H130 Q160 -100 160 -70 V50 Q160 80 130 80 H20 L-60 150 L-50 80 H-130 Q-160 80 -160 50 V-70 Q-160 -100 -130 -100Z", C.verde), ...[-70, 0, 70].map((x, i) => c(x, -10 + Math.min(0, onda(t, 1.6, -i)) * 22, 20, "#fff", 0))) : "");
+  },
+});
+
+const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo,
+  cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo };
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando
 
@@ -104,7 +151,8 @@ const TAM = 80, ANCHO = 900, trozos = [];
 function prepara() {
   for (const s of S.escenas) {
     let act = [], largo = 0; const cierra = () => { if (act.length) trozos.push({ s, pal: act }); act = []; largo = 0; };
-    s.palabras.forEach((q, i) => { act.push(q); largo += q.w.length + 1; const resto = s.palabras.length - i - 1; if (/[?!:.]$/.test(q.w) || (/,$/.test(q.w) && largo > 12) || (largo > 26 && resto > 2)) cierra(); }); cierra();
+    const cortes = s.planos ? s.planos.map((q) => typeof q.en === "string" ? s.ini + cuando(s)(q.en, 0.5, q.vez || 1) - 0.01 : -1) : []; // la frase cambia a la vez que la imagen
+    s.palabras.forEach((q, i) => { if (act.length && cortes.some((x) => x > act[act.length - 1].a && x <= q.a)) cierra(); act.push(q); largo += q.w.length + 1; const resto = s.palabras.length - i - 1; if (/[?!:.]$/.test(q.w) || (/,$/.test(q.w) && largo > 12) || (largo > 26 && resto > 2 && !/[.,?!:]$/.test(s.palabras[i + 1].w))) cierra(); }); cierra();
   }
   trozos.forEach((z, i) => {
     z.a = z.pal[0].a - 0.05; z.b = i + 1 < trozos.length ? trozos[i + 1].pal[0].a - 0.05 : S.dur;
@@ -116,14 +164,50 @@ function frase(t, oscuro) {
   const z = trozos.find((q) => t >= q.a && t < q.b); if (!z) return ""; const esp = ancho(" ", TAM) + 4, alto = 106; let o = "";
   z.lineas.forEach((li, n) => {
     const tot = li.reduce((s, q) => s + q.an, 0) + esp * (li.length - 1); let x = 540 - tot / 2; const y = 1440 + (n - (z.lineas.length - 1) / 2) * alto;
-    li.forEach((q) => { const k = muelle(t, q.a - 0.06, 0.32); if (k > 0) o += g(mv(x + q.an / 2, y, mez(0.6, 1, k)), q.k ? `<rect x="${-q.an / 2}" y="-74" width="${q.an}" height="98" rx="26" fill="${oscuro ? C.sol : T}"/>` : "", (q.k ? "" : `<g stroke="${oscuro ? C.noche : "#fff"}" stroke-width="16" stroke-linejoin="round">${txt(q.w, 0, 0, TAM)}</g>`) + txt(q.w, 0, 0, TAM, q.k ? (oscuro ? T : "#fff") : oscuro ? "#fff" : T)); x += q.an + esp; });
+    li.forEach((q) => { const k = muelle(t, q.a - 0.06, 0.32); if (k > 0) o += g(mv(x + q.an / 2, y, mez(0.6, 1, k)), q.k ? `<rect x="${-q.an / 2}" y="-74" width="${q.an}" height="98" rx="26" fill="${oscuro ? C.sol : T}"/>` : "", (q.k ? "" : `<g stroke="${oscuro ? T : "#fff"}" stroke-width="20" stroke-linejoin="round">${txt(q.w, 0, 0, TAM)}</g>`) + txt(q.w, 0, 0, TAM, q.k ? (oscuro ? T : "#fff") : oscuro ? "#fff" : T)); x += q.an + esp; });
   });
   return o;
 }
+// ---------- fotos y vídeos reales a pantalla completa, en un lienzo debajo de los dibujos
+const lz = document.getElementById("f").getContext("2d"), IMG = {};
+async function cargaFotos() {
+  await Promise.all(Object.entries(S.fotos || {}).map(async ([k, v]) => { IMG[k] = await Promise.all([].concat(v).map(async (u) => { const m = new Image(); m.src = u; await m.decode(); return m; })); }));
+}
+function foto(q, l, d) { // l = segundos desde el corte
+  const L = IMG[q.foto], m = L[Math.min(L.length - 1, Math.floor(l * 15))], k = lim(l / Math.max(0.5, d)), A = q.de || [0.5, 0.5, 1], B = q.a || [A[0], A[1], A[2] * 1.07];
+  const z = mez(A[2], B[2], k) * (1 + 0.07 * Math.exp(-l * 14)), esc = Math.max(1080 / m.width, 1920 / m.height) * z, W = m.width * esc, H = m.height * esc;
+  const x = lim(540 - mez(A[0], B[0], k) * W, 1080 - W, 0), y = lim(860 - mez(A[1], B[1], k) * H, 1920 - H, 0);
+  lz.save(); if (q.espejo) { lz.translate(1080, 0); lz.scale(-1, 1); } lz.filter = `saturate(1.25) contrast(1.06) brightness(${q.luz || 1.04})`; lz.drawImage(m, x, y, W, H); lz.restore();
+  const gr = lz.createLinearGradient(0, 1150, 0, 1920); gr.addColorStop(0, "rgba(20,14,40,0)"); gr.addColorStop(0.4, "rgba(20,14,40,.5)"); gr.addColorStop(1, "rgba(20,14,40,.8)"); lz.fillStyle = gr; lz.fillRect(0, 1150, 1080, 770);
+}
+function capa(q, l) { // pegatinas encima de la foto
+  let o = "";
+  if (q.anillo) { const [x, y, R] = q.anillo, k = muelle(l, 0.08, 0.4); o += `<circle cx="${x}" cy="${y}" r="${R * k * (1 + onda(l, 2.5) * 0.04)}" fill="none" stroke="${T}" stroke-width="30"/><circle cx="${x}" cy="${y}" r="${R * k * (1 + onda(l, 2.5) * 0.04)}" fill="none" stroke="${C.sol}" stroke-width="16"/>`; }
+  if (q.moneda) { const [x, y, R] = q.moneda, u = lim(l / 1.6), al = Math.sin(u * Math.PI); o += moneda(x, y - al * 330, R, u * 6, true); }
+  for (const b of q.textos || []) o += g(`rotate(${b.r || -4} ${b.x} ${b.y})`, pastilla(b.t, b.x, b.y, muelle(l, b.s || 0.05, 0.32) * (1 + onda(l, 2) * 0.02), C[b.f] || C.coral, b.f === "sol" ? T : "#fff", b.tam || 84));
+  return o;
+}
+const NUM = [C.coral, C.azul, C.verde, C.morado, C.naranja];
+function numero(s, t) { // chapa con el puesto y barra de avance: siempre se sabe por dónde va
+  if (!s.num) return ""; const pri = S.escenas.find((q) => q.num === s.num), l = t - pri.ini, k = muelle(l, 0, 0.45), n = S.escenas.reduce((a, q) => Math.max(a, q.num || 0), 0), gr = 1 + 0.9 * Math.exp(-Math.max(0, l) * 7); let o = "";
+  for (let i = 1; i <= n; i++) o += r(540 + (i - (n + 1) / 2) * 118 - 50, 108, 100, 20, 10, i < s.num ? NUM[i - 1] : i === s.num ? NUM[i - 1] : "#fff", 6);
+  return o + g(mv(540, 232, k * gr, onda(t, 0.9) * 5), c(0, 0, 82, NUM[(s.num - 1) % 5]), txt(s.num, 0, 40, 116, "#fff")) + (s.dato ? pastilla(s.dato, 540, 374, muelle(t - s.ini, s.num === pri.num && s === pri ? 0.35 : 0, 0.4), "#fff", T, 54) : "");
+}
+function plano(s, t) { // corte vigente de la escena
+  const L = s.planos.map((q) => ({ ...q, t: typeof q.en === "string" ? cuando(s)(q.en, 0.5, q.vez || 1) - 0.08 : (q.en || 0) })), l = t - s.ini; let i = 0; L.forEach((q, n) => { if (l >= q.t) i = n; });
+  return { q: L[i], i, ini: s.ini + L[i].t, fin: i + 1 < L.length ? s.ini + L[i + 1].t : s.fin };
+}
 function pinta(s, t) {
-  S0 = s.ini; const l = t - s.ini, osc = s.escena === "gordo", f = fondoDe(s.escena); let m = "";
-  for (let i = 0; i < 15; i++) { const x = azar(i + 31) * 1080 + onda(t, 0.12, i) * 40, y = (azar(i + 77) * 1920 + t * 16) % 2000 - 40; m += `<circle cx="${x}" cy="${y}" r="${14 + azar(i) * 46}" fill="#fff" opacity="${osc ? 0.05 : 0.3}"/>`; }
-  return `<rect width="1080" height="1920" fill="${f}"/>` + m + E[s.escena](l, cuando(s), s.fin - s.ini) + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "");
+  const pl = s.planos ? plano(s, t) : null, nom = pl ? pl.q.dibujo : s.escena, ini = pl ? pl.ini : s.ini, fin = pl ? pl.fin : s.fin, l = t - ini, osc = nom === "gordo", f = fondoDe(nom);
+  S0 = ini; let m = "";
+  if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l); }
+  else {
+    for (let i = 0; i < 15; i++) { const x = azar(i + 31) * 1080 + onda(t, 0.12, i) * 40, y = (azar(i + 77) * 1920 + t * 16) % 2000 - 40; m += `<circle cx="${x}" cy="${y}" r="${14 + azar(i) * 46}" fill="#fff" opacity="${osc ? 0.05 : 0.3}"/>`; }
+    const z = pl ? 1 + 0.06 * Math.exp(-l * 13) : 1;
+    m = `<rect width="1080" height="1920" fill="${f}"/>` + m + `<g transform="translate(540 850) scale(${z}) translate(-540 -850)">` + E[nom](l, cuando({ ...s, ini, fin }), fin - ini) + "</g>";
+  }
+  const destello = pl && t > 0.1 ? 0.55 * Math.exp(-l * 22) : 0;
+  return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = { // portadas: gesto grande de la gallina + dos líneas
   gallina: () => gallina({ x: 540, y: 1330, s: 1.42, t: 0.6, habla: 0.9, ojos: "sorpresa", izq: 150, der: 150, ceja: 1 }),
@@ -137,11 +221,11 @@ function portada(q) {
 }
 window.frame = (t) => {
   if (S.portada) { svg.innerHTML = portada(S.portada); return; }
-  const i = Math.max(0, S.escenas.findLastIndex((q) => t >= q.ini)), s = S.escenas[i], TR = 0.36, k = i ? suave((t - s.ini) / TR) : 1; let h;
+  const i = Math.max(0, S.escenas.findLastIndex((q) => t >= q.ini)), s = S.escenas[i], TR = 0.36, pl = s.planos ? plano(s, t) : null, claro = pl ? !!pl.q.foto || pl.q.dibujo === "gordo" : s.escena === "gordo", k = i && !pl ? suave((t - s.ini) / TR) : 1; let h;
   if (k < 1) { // la escena nueva se abre como un círculo sobre la anterior
     const R = 1250 * k; h = pinta(S.escenas[i - 1], t) + `<clipPath id="tr"><circle cx="540" cy="820" r="${R}"/></clipPath><g clip-path="url(#tr)">${pinta(s, t)}</g>` + c(540, 820, R, "none", 16);
   } else h = pinta(s, t);
-  svg.innerHTML = h + frase(t, s.escena === "gordo" && k > 0.6);
+  svg.innerHTML = h + frase(t, claro && k > 0.6);
 };
 await Promise.all(["700 80px Fredoka", "600 80px Fredoka"].map((f) => document.fonts.load(f, "Aá¿¡1")));
-prepara(); window.LISTO = true;
+await cargaFotos(); prepara(); window.LISTO = true;

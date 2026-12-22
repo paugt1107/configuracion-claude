@@ -1,108 +1,271 @@
 id: S009
 formato: sabias-que
 juego: ninguno
-estilo: dibujos
+estilo: mezcla
 misterio: false
 titulos:
-- ¿Por qué nunca te toca la lotería? (te lo explica una gallina)
-- El Gordo es tan raro como apellidarte Pollo
-- Así de difícil es que te toque el Gordo, explicado fácil
+- ¿Qué es igual de difícil que te toque el Gordo?
+- 5 cosas igual de raras que ganar el Gordo
+- 'Más raro que te toque el Gordo: la quinta es una locura'
 portada:
-  texto: ¿NUNCA|TE TOCA?
+  texto: IGUAL|QUE EL GORDO
   dibujos:
   - dibujo: gallina
-    texto: ¿NUNCA|TE TOCA?
+    texto: IGUAL DE|DIFÍCIL
     fondo: cielo
   - dibujo: decimo
-    texto: POR ESO|NO TE TOCA
+    texto: 5 COSAS|IGUAL DE RARAS
     fondo: menta
   - dibujo: bolsa
-    texto: SOLO 1|ES LA TUYA
+    texto: SOLO 1|ENTRE 100.000
     fondo: lila
-descripcion: 'Imagina una bolsa con 100.000 bolas y solo una es la tuya: así de difícil es que te toque el Gordo (1 entre 100.000). Apellidarse Pollo en España es más o menos igual de raro: 232 personas de primer apellido y 272 de segundo, ≈ 1 de cada 97.500 (INE; estimado). Seis seises seguidos y acertar una moneda: 1 entre 93.312. Juega con responsabilidad; +18.'
+descripcion: 'Que te toque el Gordo con un número: 1 entre 100.000. Parecido de difícil: 1) apellidarte Pollo en España, ≈ 1 entre 97.500 (* estimado con datos del INE, contando primer y segundo apellido); 2) seis seises y acertar una moneda, 1 entre 93.312; 3) ser la persona elegida en un Camp Nou lleno, 1 entre 99.354 (aforo antes de las obras); 4) diecisiete caras seguidas, 1 entre 131.072; 5) que dos desconocidos cumplan años tu mismo día, 1 entre 133.225 (sin contar bisiestos). Juega con responsabilidad; +18.'
 fuentes:
 - 'INE, frecuencias de apellidos, censo a 1-ene-2025 — Pollo: 232 personas de primer apellido y 272 de segundo'
 - Cálculo propio — 6^6 × 2 = 93.312 (exacto)
 - 'SELAE, dossier Sorteo de Navidad 2026 (vía rtvc.es) — Gordo: 1 entre 100.000'
 - Idea de la comparación vista en un vídeo de @kikollan; datos recalculados y guion propio
-comentario: ¿Conoces a algún Pollo? 🐔👇
+- Cálculo propio — 2^17 = 131.072 y 365^2 = 133.225 (sin contar bisiestos)
+- 'LaLiga — aforo del Camp Nou antes de las obras: 99.354'
+comentario: '¿Cuál te parece más imposible: 1, 2, 3, 4 o 5? 👇'
 hashtags:
 - '#loteria'
 - '#elgordo'
 - '#curiosidades'
 musica: true
 escenas:
-- texto: ¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.
+- texto: ¿Qué es igual de difícil que te toque el Gordo? Quédate, que si no te pierdes la quinta.
   tarjeta:
     kind: dibujo
-    escena: gancho
-    clave:
-    - nunca
-    - gallina
-- texto: Imagina una bolsa gigante con cien mil bolas y solo una es la tuya.
-  tarjeta:
-    kind: dibujo
-    escena: bolsa
-    clave:
-    - '100000'
-    - una
-    - tuya
-- texto: Cierras los ojos, metes la mano y tienes que sacar justo esa.
-  tarjeta:
-    kind: dibujo
-    escena: sacar
-    clave:
-    - ojos
-    - mano
-    - esa
-- texto: Pues así de difícil es que te toque el Gordo.
-  tarjeta:
-    kind: dibujo
-    escena: gordo
     clave:
     - dificil
     - gordo
-- texto: ¿Y qué pinta aquí una gallina? Pues que es igual de difícil apellidarte Pollo,
+    - quinta
+    planos:
+    - foto: decimos
+      de:
+      - 0.55
+      - 0.5
+      - 1.0
+      a:
+      - 0.6
+      - 0.5
+      - 1.15
+    - foto: bombo-mano
+      en: dificil
+      de:
+      - 0.55
+      - 0.4
+      - 1.0
+    - dibujo: gordo
+      en: gordo
+    - dibujo: cabeza
+      en: quedate
+- texto: Primero, apellidarte Pollo.
   tarjeta:
     kind: dibujo
-    escena: pollo
+    num: 1
+    dato: 1 ENTRE 97.500 *
     clave:
-    - gallina
     - pollo
-- texto: porque en España de cada cien mil personas solo una se apellida así, más o menos.
+    planos:
+    - foto: gallina-cara
+      de:
+      - 0.5
+      - 0.5
+      - 1.0
+      a:
+      - 0.5
+      - 0.5
+      - 1.2
+    - dibujo: nombre
+      en: apellidarte
+- texto: En España, de cada cien mil personas solo una se apellida así.
   tarjeta:
     kind: dibujo
-    escena: gente
+    num: 1
+    dato: 1 ENTRE 97.500 *
     clave:
     - '100000'
     - una
-- texto: Y si tienes un dado en casa, tendrías que sacar un seis y otro y otro hasta seis seguidos,
+    planos:
+    - foto: rastro
+      de:
+      - 0.5
+      - 0.6
+      - 1.0
+    - dibujo: gente
+      en: cien
+- texto: Segundo, sacar seis seises seguidos con un dado y encima acertar cara o cruz.
   tarjeta:
     kind: dibujo
-    escena: dados
+    num: 2
+    dato: 1 ENTRE 93.312
     clave:
-    - seis
-    - otro
-    - seguidos
-- texto: y después acertar cara o cruz con una moneda.
-  tarjeta:
-    kind: dibujo
-    escena: moneda
-    clave:
+    - seises
     - cara
     - cruz
-- texto: Así que tranquilo, si nunca te toca no es mala suerte, es que es casi imposible.
+    planos:
+    - foto: dado-negro
+      de:
+      - 0.53
+      - 0.5
+      - 1.25
+      a:
+      - 0.53
+      - 0.5
+      - 1.4
+    - dibujo: seises
+      en: seis
+    - foto: moneda-aire
+      en: encima
+      de:
+      - 0.45
+      - 0.4
+      - 1.0
+      textos:
+      - t: ¿CARA?
+        x: 260
+        y: 640
+        f: verde
+        s: 0.35
+      - t: ¿CRUZ?
+        x: 850
+        y: 1130
+        f: azul
+        s: 0.6
+        r: 5
+      moneda:
+      - 600
+      - 760
+      - 120
+- texto: Tercero, que llenen el Camp Nou, elijan a una sola persona y seas tú.
   tarjeta:
     kind: dibujo
-    escena: tranquilo
+    num: 3
+    dato: 1 ENTRE 99.354
     clave:
-    - tranquilo
+    - camp
+    - nou
+    - tu
+    planos:
+    - foto: campnou
+      de:
+      - 0.25
+      - 0.5
+      - 1.0
+      a:
+      - 0.62
+      - 0.5
+      - 1.0
+    - foto: campnou
+      en: elijan
+      de:
+      - 0.75
+      - 0.4
+      - 1.35
+      a:
+      - 0.78
+      - 0.4
+      - 1.5
+      anillo:
+      - 540
+      - 850
+      - 95
+    - dibujo: tu
+      en: seas
+- texto: Cuarto, lanzar una moneda y que salga cara diecisiete veces seguidas.
+  tarjeta:
+    kind: dibujo
+    num: 4
+    dato: 1 ENTRE 131.072
+    clave:
+    - diecisiete
+    planos:
+    - foto: monedas-mano
+      de:
+      - 0.55
+      - 0.5
+      - 1.0
+      a:
+      - 0.6
+      - 0.5
+      - 1.15
+    - foto: moneda2
+      en: salga
+      de:
+      - 0.5
+      - 0.5
+      - 1.0
+    - dibujo: monedas17
+      en: diecisiete
+- texto: Y quinto, que las dos próximas personas que conozcas cumplan años el mismo día que tú.
+  tarjeta:
+    kind: dibujo
+    num: 5
+    dato: 1 ENTRE 133.225
+    clave:
+    - dos
+    - mismo
+    - tu
+    planos:
+    - foto: tarta-velas
+      de:
+      - 0.5
+      - 0.4
+      - 1.0
+    - foto: multitud
+      en: personas
+      de:
+      - 0.4
+      - 0.6
+      - 1.3
+      a:
+      - 0.6
+      - 0.6
+      - 1.3
+    - foto: velas-azules
+      en: cumplan
+      de:
+      - 0.6
+      - 0.5
+      - 1.0
+    - dibujo: cumple
+      en: mismo
+- texto: Y aun así, todos los años hacemos cola para comprar lotería.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cola
+    - loteria
+    planos:
+    - foto: cola-sol
+      de:
+      - 0.4
+      - 0.75
+      - 1.2
+      a:
+      - 0.7
+      - 0.75
+      - 1.2
+    - foto: manolita
+      en: hacemos
+      de:
+      - 0.5
+      - 0.6
+      - 1.1
+    - foto: loteras
+      en: comprar
+      de:
+      - 0.5
+      - 0.5
+      - 1.0
+- texto: ¿Cuál te parece más imposible? Te leo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
     - imposible
-- texto: Y si conoces a algún Pollo mándale este vídeo, porque es tan raro como un Gordo.
-  tarjeta:
-    kind: dibujo
-    escena: enviar
-    clave:
-    - pollo
-    - video
-    - gordo
+    - comentarios
+    planos:
+    - dibujo: vota
+velocidad: +16%
