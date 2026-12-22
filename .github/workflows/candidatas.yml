@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: candidatas
+  group: candidatas-${{ github.event.inputs.accion }}
   cancel-in-progress: false
 jobs:
   ir:
