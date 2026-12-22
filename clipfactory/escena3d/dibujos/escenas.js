@@ -1,6 +1,6 @@
 // Dirige los dibujos: qué pasa en cada frase y en qué palabra. SPEC.escenas = [{escena, ini, fin, etiqueta, clave, palabras:[{w,a,b}]}]
 import * as D from "./piezas.js";
-const { T, C, lim, mez, suave, tramo, muelle, onda, azar, g, mv, p, c, e, r, sombra, txt, pastilla, mano, gallina, bola, estrella, rayos, chispas, confeti, dado, moneda, persona, decimo, bolsa, bocaBolsa, ancho } = D;
+const { T, C, lim, mez, suave, tramo, muelle, onda, azar, g, mv, p, c, e, r, sombra, txt, miembros, pastilla, mano, gallina, bola, estrella, rayos, chispas, confeti, dado, moneda, persona, decimo, bolsa, bocaBolsa, ancho } = D;
 const S = window.SPEC, svg = document.getElementById("s");
 const limpio = (s) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
 const todas = S.escenas.flatMap((x) => x.palabras);
@@ -141,8 +141,60 @@ Object.assign(E, {
   },
 });
 
+Object.assign(E, {
+  // la gallina rompe a llorar (de broma) con el décimo tachado
+  llora(t, w, d) {
+    let o = ""; for (let i = 0; i < 14; i++) { const l = i % 2 ? 1 : -1, q = (t * 1.5 + azar(i)) % 1; o += p(`M${540 + l * (90 + q * 260)} ${620 + q * q * 520 - q * 160} q-16 28 0 40 q16 -12 0 -40Z`, C.azul, 6); }
+    return rayos(540, 800, 1300, t * 2, "#fff", 0.45) + gallina({ x: 540 + onda(t, 9) * 5, y: 1240, s: 1.2, t, habla: habla(t + S0), ojos: "cerrados", izq: 60 + onda(t, 4) * 12, der: 60 - onda(t, 4) * 12, ceja: -1 }) + o + g(mv(540, 1040, 0.62 * muelle(t, 0, 0.4), -6), decimo(0, 0, 1, 0, t), p("M-150 -120 L150 120 M150 -120 L-150 120", "none", 60), p("M-150 -120 L150 120 M150 -120 L-150 120", "none", 40, C.coral));
+  },
+  // contador de años a toda velocidad
+  anios(t, w, d) {
+    const k = lim(t / Math.max(0.5, d - 0.5)) ** 2.2, n = Math.round(mez(1, 100000, k)), fin = k >= 1; let o = "";
+    for (let i = 0; i < 9; i++) { const q = (t * 2.6 + i / 9) % 1; o += g(`translate(${540 + Math.sin(i * 2.1) * 330 * q} ${mez(980, 330, q)}) rotate(${q * 120 * (i % 2 ? 1 : -1)}) scale(${0.35 + q * 0.4})`, `<g opacity="${1 - q}">` + r(-100, -90, 200, 190, 22, "#fff") + `<path d="M-96 -62 a22 22 0 0 1 22 -24 h148 a22 22 0 0 1 22 24 v26 h-192Z" fill="${C.coral}"/>` + txt("22", 0, 62, 100) + "</g>"); }
+    return (fin ? "" : o) + (fin ? rayos(540, 800, 900, t * 5, C.sol, 0.8) : "") + g(mv(540, 820, fin ? 1 + 0.4 * Math.exp(-(t - (d - 0.5)) * 8) : 1 + onda(t, 9) * 0.02, fin ? -3 : 0), r(-440, -150, 880, 300, 60, fin ? C.coral : "#fff", 14), txt(String(n).replace(/\B(?=(\d{3})+$)/g, "."), 0, 40, 210, fin ? "#fff" : T), txt("AÑOS", 0, 122, 74, fin ? "#fff" : T)) + (fin ? chispas(540, 820, t, d - 0.5, 18, 620) : "");
+  },
+  // un neandertal con su décimo
+  neandertal(t, w, d) {
+    const k = muelle(t, 0, 0.5), b = Math.abs(onda(t, 1.6)) * 26, pi = "#E3A574", pe = "#6B4226", f = onda(t, 5) * 10;
+    return `<rect y="1120" width="1080" height="900" fill="#C98A4B"/>` + p("M-20 1120 C200 1090 380 1140 560 1110 S900 1130 1100 1100", "none", 10) + p("M40 1115 L230 640 L330 760 L470 520 L720 1115Z", "#B9A7D9") + p("M640 1112 L860 700 L1110 1105Z", "#A493CC") + p("M430 590 L470 520 L540 690 L490 660 L460 700Z", "#fff", 7) +
+      p(`M${100} 1240 L300 1190 M120 1190 L300 1245`, "none", 40) + p(`M100 1240 L300 1190 M120 1190 L300 1245`, "none", 22, "#8A5A33") + p(`M200 ${1010 + f} C260 1090 290 1130 262 1186 Q200 1220 138 1186 C110 1130 170 1100 200 ${1010 + f}Z`, C.naranja) + p(`M202 ${1100 + f / 2} C236 1140 240 1160 226 1184 Q200 1196 176 1184 C164 1160 190 1140 202 ${1100 + f / 2}Z`, C.sol, 0) + sombra(520, 1262, 230) +
+      g(`translate(520 ${1000 - b}) scale(${1.45 * k}) rotate(${onda(t, 0.9) * 3})`, miembros([[[[-110, -10], [-190, -80], [-170, -190]], 58, pi], [[[110, -10], [190, -30], [215, -140]], 58, pi], [[[-50, 100], [-54, 165]], 56, pi], [[[50, 100], [54, 165]], 56, pi]]),
+        p("M-124 120 C-150 20 -120 -60 0 -60 C120 -60 150 20 124 120 L92 96 L62 128 L30 98 L0 130 L-32 98 L-64 128 L-94 96Z", C.naranja), ...[[-60, 10], [40, -10], [70, 50], [-20, 60], [-90, 60]].map(([x, y]) => e(x, y, 15, 11, "#8A4B1F", 0)),
+        p("M-120 -120 C-160 -300 -60 -340 0 -320 C60 -345 165 -290 120 -110 C100 -60 60 -40 0 -40 C-60 -40 -100 -60 -120 -120Z", pe), e(0, -165, 88, 84, pi), p("M-86 -192 Q-44 -226 0 -198 Q44 -226 86 -192 L80 -174 Q40 -196 0 -178 Q-40 -196 -80 -174Z", pe), c(-32, -160, 10, T, 0), c(32, -160, 10, T, 0), e(0, -134, 24, 17, "#D08E5C", 7), p("M-86 -128 C-80 -40 80 -40 86 -128 C50 -104 -50 -104 -86 -128Z", pe), p("M-30 -100 H30 Q24 -68 0 -68 Q-24 -68 -30 -100Z", "#7A1F33", 7), p("M-12 -98 H4 V-86 H-12Z", "#fff", 0),
+        g(mv(225, -190, 0.44, 10 + onda(t, 1.8) * 6), decimo(0, 0, 1, 0, t)), p("M-196 -170 L-150 -330 Q-128 -372 -100 -340 Q-86 -310 -112 -286 L-160 -158Z", "#8A5A33"), c(-172, -192, 32, pi));
+  },
+  // comprar TODOS los números: la montaña
+  todos(t, w, d) {
+    let o = ""; for (let i = 0; i < 34; i++) { const f = i < 11 ? 0 : i < 20 ? 1 : i < 27 ? 2 : i < 32 ? 3 : 4, b0 = [0, 11, 20, 27, 32][f], n = [11, 9, 7, 5, 2][f], a = i * Math.min(0.045, (d * 0.55) / 34), k = lim((t - a) / 0.22); if (k <= 0) continue; const X = 540 + (i - b0 - (n - 1) / 2) * 96 + azar(i) * 20, Y = 1190 - f * 128 - azar(i + 3) * 22; o += decimo(X, mez(-200, Y, k * k), 0.52, (azar(i + 8) - 0.5) * 50 + (1 - k) * 200, t); }
+    return rayos(540, 900, 1300, t * 2, "#fff", 0.45) + sombra(540, 1262, 480) + o + (t > d * 0.55 ? g(mv(870, 560, 1), "") : "") + pastilla("2.000.000 €", 540, 520, muelle(t, d * 0.5, 0.45) * (1 + onda(t, 2) * 0.03), C.coral, "#fff", 120);
+  },
+  // pagas / recuperas
+  cuentas(t, w, d) {
+    const re = 0.1, k1 = muelle(t, 0, 0.4), h = tramo(t, re, Math.max(0.5, d * 0.45)), pi = w("pierdes", 0.6), z = muelle(t, pi, 0.4);
+    const col = (x, H, f, a, b, k) => sombra(x, 1262, 170) + r(x - 145, 1250 - H, 290, Math.max(1, H), 26, f) + [...Array(Math.max(0, Math.floor(H / 62)))].map((_, i) => p(`M${x - 120} ${1230 - i * 62} H${x + 120}`, "none", 5, T, 'opacity=".25"')).join("") + pastilla(a, x, 1250 - H - 60, k, "#fff", T, 62) + txt(b, x, 1205, 58, "#fff");
+    return col(290, 640 * k1, C.coral, "2.000.000 €", "PAGAS", k1) + col(790, 448 * h, C.verde, "1.400.000 €", "VUELVE", tramo(t, re, 0.2)) + (z > 0 ? g(mv(790, 560, z * (1 + onda(t, 2.2) * 0.04), 5), r(-240, -84, 480, 168, 50, T, 0), txt("−600.000 €", 0, 28, 84, "#FF9C90")) + chispas(790, 560, t, pi, 14, 360) : "");
+  },
+  // 100 décimos y 15 con algo
+  quince(t, w, d) {
+    let o = "", n = 0; const on = [...Array(100).keys()].sort((a, b) => azar(a + 2) - azar(b + 2)).slice(0, 15), fin = Math.max(0.6, d * 0.6);
+    for (let i = 0; i < 100; i++) { const X = 135 + (i % 10) * 90, Y = 455 + Math.floor(i / 10) * 76, q = on.indexOf(i), a = 0.1 + q * fin / 15, hit = q >= 0 && t > a; if (hit) n++; o += g(mv(X, Y, hit ? 1 + 0.7 * Math.exp(-(t - a) * 8) : 1, hit ? onda(t, 1.2, i) * 8 : 0), r(-37, -25, 74, 50, 9, hit ? C.sol : "#fff", 6), hit ? estrella(0, 0, 17, C.coral, 0, 0) : p("M-16 -4 H16 M-16 9 H6", "none", 5, C.gris)); }
+    return o + pastilla(`${n} DE CADA 100`, 540, 1245, 1 + (n === 15 ? 0.3 * Math.exp(-(t - 0.1 - fin) * 7) : 0), n === 15 ? C.verde : T, "#fff", 72) + (n === 15 ? confeti(t, 0.1 + fin, 34) : "");
+  },
+  // la gallina espera tu comentario
+  comenta(t, w, d) {
+    const b = muelle(t, 0.1, 0.4);
+    return rayos(540, 800, 1300, t * 2, "#fff", 0.45) + gallina({ x: 400, y: 1245, s: 1.08, t, habla: habla(t + S0), mira: [0.7, 0.3], izq: 34 + onda(t, 1.6) * 14, der: 100 + onda(t, 2.6) * 12, giro: onda(t, 1.1) * 4, ceja: 1 }) + g(mv(790, 640, b * 1.35, onda(t, 1.4) * 5), p("M-130 -100 H130 Q160 -100 160 -70 V50 Q160 80 130 80 H-20 L-90 150 L-70 80 H-130 Q-160 80 -160 50 V-70 Q-160 -100 -130 -100Z", C.verde), ...[-70, 0, 70].map((x, i) => c(x, -10 + Math.min(0, onda(t, 1.6, -i)) * 22, 20, "#fff", 0)));
+  },
+  // pizarra: no es mala suerte, son matemáticas
+  pizarra(t, w, d) {
+    const k = tramo(t, 0, Math.max(0.4, d * 0.5)), pu = muelle(t, 0, 0.45);
+    return g(mv(560, 560, pu, onda(t, 0.6) * 1), r(-420, -250, 840, 480, 24, "#1F6F5C", 16, "#8A5A33"), r(-420, -250, 840, 480, 24, "none", 6), `<svg x="-400" y="-230" width="${800 * k}" height="440" overflow="hidden">${txt("GORDO =", 400, 130, 108, "#fff")}<path d="M150 230 H650" stroke="#fff" stroke-width="10" stroke-linecap="round"/>${txt("1", 400, 212, 92, C.sol)}${txt("100.000", 400, 340, 110, C.sol)}</svg>`) + gallina({ x: 300, y: 1250, s: 0.66, t, habla: habla(t + S0), gafas: 1, der: 118 + onda(t, 2) * 10, izq: 28 + onda(t, 1.4) * 10, mira: [0.6, -0.7], giro: onda(t, 1) * 3, ceja: 1 });
+  },
+});
+
 const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo,
-  cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo };
+  cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo,
+  llora: C.lila, anios: C.menta, neandertal: "#FFD9A0", todos: C.cielo, cuentas: C.crema, quince: C.menta, comenta: C.cielo, pizarra: C.crema };
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando
 
@@ -209,7 +261,9 @@ function pinta(s, t) {
   const destello = pl && t > 0.1 ? 0.55 * Math.exp(-l * 22) : 0;
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
-const PORTADA = { // portadas: gesto grande de la gallina + dos líneas
+const PORTADA = {
+  avatar: () => `<rect width="1080" height="1920" fill="${C.sol}"/>` + rayos(540, 540, 1200, 0, "#fff", 0.35) + gallina({ x: 540, y: 1500, s: 1.9, t: 0.6, habla: 0.9, ojos: "normal", izq: 20, der: 20, ceja: 1 }),
+  neandertal: () => `<rect width="1080" height="1920" fill="#FFD9A0"/>` + g("translate(-60 -70) scale(1.1)", E.neandertal(0.8, () => 0, 2)), // portadas: gesto grande de la gallina + dos líneas
   gallina: () => gallina({ x: 540, y: 1330, s: 1.42, t: 0.6, habla: 0.9, ojos: "sorpresa", izq: 150, der: 150, ceja: 1 }),
   decimo: () => decimo(430, 760, 1.35, -10, 0) + g(mv(430, 760, 1, -10), p("M-150 -150 L150 150 M150 -150 L-150 150", "none", 78), p("M-150 -150 L150 150 M150 -150 L-150 150", "none", 54, C.coral)) + gallina({ x: 740, y: 1360, s: 0.92, t: 0.6, habla: 0.5, izq: 120, der: 30, mira: [-0.8, -0.5] }),
   bolsa: () => bolsa(540, 1000, 1.3, 0, 1) + rayos(540, 480, 330, 0, C.sol, 0.8) + bola(540, 480, 120, C.sol, 8, "★") + bocaBolsa(540, 1000, 1.3, 0),
@@ -219,11 +273,11 @@ function portadaFoto(q) {
   foto({ foto: q.foto, de: q.de, a: q.de, luz: 1.08 }, 9, 1);
   const linea = (s, y, f, col, giro, max) => { const tam = Math.min(max, max * 900 / ancho(s, max)), w = ancho(s, tam); return g(mv(540, y, 1, giro), r(-w / 2 - 44, -tam * 0.9, w + 88, tam * 1.24, 46, f, 14), txt(s, 0, 0, tam, col)); };
   const [a, b] = q.texto.split("|");
-  return linea(a, q.y || 1180, C[q.color] || C.sol, T, -4, 250) + linea(b, (q.y || 1180) + 330, C.coral, "#fff", 3, 250) + g(mv(540, (q.y || 1180) + 82, 1, -3), c(0, 0, 74, "#fff", 12), r(-38, -26, 76, 18, 6, T, 0), r(-38, 10, 76, 18, 6, T, 0));
+  return linea(a, q.y || 1180, C[q.color] || C.sol, T, -4, 250) + linea(b, (q.y || 1180) + 330, C.coral, "#fff", 3, 250) + (q.igual === false ? "" : g(mv(540, (q.y || 1180) + 82, 1, -3), c(0, 0, 74, "#fff", 12), r(-38, -26, 76, 18, 6, T, 0), r(-38, 10, 76, 18, 6, T, 0)));
 }
 function portada(q) {
   if (q.foto) return portadaFoto(q);
-  let o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](); const L = q.texto.split("|");
+  let o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](); if (!q.texto) return o; const L = q.texto.split("|");
   L.forEach((s, i) => { const tam = Math.min(170, 170 * 940 / ancho(s, 170)), w = ancho(s, tam); o += g(mv(540, 1520 + i * 190, 1, -2), i === L.length - 1 ? r(-w / 2 - 36, -tam * 0.86, w + 72, tam * 1.18, 40, C.coral) : "", `<g stroke="${i === L.length - 1 ? "none" : "#fff"}" stroke-width="26" stroke-linejoin="round" paint-order="stroke">${txt(s, 0, 0, tam, i === L.length - 1 ? "#fff" : T)}</g>`); });
   return o;
 }

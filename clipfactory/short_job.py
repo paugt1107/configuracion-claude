@@ -171,6 +171,20 @@ def title_checks(title: str, cover_text: str, gta: bool = True) -> list[str]:
     return notes or ["ok"]
 
 
+def creditos_cortos(creditos: str) -> str:
+    """Autores en una línea: las licencias CC BY obligan a nombrarlos, pero no hace falta ensuciar el texto del vídeo."""
+    autores, musica_ = [], ""
+    for x in creditos.splitlines():
+        if x.startswith("Imagen:"):
+            partes = x.split(" — ")
+            libre = len(partes) > 2 and re.search(r"public domain|cc0|pdm", partes[-2], re.I)
+            if len(partes) > 2 and not libre and partes[-3] not in autores:
+                autores.append(partes[-3])
+        elif x.startswith("Música:"):
+            musica_ = x.split(" · ")[0]
+    return "\n".join(filter(None, ["Fotos (CC BY/BY-SA): " + ", ".join(autores) if autores else "", musica_ and musica_ + " · CC BY 4.0"]))
+
+
 def publication(spec: dict, lines: list[str], provider: str) -> str:
     cover = (spec.get("portada") or {}).get("texto", "")
     hook = hookscore_es.score(lines[0])
@@ -213,6 +227,17 @@ def publication(spec: dict, lines: list[str], provider: str) -> str:
         (spec.get("pie") or f"{lines[0]}\n\n{desc[:180]}").strip() + "\n\n" + " ".join([t for t in tags if t != "#shorts"][:5]),
         "```",
         "",
+        *(
+            [
+                "## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)",
+                "```",
+                creditos_cortos(spec["creditos"]),
+                "```",
+                "",
+            ]
+            if spec.get("creditos")
+            else []
+        ),
         "## Comentario fijado",
         spec.get("comentario", "¿Lo sabías? Te leo 👇"),
         "",

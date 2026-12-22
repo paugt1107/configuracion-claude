@@ -48,40 +48,38 @@ Voz generada con IA.
 
 ## TikTok (copiar)
 ```
-¿Cuál te parece más imposible: 1, 2, 3, 4 o 5? 👇
+Igual de raro que ganar el Gordo… la 5 me explotó la cabeza 🤯
 
-Que te toque el Gordo de la Lotería de Navidad: 1 entre 100.000. Y estas 5 cosas son igual de difíciles:
 1️⃣ Apellidarte Pollo 🐔
-2️⃣ Seis seises seguidos y acertar cara o cruz 🎲
-3️⃣ Que elijan a una persona en un Camp Nou lleno y seas tú 🏟️
-4️⃣ Diecisiete caras seguidas 🪙
-5️⃣ Dos desconocidos que cumplen años tu mismo día 🎂
+2️⃣ Seis seises seguidos 🎲
+3️⃣ Que te elijan en un Camp Nou lleno 🏟️
+4️⃣ 17 caras seguidas 🪙
+5️⃣ Míralo hasta el final 👀
 
-Mándaselo a alguien que siempre dice «este año me toca» 😂
-
-+18. Voz con IA. Pollo: estimado con datos del INE.
-Fotos (CC BY / BY-SA): Arkangel, @joefoodie, AnnaPici21, Человек с Урала, Capvideo, ICMA Photos, Oh-Barcelona.com, European Commission, Francesca Cesa Bianchi, Tupolev und seine Kamera, Joey Gannon, Barcex. Música: «The Complex», Kevin MacLeod (CC BY 4.0).
+Etiqueta a tu amigo el que «este año sí que me toca» 😂
 
 #loteriadenavidad #elgordo #curiosidades #sabiasque
 ```
 
 ## Instagram Reels (copiar)
 ```
-¿Cuál te parece más imposible: 1, 2, 3, 4 o 5? 👇
+Igual de raro que ganar el Gordo… la 5 me explotó la cabeza 🤯
 
-Que te toque el Gordo de la Lotería de Navidad: 1 entre 100.000. Y estas 5 cosas son igual de difíciles:
 1️⃣ Apellidarte Pollo 🐔
-2️⃣ Seis seises seguidos y acertar cara o cruz 🎲
-3️⃣ Que elijan a una persona en un Camp Nou lleno y seas tú 🏟️
-4️⃣ Diecisiete caras seguidas 🪙
-5️⃣ Dos desconocidos que cumplen años tu mismo día 🎂
+2️⃣ Seis seises seguidos 🎲
+3️⃣ Que te elijan en un Camp Nou lleno 🏟️
+4️⃣ 17 caras seguidas 🪙
+5️⃣ Míralo hasta el final 👀
 
-Mándaselo a alguien que siempre dice «este año me toca» 😂
-
-+18. Voz con IA. Pollo: estimado con datos del INE.
-Fotos (CC BY / BY-SA): Arkangel, @joefoodie, AnnaPici21, Человек с Урала, Capvideo, ICMA Photos, Oh-Barcelona.com, European Commission, Francesca Cesa Bianchi, Tupolev und seine Kamera, Joey Gannon, Barcex. Música: «The Complex», Kevin MacLeod (CC BY 4.0).
+Etiqueta a tu amigo el que «este año sí que me toca» 😂
 
 #loteriadenavidad #elgordo #curiosidades #sabiasque
+```
+
+## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)
+```
+Fotos (CC BY/BY-SA): Arkangel, @joefoodie, AnnaPici21, Человек с Урала, Capvideo, ICMA Photos, Oh-Barcelona.com from Barcelona, Spain, European Commission, Francesca Cesa Bianchi, Milano, Tupolev und seine Kamera, Joey Gannon from Pittsburgh, PA, Barcex
+Música: "The Complex" Kevin MacLeod (incompetech.com) · CC BY 4.0
 ```
 
 ## Comentario fijado

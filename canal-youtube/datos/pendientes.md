@@ -13,3 +13,5 @@ Marca con [x] cuando lo hagas. Claude revisa esta lista al empezar cada sesión.
 - [ ] (Recomendado) **Subida programada a YouTube:** 3 secretos (`YT_CLIENT_ID`, `YT_CLIENT_SECRET_VALUE`, `YT_REFRESH_TOKEN`). Pasos en `canal-youtube/docs/configuracion.md` → «Subida programada». Con eso el calendario sube y programa solo cuando lances el workflow.
 - [ ] **Dar feedback del vídeo S006** (el mejor hasta ahora, pero aún no es lo que buscas): qué cambiarías para que sea exactamente tu estilo.
 - [ ] (Pausa) **Banco de imágenes**: retomarlo cuando digas (workflow «Tommy · Banco de imágenes», programación desactivada).
+- [ ] **Vídeos y fotos sin créditos (gratis):** crea una clave en pexels.com/api y guárdala en GitHub → Settings → Secrets → Actions como `PEXELS_API_KEY`. Da clips reales y quita la obligación de poner autores.
+- [ ] **Mirar a las 48-72 h cómo va el S009 en TikTok** (subido el 22-dic): visitas, % que lo ve entero y segundo en que se van. Pásame una captura de las estadísticas y ajusto los siguientes.
