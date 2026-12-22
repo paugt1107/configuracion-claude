@@ -14,4 +14,4 @@ Marca con [x] cuando lo hagas. Claude revisa esta lista al empezar cada sesión.
 - [ ] **Dar feedback del vídeo S006** (el mejor hasta ahora, pero aún no es lo que buscas): qué cambiarías para que sea exactamente tu estilo.
 - [ ] (Pausa) **Banco de imágenes**: retomarlo cuando digas (workflow «Tommy · Banco de imágenes», programación desactivada).
 - [ ] **Vídeos y fotos sin créditos (gratis):** crea una clave en pexels.com/api y guárdala en GitHub → Settings → Secrets → Actions como `PEXELS_API_KEY`. Da clips reales y quita la obligación de poner autores.
-- [ ] **Apelar en TikTok la retirada del S009** y contarme el motivo que ponga. Mientras tanto, no subir el S008 a TikTok.
+- [ ] **Apelar en TikTok la retirada del S009** (motivo: bienes y servicios regulados, decisión automática) y contarme qué responden. Mientras tanto, no subir el S008 a TikTok.
