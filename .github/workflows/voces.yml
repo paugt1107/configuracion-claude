@@ -10,7 +10,7 @@ permissions:
 jobs:
   grabar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 12
     env:
       TEXTO: ${{ github.event.inputs.texto }}
       VOCES: ${{ github.event.inputs.voces }}
@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: |
-          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          command -v ffmpeg >/dev/null || (sudo timeout 240 apt-get update -qq && sudo timeout 240 apt-get install -y -qq ffmpeg)
           pip install -q -e ".[voz]"
           mkdir -p /tmp/voces
       - name: Voces edge
@@ -40,9 +40,23 @@ jobs:
               shutil.copy(d / "voz.words.json", f"/tmp/voces/{v}.json")
               shutil.copy(d / "voz.lines.json", f"/tmp/voces/{v}.lines.json")
           PY
+      - name: Guardar
+        run: |
+          for f in /tmp/voces/*.wav; do ffmpeg -y -loglevel error -i "$f" -b:a 128k "${f%.wav}.mp3"; done
+          rm -f /tmp/voces/*.wav
+          git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
+          git checkout -q --orphan voces && git rm -rfq . && cp /tmp/voces/* . && git add -- *.mp3 *.json && git commit -q -m "Muestras de voz" && git push -qf origin voces
+  abierta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TEXTO: ${{ github.event.inputs.texto }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: mkdir -p /tmp/voces
       - name: Voz abierta Chatterbox (MIT)
-        continue-on-error: true
-        timeout-minutes: 30
         run: |
           python3 -m venv /tmp/cb && . /tmp/cb/bin/activate
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
@@ -63,7 +77,5 @@ jobs:
           PY
       - name: Guardar
         run: |
-          for f in /tmp/voces/*.wav; do ffmpeg -y -loglevel error -i "$f" -b:a 128k "${f%.wav}.mp3"; done
-          rm -f /tmp/voces/*.wav
           git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
-          git checkout -q --orphan voces && git rm -rfq . && cp /tmp/voces/* . && git add -- *.mp3 *.json && git commit -q -m "Muestras de voz" && git push -qf origin voces
+          git checkout -q --orphan voz-abierta && git rm -rfq . && cp /tmp/voces/chatterbox.wav . && git add chatterbox.wav && git commit -q -m "Muestra Chatterbox" && git push -qf origin voz-abierta
