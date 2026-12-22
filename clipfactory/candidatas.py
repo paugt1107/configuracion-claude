@@ -34,7 +34,16 @@ def commons(consulta: str, n: int = 24, ancho: int = 500) -> list[dict]:
     else:
         tipo, texto = ("video", consulta[6:]) if consulta.startswith("video:") else ("bitmap", consulta)
         q |= {"generator": "search", "gsrsearch": f"filetype:{tipo} {texto.strip()}", "gsrnamespace": 6, "gsrlimit": n}
-    pages = sorted((_get(q).get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    import time
+
+    for espera in (20, 45, 90, 0):  # Commons a veces contesta «ratelimited» con HTTP 200: sin esto parecía «0 resultados»
+        r = _get(q)
+        if "error" not in r:
+            break
+        print(f"[candidatas] {consulta}: {r['error'].get('code')} (espero {espera} s)")
+        time.sleep(espera)
+    pages = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    print(f"[candidatas] {consulta}: {len(pages)} en Commons")
     out = []
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
