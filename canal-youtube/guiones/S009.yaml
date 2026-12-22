@@ -39,7 +39,7 @@ escenas:
     clave:
     - nunca
     - gallina
-- texto: Imagina una bolsa gigante con cien mil bolas, y solo una es la tuya.
+- texto: Imagina una bolsa gigante con cien mil bolas y solo una es la tuya.
   tarjeta:
     kind: dibujo
     escena: bolsa
@@ -47,7 +47,7 @@ escenas:
     - '100000'
     - una
     - tuya
-- texto: Cierras los ojos, metes la mano, y tienes que sacar justo esa.
+- texto: Cierras los ojos, metes la mano y tienes que sacar justo esa.
   tarjeta:
     kind: dibujo
     escena: sacar
@@ -62,21 +62,21 @@ escenas:
     clave:
     - dificil
     - gordo
-- texto: ¿Y qué pinta aquí una gallina? Que es igual de difícil apellidarte Pollo,
+- texto: ¿Y qué pinta aquí una gallina? Pues que es igual de difícil apellidarte Pollo,
   tarjeta:
     kind: dibujo
     escena: pollo
     clave:
     - gallina
     - pollo
-- texto: porque en España, de cada cien mil personas, más o menos solo una se apellida así.
+- texto: porque en España de cada cien mil personas solo una se apellida así, más o menos.
   tarjeta:
     kind: dibujo
     escena: gente
     clave:
     - '100000'
     - una
-- texto: ¿Tienes un dado en casa? Pues tendrías que sacar un seis, y otro, y otro, hasta seis seguidos,
+- texto: Y si tienes un dado en casa, tendrías que sacar un seis y otro y otro hasta seis seguidos,
   tarjeta:
     kind: dibujo
     escena: dados
@@ -84,21 +84,21 @@ escenas:
     - seis
     - otro
     - seguidos
-- texto: y después, además, acertar cara o cruz con una moneda.
+- texto: y después acertar cara o cruz con una moneda.
   tarjeta:
     kind: dibujo
     escena: moneda
     clave:
     - cara
     - cruz
-- texto: 'Así que tranquilo: si nunca te toca, no es mala suerte, es que es casi imposible.'
+- texto: Así que tranquilo, si nunca te toca no es mala suerte, es que es casi imposible.
   tarjeta:
     kind: dibujo
     escena: tranquilo
     clave:
     - tranquilo
     - imposible
-- texto: 'Y si conoces a algún Pollo, mándale este vídeo: es tan raro como un Gordo.'
+- texto: Y si conoces a algún Pollo mándale este vídeo, porque es tan raro como un Gordo.
   tarjeta:
     kind: dibujo
     escena: enviar

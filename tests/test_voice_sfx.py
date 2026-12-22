@@ -59,17 +59,18 @@ def test_voz_corrida_corta_el_sonido_igual_que_los_tiempos(tmp_path, monkeypatch
         on = "+".join(f"between(t,{a},{b})" for a, b in marcas)
         src = f"aevalsrc='0.5*sin(2*PI*440*t)*({on})':d=4.2:s=48000"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", src, "-f", "wav", str(out)], check=True)
-        return [{"text": x, "start": a, "end": b} for x, (a, b) in zip(["Uno.", "Dos.", "Tres."], marcas)]
+        return [{"text": x, "start": a, "end": b} for x, (a, b) in zip(["Uno", "Dos", "tres"], marcas)]
 
     monkeypatch.setattr(voice, "synth_line", falso)
-    r = voice._corrida(["Uno.", "Dos.", "Tres."], tmp_path, "tono")
+    r = voice._corrida(["Uno.", "Dos, tres."], tmp_path, "tono")
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", r["audio"], "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True)
     x = np.abs(np.frombuffer(raw.stdout, np.float32))
     e = np.array([x[i : i + 160].max() for i in range(0, len(x) - 160, 160)]) > 0.05
     subidas = [i / 100 for i in range(1, len(e)) if e[i] and not e[max(0, i - 8) : i].any()]
     assert len(subidas) == 3
     assert all(abs(s - w["start"]) < 0.06 for s, w in zip(subidas, r["words"]))
-    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.3) < 0.01
+    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.26) < 0.01
+    assert abs(r["words"][2]["start"] - r["words"][1]["end"] - 0.1) < 0.01
 
 
 def test_con_signos_devuelve_la_puntuacion():

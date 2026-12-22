@@ -270,7 +270,7 @@ def con_signos(texto: str, words: list[dict]) -> list[dict]:
 
 
 def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
-    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Solo acorta silencios de más de 0,3 s."""
+    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Pausas: 0,26 s entre frases y 0,1 s dentro."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     texto = " ".join(x.strip() for x in lines)
@@ -278,16 +278,18 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
     with tempfile.TemporaryDirectory(prefix="voz-") as tmp:
         raw = Path(tmp) / "todo.mp3"
         ws = synth_line(provider, pronunciar(texto), "narracion", raw)
-        ws = restaurar(ws) if ws else align.align_words(texto, str(raw))
+        ws = con_signos(texto, restaurar(ws) if ws else align.align_words(texto, str(raw)))
         # quita solo lo que SOBRA de cada pausa larga, y mueve los tiempos igual (los subtítulos siguen clavados)
-        dur, maxp, cortes = media.duration(str(raw)), 0.3, []
-        previo = 0.0
+        dur, cortes = media.duration(str(raw)), []
+        previo, maxp = 0.0, 0.3
         for w in ws:
             sobra = w["start"] - previo - (maxp if previo else 0.12)
             if sobra > 0.03:
                 medio = previo + (maxp / 2 if previo else 0.0)
                 cortes.append((medio, medio + sobra))
             previo = max(previo, w["end"])
+            # respira al acabar la frase; en medio (comas incluidas) casi no para, para no perder el hilo
+            maxp = 0.26 if w["text"][-1:] in ".?!…" else 0.1
         fin = min(dur, previo + 0.35)
 
         def nuevo(t: float) -> float:
@@ -319,7 +321,6 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
         )  # fmt: skip
     if abs(media.duration(str(final)) - nuevo(fin)) > 0.15:
         raise RuntimeError(f"La voz ({media.duration(str(final)):.2f} s) no cuadra con sus tiempos ({nuevo(fin):.2f} s)")
-    ws = con_signos(texto, ws)
     spans = repartir(lines, ws)
     (out_dir / "voz.words.json").write_text(json.dumps({"words": ws}, ensure_ascii=False, indent=1), encoding="utf-8")
     (out_dir / "voz.lines.json").write_text(
