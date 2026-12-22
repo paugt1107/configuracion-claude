@@ -238,9 +238,11 @@ def cuadros(sc: dict, dur: float):
             z *= 1 + entra
             m = foto.vista(x + px / (foto.im.width * foto.cubre * z), y + py / (foto.im.height * foto.cubre * z), z, giro)
             im = foto.cuadro(m)
-            if mon:
+            luz = float(p.get("luz", 1))
+            if mon:  # la luz baja solo en el fondo: las monedas brillan
+                im, luz = im.point(lambda v, q=luz: int(v * q)), 1.0
                 _poner_monedas(im, mon, int(p["monedas"].get("n", 17)), t, d)
-            arr = _color(im, float(p.get("luz", 1)))
+            arr = _color(im, luz)
             if p.get("punto"):
                 q = p["punto"]
                 kk = _suave((t - float(q.get("t", 0.3))) / 0.5)

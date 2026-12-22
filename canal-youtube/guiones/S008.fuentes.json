@@ -68,5 +68,25 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Croatian_euro_coins_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "credito": "Croatian euro coins (6).jpg — European Commission — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Croatian_euro_coins_(6).jpg",
   "mime": "image/jpeg"
+ },
+ "decimo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/DecimoLoteriaNacional2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "DecimoLoteriaNacional2004.jpg — Guiggui. — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:DecimoLoteriaNacional2004.jpg",
+  "mime": "image/jpeg"
+ },
+ "decimos": {
+  "url": "https://live.staticflickr.com/2790/4193553382_635eeaf0ac_b.jpg",
+  "credito": "Diga 33 — Arkangel — CC BY-SA 2.0 — https://www.flickr.com/photos/48600096824@N01/4193553382",
+  "mime": "image/jpeg"
+ },
+ "macetas": {
+  "url": "https://live.staticflickr.com/605/22050129921_e2d4d61a1f_b.jpg",
+  "credito": "Sicily (Taormina) Beautiful balcony with sun clock — ustung — CC BY 2.0 — https://www.flickr.com/photos/126397594@N03/22050129921",
+  "mime": "image/jpeg"
+ },
+ "macetas2": {
+  "url": "https://live.staticflickr.com/4006/4581380477_4ebec8ac6d_b.jpg",
+  "credito": "gallimaufry — jenny downing — CC BY 2.0 — https://www.flickr.com/photos/7941044@N06/4581380477",
+  "mime": "image/jpeg"
  }
 }
