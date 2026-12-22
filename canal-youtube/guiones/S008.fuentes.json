@@ -39,11 +39,6 @@
   "credito": "Coin Toss (3635981474).jpg — ICMA Photos — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Coin_Toss_(3635981474).jpg",
   "mime": "image/jpeg"
  },
- "moneda2": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2_Euro_-_25_Jahre_Rosa_Schleife_%E2%80%93_Kampf_gegen_den_Brustkrebs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "credito": "2 Euro - 25 Jahre Rosa Schleife – Kampf gegen den Brustkrebs.jpg — Geoprofi Lars — Public domain — https://commons.wikimedia.org/wiki/File:2_Euro_-_25_Jahre_Rosa_Schleife_%E2%80%93_Kampf_gegen_den_Brustkrebs.jpg",
-  "mime": "image/jpeg"
- },
  "autopista": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Autopista_-_AP-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "credito": "Autopista - AP-41.jpg — Miguel Angel Masegosa Martínez — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Autopista_-_AP-41.jpg",
@@ -67,6 +62,11 @@
  "sol-arbol": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Puerta_del_Sol_de_Madrid%2C_Navidad_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "credito": "Puerta del Sol de Madrid, Navidad 2015.jpg — Pedro Otones — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_de_Madrid,_Navidad_2015.jpg",
+  "mime": "image/jpeg"
+ },
+ "monedas-mano": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Croatian_euro_coins_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Croatian euro coins (6).jpg — European Commission — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Croatian_euro_coins_(6).jpg",
   "mime": "image/jpeg"
  }
 }
