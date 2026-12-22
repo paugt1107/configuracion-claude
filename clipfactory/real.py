@@ -83,7 +83,7 @@ def _color(img: Image.Image, luz: float = 1.0) -> np.ndarray:
 @lru_cache(maxsize=1)
 def _grano() -> list[np.ndarray]:
     rng = np.random.default_rng(7)
-    return [np.repeat(np.repeat(rng.normal(0, 3.2, (H // 2, W // 2, 1)), 2, 0), 2, 1).astype(np.float32) for _ in range(5)]
+    return [np.repeat(np.repeat(rng.normal(0, 1.8, (H // 2, W // 2, 1)), 2, 0), 2, 1).astype(np.float32) for _ in range(5)]
 
 
 class _Foto:
