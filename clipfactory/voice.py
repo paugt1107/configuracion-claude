@@ -252,8 +252,25 @@ def repartir(lines: list[str], words: list[dict]) -> list[dict]:
     return spans
 
 
+def con_signos(texto: str, words: list[dict]) -> list[dict]:
+    """La voz devuelve las palabras sin signos: se los devuelve mirando el guion (los subtítulos cortan por ellos)."""
+    import difflib
+    import re
+
+    def limpia(x: str) -> str:
+        return re.sub(r"\W", "", x.lower())
+
+    toks = texto.split()
+    out = [dict(w) for w in words]
+    m = difflib.SequenceMatcher(None, [limpia(x) for x in toks], [limpia(w["text"]) for w in words], autojunk=False)
+    for a, b, n in m.get_matching_blocks():
+        for k in range(n):
+            out[b + k]["text"] = toks[a + k]
+    return out
+
+
 def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
-    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Solo acorta silencios de más de 0,45 s."""
+    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Solo acorta silencios de más de 0,3 s."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     texto = " ".join(x.strip() for x in lines)
@@ -263,7 +280,7 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
         ws = synth_line(provider, pronunciar(texto), "narracion", raw)
         ws = restaurar(ws) if ws else align.align_words(texto, str(raw))
         # quita solo lo que SOBRA de cada pausa larga, y mueve los tiempos igual (los subtítulos siguen clavados)
-        dur, maxp, cortes = media.duration(str(raw)), 0.45, []
+        dur, maxp, cortes = media.duration(str(raw)), 0.3, []
         previo = 0.0
         for w in ws:
             sobra = w["start"] - previo - (maxp if previo else 0.12)
@@ -284,6 +301,7 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
              "-ar", "48000", "-ac", "1", str(final)],
             check=True,
         )  # fmt: skip
+    ws = con_signos(texto, ws)
     spans = repartir(lines, ws)
     (out_dir / "voz.words.json").write_text(json.dumps({"words": ws}, ensure_ascii=False, indent=1), encoding="utf-8")
     (out_dir / "voz.lines.json").write_text(

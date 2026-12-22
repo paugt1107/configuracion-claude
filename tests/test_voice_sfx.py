@@ -54,4 +54,9 @@ def test_voz_corrida_acorta_pausas_y_cuadra(tmp_path, monkeypatch):
 
     monkeypatch.setattr(voice, "synth_line", falso)
     r = voice._corrida(["Hola.", "Adiós."], tmp_path, "tono")
-    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.45) < 0.01
+    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.3) < 0.01
+
+
+def test_con_signos_devuelve_la_puntuacion():
+    ws = [{"text": t, "start": 0, "end": 0} for t in ["Sabes", "algo", "Hay", "100.000", "bolas"]]
+    assert [w["text"] for w in voice.con_signos("¿Sabes algo? Hay cien mil bolas.", ws)] == ["¿Sabes", "algo?", "Hay", "100.000", "bolas."]
