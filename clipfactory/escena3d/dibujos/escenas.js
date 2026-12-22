@@ -214,7 +214,15 @@ const PORTADA = { // portadas: gesto grande de la gallina + dos líneas
   decimo: () => decimo(430, 760, 1.35, -10, 0) + g(mv(430, 760, 1, -10), p("M-150 -150 L150 150 M150 -150 L-150 150", "none", 78), p("M-150 -150 L150 150 M150 -150 L-150 150", "none", 54, C.coral)) + gallina({ x: 740, y: 1360, s: 0.92, t: 0.6, habla: 0.5, izq: 120, der: 30, mira: [-0.8, -0.5] }),
   bolsa: () => bolsa(540, 1000, 1.3, 0, 1) + rayos(540, 480, 330, 0, C.sol, 0.8) + bola(540, 480, 120, C.sol, 8, "★") + bocaBolsa(540, 1000, 1.3, 0),
 };
+// portada con foto real: «ESTO = EL GORDO». Todo lo importante va en la franja central 3:4 (la cuadrícula de Instagram recorta el resto)
+function portadaFoto(q) {
+  foto({ foto: q.foto, de: q.de, a: q.de, luz: 1.08 }, 9, 1);
+  const linea = (s, y, f, col, giro, max) => { const tam = Math.min(max, max * 900 / ancho(s, max)), w = ancho(s, tam); return g(mv(540, y, 1, giro), r(-w / 2 - 44, -tam * 0.9, w + 88, tam * 1.24, 46, f, 14), txt(s, 0, 0, tam, col)); };
+  const [a, b] = q.texto.split("|");
+  return linea(a, q.y || 1180, C[q.color] || C.sol, T, -4, 250) + linea(b, (q.y || 1180) + 330, C.coral, "#fff", 3, 250) + g(mv(540, (q.y || 1180) + 82, 1, -3), c(0, 0, 74, "#fff", 12), r(-38, -26, 76, 18, 6, T, 0), r(-38, 10, 76, 18, 6, T, 0));
+}
 function portada(q) {
+  if (q.foto) return portadaFoto(q);
   let o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](); const L = q.texto.split("|");
   L.forEach((s, i) => { const tam = Math.min(170, 170 * 940 / ancho(s, 170)), w = ancho(s, tam); o += g(mv(540, 1520 + i * 190, 1, -2), i === L.length - 1 ? r(-w / 2 - 36, -tam * 0.86, w + 72, tam * 1.18, 40, C.coral) : "", `<g stroke="${i === L.length - 1 ? "none" : "#fff"}" stroke-width="26" stroke-linejoin="round" paint-order="stroke">${txt(s, 0, 0, tam, i === L.length - 1 ? "#fff" : T)}</g>`); });
   return o;

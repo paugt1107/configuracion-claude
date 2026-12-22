@@ -204,12 +204,13 @@ def publication(spec: dict, lines: list[str], provider: str) -> str:
         "",
         "## TikTok (copiar)",
         "```",
-        f"{lines[0]} {' '.join(tags[:5])}",
+        (spec.get("pie") or lines[0]).strip() + "\n\n" + " ".join(t for t in tags if t != "#shorts")[:200],
         "```",
         "",
         "## Instagram Reels (copiar)",
         "```",
-        f"{lines[0]}\n\n{desc[:180]}\n\n{' '.join(tags[:5])} #reels",
+        # Instagram admite 5 hashtags como mucho (dic-2025): solo los del tema
+        (spec.get("pie") or f"{lines[0]}\n\n{desc[:180]}").strip() + "\n\n" + " ".join([t for t in tags if t != "#shorts"][:5]),
         "```",
         "",
         "## Comentario fijado",
@@ -324,7 +325,8 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
         from . import escena3d
 
         for k, c in enumerate(spec["portada"]["dibujos"], 1):
-            escena3d.foto_dibujo({"portada": c, "escenas": []}, out_dir / f"portada-{k}.png")
+            fotos = escena3d.fotos_reales([{"planos": [{"foto": c["foto"]}]}]) if c.get("foto") else {}
+            escena3d.foto_dibujo({"portada": c, "escenas": [], "fotos": fotos}, out_dir / f"portada-{k}.png")
     elif (spec.get("portada") or {}).get("reales"):  # portadas con foto real
         from . import real
 
