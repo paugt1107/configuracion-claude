@@ -1,0 +1,699 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.294
+  },
+  {
+   "text": "por",
+   "start": 0.305,
+   "end": 0.489
+  },
+  {
+   "text": "qué",
+   "start": 0.5,
+   "end": 0.627
+  },
+  {
+   "text": "nunca",
+   "start": 0.638,
+   "end": 0.925
+  },
+  {
+   "text": "te",
+   "start": 0.936,
+   "end": 1.051
+  },
+  {
+   "text": "toca",
+   "start": 1.062,
+   "end": 1.303
+  },
+  {
+   "text": "la",
+   "start": 1.315,
+   "end": 1.383
+  },
+  {
+   "text": "lotería?",
+   "start": 1.395,
+   "end": 1.911
+  },
+  {
+   "text": "Te",
+   "start": 2.058,
+   "end": 2.242
+  },
+  {
+   "text": "lo",
+   "start": 2.253,
+   "end": 2.46
+  },
+  {
+   "text": "explica",
+   "start": 2.471,
+   "end": 2.941
+  },
+  {
+   "text": "esta",
+   "start": 2.953,
+   "end": 3.216
+  },
+  {
+   "text": "gallina.",
+   "start": 3.228,
+   "end": 3.687
+  },
+  {
+   "text": "Imagina",
+   "start": 3.838,
+   "end": 4.308
+  },
+  {
+   "text": "una",
+   "start": 4.32,
+   "end": 4.526
+  },
+  {
+   "text": "bolsa",
+   "start": 4.537,
+   "end": 4.847
+  },
+  {
+   "text": "gigante",
+   "start": 4.859,
+   "end": 5.248
+  },
+  {
+   "text": "con",
+   "start": 5.26,
+   "end": 5.409
+  },
+  {
+   "text": "cien",
+   "start": 5.42,
+   "end": 5.833
+  },
+  {
+   "text": "mil",
+   "start": 5.845,
+   "end": 6.017
+  },
+  {
+   "text": "bolas",
+   "start": 6.028,
+   "end": 6.258
+  },
+  {
+   "text": "y",
+   "start": 6.269,
+   "end": 6.349
+  },
+  {
+   "text": "solo",
+   "start": 6.361,
+   "end": 6.659
+  },
+  {
+   "text": "una",
+   "start": 6.67,
+   "end": 6.9
+  },
+  {
+   "text": "es",
+   "start": 6.911,
+   "end": 6.957
+  },
+  {
+   "text": "la",
+   "start": 6.969,
+   "end": 7.06
+  },
+  {
+   "text": "tuya.",
+   "start": 7.072,
+   "end": 7.462
+  },
+  {
+   "text": "Cierras",
+   "start": 7.605,
+   "end": 7.949
+  },
+  {
+   "text": "los",
+   "start": 7.96,
+   "end": 8.155
+  },
+  {
+   "text": "ojos,",
+   "start": 8.166,
+   "end": 8.51
+  },
+  {
+   "text": "metes",
+   "start": 8.614,
+   "end": 8.924
+  },
+  {
+   "text": "la",
+   "start": 8.935,
+   "end": 9.039
+  },
+  {
+   "text": "mano",
+   "start": 9.05,
+   "end": 9.268
+  },
+  {
+   "text": "y",
+   "start": 9.279,
+   "end": 9.348
+  },
+  {
+   "text": "tienes",
+   "start": 9.36,
+   "end": 9.612
+  },
+  {
+   "text": "que",
+   "start": 9.623,
+   "end": 9.761
+  },
+  {
+   "text": "sacar",
+   "start": 9.772,
+   "end": 10.105
+  },
+  {
+   "text": "justo",
+   "start": 10.117,
+   "end": 10.426
+  },
+  {
+   "text": "esa.",
+   "start": 10.438,
+   "end": 10.85
+  },
+  {
+   "text": "Pues",
+   "start": 10.982,
+   "end": 11.154
+  },
+  {
+   "text": "así",
+   "start": 11.165,
+   "end": 11.36
+  },
+  {
+   "text": "de",
+   "start": 11.372,
+   "end": 11.486
+  },
+  {
+   "text": "difícil",
+   "start": 11.498,
+   "end": 11.956
+  },
+  {
+   "text": "es",
+   "start": 11.968,
+   "end": 12.002
+  },
+  {
+   "text": "que",
+   "start": 12.014,
+   "end": 12.128
+  },
+  {
+   "text": "te",
+   "start": 12.14,
+   "end": 12.266
+  },
+  {
+   "text": "toque",
+   "start": 12.278,
+   "end": 12.495
+  },
+  {
+   "text": "el",
+   "start": 12.507,
+   "end": 12.599
+  },
+  {
+   "text": "Gordo.",
+   "start": 12.61,
+   "end": 13.069
+  },
+  {
+   "text": "¿Y",
+   "start": 13.16,
+   "end": 13.539
+  },
+  {
+   "text": "qué",
+   "start": 13.55,
+   "end": 13.676
+  },
+  {
+   "text": "pinta",
+   "start": 13.688,
+   "end": 13.997
+  },
+  {
+   "text": "aquí",
+   "start": 14.009,
+   "end": 14.227
+  },
+  {
+   "text": "una",
+   "start": 14.238,
+   "end": 14.433
+  },
+  {
+   "text": "gallina?",
+   "start": 14.445,
+   "end": 14.869
+  },
+  {
+   "text": "Pues",
+   "start": 15.02,
+   "end": 15.158
+  },
+  {
+   "text": "que",
+   "start": 15.169,
+   "end": 15.295
+  },
+  {
+   "text": "es",
+   "start": 15.307,
+   "end": 15.364
+  },
+  {
+   "text": "igual",
+   "start": 15.376,
+   "end": 15.662
+  },
+  {
+   "text": "de",
+   "start": 15.674,
+   "end": 15.777
+  },
+  {
+   "text": "difícil",
+   "start": 15.789,
+   "end": 16.213
+  },
+  {
+   "text": "apellidarte",
+   "start": 16.224,
+   "end": 16.729
+  },
+  {
+   "text": "Pollo,",
+   "start": 16.74,
+   "end": 17.061
+  },
+  {
+   "text": "porque",
+   "start": 17.154,
+   "end": 17.349
+  },
+  {
+   "text": "en",
+   "start": 17.36,
+   "end": 17.418
+  },
+  {
+   "text": "España",
+   "start": 17.429,
+   "end": 17.819
+  },
+  {
+   "text": "de",
+   "start": 17.831,
+   "end": 17.922
+  },
+  {
+   "text": "cada",
+   "start": 17.934,
+   "end": 18.186
+  },
+  {
+   "text": "cien",
+   "start": 18.198,
+   "end": 18.576
+  },
+  {
+   "text": "mil",
+   "start": 18.588,
+   "end": 18.737
+  },
+  {
+   "text": "personas",
+   "start": 18.748,
+   "end": 19.149
+  },
+  {
+   "text": "solo",
+   "start": 19.161,
+   "end": 19.436
+  },
+  {
+   "text": "una",
+   "start": 19.448,
+   "end": 19.665
+  },
+  {
+   "text": "se",
+   "start": 19.677,
+   "end": 19.803
+  },
+  {
+   "text": "apellida",
+   "start": 19.815,
+   "end": 20.25
+  },
+  {
+   "text": "así,",
+   "start": 20.262,
+   "end": 20.549
+  },
+  {
+   "text": "más",
+   "start": 20.655,
+   "end": 20.873
+  },
+  {
+   "text": "o",
+   "start": 20.885,
+   "end": 20.93
+  },
+  {
+   "text": "menos.",
+   "start": 20.942,
+   "end": 21.32
+  },
+  {
+   "text": "Y",
+   "start": 21.432,
+   "end": 21.581
+  },
+  {
+   "text": "si",
+   "start": 21.592,
+   "end": 21.73
+  },
+  {
+   "text": "tienes",
+   "start": 21.741,
+   "end": 21.959
+  },
+  {
+   "text": "un",
+   "start": 21.971,
+   "end": 22.028
+  },
+  {
+   "text": "dado",
+   "start": 22.039,
+   "end": 22.292
+  },
+  {
+   "text": "en",
+   "start": 22.303,
+   "end": 22.395
+  },
+  {
+   "text": "casa,",
+   "start": 22.406,
+   "end": 22.819
+  },
+  {
+   "text": "tendrías",
+   "start": 22.904,
+   "end": 23.27
+  },
+  {
+   "text": "que",
+   "start": 23.282,
+   "end": 23.419
+  },
+  {
+   "text": "sacar",
+   "start": 23.431,
+   "end": 23.763
+  },
+  {
+   "text": "un",
+   "start": 23.775,
+   "end": 23.844
+  },
+  {
+   "text": "seis",
+   "start": 23.855,
+   "end": 23.993
+  },
+  {
+   "text": "y",
+   "start": 24.004,
+   "end": 24.084
+  },
+  {
+   "text": "otro",
+   "start": 24.096,
+   "end": 24.325
+  },
+  {
+   "text": "y",
+   "start": 24.337,
+   "end": 24.406
+  },
+  {
+   "text": "otro",
+   "start": 24.417,
+   "end": 24.658
+  },
+  {
+   "text": "hasta",
+   "start": 24.669,
+   "end": 24.933
+  },
+  {
+   "text": "seis",
+   "start": 24.945,
+   "end": 25.071
+  },
+  {
+   "text": "seguidos,",
+   "start": 25.082,
+   "end": 25.541
+  },
+  {
+   "text": "y",
+   "start": 25.642,
+   "end": 25.699
+  },
+  {
+   "text": "después",
+   "start": 25.711,
+   "end": 26.089
+  },
+  {
+   "text": "acertar",
+   "start": 26.1,
+   "end": 26.548
+  },
+  {
+   "text": "cara",
+   "start": 26.559,
+   "end": 26.834
+  },
+  {
+   "text": "o",
+   "start": 26.846,
+   "end": 26.903
+  },
+  {
+   "text": "cruz",
+   "start": 26.915,
+   "end": 27.167
+  },
+  {
+   "text": "con",
+   "start": 27.178,
+   "end": 27.305
+  },
+  {
+   "text": "una",
+   "start": 27.316,
+   "end": 27.5
+  },
+  {
+   "text": "moneda.",
+   "start": 27.511,
+   "end": 27.947
+  },
+  {
+   "text": "Así",
+   "start": 28.068,
+   "end": 28.343
+  },
+  {
+   "text": "que",
+   "start": 28.355,
+   "end": 28.469
+  },
+  {
+   "text": "tranquilo,",
+   "start": 28.481,
+   "end": 29.008
+  },
+  {
+   "text": "si",
+   "start": 29.107,
+   "end": 29.233
+  },
+  {
+   "text": "nunca",
+   "start": 29.244,
+   "end": 29.496
+  },
+  {
+   "text": "te",
+   "start": 29.508,
+   "end": 29.623
+  },
+  {
+   "text": "toca",
+   "start": 29.634,
+   "end": 29.898
+  },
+  {
+   "text": "no",
+   "start": 29.909,
+   "end": 30.036
+  },
+  {
+   "text": "es",
+   "start": 30.047,
+   "end": 30.093
+  },
+  {
+   "text": "mala",
+   "start": 30.104,
+   "end": 30.311
+  },
+  {
+   "text": "suerte,",
+   "start": 30.322,
+   "end": 30.735
+  },
+  {
+   "text": "es",
+   "start": 30.854,
+   "end": 30.894
+  },
+  {
+   "text": "que",
+   "start": 30.906,
+   "end": 31.043
+  },
+  {
+   "text": "es",
+   "start": 31.055,
+   "end": 31.112
+  },
+  {
+   "text": "casi",
+   "start": 31.124,
+   "end": 31.422
+  },
+  {
+   "text": "imposible.",
+   "start": 31.433,
+   "end": 32.03
+  },
+  {
+   "text": "Y",
+   "start": 32.151,
+   "end": 32.3
+  },
+  {
+   "text": "si",
+   "start": 32.312,
+   "end": 32.449
+  },
+  {
+   "text": "conoces",
+   "start": 32.461,
+   "end": 32.793
+  },
+  {
+   "text": "a",
+   "start": 32.805,
+   "end": 32.862
+  },
+  {
+   "text": "algún",
+   "start": 32.873,
+   "end": 33.149
+  },
+  {
+   "text": "Pollo",
+   "start": 33.16,
+   "end": 33.39
+  },
+  {
+   "text": "mándale",
+   "start": 33.401,
+   "end": 33.711
+  },
+  {
+   "text": "este",
+   "start": 33.722,
+   "end": 33.906
+  },
+  {
+   "text": "vídeo,",
+   "start": 33.917,
+   "end": 34.33
+  },
+  {
+   "text": "porque",
+   "start": 34.414,
+   "end": 34.602
+  },
+  {
+   "text": "es",
+   "start": 34.613,
+   "end": 34.659
+  },
+  {
+   "text": "tan",
+   "start": 34.67,
+   "end": 34.797
+  },
+  {
+   "text": "raro",
+   "start": 34.808,
+   "end": 35.049
+  },
+  {
+   "text": "como",
+   "start": 35.06,
+   "end": 35.347
+  },
+  {
+   "text": "un",
+   "start": 35.358,
+   "end": 35.416
+  },
+  {
+   "text": "Gordo.",
+   "start": 35.427,
+   "end": 35.886
+  }
+ ]
+}

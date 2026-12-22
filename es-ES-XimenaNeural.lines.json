@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.",
+   "start": 0.06,
+   "end": 3.389,
+   "style": "narracion"
+  },
+  {
+   "text": "Imagina una bolsa gigante con cien mil bolas y solo una es la tuya.",
+   "start": 3.486,
+   "end": 7.065,
+   "style": "narracion"
+  },
+  {
+   "text": "Cierras los ojos, metes la mano y tienes que sacar justo esa.",
+   "start": 7.186,
+   "end": 10.475,
+   "style": "narracion"
+  },
+  {
+   "text": "Pues así de difícil es que te toque el Gordo.",
+   "start": 10.596,
+   "end": 12.704,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y qué pinta aquí una gallina? Pues que es igual de difícil apellidarte Pollo,",
+   "start": 12.806,
+   "end": 16.69,
+   "style": "narracion"
+  },
+  {
+   "text": "porque en España de cada cien mil personas solo una se apellida así, más o menos.",
+   "start": 16.734,
+   "end": 20.711,
+   "style": "narracion"
+  },
+  {
+   "text": "Y si tienes un dado en casa, tendrías que sacar un seis y otro y otro hasta seis seguidos,",
+   "start": 20.836,
+   "end": 25.434,
+   "style": "narracion"
+  },
+  {
+   "text": "y después acertar cara o cruz con una moneda.",
+   "start": 25.534,
+   "end": 27.84,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que tranquilo, si nunca te toca no es mala suerte, es que es casi imposible.",
+   "start": 27.946,
+   "end": 32.12,
+   "style": "narracion"
+  },
+  {
+   "text": "Y si conoces a algún Pollo mándale este vídeo, porque es tan raro como un Gordo.",
+   "start": 32.216,
+   "end": 36.24,
+   "style": "narracion"
+  }
+ ]
+}
