@@ -366,6 +366,7 @@ def build(
     premixed: bool = False,
     overlays: list[dict] | None = None,
     camara: str | None = None,
+    subtitulos: bool = True,
 ) -> Path:
     """overlays: [{png, t, dur}] imágenes que aparecen con 'pop' en el segundo t (ver visuales.py).
     camara: filtro de zooms/pausas de misterio.py, aplicado al fondo antes de imágenes y subtítulos."""
@@ -441,7 +442,8 @@ def build(
             )
             fc.append(f"[{prev}][o{k}]overlay=x=(W-w)/2:y=H*0.42-h/2:eof_action=pass:enable='between(t,{t0},{t0 + d})'[v{k}]")
             prev = f"v{k}"
-        fc.append(f"[{prev}]subtitles='{esc}'[vout]")
+        # los dibujos ya llevan la frase escrita dentro de la animación
+        fc.append(f"[{prev}]subtitles='{esc}'[vout]" if subtitulos else f"[{prev}]null[vout]")
         cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]"]
         if audio:
             cmd += ["-map", "1:a"]

@@ -1,45 +1,28 @@
 id: S009
 formato: sabias-que
 juego: ninguno
-estilo: real
+estilo: dibujos
 misterio: false
 titulos:
-- Ganar el Gordo es tan raro como apellidarte Pollo
-- ¿Igual de difícil que el Gordo? 3 cosas que no esperas
-- El Gordo explicado con pollos, dados y cumpleaños
+- ¿Por qué nunca te toca la lotería? (te lo explica una gallina)
+- El Gordo es tan raro como apellidarte Pollo
+- Así de difícil es que te toque el Gordo, explicado fácil
 portada:
-  texto: ¿POLLO?
-  reales:
-  - planos:
-    - foto: gallina-cara
-      de:
-      - 0.5
-      - 0.55
-      - 1.0
-      a:
-      - 0.5
-      - 0.55
-      - 1.0
-    texto: ¿TE LLAMAS POLLO?
-    sub: igual de raro que el Gordo
-    y: 1180
-  - planos:
-    - foto: dado-negro
-      de:
-      - 0.53
-      - 0.5
-      - 1.1
-      a:
-      - 0.53
-      - 0.5
-      - 1.1
-    texto: IGUAL DE DIFÍCIL
-    sub: que ganar el Gordo
-descripcion: '¿Qué es igual de difícil que el Gordo (1 entre 100.000)? Llevar el apellido Pollo en España: 232 personas de primero y 272 de segundo, ≈ 1 de cada 97.500 (INE; estimado). Seis seises y una cara: 1 entre 93.312 (exacto). Dos desconocidos con tu cumpleaños: 1 entre 133.225 (sin contar bisiestos). Juega con responsabilidad; +18.'
+  texto: ¿NUNCA|TE TOCA?
+  dibujos:
+  - dibujo: gallina
+    texto: ¿NUNCA|TE TOCA?
+    fondo: cielo
+  - dibujo: decimo
+    texto: POR ESO|NO TE TOCA
+    fondo: menta
+  - dibujo: bolsa
+    texto: SOLO 1|ES LA TUYA
+    fondo: lila
+descripcion: 'Imagina una bolsa con 100.000 bolas y solo una es la tuya: así de difícil es que te toque el Gordo (1 entre 100.000). Apellidarse Pollo en España es más o menos igual de raro: 232 personas de primer apellido y 272 de segundo, ≈ 1 de cada 97.500 (INE; estimado). Seis seises seguidos y acertar una moneda: 1 entre 93.312. Juega con responsabilidad; +18.'
 fuentes:
 - 'INE, frecuencias de apellidos, censo a 1-ene-2025 — Pollo: 232 personas de primer apellido y 272 de segundo'
 - Cálculo propio — 6^6 × 2 = 93.312 (exacto)
-- Cálculo propio — 365^2 = 133.225 (sin contar bisiestos ni que se nace más unos días que otros)
 - 'SELAE, dossier Sorteo de Navidad 2026 (vía rtvc.es) — Gordo: 1 entre 100.000'
 - Idea de la comparación vista en un vídeo de @kikollan; datos recalculados y guion propio
 comentario: ¿Conoces a algún Pollo? 🐔👇
@@ -49,22 +32,77 @@ hashtags:
 - '#curiosidades'
 musica: true
 escenas:
-  - texto: "¿Pierdes siempre en la lotería? Ganar el Gordo es tan raro como apellidarte Pollo."
-    tarjeta: {"kind": "real", "planos": [{"foto": "decimos", "de": [0.3, 0.6, 1.0], "a": [0.36, 0.55, 1.12]}, {"foto": "gallina-cara", "de": [0.5, 0.6, 1.0], "a": [0.5, 0.62, 1.22], "peso": 1.4}]}
-  - texto: "En serio. En toda España, unas quinientas personas llevan ese apellido, de primero o de segundo."
-    tarjeta: {"kind": "real", "planos": [{"foto": "gallinas-campo", "de": [0.3, 0.5, 1.0], "a": [0.7, 0.5, 1.05]}, {"foto": "rastro", "de": [0.5, 0.6, 1.0], "a": [0.5, 0.68, 1.15]}], "rotulo": {"texto": "≈ 500 Pollos", "sub": "en toda España (INE)", "t": 1.4}}
-  - texto: "Eso es una de cada cien mil. Clavado al Gordo."
-    tarjeta: {"kind": "real", "planos": [{"foto": "gallo-perfil", "de": [0.55, 0.45, 1.0], "a": [0.5, 0.42, 1.14]}, {"foto": "bolas", "de": [0.45, 0.55, 1.05], "a": [0.5, 0.5, 1.18]}], "rotulo": {"texto": "≈ 1 entre 100.000", "sub": "apellidarte Pollo", "t": 0.4}}
-  - texto: "¿Otra forma de verlo? Coge un dado y saca un seis. Y otro. Así, seis veces seguidas."
-    tarjeta: {"kind": "real", "planos": [{"foto": "dados-caen", "de": [0.38, 0.6, 1.0], "a": [0.4, 0.62, 1.15]}, {"foto": "dado-negro", "de": [0.53, 0.5, 1.1], "a": [0.53, 0.48, 1.35]}, {"foto": "dados-cristal", "de": [0.76, 0.7, 1.0], "a": [0.76, 0.6, 1.2]}]}
-  - texto: "Y después lanza una moneda, y que salga cara."
-    tarjeta: {"kind": "real", "planos": [{"foto": "moneda-aire", "de": [0.5, 0.4, 1.0], "a": [0.5, 0.42, 1.07]}], "rotulo": {"texto": "1 entre 93.312", "sub": "seis seises y luego cara", "t": 0.9, "y": 390}}
-  - texto: "O para a dos desconocidos por la calle: los dos tendrían que cumplir años el mismo día que tú."
-    pausa: true
-    tarjeta: {"kind": "real", "planos": [{"foto": "multitud", "de": [0.3, 0.5, 1.12], "a": [0.62, 0.5, 1.14]}, {"foto": "tarta-colores", "de": [0.5, 0.55, 1.0], "a": [0.5, 0.45, 1.15]}, {"foto": "velas-azules", "de": [0.4, 0.5, 1.0], "a": [0.7, 0.5, 1.0]}], "rotulo": {"texto": "1 entre 133.225", "sub": "dos con tu mismo cumpleaños", "t": 3.0}}
-  - texto: "Eso ya es más difícil que el Gordo."
-    tarjeta: {"kind": "real", "planos": [{"foto": "tarta-velas", "de": [0.45, 0.4, 1.0], "a": [0.5, 0.35, 1.2]}]}
-  - texto: "Así que si hoy te ha tocado, felicidades: eres más raro que un Pollo con suerte."
-    tarjeta: {"kind": "real", "planos": [{"foto": "granvia", "de": [0.55, 0.75, 1.0], "a": [0.5, 0.55, 1.1]}, {"foto": "gallina-anda", "de": [0.6, 0.5, 1.0], "a": [0.5, 0.5, 1.1]}]}
-  - texto: "¿Conoces a algún Pollo? Etiquétalo."
-    tarjeta: {"kind": "real", "planos": [{"foto": "gallina-cara", "de": [0.5, 0.55, 1.5], "a": [0.5, 0.6, 1.1]}]}
+- texto: ¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.
+  tarjeta:
+    kind: dibujo
+    escena: gancho
+    clave:
+    - nunca
+    - gallina
+- texto: Imagina una bolsa gigante con cien mil bolas, y solo una es la tuya.
+  tarjeta:
+    kind: dibujo
+    escena: bolsa
+    clave:
+    - '100000'
+    - una
+    - tuya
+- texto: Cierras los ojos, metes la mano, y tienes que sacar justo esa.
+  tarjeta:
+    kind: dibujo
+    escena: sacar
+    clave:
+    - ojos
+    - mano
+    - esa
+- texto: Pues así de difícil es que te toque el Gordo.
+  tarjeta:
+    kind: dibujo
+    escena: gordo
+    clave:
+    - dificil
+    - gordo
+- texto: ¿Y qué pinta aquí una gallina? Que es igual de difícil apellidarte Pollo,
+  tarjeta:
+    kind: dibujo
+    escena: pollo
+    clave:
+    - gallina
+    - pollo
+- texto: porque en España, de cada cien mil personas, más o menos solo una se apellida así.
+  tarjeta:
+    kind: dibujo
+    escena: gente
+    clave:
+    - '100000'
+    - una
+- texto: ¿Tienes un dado en casa? Pues tendrías que sacar un seis, y otro, y otro, hasta seis seguidos,
+  tarjeta:
+    kind: dibujo
+    escena: dados
+    clave:
+    - seis
+    - otro
+    - seguidos
+- texto: y después, además, acertar cara o cruz con una moneda.
+  tarjeta:
+    kind: dibujo
+    escena: moneda
+    clave:
+    - cara
+    - cruz
+- texto: 'Así que tranquilo: si nunca te toca, no es mala suerte, es que es casi imposible.'
+  tarjeta:
+    kind: dibujo
+    escena: tranquilo
+    clave:
+    - tranquilo
+    - imposible
+- texto: 'Y si conoces a algún Pollo, mándale este vídeo: es tan raro como un Gordo.'
+  tarjeta:
+    kind: dibujo
+    escena: enviar
+    clave:
+    - pollo
+    - video
+    - gordo

@@ -30,7 +30,7 @@ from . import media
 DIR = Path(__file__).with_name("escena3d")
 # zona del mundo → sitio (igual que ZONAS en escena3d/mundo.js): varias frases pueden pasar en el mismo sitio
 SITIO_DE_ZONA = {"dinos_noche": "dinos", "truco": "nido", "pone": "nido", "nace": "nido"}
-TIPOS = {"numero", "texto", "orbe", "moneda", "estrellas", "billetes", "mapa", "versus", "piedra", "bombilla", "corazon", "foto", "diorama", "mundo"}
+TIPOS = {"numero", "texto", "orbe", "moneda", "estrellas", "billetes", "mapa", "versus", "piedra", "bombilla", "corazon", "foto", "diorama", "mundo", "dibujos"}
 
 
 def disponible() -> bool:
@@ -150,6 +150,18 @@ def _render(spec_json: Path, carpeta: Path, fps: int, n: int, trozos: int) -> No
             raise subprocess.CalledProcessError(p.returncode, "render.mjs")
 
 
+def foto_dibujo(spec: dict, out: Path) -> Path:
+    """Un solo fotograma de los dibujos (portadas)."""
+    with tempfile.TemporaryDirectory(prefix="dib-") as tmp:
+        ruta = Path(tmp) / "spec.json"
+        ruta.write_text(json.dumps({**spec, "pagina": "dibujos/index.html", "dur": 0.03}, ensure_ascii=False), encoding="utf-8")
+        _render(ruta, Path(tmp) / "f", 30, 1, 1)
+        subprocess.run(
+            [media.require("ffmpeg"), "-y", "-loglevel", "error", "-i", str(Path(tmp) / "f" / "f00000.jpg"), str(out)], check=True
+        )
+    return out
+
+
 def clip(spec: dict, dur: float, out: Path, fps: int = 30, crf: int = 19, trozos: int | None = None) -> Path:
     """Renderiza la escena a un mp4 1080x1920 de `dur` segundos."""
     fps = int(os.environ.get("ESCENA3D_FPS") or fps)  # pruebas rápidas: ESCENA3D_FPS=6
@@ -174,6 +186,8 @@ def clip(spec: dict, dur: float, out: Path, fps: int = 30, crf: int = 19, trozos
             s["imagen"], s["fondo"] = _data_urls(img)
     if s.get("tipo") == "mundo":
         s = preparar_mundo(s)
+    if s.get("tipo") == "dibujos":
+        s["pagina"] = "dibujos/index.html"
     if s.get("tipo") not in TIPOS:
         raise ValueError(f"Escena 3D desconocida: {s.get('tipo')} (usa {sorted(TIPOS)})")
     with tempfile.TemporaryDirectory(prefix="e3d-") as tmp:
@@ -184,7 +198,7 @@ def clip(spec: dict, dur: float, out: Path, fps: int = 30, crf: int = 19, trozos
         subprocess.run(
             [
                 media.require("ffmpeg"), "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(tmp / "f" / "f%05d.jpg"),
-                "-vf", "noise=alls=4:allf=t," + ("" if s.get("tipo") == "mundo" else "fade=t=in:st=0:d=0.12:color=white,") + "format=yuv420p",
+                "-vf", "noise=alls=4:allf=t," + ("" if s.get("tipo") in ("mundo", "dibujos") else "fade=t=in:st=0:d=0.12:color=white,") + "format=yuv420p",
                 "-t", f"{dur}", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-r", str(fps), str(out),
             ],
             check=True,

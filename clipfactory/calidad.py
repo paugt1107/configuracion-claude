@@ -37,7 +37,7 @@ def _ffmpeg_stats(video: str) -> dict:
 
 
 def comprobar(video: str | Path, spec: dict, lines: list[str], overlays: list[dict]) -> list[tuple[bool, str]]:
-    n3d = sum(1 for e in spec.get("escenas") or [] if (e.get("tarjeta") or {}).get("kind") in ("3d", "real"))
+    n3d = sum(1 for e in spec.get("escenas") or [] if (e.get("tarjeta") or {}).get("kind") in ("3d", "real", "dibujo"))
     video = str(video)
     w, h = media.video_size(video)
     dur = media.duration(video)

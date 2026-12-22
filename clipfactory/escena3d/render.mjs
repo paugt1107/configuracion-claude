@@ -15,7 +15,7 @@ const spec = JSON.parse(fs.readFileSync(specPath, "utf8"));
 const fps = Number(fpsArg || 30);
 fs.mkdirSync(outDir, { recursive: true });
 
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".otf": "font/otf" };
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".otf": "font/otf", ".woff2": "font/woff2" };
 const server = http.createServer((req, res) => {
   const p = path.join(DIR, decodeURIComponent(new URL(req.url, "http://x").pathname));
   if (!p.startsWith(DIR) || !fs.existsSync(p)) { res.writeHead(404); return res.end(); }
@@ -32,7 +32,7 @@ try {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   page.on("pageerror", (e) => console.error("[escena3d]", e.message));
   await page.addInitScript((s) => { window.SPEC = s; }, spec);
-  await page.goto(`http://127.0.0.1:${port}/escena.html`);
+  await page.goto(`http://127.0.0.1:${port}/${spec.pagina || "escena.html"}`);
   await page.waitForFunction(() => window.LISTO === true, null, { timeout: 60000 });
   const n = Math.max(1, Math.round(spec.dur * fps));
   const desde = Number(desdeArg || 0), hasta = Math.min(n, Number(hastaArg || n));

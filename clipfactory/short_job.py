@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-from . import calidad, hookscore_es, misterio, motion, musica, rutas, sfx, thumbs, visuales, voice
+from . import calidad, hookscore_es, misterio, motion, musica, numeros, rutas, sfx, thumbs, visuales, voice
 
 TAGS_BASE = ["#gta6", "#gtavi", "#gta6espanol", "#sabiasque", "#shorts"]
 
@@ -97,6 +97,30 @@ def unir_mundo(scenes: list[dict], mundo: dict | None, usadas: set, creditos: li
         galeria = [r for g in mundo.get("galeria") or [] if (r := _imagen_mundo(g, usadas, creditos))]
         out.append({"kind": "3d", "tipo": "mundo", "paradas": [parada], "hitos": [0.0], "dur": sc["dur"], "fotos": fotos, "galeria": galeria})
     return out
+
+
+def unir_dibujos(scenes: list[dict], words: list[dict], starts: list[float], end: float) -> list[dict]:
+    """Todas las tarjetas 'dibujo' forman UNA animación continua, con los gestos y la frase clavados a cada palabra de la voz."""
+    pals = []
+    for w in words:  # une solo «cien mil» → «100.000»; el resto se lee tal como se dice
+        if pals and pals[-1]["w"].lower() == "cien" and w["text"].lower().startswith("mil"):
+            pals[-1] = {"w": "100.000" + w["text"][3:], "a": pals[-1]["a"], "b": w["end"]}
+        else:
+            pals.append({"w": w["text"], "a": w["start"], "b": w["end"]})
+    escenas = []
+    for i, sc in enumerate(scenes):
+        ini, fin = starts[i], starts[i + 1] if i + 1 < len(starts) else end
+        escenas.append(
+            {
+                "escena": sc["escena"],
+                "etiqueta": sc.get("etiqueta", ""),
+                "clave": [re.sub(r"[^a-z0-9]", "", numeros._n(str(k))) for k in sc.get("clave") or []],
+                "ini": round(ini, 3),
+                "fin": round(fin, 3),
+                "palabras": [p for p in pals if ini <= (p["a"] + p["b"]) / 2 < fin],
+            }
+        )
+    return [{"kind": "3d", "tipo": "dibujos", "escenas": escenas, "dur": round(end, 3)}]
 
 
 def _vuelos(mundo_sc: dict, t0: float) -> list[float]:
@@ -219,12 +243,20 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     con_mundo = any(sc.get("tipo") == "mundo" for sc in scenes)
     if con_mundo:
         scenes = unir_mundo(scenes, spec.get("mundo"), usadas, creditos_fotos)
+    con_dibujos = bool(scenes) and all(sc.get("kind") == "dibujo" for sc in scenes)
+    if con_dibujos:
+        scenes = unir_dibujos(scenes, v["words"], starts, end)
     # efectos: un impacto suave al empezar y un whoosh en cada CAMBIO de plano (en el mundo, solo cuando la cámara vuela)
     cues = [(0.0, "impacto")]
     t = 0.0
     for sc in scenes:
         if sc.get("tipo") == "mundo":
             cues += [(x, "whoosh") for x in _vuelos(sc, t)]
+        elif sc.get("tipo") == "dibujos":  # barrido al cambiar de dibujo y un «pop» cuando sale lo importante
+            cues += [(e["ini"], "whoosh") for e in sc["escenas"][1:]]
+            for e in sc["escenas"]:
+                claves = [p["a"] for p in e["palabras"] if re.sub(r"[^a-z0-9]", "", numeros._n(p["w"])) in e["clave"]]
+                cues += [(x, "pop") for x in claves if x > e["ini"] + 0.4]
         elif t > 0:
             cues.append((t - 0.12, "whoosh"))
         t += sc["dur"]
@@ -255,11 +287,17 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
         premixed=True,
         overlays=overlays,
         camara=misterio.filtro(cam) if cam else None,
+        subtitulos=not con_dibujos,
     )
     creditos_libres = [*creditos_libres, *creditos_fotos]
     if creditos_libres:
         spec = {**spec, "creditos": "\n".join(filter(None, [spec.get("creditos", ""), *("Imagen: " + c for c in creditos_libres)]))}
-    if (spec.get("portada") or {}).get("reales"):  # portadas con foto real
+    if con_dibujos and (spec.get("portada") or {}).get("dibujos"):
+        from . import escena3d
+
+        for k, c in enumerate(spec["portada"]["dibujos"], 1):
+            escena3d.foto_dibujo({"portada": c, "escenas": []}, out_dir / f"portada-{k}.png")
+    elif (spec.get("portada") or {}).get("reales"):  # portadas con foto real
         from . import real
 
         for k, c in enumerate(spec["portada"]["reales"], 1):

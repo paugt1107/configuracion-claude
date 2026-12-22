@@ -33,6 +33,8 @@ RECIPES = {
         "afade=t=in:d=0.004,afade=t=out:st=0.8:d=0.3",
     ],
     "tic": ["-f", "lavfi", "-i", f"aevalsrc='0.5*exp(-180*t)*sin(2*PI*2400*t)':d=0.08:s={SR}"],
+    # pop: burbuja corta y suave cuando aparece algo en los dibujos
+    "pop": ["-f", "lavfi", "-i", f"aevalsrc='0.6*exp(-38*t)*sin(2*PI*(420*t+1500*t*t))':d=0.14:s={SR}", "-af", "afade=t=in:d=0.004"],
     # MISTERIO ----------------------------------------------------------------------------------------------
     # latido: dos golpes graves (lub-dub) para la pausa dramática
     "latido": [
@@ -92,7 +94,7 @@ def pad(duration: float, out: str | Path) -> Path:
 
 
 # volumen de cada efecto (la voz va a 1): sutiles, para acompañar y no tapar
-VOLUMEN = {"whoosh": 0.10, "impacto": 0.30, "tic": 0.15, "latido": 0.30, "riser": 0.16, "dron": 0.22}
+VOLUMEN = {"whoosh": 0.10, "impacto": 0.30, "tic": 0.15, "pop": 0.13, "latido": 0.30, "riser": 0.16, "dron": 0.22}
 
 
 def _volumen_cama(silencios: list[tuple[float, float]] | None, base: float = 0.22, rampa: float = 0.25) -> str:
