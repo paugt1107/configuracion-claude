@@ -1,4 +1,4 @@
-📅 Publicar: Jueves 26-11 20:30 (hora de España) en YouTube Shorts, TikTok y Reels
+📅 Publicar: Jueves 24-12 20:30 (hora de España) en YouTube Shorts, TikTok y Reels
 
 # Publicación S002
 

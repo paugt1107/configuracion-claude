@@ -1,4 +1,4 @@
-📅 Publicar: Sabado 28-11 20:30 (hora de España) en YouTube Shorts, TikTok y Reels
+📅 Publicar: Sabado 26-12 20:30 (hora de España) en YouTube Shorts, TikTok y Reels
 
 # Publicación S006
 

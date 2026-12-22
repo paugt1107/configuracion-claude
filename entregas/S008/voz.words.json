@@ -1,0 +1,539 @@
+{
+ "words": [
+  {
+   "text": "Sabías",
+   "start": 0.15,
+   "end": 0.622
+  },
+  {
+   "text": "que",
+   "start": 0.633,
+   "end": 0.729
+  },
+  {
+   "text": "antes",
+   "start": 0.74,
+   "end": 0.955
+  },
+  {
+   "text": "de",
+   "start": 0.966,
+   "end": 1.03
+  },
+  {
+   "text": "gastar",
+   "start": 1.041,
+   "end": 1.341
+  },
+  {
+   "text": "veinte",
+   "start": 1.352,
+   "end": 1.62
+  },
+  {
+   "text": "euros",
+   "start": 1.631,
+   "end": 1.921
+  },
+  {
+   "text": "en",
+   "start": 1.931,
+   "end": 2.007
+  },
+  {
+   "text": "el",
+   "start": 2.017,
+   "end": 2.103
+  },
+  {
+   "text": "Gordo",
+   "start": 2.114,
+   "end": 2.329
+  },
+  {
+   "text": "deberías",
+   "start": 2.339,
+   "end": 2.726
+  },
+  {
+   "text": "ver",
+   "start": 2.736,
+   "end": 2.844
+  },
+  {
+   "text": "esto",
+   "start": 2.854,
+   "end": 3.187
+  },
+  {
+   "text": "Te",
+   "start": 3.919,
+   "end": 4.069
+  },
+  {
+   "text": "cuento",
+   "start": 4.08,
+   "end": 4.337
+  },
+  {
+   "text": "sus",
+   "start": 4.348,
+   "end": 4.509
+  },
+  {
+   "text": "probabilidades",
+   "start": 4.52,
+   "end": 5.142
+  },
+  {
+   "text": "reales",
+   "start": 5.153,
+   "end": 5.679
+  },
+  {
+   "text": "Hay",
+   "start": 5.959,
+   "end": 6.177
+  },
+  {
+   "text": "cien",
+   "start": 6.188,
+   "end": 6.374
+  },
+  {
+   "text": "mil",
+   "start": 6.385,
+   "end": 6.516
+  },
+  {
+   "text": "números",
+   "start": 6.527,
+   "end": 6.866
+  },
+  {
+   "text": "y",
+   "start": 6.877,
+   "end": 6.92
+  },
+  {
+   "text": "solo",
+   "start": 6.931,
+   "end": 7.15
+  },
+  {
+   "text": "uno",
+   "start": 7.161,
+   "end": 7.336
+  },
+  {
+   "text": "se",
+   "start": 7.347,
+   "end": 7.478
+  },
+  {
+   "text": "lleva",
+   "start": 7.489,
+   "end": 7.674
+  },
+  {
+   "text": "el",
+   "start": 7.685,
+   "end": 7.751
+  },
+  {
+   "text": "Gordo",
+   "start": 7.762,
+   "end": 8.21
+  },
+  {
+   "text": "Son",
+   "start": 8.35,
+   "end": 8.671
+  },
+  {
+   "text": "cuatrocientos",
+   "start": 8.682,
+   "end": 9.269
+  },
+  {
+   "text": "mil",
+   "start": 9.28,
+   "end": 9.413
+  },
+  {
+   "text": "euros",
+   "start": 9.424,
+   "end": 9.657
+  },
+  {
+   "text": "por",
+   "start": 9.668,
+   "end": 9.801
+  },
+  {
+   "text": "décimo",
+   "start": 9.812,
+   "end": 10.189
+  },
+  {
+   "text": "y",
+   "start": 10.466,
+   "end": 10.499
+  },
+  {
+   "text": "cada",
+   "start": 10.51,
+   "end": 10.698
+  },
+  {
+   "text": "décimo",
+   "start": 10.709,
+   "end": 11.031
+  },
+  {
+   "text": "cuesta",
+   "start": 11.042,
+   "end": 11.297
+  },
+  {
+   "text": "veinte",
+   "start": 11.308,
+   "end": 11.751
+  },
+  {
+   "text": "Compáralo",
+   "start": 11.891,
+   "end": 12.461
+  },
+  {
+   "text": "con",
+   "start": 12.474,
+   "end": 12.626
+  },
+  {
+   "text": "una",
+   "start": 12.638,
+   "end": 12.778
+  },
+  {
+   "text": "moneda",
+   "start": 12.79,
+   "end": 13.221
+  },
+  {
+   "text": "sacar",
+   "start": 13.436,
+   "end": 13.766
+  },
+  {
+   "text": "diecisiete",
+   "start": 13.779,
+   "end": 14.298
+  },
+  {
+   "text": "caras",
+   "start": 14.311,
+   "end": 14.589
+  },
+  {
+   "text": "seguidas",
+   "start": 14.602,
+   "end": 15.045
+  },
+  {
+   "text": "es",
+   "start": 15.058,
+   "end": 15.197
+  },
+  {
+   "text": "uno",
+   "start": 15.21,
+   "end": 15.387
+  },
+  {
+   "text": "entre",
+   "start": 15.4,
+   "end": 15.628
+  },
+  {
+   "text": "ciento",
+   "start": 15.641,
+   "end": 15.983
+  },
+  {
+   "text": "treinta",
+   "start": 15.996,
+   "end": 16.312
+  },
+  {
+   "text": "y",
+   "start": 16.325,
+   "end": 16.401
+  },
+  {
+   "text": "un",
+   "start": 16.414,
+   "end": 16.528
+  },
+  {
+   "text": "mil",
+   "start": 16.54,
+   "end": 16.946
+  },
+  {
+   "text": "Es",
+   "start": 17.796,
+   "end": 17.993
+  },
+  {
+   "text": "decir",
+   "start": 18.004,
+   "end": 18.333
+  },
+  {
+   "text": "ganar",
+   "start": 18.552,
+   "end": 18.804
+  },
+  {
+   "text": "el",
+   "start": 18.815,
+   "end": 18.902
+  },
+  {
+   "text": "Gordo",
+   "start": 18.913,
+   "end": 19.198
+  },
+  {
+   "text": "es",
+   "start": 19.209,
+   "end": 19.329
+  },
+  {
+   "text": "un",
+   "start": 19.34,
+   "end": 19.45
+  },
+  {
+   "text": "poco",
+   "start": 19.461,
+   "end": 19.669
+  },
+  {
+   "text": "más",
+   "start": 19.68,
+   "end": 19.855
+  },
+  {
+   "text": "probable",
+   "start": 19.866,
+   "end": 20.403
+  },
+  {
+   "text": "Y",
+   "start": 20.543,
+   "end": 20.677
+  },
+  {
+   "text": "en",
+   "start": 20.688,
+   "end": 20.766
+  },
+  {
+   "text": "España",
+   "start": 20.777,
+   "end": 21.201
+  },
+  {
+   "text": "morir",
+   "start": 21.435,
+   "end": 21.68
+  },
+  {
+   "text": "en",
+   "start": 21.691,
+   "end": 21.747
+  },
+  {
+   "text": "la",
+   "start": 21.758,
+   "end": 21.836
+  },
+  {
+   "text": "carretera",
+   "start": 21.847,
+   "end": 22.271
+  },
+  {
+   "text": "en",
+   "start": 22.282,
+   "end": 22.371
+  },
+  {
+   "text": "un",
+   "start": 22.382,
+   "end": 22.483
+  },
+  {
+   "text": "año",
+   "start": 22.494,
+   "end": 22.706
+  },
+  {
+   "text": "es",
+   "start": 22.717,
+   "end": 22.84
+  },
+  {
+   "text": "unas",
+   "start": 22.851,
+   "end": 23.074
+  },
+  {
+   "text": "cuatro",
+   "start": 23.085,
+   "end": 23.352
+  },
+  {
+   "text": "veces",
+   "start": 23.363,
+   "end": 23.653
+  },
+  {
+   "text": "más",
+   "start": 23.665,
+   "end": 23.854
+  },
+  {
+   "text": "probable",
+   "start": 23.865,
+   "end": 24.411
+  },
+  {
+   "text": "Eso",
+   "start": 24.551,
+   "end": 24.843
+  },
+  {
+   "text": "sí",
+   "start": 24.854,
+   "end": 25.101
+  },
+  {
+   "text": "ganar",
+   "start": 25.314,
+   "end": 25.56
+  },
+  {
+   "text": "algún",
+   "start": 25.571,
+   "end": 25.829
+  },
+  {
+   "text": "premio",
+   "start": 25.84,
+   "end": 26.222
+  },
+  {
+   "text": "aunque",
+   "start": 26.423,
+   "end": 26.636
+  },
+  {
+   "text": "sea",
+   "start": 26.647,
+   "end": 26.827
+  },
+  {
+   "text": "el",
+   "start": 26.838,
+   "end": 26.894
+  },
+  {
+   "text": "reintegro",
+   "start": 26.905,
+   "end": 27.342
+  },
+  {
+   "text": "ronda",
+   "start": 27.589,
+   "end": 27.836
+  },
+  {
+   "text": "el",
+   "start": 27.847,
+   "end": 27.925
+  },
+  {
+   "text": "quince",
+   "start": 27.936,
+   "end": 28.228
+  },
+  {
+   "text": "por",
+   "start": 28.239,
+   "end": 28.385
+  },
+  {
+   "text": "ciento",
+   "start": 28.396,
+   "end": 28.889
+  },
+  {
+   "text": "Así",
+   "start": 29.029,
+   "end": 29.322
+  },
+  {
+   "text": "que",
+   "start": 29.334,
+   "end": 29.451
+  },
+  {
+   "text": "juega",
+   "start": 29.463,
+   "end": 29.721
+  },
+  {
+   "text": "por",
+   "start": 29.733,
+   "end": 29.874
+  },
+  {
+   "text": "ilusión",
+   "start": 29.885,
+   "end": 30.319
+  },
+  {
+   "text": "nunca",
+   "start": 30.589,
+   "end": 30.812
+  },
+  {
+   "text": "como",
+   "start": 30.823,
+   "end": 31.011
+  },
+  {
+   "text": "plan",
+   "start": 31.023,
+   "end": 31.445
+  },
+  {
+   "text": "Tú",
+   "start": 32.253,
+   "end": 32.429
+  },
+  {
+   "text": "compraste",
+   "start": 32.441,
+   "end": 32.875
+  },
+  {
+   "text": "décimo",
+   "start": 32.887,
+   "end": 33.32
+  }
+ ]
+}
