@@ -1,42 +1,71 @@
 id: S008
 formato: sabias-que
 juego: ninguno
-estilo: diorama
+estilo: real
+misterio: false
 titulos:
-- Las probabilidades reales del Gordo (comparadas)
+- ¿Antes te cae una maceta que el Gordo? Los números reales
 - ¿Ganar el Gordo es más fácil que 17 caras seguidas?
-- 'El Gordo: 1 entre 100.000, comparado con la carretera'
+- 'El Gordo: 1 entre 100.000, explicado con cosas reales'
 portada:
   texto: 1 ENTRE 100.000
-  kind: dato
-  grande: '100.000'
-descripcion: 'El Gordo de Navidad: 1 entre 100.000 por número (400.000 € por décimo de 20 €). Comparaciones: 17 caras seguidas con una moneda es 1 entre 131.072 (cálculo exacto); morir en carretera en España ≈ 1 entre 28.000 al año (cálculo propio con datos DGT e INE, estimado); algún premio ≈ 15 % contando el reintegro. Juega con responsabilidad; +18.'
+  reales:
+  - planos:
+    - foto: loteras
+      de:
+      - 0.3
+      - 0.42
+      - 1.3
+      a:
+      - 0.3
+      - 0.42
+      - 1.3
+    texto: 1 ENTRE 100.000
+    sub: las probabilidades del Gordo
+  - planos:
+    - foto: bolas
+      de:
+      - 0.5
+      - 0.5
+      - 1.05
+      a:
+      - 0.5
+      - 0.5
+      - 1.05
+    texto: ¿EL GORDO?
+    sub: 1 entre 100.000
+descripcion: 'El Gordo de Navidad: 1 entre 100.000 por número (400.000 € por décimo de 20 €, antes de impuestos). Lo de la maceta en Dubái es una broma: no existe ninguna cifra. 17 caras seguidas con una moneda: 1 entre 131.072 (exacto). Morir en carretera en España ≈ 1 entre 28.000 al año (cálculo propio con datos DGT e INE, estimado). Algún premio ≈ 15 %, contando el reintegro. Juega con responsabilidad; +18.'
 fuentes:
 - SELAE, dossier Sorteo de Navidad 2026 (vía rtvc.es y articulo14.es, dic-2026) — Gordo 1 entre 100.000; 400.000 € por décimo; décimo 20 €
 - Diari Més, El Español y Bankinter (dic-2026) — ≈15,3 % de los números reciben algún premio, contando el reintegro
 - 'Cálculo propio — 17 caras seguidas: 2^17 = 131.072 (exacto)'
 - DGT, balance 2025 (15-oct-2026) e INE, censo a 1-ene-2026 — 1.775 fallecidos / 49.618.622 habitantes ≈ 1 entre 28.000 al año (estimado)
-comentario: ¿Compras décimo? 👇
+- LaLiga, historia del Camp Nou — aforo de 99.354 antes de la reforma
+comentario: ¿Te ha tocado algo este año? 👇
 hashtags:
 - '#loteria'
 - '#elgordo'
 - '#curiosidades'
 musica: true
 escenas:
-  - texto: "¿Sabías que antes de gastar veinte euros en el Gordo deberías ver esto? Te cuento sus probabilidades reales."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "bombo", "cielo": "dia", "etiquetas": [{"titulo": "El Gordo", "texto": "1 entre 100.000", "icono": "🎟"}]}
-  - texto: "Hay cien mil números y solo uno se lleva el Gordo."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "campo", "cielo": "dia", "etiquetas": [{"titulo": "Un punto dorado", "texto": "Entre 100.000", "icono": "✨"}]}
-  - texto: "Son cuatrocientos mil euros por décimo, y cada décimo cuesta veinte."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "objeto": "moneda", "cielo": "dia", "etiquetas": [{"titulo": "Premio", "texto": "400.000 € / décimo", "icono": "💰"}, {"titulo": "Precio", "texto": "20 €", "icono": "🎟"}]}
-  - texto: "Compáralo con una moneda: sacar diecisiete caras seguidas es uno entre ciento treinta y un mil."
+  - texto: "¿Pierdes el dinero con el Gordo? Dicen que antes te cae una maceta en Dubái."
+    tarjeta: {"kind": "real", "planos": [{"foto": "loteras", "de": [0.42, 0.42, 1.35], "a": [0.36, 0.4, 1.5]}, {"foto": "decimos", "de": [0.3, 0.6, 1.0], "a": [0.36, 0.55, 1.12]}, {"foto": "macetas", "de": [0.55, 0.5, 1.0], "a": [0.6, 0.55, 1.12]}, {"foto": "dubai", "de": [0.7, 0.45, 1.0], "a": [0.76, 0.42, 1.14]}]}
+  - texto: "Eso no lo ha medido nadie. Pero esto sí."
+    tarjeta: {"kind": "real", "planos": [{"foto": "macetas2", "de": [0.5, 0.42, 1.0], "a": [0.5, 0.45, 1.14]}, {"foto": "bombo", "de": [0.5, 0.5, 1.12], "a": [0.45, 0.5, 1.0]}]}
+  - texto: "En el sorteo hay cien mil números, y solo uno es el Gordo."
+    tarjeta: {"kind": "real", "planos": [{"foto": "cola-sol", "de": [0.25, 0.6, 1.05], "a": [0.7, 0.6, 1.05]}, {"foto": "bolas", "de": [0.75, 0.75, 1.5], "a": [0.62, 0.7, 1.25]}], "rotulo": {"texto": "1 entre 100.000", "sub": "que te toque el Gordo", "t": 1.6}}
+  - texto: "Imagina el Camp Nou lleno: casi cien mil personas, y el premio es para una sola."
+    tarjeta: {"kind": "real", "planos": [{"foto": "campnou", "de": [0.25, 0.5, 1.0], "a": [0.6, 0.5, 1.0]}, {"foto": "campnou", "de": [0.42, 0.42, 1.35], "a": [0.45, 0.42, 1.25], "punto": {"x": 0.45, "y": 0.42, "r": 0.012, "t": 0.7}}]}
+  - texto: "Si eres tú, son cuatrocientos mil euros por un décimo de veinte."
+    tarjeta: {"kind": "real", "planos": [{"foto": "billetes", "de": [0.45, 0.4, 1.05], "a": [0.5, 0.45, 1.18]}, {"foto": "decimo", "de": [0.42, 0.5, 1.0], "a": [0.75, 0.5, 1.0], "peso": 1.4}], "rotulo": {"texto": "400.000 €", "sub": "por décimo, antes de impuestos", "t": 0.7}}
+  - texto: "¿Y con una moneda? Tendrías que sacar diecisiete caras seguidas."
+    tarjeta: {"kind": "real", "planos": [{"foto": "moneda-aire", "de": [0.5, 0.4, 1.0], "a": [0.45, 0.3, 1.18]}, {"foto": "monedas-mano", "de": [0.9, 0.2, 1.9], "a": [0.88, 0.22, 2.0], "luz": 0.35, "peso": 1.5, "monedas": {"foto": "monedas-mano", "x": 0.58, "y": 0.51, "r": 0.151, "n": 17}}]}
+  - texto: "Y hasta eso es un poco más difícil que el Gordo."
+    tarjeta: {"kind": "real", "planos": [{"foto": "bombo-mano", "de": [0.6, 0.45, 1.0], "a": [0.6, 0.42, 1.12]}, {"foto": "bolas", "de": [0.4, 0.3, 1.3], "a": [0.45, 0.35, 1.2]}], "rotulo": {"texto": "1 entre 131.072", "sub": "17 caras seguidas", "t": 0.3}}
+  - texto: "Lo que asusta es la carretera: en España, morir en un accidente en un año es más del triple de probable."
     pausa: true
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "monedas", "cielo": "dia", "etiquetas": [{"titulo": "17 caras seguidas", "texto": "1 entre 131.072", "icono": "🪙"}], "n": 17}
-  - texto: "Es decir, ganar el Gordo es un poco más probable."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "bombo", "cielo": "noche", "etiquetas": [{"titulo": "Gordo", "texto": "Un poco más probable", "icono": "🎯"}]}
-  - texto: "Y en España, morir en la carretera en un año es unas cuatro veces más probable."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "trafico", "cielo": "dia", "etiquetas": [{"titulo": "Tráfico, 2025", "texto": "≈ 1 entre 28.000", "icono": "🚗"}, {"titulo": "Gordo", "texto": "1 entre 100.000", "icono": "🎟"}]}
-  - texto: "Eso sí: ganar algún premio, aunque sea el reintegro, ronda el quince por ciento."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "objeto": "regalo", "cielo": "noche", "etiquetas": [{"titulo": "Algún premio", "texto": "≈ 15 %", "icono": "🎁"}, {"titulo": "Incluye", "texto": "El reintegro", "icono": "↩"}]}
-  - texto: "Así que juega por ilusión, nunca como plan. ¿Tú compraste décimo?"
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "decimo", "cielo": "dia", "etiquetas": [{"titulo": "Juega con cabeza", "texto": "Es un juego", "icono": "⚠"}]}
+    tarjeta: {"kind": "real", "planos": [{"foto": "autopista", "de": [0.35, 0.5, 1.0], "a": [0.55, 0.5, 1.08]}, {"foto": "autopista", "de": [0.62, 0.4, 1.6], "a": [0.6, 0.38, 1.35]}], "rotulo": {"texto": "≈ 1 entre 28.000", "sub": "tráfico, en un año (estimado)", "t": 2.4}}
+  - texto: "¿La buena noticia? Algún premio, aunque sea el reintegro, toca a unos quince de cada cien."
+    tarjeta: {"kind": "real", "planos": [{"foto": "brindis", "de": [0.72, 0.5, 1.0], "a": [0.62, 0.5, 1.15]}, {"foto": "sol-arbol", "de": [0.4, 0.35, 1.0], "a": [0.45, 0.45, 1.15]}], "rotulo": {"texto": "15 de cada 100", "sub": "algún premio o reintegro", "t": 2.2}}
+  - texto: "Así que juega por ilusión, nunca como plan. ¿A ti te ha tocado algo?"
+    tarjeta: {"kind": "real", "planos": [{"foto": "manolita", "de": [0.5, 0.4, 1.0], "a": [0.6, 0.45, 1.12]}, {"foto": "loteras", "de": [0.18, 0.5, 1.7], "a": [0.22, 0.42, 1.5]}]}
