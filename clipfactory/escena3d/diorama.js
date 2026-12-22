@@ -273,7 +273,14 @@ export function construir(nombre, S, root, scene, ACC) {
     const cj = caja(1.5, 0.45, 1.0, C.madera); cj.position.set(0, 0.23, 0); root.add(cj);
     const interior = caja(1.3, 0.05, 0.8, C.tierra2); interior.position.set(0, 0.46, 0); root.add(interior);
     const gs = [], total = 14;
-    for (let i = 0; i < total; i++) { const e = huevo(i % 3 ? 0xfff3dc : 0xe8c9a0, 0.8); root.add(e); gs.push(e); }
+    const obj = S.objeto || "huevo";
+    for (let i = 0; i < total; i++) {
+      let e;
+      if (obj === "moneda") { e = new THREE.Group(); const m = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 0.035, 24), mat(0xffc93c, { emissive: 0xffa800, emissiveIntensity: 0.3, metalness: 0.6, roughness: 0.3 })); m.rotation.x = Math.PI / 2; e.add(m); }
+      else if (obj === "regalo") { e = new THREE.Group(); const cj2 = caja(0.24, 0.24, 0.24, [C.rojo, C.azul, C.morado, C.naranja][i % 4]); cj2.position.y = 0.12; const lz = caja(0.26, 0.05, 0.05, C.amarillo); lz.position.y = 0.12; const lz2 = caja(0.05, 0.05, 0.26, C.amarillo); lz2.position.y = 0.245; e.add(cj2, lz, lz2); }
+      else e = huevo(i % 3 ? 0xfff3dc : 0xe8c9a0, 0.8);
+      root.add(e); gs.push(e);
+    }
     const lluvia = confeti(root, [C.amarillo, C.rosa, C.cian, C.naranja], 26);
     upd.push((t) => {
       gs.forEach((e, i) => {
@@ -310,19 +317,20 @@ export function construir(nombre, S, root, scene, ACC) {
     // 100.000 puntos (uno dorado): la cámara empieza encima del dorado y se aleja hasta ver la inmensidad
     const base = isla(3.4, 3.4); root.add(base);
     const N = 316, tam = 3.2, paso = tam / N;
-    const geo = new THREE.PlaneGeometry(paso * 0.8, paso * 0.8);
+    const geo = new THREE.PlaneGeometry(paso * 0.62, paso * 0.62);
     const mesh = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }), N * N);
     const m4 = new THREE.Matrix4(), col = new THREE.Color();
     const oroIdx = Math.floor(N * N * 0.37);
     for (let i = 0; i < N * N; i++) {
       const x = (i % N) * paso - tam / 2 + paso / 2, z = Math.floor(i / N) * paso - tam / 2 + paso / 2;
       m4.makeRotationX(-Math.PI / 2); m4.setPosition(x, 0.02, z); mesh.setMatrixAt(i, m4);
-      col.setHSL(0.58, 0.55, 0.55 + ((i * 2654435761) % 1000) / 8000); mesh.setColorAt(i, col);
+      col.setHSL(0.6 + (((i * 2654435761) % 100) / 1000), 0.75, 0.30 + ((i * 2654435761) % 1000) / 9000); mesh.setColorAt(i, col);
     }
     col.set(0xffc400); mesh.setColorAt(oroIdx, col); mesh.instanceColor.needsUpdate = true;
     const ox = (oroIdx % N) * paso - tam / 2, oz = Math.floor(oroIdx / N) * paso - tam / 2;
     const campo = new THREE.Group(); campo.add(mesh); root.add(campo);
-    const gema = bola(0.06, 0xffd25a, 1, 1, 1, { emissive: 0xffb300, emissiveIntensity: 1.0 }); gema.position.set(ox, 0.1, oz); campo.add(gema);
+    const gema = bola(0.035, 0xffd25a, 1, 1, 1, { emissive: 0xffb300, emissiveIntensity: 1.0 }); gema.position.set(ox, 0.06, oz); campo.add(gema);
+    const pilar = caja(0.012, 0.9, 0.012, 0xffd25a, { emissive: 0xffb300, emissiveIntensity: 0.8 }); pilar.position.set(ox, 0.45, oz); campo.add(pilar);
     const aro = new THREE.Mesh(new THREE.RingGeometry(0.1, 0.13, 32), new THREE.MeshBasicMaterial({ color: 0xffd25a, side: THREE.DoubleSide, transparent: true })); aro.rotation.x = -Math.PI / 2; aro.position.set(ox, 0.05, oz); campo.add(aro);
     upd.push((t) => {
       const k = eo(clamp((t - 0.3) / (S.dur * 0.7))), s = 1 + 9 * (1 - k);
@@ -361,6 +369,18 @@ export function construir(nombre, S, root, scene, ACC) {
     const pl = palmera(0.9); pl.position.set(-1.4, 0, 0.9); root.add(pl);
     upd.push((t) => coches.forEach((g, i) => { const x = ((t * (0.9 + i * 0.15) + i * 1.1) % 4.4) - 2.2; g.position.x = i % 2 ? -x : x; g.rotation.y = i % 2 ? Math.PI : 0; g.visible = Math.abs(x) < 1.75; }));
     anclas.a = new THREE.Vector3(0, 1.1, 0); anclas.b = new THREE.Vector3(-1.0, 1.2, 0.9); anclas.c = new THREE.Vector3(1.0, 0.6, 0.9);
+  } else if (nombre === "decimo") {
+    root.add(isla(3.0, 2.4));
+    const cv = document.createElement("canvas"); cv.width = 512; cv.height = 256; const g2 = cv.getContext("2d");
+    g2.fillStyle = "#fff6dd"; g2.fillRect(0, 0, 512, 256); g2.fillStyle = "#c8102e"; g2.fillRect(0, 0, 512, 54); g2.fillRect(0, 202, 512, 54);
+    g2.fillStyle = "#fff"; g2.font = "900 34px sans-serif"; g2.textAlign = "center"; g2.fillText("LOTERÍA DE NAVIDAD", 256, 40); g2.fillText("DÉCIMO · 20 €", 256, 240);
+    g2.fillStyle = "#1d1f2b"; g2.font = "900 76px sans-serif"; g2.fillText("★ ★ ★ ★ ★", 256, 150);
+    const tx2 = new THREE.CanvasTexture(cv); tx2.colorSpace = THREE.SRGBColorSpace;
+    const tk = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.85, 0.03), [mat(0xffe9a8), mat(0xffe9a8), mat(0xffe9a8), mat(0xffe9a8), new THREE.MeshBasicMaterial({ map: tx2 }), mat(0xfff6dd)]);
+    tk.position.y = 1.0; root.add(tk);
+    const lluvia = confeti(root, [C.amarillo, C.rojo, C.cian, C.naranja, C.rosa], 30);
+    upd.push((t) => { const k = clamp(t / 0.6); tk.position.y = 1.0 + (1 - eob(k)) * 1.5 + Math.sin(t * 2.4) * 0.06; tk.rotation.y = Math.sin(t * 1.3) * 0.5; tk.rotation.z = Math.sin(t * 1.9) * 0.08; tk.scale.setScalar(Math.max(0.001, eob(k))); lluvia(t); });
+    anclas.a = new THREE.Vector3(0, 2.3, 0); anclas.b = new THREE.Vector3(-0.9, 0.5, 0.6); anclas.c = new THREE.Vector3(0.9, 0.5, 0.6);
   } else if (nombre === "nacer") {
     root.add(isla(2.8, 2.4));
     const R = 0.5, mitadAlta = new THREE.Mesh(new THREE.SphereGeometry(R, 14, 10, 0, Math.PI * 2, 0, Math.PI * 0.45), mat(0xfff3dc, { side: THREE.DoubleSide }));

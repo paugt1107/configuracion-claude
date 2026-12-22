@@ -28,7 +28,7 @@ escenas:
   - texto: "Hay cien mil números y solo uno se lleva el Gordo."
     tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "campo", "cielo": "dia", "etiquetas": [{"titulo": "Un punto dorado", "texto": "Entre 100.000", "icono": "✨"}]}
   - texto: "Son cuatrocientos mil euros por décimo, y cada décimo cuesta veinte."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "cielo": "dia", "etiquetas": [{"titulo": "Premio", "texto": "400.000 € / décimo", "icono": "💰"}, {"titulo": "Precio", "texto": "20 €", "icono": "🎟"}]}
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "objeto": "moneda", "cielo": "dia", "etiquetas": [{"titulo": "Premio", "texto": "400.000 € / décimo", "icono": "💰"}, {"titulo": "Precio", "texto": "20 €", "icono": "🎟"}]}
   - texto: "Compáralo con una moneda: sacar diecisiete caras seguidas es uno entre ciento treinta y un mil."
     pausa: true
     tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "monedas", "cielo": "dia", "etiquetas": [{"titulo": "17 caras seguidas", "texto": "1 entre 131.072", "icono": "🪙"}], "n": 17}
@@ -37,6 +37,6 @@ escenas:
   - texto: "Y en España, morir en la carretera en un año es unas cuatro veces más probable."
     tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "trafico", "cielo": "dia", "etiquetas": [{"titulo": "Tráfico, 2025", "texto": "≈ 1 entre 28.000", "icono": "🚗"}, {"titulo": "Gordo", "texto": "1 entre 100.000", "icono": "🎟"}]}
   - texto: "Eso sí: ganar algún premio, aunque sea el reintegro, ronda el quince por ciento."
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "cielo": "noche", "etiquetas": [{"titulo": "Algún premio", "texto": "≈ 15 %", "icono": "🎁"}, {"titulo": "Incluye", "texto": "El reintegro", "icono": "↩"}]}
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "objeto": "regalo", "cielo": "noche", "etiquetas": [{"titulo": "Algún premio", "texto": "≈ 15 %", "icono": "🎁"}, {"titulo": "Incluye", "texto": "El reintegro", "icono": "↩"}]}
   - texto: "Así que juega por ilusión, nunca como plan. ¿Tú compraste décimo?"
-    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "podio", "cielo": "dia", "etiquetas": [{"titulo": "Juega con cabeza", "texto": "Es un juego", "icono": "⚠"}]}
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "decimo", "cielo": "dia", "etiquetas": [{"titulo": "Juega con cabeza", "texto": "Es un juego", "icono": "⚠"}]}
