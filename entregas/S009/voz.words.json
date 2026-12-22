@@ -2,698 +2,698 @@
  "words": [
   {
    "text": "¿Sabes",
-   "start": 0.1,
-   "end": 0.536
+   "start": 0.06,
+   "end": 0.396
   },
   {
    "text": "por",
-   "start": 0.547,
-   "end": 0.696
+   "start": 0.407,
+   "end": 0.556
   },
   {
    "text": "qué",
-   "start": 0.708,
-   "end": 0.8
+   "start": 0.568,
+   "end": 0.66
   },
   {
    "text": "nunca",
-   "start": 0.811,
-   "end": 1.04
+   "start": 0.671,
+   "end": 0.9
   },
   {
    "text": "te",
-   "start": 1.052,
-   "end": 1.155
+   "start": 0.912,
+   "end": 1.015
   },
   {
    "text": "toca",
-   "start": 1.167,
-   "end": 1.373
+   "start": 1.026,
+   "end": 1.233
   },
   {
    "text": "la",
-   "start": 1.384,
-   "end": 1.453
+   "start": 1.244,
+   "end": 1.313
   },
   {
    "text": "lotería?",
-   "start": 1.465,
-   "end": 1.981
+   "start": 1.325,
+   "end": 1.841
   },
   {
    "text": "Te",
-   "start": 2.241,
-   "end": 2.39
+   "start": 1.926,
+   "end": 2.037
   },
   {
    "text": "lo",
-   "start": 2.401,
-   "end": 2.482
+   "start": 2.048,
+   "end": 2.129
   },
   {
    "text": "explica",
-   "start": 2.493,
-   "end": 2.917
+   "start": 2.14,
+   "end": 2.564
   },
   {
    "text": "esta",
-   "start": 2.929,
-   "end": 3.124
+   "start": 2.576,
+   "end": 2.771
   },
   {
    "text": "gallina.",
-   "start": 3.135,
-   "end": 3.686
+   "start": 2.782,
+   "end": 3.333
   },
   {
    "text": "Imagina",
-   "start": 3.946,
-   "end": 4.462
+   "start": 3.406,
+   "end": 3.898
   },
   {
    "text": "una",
-   "start": 4.473,
-   "end": 4.611
+   "start": 3.91,
+   "end": 4.047
   },
   {
    "text": "bolsa",
-   "start": 4.622,
-   "end": 4.897
+   "start": 4.059,
+   "end": 4.334
   },
   {
    "text": "gigante",
-   "start": 4.909,
-   "end": 5.299
+   "start": 4.345,
+   "end": 4.735
   },
   {
    "text": "con",
-   "start": 5.31,
-   "end": 5.494
+   "start": 4.747,
+   "end": 4.93
   },
   {
    "text": "cien",
-   "start": 5.505,
-   "end": 5.689
+   "start": 4.942,
+   "end": 5.125
   },
   {
    "text": "mil",
-   "start": 5.7,
-   "end": 5.861
+   "start": 5.137,
+   "end": 5.297
   },
   {
    "text": "bolas",
-   "start": 5.872,
-   "end": 6.205
+   "start": 5.309,
+   "end": 5.641
   },
   {
    "text": "y",
-   "start": 6.216,
-   "end": 6.274
+   "start": 5.653,
+   "end": 5.71
   },
   {
    "text": "solo",
-   "start": 6.285,
-   "end": 6.514
+   "start": 5.721,
+   "end": 5.951
   },
   {
    "text": "una",
-   "start": 6.526,
-   "end": 6.698
+   "start": 5.962,
+   "end": 6.134
   },
   {
    "text": "es",
-   "start": 6.709,
-   "end": 6.801
+   "start": 6.146,
+   "end": 6.238
   },
   {
    "text": "la",
-   "start": 6.813,
-   "end": 6.893
+   "start": 6.249,
+   "end": 6.329
   },
   {
    "text": "tuya.",
-   "start": 6.904,
-   "end": 7.352
+   "start": 6.341,
+   "end": 6.788
   },
   {
    "text": "Cierras",
-   "start": 7.612,
-   "end": 8.07
+   "start": 6.856,
+   "end": 7.26
   },
   {
    "text": "los",
-   "start": 8.082,
-   "end": 8.242
+   "start": 7.272,
+   "end": 7.432
   },
   {
    "text": "ojos,",
-   "start": 8.254,
-   "end": 8.609
+   "start": 7.444,
+   "end": 7.799
   },
   {
    "text": "metes",
-   "start": 8.709,
-   "end": 9.019
+   "start": 7.878,
+   "end": 8.188
   },
   {
    "text": "la",
-   "start": 9.03,
-   "end": 9.122
+   "start": 8.2,
+   "end": 8.291
   },
   {
    "text": "mano",
-   "start": 9.134,
-   "end": 9.374
+   "start": 8.303,
+   "end": 8.544
   },
   {
    "text": "y",
-   "start": 9.386,
-   "end": 9.443
+   "start": 8.555,
+   "end": 8.612
   },
   {
    "text": "tienes",
-   "start": 9.455,
-   "end": 9.753
+   "start": 8.624,
+   "end": 8.922
   },
   {
    "text": "que",
-   "start": 9.764,
-   "end": 9.845
+   "start": 8.933,
+   "end": 9.014
   },
   {
    "text": "sacar",
-   "start": 9.856,
-   "end": 10.154
+   "start": 9.025,
+   "end": 9.323
   },
   {
    "text": "justo",
-   "start": 10.166,
-   "end": 10.51
+   "start": 9.335,
+   "end": 9.679
   },
   {
    "text": "esa.",
-   "start": 10.521,
-   "end": 10.923
+   "start": 9.69,
+   "end": 10.092
   },
   {
    "text": "Pues",
-   "start": 11.183,
-   "end": 11.446
+   "start": 10.166,
+   "end": 10.397
   },
   {
    "text": "así",
-   "start": 11.458,
-   "end": 11.63
+   "start": 10.408,
+   "end": 10.58
   },
   {
    "text": "de",
-   "start": 11.641,
-   "end": 11.722
+   "start": 10.592,
+   "end": 10.672
   },
   {
    "text": "difícil",
-   "start": 11.733,
-   "end": 12.192
+   "start": 10.683,
+   "end": 11.142
   },
   {
    "text": "es",
-   "start": 12.203,
-   "end": 12.329
+   "start": 11.154,
+   "end": 11.28
   },
   {
    "text": "que",
-   "start": 12.341,
-   "end": 12.433
+   "start": 11.291,
+   "end": 11.383
   },
   {
    "text": "te",
-   "start": 12.444,
-   "end": 12.547
+   "start": 11.394,
+   "end": 11.498
   },
   {
    "text": "toque",
-   "start": 12.559,
-   "end": 12.788
+   "start": 11.509,
+   "end": 11.739
   },
   {
    "text": "el",
-   "start": 12.8,
-   "end": 12.868
+   "start": 11.75,
+   "end": 11.819
   },
   {
    "text": "Gordo.",
-   "start": 12.88,
-   "end": 13.327
+   "start": 11.83,
+   "end": 12.278
   },
   {
    "text": "¿Y",
-   "start": 13.587,
-   "end": 13.748
+   "start": 12.366,
+   "end": 12.499
   },
   {
    "text": "qué",
-   "start": 13.759,
-   "end": 13.885
+   "start": 12.511,
+   "end": 12.637
   },
   {
    "text": "pinta",
-   "start": 13.897,
-   "end": 14.161
+   "start": 12.648,
+   "end": 12.912
   },
   {
    "text": "aquí",
-   "start": 14.172,
-   "end": 14.378
+   "start": 12.924,
+   "end": 13.13
   },
   {
    "text": "una",
-   "start": 14.39,
-   "end": 14.516
+   "start": 13.142,
+   "end": 13.268
   },
   {
    "text": "gallina?",
-   "start": 14.527,
-   "end": 15.055
+   "start": 13.279,
+   "end": 13.807
   },
   {
    "text": "Pues",
-   "start": 15.315,
-   "end": 15.567
+   "start": 13.886,
+   "end": 14.11
   },
   {
    "text": "que",
-   "start": 15.579,
-   "end": 15.682
+   "start": 14.122,
+   "end": 14.225
   },
   {
    "text": "es",
-   "start": 15.693,
-   "end": 15.82
+   "start": 14.236,
+   "end": 14.363
   },
   {
    "text": "igual",
-   "start": 15.831,
-   "end": 16.072
+   "start": 14.374,
+   "end": 14.615
   },
   {
    "text": "de",
-   "start": 16.083,
-   "end": 16.152
+   "start": 14.626,
+   "end": 14.695
   },
   {
    "text": "difícil",
-   "start": 16.164,
-   "end": 16.565
+   "start": 14.707,
+   "end": 15.108
   },
   {
    "text": "apellidarte",
-   "start": 16.576,
-   "end": 17.093
+   "start": 15.119,
+   "end": 15.635
   },
   {
    "text": "Pollo,",
-   "start": 17.104,
-   "end": 17.482
+   "start": 15.647,
+   "end": 16.025
   },
   {
    "text": "porque",
-   "start": 17.582,
-   "end": 17.892
+   "start": 16.084,
+   "end": 16.287
   },
   {
    "text": "en",
-   "start": 17.904,
-   "end": 17.972
+   "start": 16.299,
+   "end": 16.368
   },
   {
    "text": "España",
-   "start": 17.984,
-   "end": 18.316
+   "start": 16.379,
+   "end": 16.712
   },
   {
    "text": "de",
-   "start": 18.328,
-   "end": 18.408
+   "start": 16.723,
+   "end": 16.803
   },
   {
    "text": "cada",
-   "start": 18.42,
-   "end": 18.626
+   "start": 16.815,
+   "end": 17.021
   },
   {
    "text": "cien",
-   "start": 18.637,
-   "end": 18.821
+   "start": 17.033,
+   "end": 17.216
   },
   {
    "text": "mil",
-   "start": 18.832,
-   "end": 18.993
+   "start": 17.228,
+   "end": 17.388
   },
   {
    "text": "personas",
-   "start": 19.004,
-   "end": 19.486
+   "start": 17.4,
+   "end": 17.881
   },
   {
    "text": "solo",
-   "start": 19.498,
-   "end": 19.715
+   "start": 17.893,
+   "end": 18.111
   },
   {
    "text": "una",
-   "start": 19.727,
-   "end": 19.876
+   "start": 18.122,
+   "end": 18.271
   },
   {
    "text": "se",
-   "start": 19.887,
-   "end": 20.002
+   "start": 18.283,
+   "end": 18.397
   },
   {
    "text": "apellida",
-   "start": 20.014,
-   "end": 20.358
+   "start": 18.409,
+   "end": 18.753
   },
   {
    "text": "así,",
-   "start": 20.369,
-   "end": 20.621
+   "start": 18.764,
+   "end": 19.017
   },
   {
    "text": "más",
-   "start": 20.721,
-   "end": 20.905
+   "start": 19.179,
+   "end": 19.363
   },
   {
    "text": "o",
-   "start": 20.916,
-   "end": 20.951
+   "start": 19.374,
+   "end": 19.409
   },
   {
    "text": "menos.",
-   "start": 20.962,
-   "end": 21.478
+   "start": 19.42,
+   "end": 19.936
   },
   {
    "text": "Y",
-   "start": 21.738,
-   "end": 21.899
+   "start": 20.046,
+   "end": 20.168
   },
   {
    "text": "si",
-   "start": 21.91,
-   "end": 22.025
+   "start": 20.179,
+   "end": 20.294
   },
   {
    "text": "tienes",
-   "start": 22.036,
-   "end": 22.335
+   "start": 20.306,
+   "end": 20.604
   },
   {
    "text": "un",
-   "start": 22.346,
-   "end": 22.438
+   "start": 20.615,
+   "end": 20.707
   },
   {
    "text": "dado",
-   "start": 22.449,
-   "end": 22.644
+   "start": 20.718,
+   "end": 20.913
   },
   {
    "text": "en",
-   "start": 22.656,
-   "end": 22.748
+   "start": 20.925,
+   "end": 21.017
   },
   {
    "text": "casa,",
-   "start": 22.759,
-   "end": 23.114
+   "start": 21.028,
+   "end": 21.384
   },
   {
    "text": "tendrías",
-   "start": 23.214,
-   "end": 23.639
+   "start": 21.474,
+   "end": 21.87
   },
   {
    "text": "que",
-   "start": 23.65,
-   "end": 23.731
+   "start": 21.882,
+   "end": 21.962
   },
   {
    "text": "sacar",
-   "start": 23.742,
-   "end": 24.017
+   "start": 21.973,
+   "end": 22.249
   },
   {
    "text": "un",
-   "start": 24.029,
-   "end": 24.155
+   "start": 22.26,
+   "end": 22.386
   },
   {
    "text": "seis",
-   "start": 24.166,
-   "end": 24.396
+   "start": 22.398,
+   "end": 22.627
   },
   {
    "text": "y",
-   "start": 24.407,
-   "end": 24.464
+   "start": 22.639,
+   "end": 22.696
   },
   {
    "text": "otro",
-   "start": 24.476,
-   "end": 24.717
+   "start": 22.707,
+   "end": 22.948
   },
   {
    "text": "y",
-   "start": 24.728,
-   "end": 24.786
+   "start": 22.96,
+   "end": 23.017
   },
   {
    "text": "otro",
-   "start": 24.797,
-   "end": 24.992
+   "start": 23.028,
+   "end": 23.223
   },
   {
    "text": "hasta",
-   "start": 25.003,
-   "end": 25.198
+   "start": 23.235,
+   "end": 23.43
   },
   {
    "text": "seis",
-   "start": 25.21,
-   "end": 25.428
+   "start": 23.441,
+   "end": 23.659
   },
   {
    "text": "seguidos,",
-   "start": 25.439,
-   "end": 25.944
+   "start": 23.671,
+   "end": 24.175
   },
   {
    "text": "y",
-   "start": 26.044,
-   "end": 26.158
+   "start": 24.244,
+   "end": 24.314
   },
   {
    "text": "después",
-   "start": 26.17,
-   "end": 26.571
+   "start": 24.325,
+   "end": 24.727
   },
   {
    "text": "acertar",
-   "start": 26.583,
-   "end": 26.984
+   "start": 24.738,
+   "end": 25.14
   },
   {
    "text": "cara",
-   "start": 26.996,
-   "end": 27.214
+   "start": 25.151,
+   "end": 25.369
   },
   {
    "text": "o",
-   "start": 27.225,
-   "end": 27.294
+   "start": 25.38,
+   "end": 25.449
   },
   {
    "text": "cruz",
-   "start": 27.305,
-   "end": 27.546
+   "start": 25.461,
+   "end": 25.702
   },
   {
    "text": "con",
-   "start": 27.558,
-   "end": 27.707
+   "start": 25.713,
+   "end": 25.862
   },
   {
    "text": "una",
-   "start": 27.718,
-   "end": 27.856
+   "start": 25.874,
+   "end": 26.011
   },
   {
    "text": "moneda.",
-   "start": 27.867,
-   "end": 28.418
+   "start": 26.023,
+   "end": 26.573
   },
   {
    "text": "Así",
-   "start": 28.678,
-   "end": 28.964
+   "start": 26.636,
+   "end": 26.913
   },
   {
    "text": "que",
-   "start": 28.976,
-   "end": 29.068
+   "start": 26.925,
+   "end": 27.016
   },
   {
    "text": "tranquilo,",
-   "start": 29.079,
-   "end": 29.584
+   "start": 27.028,
+   "end": 27.532
   },
   {
    "text": "si",
-   "start": 29.684,
-   "end": 29.787
+   "start": 27.632,
+   "end": 27.735
   },
   {
    "text": "nunca",
-   "start": 29.798,
-   "end": 30.028
+   "start": 27.746,
+   "end": 27.976
   },
   {
    "text": "te",
-   "start": 30.039,
-   "end": 30.142
+   "start": 27.987,
+   "end": 28.09
   },
   {
    "text": "toca",
-   "start": 30.154,
-   "end": 30.36
+   "start": 28.102,
+   "end": 28.308
   },
   {
    "text": "no",
-   "start": 30.372,
-   "end": 30.475
+   "start": 28.32,
+   "end": 28.423
   },
   {
    "text": "es",
-   "start": 30.486,
-   "end": 30.59
+   "start": 28.435,
+   "end": 28.538
   },
   {
    "text": "mala",
-   "start": 30.601,
-   "end": 30.796
+   "start": 28.549,
+   "end": 28.744
   },
   {
    "text": "suerte,",
-   "start": 30.807,
-   "end": 31.22
+   "start": 28.756,
+   "end": 29.168
   },
   {
    "text": "es",
-   "start": 31.32,
-   "end": 31.424
+   "start": 29.276,
+   "end": 29.38
   },
   {
    "text": "que",
-   "start": 31.435,
-   "end": 31.538
+   "start": 29.391,
+   "end": 29.494
   },
   {
    "text": "es",
-   "start": 31.55,
-   "end": 31.676
+   "start": 29.506,
+   "end": 29.632
   },
   {
    "text": "casi",
-   "start": 31.687,
-   "end": 31.928
+   "start": 29.643,
+   "end": 29.884
   },
   {
    "text": "imposible.",
-   "start": 31.94,
-   "end": 32.547
+   "start": 29.896,
+   "end": 30.503
   },
   {
    "text": "Y",
-   "start": 32.807,
-   "end": 32.945
+   "start": 30.586,
+   "end": 30.712
   },
   {
    "text": "si",
-   "start": 32.956,
-   "end": 33.071
+   "start": 30.724,
+   "end": 30.838
   },
   {
    "text": "conoces",
-   "start": 33.083,
-   "end": 33.495
+   "start": 30.85,
+   "end": 31.263
   },
   {
    "text": "a",
-   "start": 33.507,
-   "end": 33.541
+   "start": 31.274,
+   "end": 31.309
   },
   {
    "text": "algún",
-   "start": 33.553,
-   "end": 33.817
+   "start": 31.32,
+   "end": 31.584
   },
   {
    "text": "Pollo",
-   "start": 33.828,
-   "end": 34.046
+   "start": 31.595,
+   "end": 31.813
   },
   {
    "text": "mándale",
-   "start": 34.057,
-   "end": 34.424
+   "start": 31.825,
+   "end": 32.192
   },
   {
    "text": "este",
-   "start": 34.436,
-   "end": 34.619
+   "start": 32.203,
+   "end": 32.387
   },
   {
    "text": "vídeo,",
-   "start": 34.631,
-   "end": 35.009
+   "start": 32.398,
+   "end": 32.777
   },
   {
    "text": "porque",
-   "start": 35.109,
-   "end": 35.362
+   "start": 32.834,
+   "end": 33.055
   },
   {
    "text": "es",
-   "start": 35.373,
-   "end": 35.476
+   "start": 33.067,
+   "end": 33.17
   },
   {
    "text": "tan",
-   "start": 35.488,
-   "end": 35.648
+   "start": 33.181,
+   "end": 33.342
   },
   {
    "text": "raro",
-   "start": 35.66,
-   "end": 35.889
+   "start": 33.353,
+   "end": 33.583
   },
   {
    "text": "como",
-   "start": 35.9,
-   "end": 36.095
+   "start": 33.594,
+   "end": 33.789
   },
   {
    "text": "un",
-   "start": 36.107,
-   "end": 36.21
+   "start": 33.801,
+   "end": 33.904
   },
   {
    "text": "Gordo.",
-   "start": 36.222,
-   "end": 36.669
+   "start": 33.915,
+   "end": 34.363
   }
  ]
 }
