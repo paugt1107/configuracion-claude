@@ -208,6 +208,10 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
                     creditos_fotos.append(r[1])
                     break
         sc["dur"] = round((starts[i + 1] if i + 1 < len(starts) else end) - starts[i], 3)
+        if sc.get("kind") == "real":
+            from . import real
+
+            creditos_fotos += [c for c in real.creditos(sc) if c not in creditos_fotos]
         scenes.append(sc)
     con_mundo = any(sc.get("tipo") == "mundo" for sc in scenes)
     if con_mundo:
@@ -235,7 +239,7 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     # en las escenas 3D manda la animación: sin pegatinas encima (menos ruido en pantalla)
     zonas3d, t = [], 0.0
     for sc in scenes:
-        if sc.get("kind") == "3d":
+        if sc.get("kind") in ("3d", "real"):
             zonas3d.append((t, t + sc["dur"]))
         t += sc["dur"]
     plan = [p for p in plan if not any(a <= p["t"] < b for a, b in zonas3d)]
@@ -252,7 +256,12 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     creditos_libres = [*creditos_libres, *creditos_fotos]
     if creditos_libres:
         spec = {**spec, "creditos": "\n".join(filter(None, [spec.get("creditos", ""), *("Imagen: " + c for c in creditos_libres)]))}
-    if spec.get("portada"):
+    if (spec.get("portada") or {}).get("reales"):  # portadas con foto real
+        from . import real
+
+        for k, c in enumerate(spec["portada"]["reales"], 1):
+            real.portada(c, c.get("texto") or spec["portada"]["texto"], c.get("sub", ""), out_dir / f"portada-{k}.png")
+    elif spec.get("portada"):
         thumbs.make_covers(spec["portada"], out_dir)
     (out_dir / "publicacion.md").write_text(publication(spec, lines, v["provider"]), encoding="utf-8")
     calidad.informe(video, spec, lines, overlays, out_dir / "control-calidad.md")

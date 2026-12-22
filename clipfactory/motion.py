@@ -374,8 +374,20 @@ def build(
     with tempfile.TemporaryDirectory(prefix="motion-") as tmp:
         tmp = Path(tmp)
         lst = []
+        reales = [(sc, float(sc["dur"]), tmp / f"s{i:02d}.mp4") for i, sc in enumerate(scenes) if sc.get("kind") == "real"]
+        if reales:  # montaje real: una escena por núcleo
+            import os
+            from concurrent.futures import ProcessPoolExecutor
+
+            from . import real
+
+            with ProcessPoolExecutor(min(len(reales), os.cpu_count() or 2)) as ex:
+                list(ex.map(real.clip, *zip(*reales)))
         for i, sc in enumerate(scenes):
             png, clip = tmp / f"s{i:02d}.png", tmp / f"s{i:02d}.mp4"
+            if sc.get("kind") == "real":
+                lst.append(f"file '{clip}'")
+                continue
             if sc.get("kind") == "3d":
                 from . import escena3d
 
