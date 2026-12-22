@@ -175,13 +175,19 @@ KEYS = {"elevenlabs": "ELEVENLABS_API_KEY", "openai": "OPENAI_API_KEY"}
 
 
 def produce(
-    lines: list[str], out_dir: str | Path, provider: str = "auto", lead: float = 0.15, log=print, styles: list[str] | None = None
+    lines: list[str],
+    out_dir: str | Path,
+    provider: str = "auto",
+    lead: float = 0.15,
+    log=print,
+    styles: list[str] | None = None,
+    corrida: bool = False,
 ) -> dict:
     """Locución completa con respaldo automático de proveedor. Toda la pieza usa UNA sola voz (sin mezclar)."""
     errors = []
     for prov in provider_chain(provider):
         try:
-            return _produce(lines, out_dir, prov, lead, styles)
+            return _corrida(lines, out_dir, prov) if corrida else _produce(lines, out_dir, prov, lead, styles)
         except Exception as e:  # noqa: BLE001 - se informa y se pasa al siguiente proveedor
             errors.append(f"{prov}: {e}")
             log(f"[voz] {prov} falló ({e}); probando el siguiente proveedor")
@@ -221,6 +227,69 @@ def restaurar(words: list[dict], tabla: dict[str, str] | None = None) -> list[di
                 txt = re.sub(rf"(?<!\w){re.escape(dicho)}(?!\w)", orig, txt, flags=re.I)
         out.append({**w, "text": txt})
     return out
+
+
+def repartir(lines: list[str], words: list[dict]) -> list[dict]:
+    """Con la voz de una sola tirada, averigua dónde empieza y acaba cada frase (por letras acumuladas, tolera «100.000» ↔ «cien mil»)."""
+    import re
+
+    def limpia(x: str) -> str:
+        return re.sub(r"[^a-z0-9áéíóúüñ]", "", x.lower())
+
+    spans, i = [], 0
+    for k, linea in enumerate(lines):
+        if k == len(lines) - 1:
+            j = len(words)
+        else:
+            sig = [limpia(x) for x in lines[k + 1].split()][:3]
+            esperado = i + len(linea.split())
+            # la frase siguiente empieza donde mejor encajan sus 3 primeras palabras, cerca de lo esperado
+            cand = range(i + 1, min(len(words), esperado + 9))
+            j = max(cand, key=lambda c: (sum(limpia(w["text"]) == q for w, q in zip(words[c : c + 3], sig)), -abs(c - esperado)), default=i + 1)
+        tramo = words[i:j] or words[-1:]
+        spans.append({"text": linea, "start": round(tramo[0]["start"], 3), "end": round(tramo[-1]["end"], 3), "style": "narracion"})
+        i = j
+    return spans
+
+
+def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
+    """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Solo acorta silencios de más de 0,45 s."""
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    texto = " ".join(x.strip() for x in lines)
+    final = out_dir / "voz.wav"
+    with tempfile.TemporaryDirectory(prefix="voz-") as tmp:
+        raw = Path(tmp) / "todo.mp3"
+        ws = synth_line(provider, pronunciar(texto), "narracion", raw)
+        ws = restaurar(ws) if ws else align.align_words(texto, str(raw))
+        # quita solo lo que SOBRA de cada pausa larga, y mueve los tiempos igual (los subtítulos siguen clavados)
+        dur, maxp, cortes = media.duration(str(raw)), 0.45, []
+        previo = 0.0
+        for w in ws:
+            sobra = w["start"] - previo - (maxp if previo else 0.12)
+            if sobra > 0.03:
+                medio = previo + (maxp / 2 if previo else 0.0)
+                cortes.append((medio, medio + sobra))
+            previo = max(previo, w["end"])
+        fin = min(dur, previo + 0.35)
+
+        def nuevo(t: float) -> float:
+            return round(t - sum(min(t, b) - a for a, b in cortes if t > a), 3)
+
+        ws = [{"text": w["text"], "start": nuevo(w["start"]), "end": nuevo(w["end"])} for w in ws]
+        quita = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in cortes) or "0"
+        subprocess.run(
+            [media.require("ffmpeg"), "-y", "-loglevel", "error", "-i", str(raw), "-af",
+             f"aresample=48000,asetnsamples=n=240,aselect='lt(t,{fin:.3f})*not({quita})',asetpts=N/SR/TB,{POST},loudnorm=I=-14:TP=-1.5:LRA=11",
+             "-ar", "48000", "-ac", "1", str(final)],
+            check=True,
+        )  # fmt: skip
+    spans = repartir(lines, ws)
+    (out_dir / "voz.words.json").write_text(json.dumps({"words": ws}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out_dir / "voz.lines.json").write_text(
+        json.dumps({"provider": provider, "lines": spans}, ensure_ascii=False, indent=1), encoding="utf-8"
+    )
+    return {"audio": str(final), "words": ws, "lines": spans, "provider": provider}
 
 
 def _produce(lines: list[str], out_dir: str | Path, provider: str, lead: float, styles: list[str] | None = None) -> dict:

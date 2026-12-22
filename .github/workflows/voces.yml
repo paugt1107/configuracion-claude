@@ -1,0 +1,69 @@
+name: Fernanda · Muestras de voz
+# Graba el mismo guion entero con varias voces, para que el dueño elija la del canal. Resultado: rama `voces` (no ensucia main).
+on:
+  workflow_dispatch:
+    inputs:
+      texto: {description: "ruta del .txt (una frase por línea)", required: true}
+      voces: {description: "voces edge separadas por espacios", default: "es-ES-AlvaroNeural es-ES-XimenaNeural en-US-AndrewMultilingualNeural en-US-BrianMultilingualNeural fr-FR-RemyMultilingualNeural"}
+permissions:
+  contents: write
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TEXTO: ${{ github.event.inputs.texto }}
+      VOCES: ${{ github.event.inputs.voces }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q -e ".[voz]"
+          mkdir -p /tmp/voces
+      - name: Voces edge
+        run: |
+          python3 - <<'PY'
+          import os, shutil
+          from pathlib import Path
+          from clipfactory import voice
+          lineas = [x.strip() for x in Path(os.environ["TEXTO"]).read_text(encoding="utf-8").splitlines() if x.strip()]
+          for v in os.environ["VOCES"].split():
+              voice.EDGE_VOICE = v
+              d = Path("/tmp/w") / v
+              try:
+                  voice._corrida(lineas, d, "edge")
+              except Exception as e:
+                  print("FALLO", v, e); continue
+              shutil.copy(d / "voz.wav", f"/tmp/voces/{v}.wav")
+              shutil.copy(d / "voz.words.json", f"/tmp/voces/{v}.json")
+              shutil.copy(d / "voz.lines.json", f"/tmp/voces/{v}.lines.json")
+          PY
+      - name: Voz abierta Chatterbox (MIT)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          python3 -m venv /tmp/cb && . /tmp/cb/bin/activate
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts "setuptools<81"
+          python3 - <<'PY'
+          import os, torch, torchaudio
+          from pathlib import Path
+          from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+          L = [x.strip() for x in Path(os.environ["TEXTO"]).read_text(encoding="utf-8").splitlines() if x.strip()]
+          m = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu"))
+          bloques, b = [], ""
+          for x in L:
+              if b and len(b) + len(x) > 260:
+                  bloques.append(b); b = ""
+              b = (b + " " + x).strip()
+          bloques.append(b)
+          torchaudio.save("/tmp/voces/chatterbox.wav", torch.cat([m.generate(x, language_id="es") for x in bloques], dim=1), m.sr)
+          PY
+      - name: Guardar
+        run: |
+          for f in /tmp/voces/*.wav; do ffmpeg -y -loglevel error -i "$f" -b:a 128k "${f%.wav}.mp3"; done
+          rm -f /tmp/voces/*.wav
+          git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
+          git checkout -q --orphan voces && git rm -rfq . && cp /tmp/voces/* . && git add -- *.mp3 *.json && git commit -q -m "Muestras de voz" && git push -qf origin voces

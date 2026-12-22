@@ -38,3 +38,20 @@ def test_pronunciacion_jason_suena_yeison_pero_se_lee_jason():
     assert voice.pronunciar("Lucía y Jason, ¿Jason?", tabla) == "Lucía y Yeison, ¿Yeison?"
     ws = voice.restaurar([{"text": "Yeison,", "start": 0, "end": 1}], tabla)
     assert ws[0]["text"] == "Jason,"
+
+
+def test_voz_corrida_reparte_frases(tmp_path):
+    lines = ["Hola a todos.", "Hay cien mil bolas aquí.", "Y solo una es tuya."]
+    ws = ["Hola", "a", "todos", "Hay", "100.000", "bolas", "aquí", "Y", "solo", "una", "es", "tuya"]
+    sp = voice.repartir(lines, [{"text": w, "start": i * 0.3, "end": i * 0.3 + 0.2} for i, w in enumerate(ws)])
+    assert [s["start"] for s in sp] == [0.0, 0.9, 2.1]
+
+
+def test_voz_corrida_acorta_pausas_y_cuadra(tmp_path, monkeypatch):
+    def falso(provider, text, style, out):
+        voice._tono(text, style, out)
+        return [{"text": "Hola.", "start": 0.1, "end": 0.4}, {"text": "Adiós.", "start": 1.4, "end": 1.7}]
+
+    monkeypatch.setattr(voice, "synth_line", falso)
+    r = voice._corrida(["Hola.", "Adiós."], tmp_path, "tono")
+    assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.45) < 0.01

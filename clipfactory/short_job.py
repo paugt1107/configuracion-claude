@@ -188,7 +188,10 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     work = rutas.TRABAJO / f"{sid}-voz"
     con_misterio = spec.get("misterio", True)
     estilos = misterio.estilos(lines, escenas) if con_misterio else None
-    v = voice.produce(lines, work, provider=provider, styles=estilos)
+    if spec.get("voz"):  # voz elegida para este vídeo
+        voice.EDGE_VOICE = spec["voz"]
+    # sin suspense: el guion se narra entero de una tirada (frase a frase se perdía el hilo)
+    v = voice.produce(lines, work, provider=provider, styles=estilos, corrida=spec.get("voz_corrida", not con_misterio))
     spans = v["lines"]
     import shutil
 
