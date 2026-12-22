@@ -47,13 +47,28 @@ def test_voz_corrida_reparte_frases(tmp_path):
     assert [s["start"] for s in sp] == [0.0, 0.9, 2.1]
 
 
-def test_voz_corrida_acorta_pausas_y_cuadra(tmp_path, monkeypatch):
+def test_voz_corrida_corta_el_sonido_igual_que_los_tiempos(tmp_path, monkeypatch):
+    """Tres pitidos con pausas de 1 s: los pitidos tienen que SONAR donde dicen los tiempos (no basta con mover los tiempos)."""
+    import subprocess
+
+    import numpy as np
+
+    marcas = [(0.2, 0.6), (1.6, 2.0), (3.0, 3.4)]
+
     def falso(provider, text, style, out):
-        voice._tono(text, style, out)
-        return [{"text": "Hola.", "start": 0.1, "end": 0.4}, {"text": "Adiós.", "start": 1.4, "end": 1.7}]
+        on = "+".join(f"between(t,{a},{b})" for a, b in marcas)
+        src = f"aevalsrc='0.5*sin(2*PI*440*t)*({on})':d=4.2:s=48000"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", src, "-f", "wav", str(out)], check=True)
+        return [{"text": x, "start": a, "end": b} for x, (a, b) in zip(["Uno.", "Dos.", "Tres."], marcas)]
 
     monkeypatch.setattr(voice, "synth_line", falso)
-    r = voice._corrida(["Hola.", "Adiós."], tmp_path, "tono")
+    r = voice._corrida(["Uno.", "Dos.", "Tres."], tmp_path, "tono")
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", r["audio"], "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True)
+    x = np.abs(np.frombuffer(raw.stdout, np.float32))
+    e = np.array([x[i : i + 160].max() for i in range(0, len(x) - 160, 160)]) > 0.05
+    subidas = [i / 100 for i in range(1, len(e)) if e[i] and not e[max(0, i - 8) : i].any()]
+    assert len(subidas) == 3
+    assert all(abs(s - w["start"]) < 0.06 for s, w in zip(subidas, r["words"]))
     assert abs(r["words"][1]["start"] - r["words"][0]["end"] - 0.3) < 0.01
 
 

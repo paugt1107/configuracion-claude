@@ -62,20 +62,27 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q chatterbox-tts "setuptools<81"
           python3 - <<'PY'
-          import os, torch, torchaudio
+          import os, torch, torchaudio, urllib.request
           from pathlib import Path
           from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+          carga = torch.load
+          torch.load = lambda *a, **k: carga(*a, **{**k, "map_location": "cpu"})  # sin tarjeta gráfica
           L = [x.strip() for x in Path(os.environ["TEXTO"]).read_text(encoding="utf-8").splitlines() if x.strip()]
           m = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu"))
+          # locución española de ejemplo publicada por los autores de Chatterbox (demo oficial)
+          urllib.request.urlretrieve("https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/es_f1.flac", "/tmp/es.flac")
           bloques, b = [], ""
           for x in L:
               if b and len(b) + len(x) > 260:
                   bloques.append(b); b = ""
               b = (b + " " + x).strip()
           bloques.append(b)
-          torchaudio.save("/tmp/voces/chatterbox.wav", torch.cat([m.generate(x, language_id="es") for x in bloques], dim=1), m.sr)
+          for nombre, kw in {"natural": dict(exaggeration=0.5, cfg_weight=0.5), "expresiva": dict(exaggeration=0.75, cfg_weight=0.35)}.items():
+              torch.manual_seed(7)
+              y = torch.cat([m.generate(x, language_id="es", audio_prompt_path="/tmp/es.flac", **kw) for x in bloques], dim=1)
+              torchaudio.save(f"/tmp/voces/chatterbox-{nombre}.wav", y, m.sr)
           PY
       - name: Guardar
         run: |
           git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
-          git checkout -q --orphan voz-abierta && git rm -rfq . && cp /tmp/voces/chatterbox.wav . && git add chatterbox.wav && git commit -q -m "Muestra Chatterbox" && git push -qf origin voz-abierta
+          git checkout -q --orphan voz-abierta && git rm -rfq . && cp /tmp/voces/*.wav . && git add -- *.wav && git commit -q -m "Muestra Chatterbox" && git push -qf origin voz-abierta

@@ -294,13 +294,31 @@ def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
             return round(t - sum(min(t, b) - a for a, b in cortes if t > a), 3)
 
         ws = [{"text": w["text"], "start": nuevo(w["start"]), "end": nuevo(w["end"])} for w in ws]
-        quita = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in cortes) or "0"
+        # corta el SONIDO muestra a muestra (con un fundido de 5 ms en cada unión para que no haga clic)
+        import numpy as np
+
+        sr = 48000
+        pcm = subprocess.run(
+            [media.require("ffmpeg"), "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+            check=True, capture_output=True,
+        ).stdout  # fmt: skip
+        x = np.frombuffer(pcm, np.float32)
+        bordes = [0.0, *[t for par in cortes for t in par], fin]
+        trozos, f = [], int(sr * 0.005)
+        for a, b in zip(bordes[::2], bordes[1::2]):
+            y = x[round(a * sr) : round(b * sr)].copy()
+            if len(y) > 2 * f:
+                y[:f] *= np.linspace(0, 1, f)
+                y[-f:] *= np.linspace(1, 0, f)
+            trozos.append(y)
+        limpio = np.concatenate(trozos)
         subprocess.run(
-            [media.require("ffmpeg"), "-y", "-loglevel", "error", "-i", str(raw), "-af",
-             f"aresample=48000,asetnsamples=n=240,aselect='lt(t,{fin:.3f})*not({quita})',asetpts=N/SR/TB,{POST},loudnorm=I=-14:TP=-1.5:LRA=11",
-             "-ar", "48000", "-ac", "1", str(final)],
-            check=True,
+            [media.require("ffmpeg"), "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+             "-af", f"{POST},loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(sr), "-ac", "1", str(final)],
+            check=True, input=limpio.astype(np.float32).tobytes(),
         )  # fmt: skip
+    if abs(media.duration(str(final)) - nuevo(fin)) > 0.15:
+        raise RuntimeError(f"La voz ({media.duration(str(final)):.2f} s) no cuadra con sus tiempos ({nuevo(fin):.2f} s)")
     ws = con_signos(texto, ws)
     spans = repartir(lines, ws)
     (out_dir / "voz.words.json").write_text(json.dumps({"words": ws}, ensure_ascii=False, indent=1), encoding="utf-8")
