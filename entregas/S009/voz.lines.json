@@ -2,63 +2,57 @@
  "provider": "edge",
  "lines": [
   {
-   "text": "¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.",
+   "text": "¿Qué es igual de difícil que te toque el Gordo? Quédate, que si no te pierdes la quinta.",
    "start": 0.06,
-   "end": 3.333,
+   "end": 3.723,
    "style": "narracion"
   },
   {
-   "text": "Imagina una bolsa gigante con cien mil bolas y solo una es la tuya.",
-   "start": 3.406,
-   "end": 6.788,
+   "text": "Primero, apellidarte Pollo.",
+   "start": 3.806,
+   "end": 5.319,
    "style": "narracion"
   },
   {
-   "text": "Cierras los ojos, metes la mano y tienes que sacar justo esa.",
-   "start": 6.856,
-   "end": 10.092,
+   "text": "En España, de cada cien mil personas solo una se apellida así.",
+   "start": 5.416,
+   "end": 8.37,
    "style": "narracion"
   },
   {
-   "text": "Pues así de difícil es que te toque el Gordo.",
-   "start": 10.166,
-   "end": 12.278,
+   "text": "Segundo, sacar seis seises seguidos con un dado y encima acertar cara o cruz.",
+   "start": 8.456,
+   "end": 12.066,
    "style": "narracion"
   },
   {
-   "text": "¿Y qué pinta aquí una gallina? Pues que es igual de difícil apellidarte Pollo,",
-   "start": 12.366,
-   "end": 16.025,
+   "text": "Tercero, que llenen el Camp Nou, elijan a una sola persona y seas tú.",
+   "start": 12.176,
+   "end": 15.556,
    "style": "narracion"
   },
   {
-   "text": "porque en España de cada cien mil personas solo una se apellida así, más o menos.",
-   "start": 16.084,
-   "end": 19.936,
+   "text": "Cuarto, lanzar una moneda y que salga cara diecisiete veces seguidas.",
+   "start": 15.626,
+   "end": 18.881,
    "style": "narracion"
   },
   {
-   "text": "Y si tienes un dado en casa, tendrías que sacar un seis y otro y otro hasta seis seguidos,",
-   "start": 20.046,
-   "end": 24.175,
+   "text": "Y quinto, que las dos próximas personas que conozcas cumplan años el mismo día que tú.",
+   "start": 18.976,
+   "end": 22.807,
    "style": "narracion"
   },
   {
-   "text": "y después acertar cara o cruz con una moneda.",
-   "start": 24.244,
-   "end": 26.573,
+   "text": "Y aun así, todos los años hacemos cola para comprar lotería.",
+   "start": 22.906,
+   "end": 25.783,
    "style": "narracion"
   },
   {
-   "text": "Así que tranquilo, si nunca te toca no es mala suerte, es que es casi imposible.",
-   "start": 26.636,
-   "end": 30.503,
-   "style": "narracion"
-  },
-  {
-   "text": "Y si conoces a algún Pollo mándale este vídeo, porque es tan raro como un Gordo.",
-   "start": 30.586,
-   "end": 34.363,
+   "text": "¿Cuál te parece más imposible? Te leo en comentarios.",
+   "start": 25.876,
+   "end": 28.456,
    "style": "narracion"
   }
  ]

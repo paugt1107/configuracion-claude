@@ -1,42 +1,59 @@
 # Publicación S009
 
-Gancho (frase 1): «¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.» → 62 VALE (ESPECIFICIDAD: cambia un adjetivo por un número, un nombre o un lugar)
+Gancho (frase 1): «¿Qué es igual de difícil que te toque el Gordo? Quédate, que si no te pierdes la quinta.» → 59 VALE (ESPECIFICIDAD: cambia un adjetivo por un número, un nombre o un lugar)
 
 ## Títulos (elige uno)
-- **¿Por qué nunca te toca la lotería? (te lo explica una gallina)** — 62 caracteres (>60, se corta); en móvil se ven ~40 caracteres: lo importante al principio; la portada repite palabras del título: nunca, toca
-- **El Gordo es tan raro como apellidarte Pollo** — en móvil se ven ~40 caracteres: lo importante al principio
-- **Así de difícil es que te toque el Gordo, explicado fácil** — en móvil se ven ~40 caracteres: lo importante al principio
+- **¿Qué es igual de difícil que te toque el Gordo?** — en móvil se ven ~40 caracteres: lo importante al principio; la portada repite palabras del título: gordo, igual
+- **5 cosas igual de raras que ganar el Gordo** — en móvil se ven ~40 caracteres: lo importante al principio; la portada repite palabras del título: gordo, igual
+- **Más raro que te toque el Gordo: la quinta es una locura** — en móvil se ven ~40 caracteres: lo importante al principio; la portada repite palabras del título: gordo
 
 ## Descripción YouTube (copiar)
 ```
-Imagina una bolsa con 100.000 bolas y solo una es la tuya: así de difícil es que te toque el Gordo (1 entre 100.000). Apellidarse Pollo en España es más o menos igual de raro: 232 personas de primer apellido y 272 de segundo, ≈ 1 de cada 97.500 (INE; estimado). Seis seises seguidos y acertar una moneda: 1 entre 93.312. Juega con responsabilidad; +18.
+Que te toque el Gordo con un número: 1 entre 100.000. Parecido de difícil: 1) apellidarte Pollo en España, ≈ 1 entre 97.500 (* estimado con datos del INE, contando primer y segundo apellido); 2) seis seises y acertar una moneda, 1 entre 93.312; 3) ser la persona elegida en un Camp Nou lleno, 1 entre 99.354 (aforo antes de las obras); 4) diecisiete caras seguidas, 1 entre 131.072; 5) que dos desconocidos cumplan años tu mismo día, 1 entre 133.225 (sin contar bisiestos). Juega con responsabilidad; +18.
 
 Fuentes:
 - INE, frecuencias de apellidos, censo a 1-ene-2025 — Pollo: 232 personas de primer apellido y 272 de segundo
 - Cálculo propio — 6^6 × 2 = 93.312 (exacto)
 - SELAE, dossier Sorteo de Navidad 2026 (vía rtvc.es) — Gordo: 1 entre 100.000
 - Idea de la comparación vista en un vídeo de @kikollan; datos recalculados y guion propio
+- Cálculo propio — 2^17 = 131.072 y 365^2 = 133.225 (sin contar bisiestos)
+- LaLiga — aforo del Camp Nou antes de las obras: 99.354
 Música: "The Complex" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
+Imagen: Diga 33 — Arkangel — CC BY-SA 2.0 — https://www.flickr.com/photos/48600096824@N01/4193553382
+Imagen: Tambiolo (cropped from "Drag Queen Bingo").jpg — @joefoodie — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Tambiolo_(cropped_from_%22Drag_Queen_Bingo%22).jpg
+Imagen: Chicken portrait in Puez.jpg — AnnaPici21 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_portrait_in_Puez.jpg
+Imagen: Hello from Madrid. Day 5. Domingo. — Человек с Урала — CC BY 2.0 — https://www.flickr.com/photos/44353614@N02/6341144698
+Imagen: Skull d6 on map.jpg — Capvideo — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Skull_d6_on_map.jpg
+Imagen: Coin Toss (3635981474).jpg — ICMA Photos — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Coin_Toss_(3635981474).jpg
+Imagen: Camp Nou aerial (cropped).jpg — Oh-Barcelona.com from Barcelona, Spain — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg
+Imagen: Croatian euro coins (6).jpg — European Commission — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Croatian_euro_coins_(6).jpg
+Imagen: 2 Euro - 25 Jahre Rosa Schleife – Kampf gegen den Brustkrebs.jpg — Geoprofi Lars — Public domain — https://commons.wikimedia.org/wiki/File:2_Euro_-_25_Jahre_Rosa_Schleife_%E2%80%93_Kampf_gegen_den_Brustkrebs.jpg
+Imagen: Italy - birthday cake with candles 5.jpg — Francesca Cesa Bianchi, Milano — CC BY-SA 3.0 it — https://commons.wikimedia.org/wiki/File:Italy_-_birthday_cake_with_candles_5.jpg
+Imagen: Multitud III — Tupolev und seine Kamera — CC BY 2.0 — https://www.flickr.com/photos/14069557@N03/2309346965
+Imagen: Blue candles on birthday cake.jpg — Joey Gannon from Pittsburgh, PA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Blue_candles_on_birthday_cake.jpg
+Imagen: Madrid - Lotería Navidad - 141203 110431.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110431.jpg
+Imagen: Madrid - Doña Manolita - 141203 121852.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Do%C3%B1a_Manolita_-_141203_121852.jpg
+Imagen: Madrid - Lotería Navidad - 141203 110126.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110126.jpg
 Voz generada con IA.
 #loteria #elgordo #curiosidades #sabiasque #shorts
 ```
 
 ## TikTok (copiar)
 ```
-¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina. #loteria #elgordo #curiosidades #sabiasque #shorts
+¿Qué es igual de difícil que te toque el Gordo? Quédate, que si no te pierdes la quinta. #loteria #elgordo #curiosidades #sabiasque #shorts
 ```
 
 ## Instagram Reels (copiar)
 ```
-¿Sabes por qué nunca te toca la lotería? Te lo explica esta gallina.
+¿Qué es igual de difícil que te toque el Gordo? Quédate, que si no te pierdes la quinta.
 
-Imagina una bolsa con 100.000 bolas y solo una es la tuya: así de difícil es que te toque el Gordo (1 entre 100.000). Apellidarse Pollo en España es más o menos igual de raro: 232 
+Que te toque el Gordo con un número: 1 entre 100.000. Parecido de difícil: 1) apellidarte Pollo en España, ≈ 1 entre 97.500 (* estimado con datos del INE, contando primer y segundo
 
 #loteria #elgordo #curiosidades #sabiasque #shorts #reels
 ```
 
 ## Comentario fijado
-¿Conoces a algún Pollo? 🐔👇
+¿Cuál te parece más imposible: 1, 2, 3, 4 o 5? 👇
 
 ## Al subir
 - Marca **contenido alterado o sintético** si la plataforma lo pide (voz IA).
