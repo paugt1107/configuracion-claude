@@ -2,51 +2,63 @@
  "provider": "edge",
  "lines": [
   {
-   "text": "¿Sabías que antes de gastar veinte euros en el Gordo deberías ver esto? Te cuento sus probabilidades reales.",
+   "text": "¿Pierdes el dinero con el Gordo? Dicen que antes te cae una maceta en Dubái.",
    "start": 0.15,
-   "end": 5.678,
+   "end": 4.357,
    "style": "gancho"
   },
   {
-   "text": "Hay cien mil números y solo uno se lleva el Gordo.",
-   "start": 5.958,
-   "end": 8.209,
+   "text": "Eso no lo ha medido nadie. Pero esto sí.",
+   "start": 4.637,
+   "end": 7.555,
    "style": "narracion"
   },
   {
-   "text": "Son cuatrocientos mil euros por décimo, y cada décimo cuesta veinte.",
-   "start": 8.349,
-   "end": 11.75,
+   "text": "En el sorteo hay cien mil números, y solo uno es el Gordo.",
+   "start": 7.695,
+   "end": 10.526,
    "style": "narracion"
   },
   {
-   "text": "Compáralo con una moneda: sacar diecisiete caras seguidas es uno entre ciento treinta y un mil.",
-   "start": 11.89,
-   "end": 16.945,
-   "style": "suspense"
-  },
-  {
-   "text": "Es decir, ganar el Gordo es un poco más probable.",
-   "start": 17.795,
-   "end": 20.402,
+   "text": "Imagina el Camp Nou lleno: casi cien mil personas, y el premio es para una sola.",
+   "start": 10.666,
+   "end": 14.965,
    "style": "narracion"
   },
   {
-   "text": "Y en España, morir en la carretera en un año es unas cuatro veces más probable.",
-   "start": 20.542,
-   "end": 24.411,
+   "text": "Si eres tú, son cuatrocientos mil euros por un décimo de veinte.",
+   "start": 15.105,
+   "end": 18.345,
    "style": "narracion"
   },
   {
-   "text": "Eso sí: ganar algún premio, aunque sea el reintegro, ronda el quince por ciento.",
-   "start": 24.551,
-   "end": 28.888,
+   "text": "¿Y con una moneda? Tendrías que sacar diecisiete caras seguidas.",
+   "start": 18.485,
+   "end": 22.419,
    "style": "narracion"
   },
   {
-   "text": "Así que juega por ilusión, nunca como plan. ¿Tú compraste décimo?",
-   "start": 29.028,
-   "end": 33.32,
+   "text": "Y hasta eso es un poco más difícil que el Gordo.",
+   "start": 22.559,
+   "end": 24.881,
+   "style": "narracion"
+  },
+  {
+   "text": "Lo que asusta es la carretera: en España, morir en un accidente en un año es más del triple de probable.",
+   "start": 25.021,
+   "end": 30.092,
+   "style": "narracion"
+  },
+  {
+   "text": "¿La buena noticia? Algún premio, aunque sea el reintegro, toca a unos quince de cada cien.",
+   "start": 30.232,
+   "end": 35.676,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que juega por ilusión, nunca como plan. ¿A ti te ha tocado algo?",
+   "start": 35.816,
+   "end": 40.285,
    "style": "cierre"
   }
  ]
