@@ -29,3 +29,11 @@ def test_creditos_por_plano(tmp_path, monkeypatch):
     monkeypatch.setattr(real, "REALES", tmp_path)
     (tmp_path / "creditos.json").write_text('{"a.jpg": "A", "b.jpg": "B"}')
     assert real.creditos({"planos": [{"foto": "a", "monedas": {"foto": "b"}}, {"foto": "a"}]}) == ["A", "B"]
+
+
+def test_ligera_pide_miniatura_estandar():
+    from clipfactory.candidatas import ligera
+
+    u = "https://upload.wikimedia.org/wikipedia/commons/3/32/Tambiolo.jpg?utm=x"
+    assert ligera(u, 1248) == "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Tambiolo.jpg/960px-Tambiolo.jpg"
+    assert ligera("https://live.staticflickr.com/a_b.jpg", 1024) == "https://live.staticflickr.com/a_b.jpg"

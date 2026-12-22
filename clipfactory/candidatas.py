@@ -115,6 +115,14 @@ def buscar(consultas: list[str], salida: Path) -> None:
         (salida / "indice.json").write_text(json.dumps(indice, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def ligera(url: str, w: int) -> str:
+    """Commons limita los originales pero no sus miniaturas estándar: pide 1920/1280/960 px según el tamaño real."""
+    url = url.split("?")[0]
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/([^/]+\.jpe?g)$", url, re.I)
+    anchos = [a for a in (1920, 1280, 960) if a < w]
+    return f"{m[1]}/thumb/{m[2]}/{m[3]}/{anchos[0]}px-{m[3]}" if m and anchos else url
+
+
 def bajar(lista: Path) -> None:
     """lista = {nombre: {url, credito, mime, desde?, dura?}} → media/reales/<nombre>.jpg|.mp4 + creditos.json"""
     import subprocess
@@ -132,7 +140,7 @@ def bajar(lista: Path) -> None:
             try:
                 with tempfile.TemporaryDirectory() as tmp:
                     t = Path(tmp) / "f"
-                    t.write_bytes(_abrir(it["url"], timeout=300))
+                    t.write_bytes(_abrir(it["url"] if video else ligera(it["url"], int(it.get("w", 0))), timeout=300))
                     if video:  # solo el trozo elegido, sin sonido
                         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(it.get("desde", 0)), "-t", str(it.get("dura", 8)), "-i", str(t),
                                         "-an", "-vf", "scale=-2:'min(1920,ih)',fps=30", "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", str(dst)], check=True)  # fmt: skip
@@ -158,7 +166,8 @@ def main(argv=None) -> int:
     if a.accion == "buscar":
         buscar([c.strip() for c in a.que.split(";") if c.strip()], Path(a.salida))
     else:
-        bajar(Path(a.que))
+        for f in a.que.split(";"):
+            bajar(Path(f.strip()))
     return 0
 
 

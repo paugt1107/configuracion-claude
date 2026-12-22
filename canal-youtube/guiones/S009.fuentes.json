@@ -1,0 +1,62 @@
+{
+ "dado-negro": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Skull_d6_on_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Skull d6 on map.jpg — Capvideo — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Skull_d6_on_map.jpg",
+  "mime": "image/jpeg",
+  "w": 4032
+ },
+ "dados-caen": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dice_%285330056727%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Dice (5330056727).jpg — Daniel Dionne — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Dice_(5330056727).jpg",
+  "mime": "image/jpeg",
+  "w": 2600
+ },
+ "dados-cristal": {
+  "url": "https://live.staticflickr.com/65535/49337069517_5c775b3681_b.jpg",
+  "credito": "Three Within — docoverachiever — CC BY 2.0 — https://www.flickr.com/photos/90692748@N04/49337069517",
+  "mime": "image/jpeg",
+  "w": 1024
+ },
+ "dados-madera": {
+  "url": "https://live.staticflickr.com/4006/4319839458_f275907f7b_b.jpg",
+  "credito": "Dice — sean_hickin — CC BY 2.0 — https://www.flickr.com/photos/34738212@N00/4319839458",
+  "mime": "image/jpeg",
+  "w": 1024
+ },
+ "tarta-velas": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Italy_-_birthday_cake_with_candles_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Italy - birthday cake with candles 5.jpg — Francesca Cesa Bianchi, Milano — CC BY-SA 3.0 it — https://commons.wikimedia.org/wiki/File:Italy_-_birthday_cake_with_candles_5.jpg",
+  "mime": "image/jpeg",
+  "w": 2625
+ },
+ "velas-azules": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Blue_candles_on_birthday_cake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Blue candles on birthday cake.jpg — Joey Gannon from Pittsburgh, PA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Blue_candles_on_birthday_cake.jpg",
+  "mime": "image/jpeg",
+  "w": 1024
+ },
+ "tarta-colores": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Creative_Commons_Birthday_Cake_and_Candles_%284825652728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Creative Commons Birthday Cake and Candles (4825652728).jpg — Pink Sherbet Photography from USA — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Creative_Commons_Birthday_Cake_and_Candles_(4825652728).jpg",
+  "mime": "image/jpeg",
+  "w": 3744
+ },
+ "multitud": {
+  "url": "https://live.staticflickr.com/3252/2309346965_84de754098_b.jpg",
+  "credito": "Multitud III — Tupolev und seine Kamera — CC BY 2.0 — https://www.flickr.com/photos/14069557@N03/2309346965",
+  "mime": "image/jpeg",
+  "w": 1024
+ },
+ "rastro": {
+  "url": "https://live.staticflickr.com/6215/6341144698_5a0a4f30cb_b.jpg",
+  "credito": "Hello from Madrid. Day 5. Domingo. — Человек с Урала — CC BY 2.0 — https://www.flickr.com/photos/44353614@N02/6341144698",
+  "mime": "image/jpeg",
+  "w": 767
+ },
+ "granvia": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gran_V%C3%ADa_%28Madrid%29_52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Gran Vía (Madrid) 52.jpg — Carlos Garijo from Spain — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_52.jpg",
+  "mime": "image/jpeg",
+  "w": 3056
+ }
+}
