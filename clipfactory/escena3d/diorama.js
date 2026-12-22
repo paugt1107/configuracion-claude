@@ -283,6 +283,84 @@ export function construir(nombre, S, root, scene, ACC) {
       lluvia(t);
     });
     anclas.a = new THREE.Vector3(0, 1.4, 0); anclas.b = new THREE.Vector3(-0.8, 0.9, 0.5); anclas.c = new THREE.Vector3(0.8, 0.9, 0.5);
+  } else if (nombre === "bombo") {
+    // bombo de lotería: jaula girando con bolas dentro; una bola dorada sale rodando por la rampa
+    root.add(isla(3.0, 2.4));
+    const pie = caja(0.9, 0.2, 0.7, C.madera); pie.position.set(0, 0.1, 0); root.add(pie);
+    const soporteIzq = caja(0.1, 0.9, 0.1, C.madera); soporteIzq.position.set(-0.85, 0.65, 0); root.add(soporteIzq);
+    const soporteDer = caja(0.1, 0.9, 0.1, C.madera); soporteDer.position.set(0.85, 0.65, 0); root.add(soporteDer);
+    const jaula = new THREE.Group(); jaula.position.y = 1.15; root.add(jaula);
+    const esfera = new THREE.Mesh(new THREE.IcosahedronGeometry(0.75, 1), new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.22, roughness: 0.2 }));
+    jaula.add(esfera, new THREE.LineSegments(new THREE.EdgesGeometry(esfera.geometry), new THREE.LineBasicMaterial({ color: 0xffd25a })));
+    const manivela = caja(0.5, 0.06, 0.06, C.rojo); manivela.position.set(0.95, 1.15, 0); root.add(manivela);
+    const cols = [C.rojo, C.azul, C.blanco, C.naranja, C.morado, C.cian];
+    const bolas = Array.from({ length: 26 }, (_, i) => { const b = bola(0.11, cols[i % cols.length]); jaula.add(b); return { b, a: i * 2.4, r: 0.15 + (i % 5) * 0.09, v: 1.2 + (i % 4) * 0.35 }; });
+    const rampa = caja(1.1, 0.05, 0.28, C.gris); rampa.position.set(0.35, 0.36, 0.75); rampa.rotation.z = -0.35; root.add(rampa);
+    const oro = bola(0.13, 0xffd25a, 1, 1, 1, { emissive: 0xffb300, emissiveIntensity: 0.7 }); root.add(oro);
+    const lluvia = confeti(root, [C.amarillo, C.rojo, C.verde || C.hoja, C.cian], 22);
+    upd.push((t) => {
+      jaula.rotation.z = -t * 2.2; manivela.rotation.z = -t * 2.2; manivela.position.set(0.95, 1.15 + Math.sin(-t * 2.2) * 0.0, 0);
+      bolas.forEach((o, i) => { o.b.position.set(Math.cos(o.a + t * o.v) * o.r * 2.2, Math.sin(o.a * 1.3 + t * o.v * 1.3) * o.r * 2.2, Math.sin(o.a + t) * 0.35); });
+      const k = clamp((t - 1.2) / 1.4); oro.visible = t > 1.2;
+      oro.position.set(0.1 + k * 1.0, 1.15 - eo(k) * 0.55 - (k > 0.5 ? (k - 0.5) * 0.5 * 1.2 : 0) + 0.0, 0.75 * k); oro.rotation.z = t * 6; oro.scale.setScalar(1 + (k > 0.9 ? 0.6 : 0));
+      if (t > 2.6) lluvia(t - 2.6); else lluvia(0);
+    });
+    anclas.a = new THREE.Vector3(0, 2.3, 0); anclas.b = new THREE.Vector3(1.0, 0.9, 0.7); anclas.c = new THREE.Vector3(-0.9, 0.6, 0.6);
+  } else if (nombre === "campo") {
+    // 100.000 puntos (uno dorado): la cámara empieza encima del dorado y se aleja hasta ver la inmensidad
+    const base = isla(3.4, 3.4); root.add(base);
+    const N = 316, tam = 3.2, paso = tam / N;
+    const geo = new THREE.PlaneGeometry(paso * 0.8, paso * 0.8);
+    const mesh = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }), N * N);
+    const m4 = new THREE.Matrix4(), col = new THREE.Color();
+    const oroIdx = Math.floor(N * N * 0.37);
+    for (let i = 0; i < N * N; i++) {
+      const x = (i % N) * paso - tam / 2 + paso / 2, z = Math.floor(i / N) * paso - tam / 2 + paso / 2;
+      m4.makeRotationX(-Math.PI / 2); m4.setPosition(x, 0.02, z); mesh.setMatrixAt(i, m4);
+      col.setHSL(0.58, 0.55, 0.55 + ((i * 2654435761) % 1000) / 8000); mesh.setColorAt(i, col);
+    }
+    col.set(0xffc400); mesh.setColorAt(oroIdx, col); mesh.instanceColor.needsUpdate = true;
+    const ox = (oroIdx % N) * paso - tam / 2, oz = Math.floor(oroIdx / N) * paso - tam / 2;
+    const campo = new THREE.Group(); campo.add(mesh); root.add(campo);
+    const gema = bola(0.06, 0xffd25a, 1, 1, 1, { emissive: 0xffb300, emissiveIntensity: 1.0 }); gema.position.set(ox, 0.1, oz); campo.add(gema);
+    const aro = new THREE.Mesh(new THREE.RingGeometry(0.1, 0.13, 32), new THREE.MeshBasicMaterial({ color: 0xffd25a, side: THREE.DoubleSide, transparent: true })); aro.rotation.x = -Math.PI / 2; aro.position.set(ox, 0.05, oz); campo.add(aro);
+    upd.push((t) => {
+      const k = eo(clamp((t - 0.3) / (S.dur * 0.7))), s = 1 + 9 * (1 - k);
+      campo.scale.setScalar(s); campo.position.set(-ox * s * (1 - k), 0, -oz * s * (1 - k));
+      const r = (t % 1.1) / 1.1; aro.scale.setScalar(1 + r * 4 / Math.max(1, s * 0.4)); aro.material.opacity = 1 - r; gema.scale.setScalar(1 + 0.2 * Math.sin(t * 6));
+    });
+    anclas.a = new THREE.Vector3(0, 1.0, 0); anclas.b = new THREE.Vector3(-0.9, 0.5, 0.9); anclas.c = new THREE.Vector3(0.9, 0.5, -0.9);
+  } else if (nombre === "monedas") {
+    // 17 monedas que van saliendo cara una detrás de otra
+    root.add(isla(3.4, 2.2));
+    const total = Math.max(3, Math.min(20, n || 17)), ms = [];
+    for (let i = 0; i < total; i++) {
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.035, 24), mat(0xffc93c, { emissive: 0xffa800, emissiveIntensity: 0.25, metalness: 0.6, roughness: 0.3 }));
+      const fila = Math.floor(i / 6), c = i % 6; m.position.set(-0.95 + c * 0.38, 0.3, -0.4 + fila * 0.55); root.add(m); ms.push(m);
+    }
+    const lluvia = confeti(root, [C.amarillo, C.naranja], 14);
+    upd.push((t) => {
+      ms.forEach((m, i) => { const t0 = 0.3 + i * (S.dur * 0.6 / total), k = clamp((t - t0) / 0.5); m.visible = t > t0 - 0.05; m.rotation.x = (1 - eo(k)) * Math.PI * 4 + Math.PI / 2; m.position.y = 0.3 + Math.sin(k * Math.PI) * 0.9; });
+      if (t > S.dur * 0.75) lluvia(t); else lluvia(0);
+    });
+    anclas.a = new THREE.Vector3(0, 1.4, -0.2); anclas.b = new THREE.Vector3(-0.9, 0.8, 0.5); anclas.c = new THREE.Vector3(0.9, 0.8, 0.5);
+  } else if (nombre === "rayo") {
+    root.add(isla(3.0, 2.4));
+    const nube = new THREE.Group(); [[-0.5, 0, 0, 0.5], [0, 0.18, 0, 0.62], [0.55, 0, 0, 0.48], [0.1, -0.05, 0.3, 0.45]].forEach(([x, y, z, r]) => { const b = bola(r, 0x56607a); b.position.set(x, y, z); nube.add(b); }); nube.position.set(0, 2.2, 0); root.add(nube);
+    const pts = [[0, 1.8], [0.15, 1.45], [-0.1, 1.2], [0.12, 0.85], [-0.05, 0.6], [0.05, 0.25]].map(([x, y]) => new THREE.Vector3(x, y, 0.1));
+    const rayo = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, false, "catmullrom", 0.1), 20, 0.035, 5), new THREE.MeshBasicMaterial({ color: 0xfff6a8 })); root.add(rayo);
+    const persona = new THREE.Group(); const cuerpo = caja(0.18, 0.36, 0.14, C.azul); cuerpo.position.y = 0.2; const cab = bola(0.1, 0xf2c9a0); cab.position.y = 0.48; persona.add(cuerpo, cab); persona.position.set(0.1, 0, 0.1); root.add(persona);
+    const luz = new THREE.PointLight(0xfff0a0, 0, 8); luz.position.set(0, 1.5, 1); root.add(luz);
+    upd.push((t) => { const f = (t % 1.6); const on = (f > 0.9 && f < 0.98) || (f > 1.02 && f < 1.1); rayo.visible = on; luz.intensity = on ? 40 : 0; nube.position.x = Math.sin(t) * 0.1; });
+    anclas.a = new THREE.Vector3(0, 2.9, 0); anclas.b = new THREE.Vector3(0.9, 0.8, 0.3); anclas.c = new THREE.Vector3(-0.9, 0.5, 0.6);
+  } else if (nombre === "trafico") {
+    root.add(isla(3.6, 2.4));
+    const carretera = caja(3.6, 0.03, 0.9, C.asfalto); carretera.position.set(0, 0.02, 0); root.add(carretera);
+    for (let x = -1.6; x < 1.7; x += 0.45) { const l = caja(0.22, 0.032, 0.04, C.linea); l.position.set(x, 0.03, 0); root.add(l); }
+    const coches = [C.rojo, C.azul, C.amarillo, C.blanco].map((c, i) => { const g = coche(c); g.position.z = (i % 2 ? 0.2 : -0.2); root.add(g); return g; });
+    const pl = palmera(0.9); pl.position.set(-1.4, 0, 0.9); root.add(pl);
+    upd.push((t) => coches.forEach((g, i) => { const x = ((t * (0.9 + i * 0.15) + i * 1.1) % 4.4) - 2.2; g.position.x = i % 2 ? -x : x; g.rotation.y = i % 2 ? Math.PI : 0; g.visible = Math.abs(x) < 1.75; }));
+    anclas.a = new THREE.Vector3(0, 1.1, 0); anclas.b = new THREE.Vector3(-1.0, 1.2, 0.9); anclas.c = new THREE.Vector3(1.0, 0.6, 0.9);
   } else if (nombre === "nacer") {
     root.add(isla(2.8, 2.4));
     const R = 0.5, mitadAlta = new THREE.Mesh(new THREE.SphereGeometry(R, 14, 10, 0, Math.PI * 2, 0, Math.PI * 0.45), mat(0xfff3dc, { side: THREE.DoubleSide }));

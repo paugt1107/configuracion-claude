@@ -3,7 +3,7 @@
 Tarjeta del guion:  {kind: 3d, tipo: numero|texto|orbe|moneda|estrellas|billetes|mapa|versus|piedra|bombilla|corazon|foto, texto: "99",
                      titulo: "¿SABÍAS QUE…?", sub: "nota en Metacritic", color: gold|orange|cyan|magenta|white|green|red, n: 4}
   versus usa texto "GTA V|GTA VI". piedra = lápida romana con letras talladas que se encienden (texto "LUX").
-  diorama = maqueta low-poly con etiquetas en secuencia: {tipo: diorama, preset: consola|discos|almacen|red|isla|mapa_pin|gallina|huevos|dino|nacer|podio|pila|trio|cesta,
+  diorama = maqueta low-poly con etiquetas en secuencia: {tipo: diorama, preset: consola|discos|almacen|red|isla|mapa_pin|gallina|huevos|dino|nacer|podio|pila|trio|cesta|bombo|campo|monedas|rayo|trafico,
     foto con notas (a pantalla completa en vertical): {tipo: foto, imagen|libre, foco: {x, y}, zoom: 1.8, notas: [{texto, x, y (0-1 sobre la foto), t}]} = zoom al detalle + anillo con etiqueta,
     cielo: dia|noche, n, progreso, etiquetas: [{titulo: "NACE", texto: "En una central", icono: "⚡"}, …]}.
   mundo = UN mundo continuo para todo el vídeo (escena3d/mundo.js): cada escena del guion es una parada

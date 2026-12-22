@@ -1,0 +1,42 @@
+id: S008
+formato: sabias-que
+juego: ninguno
+estilo: diorama
+titulos:
+- Las probabilidades reales del Gordo (comparadas)
+- ¿Ganar el Gordo es más fácil que 17 caras seguidas?
+- 'El Gordo: 1 entre 100.000, comparado con la carretera'
+portada:
+  texto: 1 ENTRE 100.000
+  kind: dato
+  grande: '100.000'
+descripcion: 'El Gordo de Navidad: 1 entre 100.000 por número (400.000 € por décimo de 20 €). Comparaciones: 17 caras seguidas con una moneda es 1 entre 131.072 (cálculo exacto); morir en carretera en España ≈ 1 entre 28.000 al año (cálculo propio con datos DGT e INE, estimado); algún premio ≈ 15 % contando el reintegro. Juega con responsabilidad; +18.'
+fuentes:
+- SELAE, dossier Sorteo de Navidad 2026 (vía rtvc.es y articulo14.es, dic-2026) — Gordo 1 entre 100.000; 400.000 € por décimo; décimo 20 €
+- Diari Més, El Español y Bankinter (dic-2026) — ≈15,3 % de los números reciben algún premio, contando el reintegro
+- 'Cálculo propio — 17 caras seguidas: 2^17 = 131.072 (exacto)'
+- DGT, balance 2025 (15-oct-2026) e INE, censo a 1-ene-2026 — 1.775 fallecidos / 49.618.622 habitantes ≈ 1 entre 28.000 al año (estimado)
+comentario: ¿Compras décimo? 👇
+hashtags:
+- '#loteria'
+- '#elgordo'
+- '#curiosidades'
+musica: true
+escenas:
+  - texto: "¿Sabías que antes de gastar veinte euros en el Gordo deberías ver esto? Te cuento sus probabilidades reales."
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "bombo", "cielo": "dia", "etiquetas": [{"titulo": "El Gordo", "texto": "1 entre 100.000", "icono": "🎟"}]}
+  - texto: "Hay cien mil números y solo uno se lleva el Gordo."
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "campo", "cielo": "dia", "etiquetas": [{"titulo": "Un punto dorado", "texto": "Entre 100.000", "icono": "✨"}]}
+  - texto: "Son cuatrocientos mil euros por décimo, y cada décimo cuesta veinte."
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "cielo": "dia", "etiquetas": [{"titulo": "Premio", "texto": "400.000 € / décimo", "icono": "💰"}, {"titulo": "Precio", "texto": "20 €", "icono": "🎟"}]}
+  - texto: "Compáralo con una moneda: sacar diecisiete caras seguidas es uno entre ciento treinta y un mil."
+    pausa: true
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "monedas", "cielo": "dia", "etiquetas": [{"titulo": "17 caras seguidas", "texto": "1 entre 131.072", "icono": "🪙"}], "n": 17}
+  - texto: "Es decir, ganar el Gordo es un poco más probable."
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "bombo", "cielo": "noche", "etiquetas": [{"titulo": "Gordo", "texto": "Un poco más probable", "icono": "🎯"}]}
+  - texto: "Y en España, morir en la carretera en un año es unas cuatro veces más probable."
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "trafico", "cielo": "dia", "etiquetas": [{"titulo": "Tráfico, 2025", "texto": "≈ 1 entre 28.000", "icono": "🚗"}, {"titulo": "Gordo", "texto": "1 entre 100.000", "icono": "🎟"}]}
+  - texto: "Eso sí: ganar algún premio, aunque sea el reintegro, ronda el quince por ciento."
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "cesta", "cielo": "noche", "etiquetas": [{"titulo": "Algún premio", "texto": "≈ 15 %", "icono": "🎁"}, {"titulo": "Incluye", "texto": "El reintegro", "icono": "↩"}]}
+  - texto: "Así que juega por ilusión, nunca como plan. ¿Tú compraste décimo?"
+    tarjeta: {"kind": "3d", "tipo": "diorama", "preset": "podio", "cielo": "dia", "etiquetas": [{"titulo": "Juega con cabeza", "texto": "Es un juego", "icono": "⚠"}]}
