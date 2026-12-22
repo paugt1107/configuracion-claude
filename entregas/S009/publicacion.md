@@ -27,8 +27,8 @@ Fuentes:
 - Cálculo propio — 2^17 = 131.072 y 365^2 = 133.225 (sin contar bisiestos)
 - LaLiga — aforo del Camp Nou antes de las obras: 99.354
 Música: "The Complex" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
-Imagen: Diga 33 — Arkangel — CC BY-SA 2.0 — https://www.flickr.com/photos/48600096824@N01/4193553382
-Imagen: Tambiolo (cropped from "Drag Queen Bingo").jpg — @joefoodie — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Tambiolo_(cropped_from_%22Drag_Queen_Bingo%22).jpg
+Imagen: Rooster portrait, France.jpg — Clément Bardot — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rooster_portrait,_France.jpg
+Imagen: Dice — sean_hickin — CC BY 2.0 — https://www.flickr.com/photos/34738212@N00/4319839458
 Imagen: Chicken portrait in Puez.jpg — AnnaPici21 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chicken_portrait_in_Puez.jpg
 Imagen: Hello from Madrid. Day 5. Domingo. — Человек с Урала — CC BY 2.0 — https://www.flickr.com/photos/44353614@N02/6341144698
 Imagen: Skull d6 on map.jpg — Capvideo — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Skull_d6_on_map.jpg
@@ -39,11 +39,11 @@ Imagen: 2 Euro - 25 Jahre Rosa Schleife – Kampf gegen den Brustkrebs.jpg — G
 Imagen: Italy - birthday cake with candles 5.jpg — Francesca Cesa Bianchi, Milano — CC BY-SA 3.0 it — https://commons.wikimedia.org/wiki/File:Italy_-_birthday_cake_with_candles_5.jpg
 Imagen: Multitud III — Tupolev und seine Kamera — CC BY 2.0 — https://www.flickr.com/photos/14069557@N03/2309346965
 Imagen: Blue candles on birthday cake.jpg — Joey Gannon from Pittsburgh, PA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Blue_candles_on_birthday_cake.jpg
-Imagen: Madrid - Lotería Navidad - 141203 110431.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110431.jpg
-Imagen: Madrid - Doña Manolita - 141203 121852.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Do%C3%B1a_Manolita_-_141203_121852.jpg
-Imagen: Madrid - Lotería Navidad - 141203 110126.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110126.jpg
+Imagen: Puerta del Sol de Madrid, Navidad 2015.jpg — Pedro Otones — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_de_Madrid,_Navidad_2015.jpg
+Imagen: Gran Vía (Madrid) 52.jpg — Carlos Garijo from Spain — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_52.jpg
+Imagen: Light-flower-sparkler-celebration-cup-drink.jpg — unbekannt — CC0 — https://commons.wikimedia.org/wiki/File:Light-flower-sparkler-celebration-cup-drink.jpg
 Voz generada con IA.
-#loteriadenavidad #elgordo #curiosidades #sabiasque #shorts
+#probabilidad #matematicas #curiosidades #sabiasque #shorts
 ```
 
 ## TikTok (copiar)
@@ -58,7 +58,7 @@ Igual de raro que ganar el Gordo… la 5 me explotó la cabeza 🤯
 
 Etiqueta a tu amigo el que «este año sí que me toca» 😂
 
-#loteriadenavidad #elgordo #curiosidades #sabiasque
+#probabilidad #matematicas #curiosidades #sabiasque
 ```
 
 ## Instagram Reels (copiar)
@@ -73,12 +73,12 @@ Igual de raro que ganar el Gordo… la 5 me explotó la cabeza 🤯
 
 Etiqueta a tu amigo el que «este año sí que me toca» 😂
 
-#loteriadenavidad #elgordo #curiosidades #sabiasque
+#probabilidad #matematicas #curiosidades #sabiasque
 ```
 
 ## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)
 ```
-Fotos (CC BY/BY-SA): Arkangel, @joefoodie, AnnaPici21, Человек с Урала, Capvideo, ICMA Photos, Oh-Barcelona.com from Barcelona, Spain, European Commission, Francesca Cesa Bianchi, Milano, Tupolev und seine Kamera, Joey Gannon from Pittsburgh, PA, Barcex
+Fotos (CC BY/BY-SA): Clément Bardot, sean_hickin, AnnaPici21, Человек с Урала, Capvideo, ICMA Photos, Oh-Barcelona.com from Barcelona, Spain, European Commission, Francesca Cesa Bianchi, Milano, Tupolev und seine Kamera, Joey Gannon from Pittsburgh, PA, Pedro Otones, Carlos Garijo from Spain
 Música: "The Complex" Kevin MacLeod (incompetech.com) · CC BY 4.0
 ```
 

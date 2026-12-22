@@ -443,102 +443,107 @@
   {
    "text": "Y",
    "start": 22.906,
-   "end": 23.041
+   "end": 23.052
   },
   {
    "text": "aun",
-   "start": 23.052,
-   "end": 23.213
+   "start": 23.062,
+   "end": 23.202
   },
   {
    "text": "así,",
-   "start": 23.224,
-   "end": 23.515
+   "start": 23.213,
+   "end": 23.504
+  },
+  {
+   "text": "cada",
+   "start": 23.584,
+   "end": 23.727
+  },
+  {
+   "text": "diciembre",
+   "start": 23.738,
+   "end": 24.136
   },
   {
    "text": "todos",
-   "start": 23.584,
-   "end": 23.801
+   "start": 24.147,
+   "end": 24.384
   },
   {
-   "text": "los",
-   "start": 23.811,
-   "end": 23.962
+   "text": "pensamos",
+   "start": 24.395,
+   "end": 24.847
   },
   {
-   "text": "años",
-   "start": 23.973,
-   "end": 24.167
+   "text": "que",
+   "start": 24.858,
+   "end": 24.955
   },
   {
-   "text": "hacemos",
-   "start": 24.178,
-   "end": 24.501
+   "text": "este",
+   "start": 24.966,
+   "end": 25.149
   },
   {
-   "text": "cola",
-   "start": 24.512,
-   "end": 24.727
+   "text": "año",
+   "start": 25.16,
+   "end": 25.311
   },
   {
-   "text": "para",
-   "start": 24.738,
-   "end": 24.9
+   "text": "nos",
+   "start": 25.322,
+   "end": 25.483
   },
   {
-   "text": "comprar",
-   "start": 24.911,
-   "end": 25.245
-  },
-  {
-   "text": "lotería.",
-   "start": 25.255,
-   "end": 25.783
+   "text": "toca.",
+   "start": 25.494,
+   "end": 25.904
   },
   {
    "text": "¿Cuál",
-   "start": 25.876,
-   "end": 26.108
+   "start": 25.986,
+   "end": 26.218
   },
   {
    "text": "te",
-   "start": 26.119,
-   "end": 26.205
+   "start": 26.229,
+   "end": 26.315
   },
   {
    "text": "parece",
-   "start": 26.216,
-   "end": 26.475
+   "start": 26.326,
+   "end": 26.585
   },
   {
    "text": "más",
-   "start": 26.485,
-   "end": 26.636
+   "start": 26.596,
+   "end": 26.746
   },
   {
    "text": "imposible?",
-   "start": 26.647,
-   "end": 27.229
+   "start": 26.757,
+   "end": 27.339
   },
   {
    "text": "Te",
-   "start": 27.336,
-   "end": 27.454
+   "start": 27.446,
+   "end": 27.564
   },
   {
    "text": "leo",
-   "start": 27.465,
-   "end": 27.648
+   "start": 27.575,
+   "end": 27.758
   },
   {
    "text": "en",
-   "start": 27.659,
-   "end": 27.724
+   "start": 27.769,
+   "end": 27.834
   },
   {
    "text": "comentarios.",
-   "start": 27.734,
-   "end": 28.456
+   "start": 27.844,
+   "end": 28.566
   }
  ]
 }

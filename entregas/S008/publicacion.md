@@ -25,16 +25,15 @@ Música: "The Complex" Kevin MacLeod (incompetech.com) · Licencia Creative Comm
 Imagen: Bingo balls in bingo drum.jpg — elizaIO — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Bingo_balls_in_bingo_drum.jpg
 Imagen: EURO Cash Money Banknote (49643807026).jpg — Markus Spiske from Forchheim, Bavaria Upper Franconia — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:EURO_Cash_Money_Banknote_(49643807026).jpg
 Imagen: Tambiolo.jpg — Fernando — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Tambiolo.jpg
-Imagen: DecimoLoteriaNacional2004.jpg — Guiggui. — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:DecimoLoteriaNacional2004.jpg
 Imagen: Puerta del Sol de Madrid, Navidad 2015.jpg — Pedro Otones — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_de_Madrid,_Navidad_2015.jpg
-Imagen: Madrid - Lotería Navidad - 141203 110126.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110126.jpg
-Imagen: Madrid - Doña Manolita - 141203 121852.jpg — Barcex — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Madrid_-_Do%C3%B1a_Manolita_-_141203_121852.jpg
+Imagen: Hello from Madrid. Day 5. Domingo. — Человек с Урала — CC BY 2.0 — https://www.flickr.com/photos/44353614@N02/6341144698
+Imagen: Gran Vía (Madrid) 52.jpg — Carlos Garijo from Spain — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_52.jpg
 Imagen: Light-flower-sparkler-celebration-cup-drink.jpg — unbekannt — CC0 — https://commons.wikimedia.org/wiki/File:Light-flower-sparkler-celebration-cup-drink.jpg
 Imagen: Tambiolo (cropped from "Drag Queen Bingo").jpg — @joefoodie — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Tambiolo_(cropped_from_%22Drag_Queen_Bingo%22).jpg
 Imagen: Rooster portrait, France.jpg — Clément Bardot — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rooster_portrait,_France.jpg
 Imagen: Lohmann Brown adult hen looking for food 03.jpg — Konstantin Nikiforov — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Lohmann_Brown_adult_hen_looking_for_food_03.jpg
 Voz generada con IA.
-#loteriadenavidad #elgordo #curiosidades #sabiasque #shorts
+#probabilidad #matematicas #curiosidades #sabiasque #shorts
 ```
 
 ## TikTok (copiar)
@@ -47,7 +46,7 @@ No te tocó. Pero es que mira esto 😳
 Etiqueta al que cada año dice «este año sí» 😂
 ¿Cuánto te has gastado tú? 👇
 
-#loteriadenavidad #elgordo #curiosidades #sabiasque
+#probabilidad #matematicas #curiosidades #sabiasque
 ```
 
 ## Instagram Reels (copiar)
@@ -60,12 +59,12 @@ No te tocó. Pero es que mira esto 😳
 Etiqueta al que cada año dice «este año sí» 😂
 ¿Cuánto te has gastado tú? 👇
 
-#loteriadenavidad #elgordo #curiosidades #sabiasque
+#probabilidad #matematicas #curiosidades #sabiasque
 ```
 
 ## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)
 ```
-Fotos (CC BY/BY-SA): elizaIO, Markus Spiske from Forchheim, Bavaria Upper Franconia, Fernando, Guiggui., Pedro Otones, Barcex, @joefoodie, Clément Bardot, Konstantin Nikiforov
+Fotos (CC BY/BY-SA): elizaIO, Markus Spiske from Forchheim, Bavaria Upper Franconia, Fernando, Pedro Otones, Человек с Урала, Carlos Garijo from Spain, @joefoodie, Clément Bardot, Konstantin Nikiforov
 Música: "The Complex" Kevin MacLeod (incompetech.com) · CC BY 4.0
 ```
 
