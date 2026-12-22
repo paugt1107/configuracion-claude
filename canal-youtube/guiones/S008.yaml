@@ -40,8 +40,8 @@ fuentes:
 - Cálculo propio — 100.000 décimos × 20 € = 2.000.000 €; 70 % = 1.400.000 €; espera media = 100.000 sorteos
 comentario: ¿Cuánto te has gastado este año en lotería? 👇 (no te juzgo)
 hashtags:
-- '#loteriadenavidad'
-- '#elgordo'
+- '#probabilidad'
+- '#matematicas'
 - '#curiosidades'
 musica: true
 escenas:
@@ -93,21 +93,15 @@ escenas:
     - '100000'
     - anos
     planos:
-    - foto: decimo
-      de:
-      - 0.62
-      - 0.5
-      - 1.0
-      a:
-      - 0.45
-      - 0.5
-      - 1.08
     - foto: sol-arbol
-      en: navidad
       de:
       - 0.45
       - 0.4
       - 1.0
+      a:
+      - 0.45
+      - 0.35
+      - 1.15
     - dibujo: anios
       en: tardarias
 - texto: O sea, tenías que haber empezado con los neandertales.
@@ -116,11 +110,11 @@ escenas:
     clave:
     - neandertales
     planos:
-    - foto: loteras
+    - foto: rastro
       de:
       - 0.5
-      - 0.5
-      - 1.05
+      - 0.6
+      - 1.0
     - dibujo: neandertal
       en: empezado
 - texto: ¿Y si compras todos los números? Te cuesta dos millones de euros.
@@ -131,11 +125,11 @@ escenas:
     - dos
     - millones
     planos:
-    - foto: manolita
+    - foto: granvia
       de:
       - 0.5
-      - 0.6
-      - 1.1
+      - 0.5
+      - 1.0
     - dibujo: todos
       en: todos
 - texto: Pero en premios te vuelven un millón cuatrocientos mil. Pierdes seiscientos mil.

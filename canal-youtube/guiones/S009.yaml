@@ -58,8 +58,8 @@ fuentes:
 - 'LaLiga — aforo del Camp Nou antes de las obras: 99.354'
 comentario: '¿Cuál te parece más imposible: 1, 2, 3, 4 o 5? 👇'
 hashtags:
-- '#loteriadenavidad'
-- '#elgordo'
+- '#probabilidad'
+- '#matematicas'
 - '#curiosidades'
 musica: true
 escenas:
@@ -71,20 +71,20 @@ escenas:
     - gordo
     - quinta
     planos:
-    - foto: decimos
+    - foto: gallo-perfil
       de:
-      - 0.55
       - 0.5
+      - 0.4
       - 1.0
       a:
-      - 0.6
       - 0.5
+      - 0.4
       - 1.15
-    - foto: bombo-mano
+    - foto: dados-madera
       en: dificil
       de:
-      - 0.55
-      - 0.4
+      - 0.5
+      - 0.5
       - 1.0
     - dibujo: gordo
       en: gordo
@@ -261,32 +261,27 @@ escenas:
       - 1.0
     - dibujo: cumple
       en: mismo
-- texto: Y aun así, todos los años hacemos cola para comprar lotería.
+- texto: Y aun así, cada diciembre todos pensamos que este año nos toca.
   tarjeta:
     kind: dibujo
     clave:
-    - cola
-    - loteria
+    - toca
     planos:
-    - foto: cola-sol
+    - foto: sol-arbol
       de:
+      - 0.45
       - 0.4
-      - 0.75
-      - 1.2
-      a:
-      - 0.7
-      - 0.75
-      - 1.2
-    - foto: manolita
-      en: hacemos
+      - 1.0
+    - foto: granvia
+      en: todos
       de:
       - 0.5
-      - 0.6
-      - 1.1
-    - foto: loteras
-      en: comprar
-      de:
       - 0.5
+      - 1.0
+    - foto: brindis
+      en: este
+      de:
+      - 0.55
       - 0.5
       - 1.0
 - texto: ¿Cuál te parece más imposible? Te leo en comentarios.
