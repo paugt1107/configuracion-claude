@@ -1,0 +1,39 @@
+name: Tommy · Candidatas (fotos y vídeos reales libres)
+# buscar → miniaturas + montajes en la rama `candidatas` (no ensucia main) · bajar → las elegidas, en main (media/reales)
+on:
+  workflow_dispatch:
+    inputs:
+      accion: {description: "buscar | bajar", default: "buscar"}
+      que: {description: "consultas separadas por ; — o ruta del .json de elegidas", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: candidatas
+  cancel-in-progress: false
+jobs:
+  ir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ACCION: ${{ github.event.inputs.accion }}
+      QUE: ${{ github.event.inputs.que }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q -e .
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
+      - name: Buscar o bajar
+        run: |
+          if [ "$ACCION" = "bajar" ]; then
+            python3 -m clipfactory.candidatas bajar "$QUE"
+            git add media/reales
+            git diff --cached --quiet || git commit -q -m "Fotos y vídeos reales elegidos [skip ci]"
+            for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+          else
+            python3 -m clipfactory.candidatas buscar "$QUE" --salida /tmp/cand
+            git checkout -q --orphan candidatas && git rm -rfq . && cp -r /tmp/cand/. . 
+            git add -- *.jpg indice.json && git commit -q -m "Candidatas" && git push -qf origin candidatas
+          fi
