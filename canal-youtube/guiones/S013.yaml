@@ -22,6 +22,26 @@ escenas:
     - cunado
     planos:
     - dibujo: quesitos
+    - foto: cayetana-1
+      de:
+      - 0.45
+      - 0.33
+      - 1
+      a:
+      - 0.45
+      - 0.33
+      - 1.1
+      en: vamos
+    - foto: pepa-1
+      de:
+      - 0.55
+      - 0.42
+      - 1
+      a:
+      - 0.55
+      - 0.42
+      - 1.1
+      en: tener
     - dibujo: cabeza
       en: miralo
 - texto: Cayetana Álvarez de Toledo es la presidenta. Pide silencio y se calla hasta el wifi.
@@ -32,8 +52,24 @@ escenas:
     - presidenta
     - wifi
     planos:
+    - foto: cayetana-2
+      de:
+      - 0.55
+      - 0.35
+      - 1.08
+      a:
+      - 0.55
+      - 0.35
+      - 1
+      textos:
+      - t: CAYETANA
+        x: 540
+        y: 1010
+        f: azul
+        tam: 110
     - dibujo: presidenta
       wifi: true
+      en: presidenta
 - texto: Y a su lado Pepa Millán, vicepresidenta del Congreso.
   tarjeta:
     kind: dibujo
@@ -41,7 +77,23 @@ escenas:
     - pepa
     - vicepresidenta
     planos:
+    - foto: pepa-2
+      de:
+      - 0.5
+      - 0.33
+      - 1.08
+      a:
+      - 0.5
+      - 0.33
+      - 1
+      textos:
+      - t: PEPA MILLÁN
+        x: 540
+        y: 1010
+        f: verde
+        tam: 104
     - dibujo: pepa
+      en: vicepresidenta
 - texto: Ahora los diputados llegan puntuales, peinados y hasta con colonia.
   tarjeta:
     kind: dibujo
