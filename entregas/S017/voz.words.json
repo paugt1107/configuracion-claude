@@ -1,0 +1,654 @@
+{
+ "words": [
+  {
+   "text": "«Odio",
+   "start": 0.06,
+   "end": 0.294
+  },
+  {
+   "text": "el",
+   "start": 0.305,
+   "end": 0.38
+  },
+  {
+   "text": "tenis.»",
+   "start": 0.391,
+   "end": 0.854
+  },
+  {
+   "text": "Lo",
+   "start": 0.864,
+   "end": 0.964
+  },
+  {
+   "text": "dijo",
+   "start": 0.975,
+   "end": 1.223
+  },
+  {
+   "text": "el",
+   "start": 1.234,
+   "end": 1.298
+  },
+  {
+   "text": "número",
+   "start": 1.309,
+   "end": 1.611
+  },
+  {
+   "text": "uno",
+   "start": 1.622,
+   "end": 1.783
+  },
+  {
+   "text": "del",
+   "start": 1.794,
+   "end": 1.912
+  },
+  {
+   "text": "mundo.",
+   "start": 1.923,
+   "end": 2.376
+  },
+  {
+   "text": "¿Sabes",
+   "start": 2.456,
+   "end": 2.818
+  },
+  {
+   "text": "por",
+   "start": 2.829,
+   "end": 2.969
+  },
+  {
+   "text": "qué?",
+   "start": 2.98,
+   "end": 3.26
+  },
+  {
+   "text": "Míralo",
+   "start": 3.376,
+   "end": 3.78
+  },
+  {
+   "text": "antes",
+   "start": 3.791,
+   "end": 4.05
+  },
+  {
+   "text": "de",
+   "start": 4.06,
+   "end": 4.125
+  },
+  {
+   "text": "rendirte.",
+   "start": 4.136,
+   "end": 4.761
+  },
+  {
+   "text": "Se",
+   "start": 4.836,
+   "end": 5.035
+  },
+  {
+   "text": "llama",
+   "start": 5.046,
+   "end": 5.25
+  },
+  {
+   "text": "Andre",
+   "start": 5.261,
+   "end": 5.466
+  },
+  {
+   "text": "Agassi",
+   "start": 5.477,
+   "end": 5.822
+  },
+  {
+   "text": "y",
+   "start": 5.832,
+   "end": 5.875
+  },
+  {
+   "text": "ganó",
+   "start": 5.886,
+   "end": 6.112
+  },
+  {
+   "text": "ocho",
+   "start": 6.123,
+   "end": 6.339
+  },
+  {
+   "text": "Grand",
+   "start": 6.35,
+   "end": 6.533
+  },
+  {
+   "text": "Slams.",
+   "start": 6.544,
+   "end": 7.018
+  },
+  {
+   "text": "Y",
+   "start": 7.126,
+   "end": 7.248
+  },
+  {
+   "text": "en",
+   "start": 7.259,
+   "end": 7.356
+  },
+  {
+   "text": "su",
+   "start": 7.366,
+   "end": 7.474
+  },
+  {
+   "text": "libro",
+   "start": 7.485,
+   "end": 7.7
+  },
+  {
+   "text": "lo",
+   "start": 7.711,
+   "end": 7.797
+  },
+  {
+   "text": "confiesa:",
+   "start": 7.808,
+   "end": 8.325
+  },
+  {
+   "text": "odia",
+   "start": 8.462,
+   "end": 8.646
+  },
+  {
+   "text": "el",
+   "start": 8.656,
+   "end": 8.743
+  },
+  {
+   "text": "tenis",
+   "start": 8.753,
+   "end": 9.023
+  },
+  {
+   "text": "con",
+   "start": 9.034,
+   "end": 9.163
+  },
+  {
+   "text": "una",
+   "start": 9.174,
+   "end": 9.303
+  },
+  {
+   "text": "pasión",
+   "start": 9.314,
+   "end": 9.605
+  },
+  {
+   "text": "oscura",
+   "start": 9.615,
+   "end": 9.917
+  },
+  {
+   "text": "y",
+   "start": 9.928,
+   "end": 9.971
+  },
+  {
+   "text": "secreta.",
+   "start": 9.982,
+   "end": 10.531
+  },
+  {
+   "text": "Todo",
+   "start": 10.626,
+   "end": 10.836
+  },
+  {
+   "text": "empezó",
+   "start": 10.846,
+   "end": 11.137
+  },
+  {
+   "text": "con",
+   "start": 11.148,
+   "end": 11.277
+  },
+  {
+   "text": "su",
+   "start": 11.288,
+   "end": 11.385
+  },
+  {
+   "text": "padre,",
+   "start": 11.396,
+   "end": 11.708
+  },
+  {
+   "text": "que",
+   "start": 11.794,
+   "end": 11.859
+  },
+  {
+   "text": "montó",
+   "start": 11.87,
+   "end": 12.118
+  },
+  {
+   "text": "una",
+   "start": 12.129,
+   "end": 12.258
+  },
+  {
+   "text": "máquina",
+   "start": 12.269,
+   "end": 12.581
+  },
+  {
+   "text": "que",
+   "start": 12.592,
+   "end": 12.678
+  },
+  {
+   "text": "le",
+   "start": 12.689,
+   "end": 12.754
+  },
+  {
+   "text": "lanzaba",
+   "start": 12.764,
+   "end": 13.088
+  },
+  {
+   "text": "dos",
+   "start": 13.099,
+   "end": 13.249
+  },
+  {
+   "text": "mil",
+   "start": 13.26,
+   "end": 13.4
+  },
+  {
+   "text": "quinientas",
+   "start": 13.411,
+   "end": 13.799
+  },
+  {
+   "text": "bolas",
+   "start": 13.81,
+   "end": 14.068
+  },
+  {
+   "text": "al",
+   "start": 14.079,
+   "end": 14.165
+  },
+  {
+   "text": "día.",
+   "start": 14.176,
+   "end": 14.542
+  },
+  {
+   "text": "Él",
+   "start": 14.636,
+   "end": 14.774
+  },
+  {
+   "text": "la",
+   "start": 14.785,
+   "end": 14.871
+  },
+  {
+   "text": "llamaba",
+   "start": 14.882,
+   "end": 15.194
+  },
+  {
+   "text": "el",
+   "start": 15.205,
+   "end": 15.27
+  },
+  {
+   "text": "dragón.",
+   "start": 15.281,
+   "end": 15.755
+  },
+  {
+   "text": "¿Y",
+   "start": 15.826,
+   "end": 15.969
+  },
+  {
+   "text": "esa",
+   "start": 15.98,
+   "end": 16.163
+  },
+  {
+   "text": "melena",
+   "start": 16.174,
+   "end": 16.465
+  },
+  {
+   "text": "de",
+   "start": 16.476,
+   "end": 16.551
+  },
+  {
+   "text": "león?",
+   "start": 16.562,
+   "end": 16.993
+  },
+  {
+   "text": "Era",
+   "start": 17.066,
+   "end": 17.272
+  },
+  {
+   "text": "un",
+   "start": 17.283,
+   "end": 17.38
+  },
+  {
+   "text": "peluquín.",
+   "start": 17.39,
+   "end": 17.929
+  },
+  {
+   "text": "La",
+   "start": 18.026,
+   "end": 18.18
+  },
+  {
+   "text": "noche",
+   "start": 18.191,
+   "end": 18.45
+  },
+  {
+   "text": "antes",
+   "start": 18.46,
+   "end": 18.665
+  },
+  {
+   "text": "de",
+   "start": 18.676,
+   "end": 18.741
+  },
+  {
+   "text": "su",
+   "start": 18.751,
+   "end": 18.859
+  },
+  {
+   "text": "primera",
+   "start": 18.87,
+   "end": 19.15
+  },
+  {
+   "text": "gran",
+   "start": 19.161,
+   "end": 19.355
+  },
+  {
+   "text": "final,",
+   "start": 19.366,
+   "end": 19.646
+  },
+  {
+   "text": "en",
+   "start": 19.79,
+   "end": 19.877
+  },
+  {
+   "text": "París,",
+   "start": 19.887,
+   "end": 20.222
+  },
+  {
+   "text": "se",
+   "start": 20.304,
+   "end": 20.422
+  },
+  {
+   "text": "le",
+   "start": 20.433,
+   "end": 20.509
+  },
+  {
+   "text": "rompió.",
+   "start": 20.519,
+   "end": 20.994
+  },
+  {
+   "text": "Lo",
+   "start": 21.066,
+   "end": 21.243
+  },
+  {
+   "text": "pegó",
+   "start": 21.253,
+   "end": 21.447
+  },
+  {
+   "text": "con",
+   "start": 21.458,
+   "end": 21.598
+  },
+  {
+   "text": "horquillas",
+   "start": 21.609,
+   "end": 22.019
+  },
+  {
+   "text": "y",
+   "start": 22.029,
+   "end": 22.072
+  },
+  {
+   "text": "salió",
+   "start": 22.083,
+   "end": 22.331
+  },
+  {
+   "text": "a",
+   "start": 22.342,
+   "end": 22.374
+  },
+  {
+   "text": "la",
+   "start": 22.385,
+   "end": 22.482
+  },
+  {
+   "text": "pista",
+   "start": 22.493,
+   "end": 22.74
+  },
+  {
+   "text": "rezando.",
+   "start": 22.751,
+   "end": 23.312
+  },
+  {
+   "text": "No",
+   "start": 23.376,
+   "end": 23.593
+  },
+  {
+   "text": "para",
+   "start": 23.604,
+   "end": 23.755
+  },
+  {
+   "text": "ganar,",
+   "start": 23.765,
+   "end": 24.089
+  },
+  {
+   "text": "sino",
+   "start": 24.193,
+   "end": 24.398
+  },
+  {
+   "text": "para",
+   "start": 24.409,
+   "end": 24.56
+  },
+  {
+   "text": "que",
+   "start": 24.571,
+   "end": 24.668
+  },
+  {
+   "text": "no",
+   "start": 24.678,
+   "end": 24.775
+  },
+  {
+   "text": "se",
+   "start": 24.786,
+   "end": 24.883
+  },
+  {
+   "text": "le",
+   "start": 24.894,
+   "end": 24.969
+  },
+  {
+   "text": "cayera.",
+   "start": 24.98,
+   "end": 25.443
+  },
+  {
+   "text": "Perdió,",
+   "start": 25.526,
+   "end": 25.95
+  },
+  {
+   "text": "pero",
+   "start": 26.034,
+   "end": 26.157
+  },
+  {
+   "text": "el",
+   "start": 26.167,
+   "end": 26.254
+  },
+  {
+   "text": "pelo",
+   "start": 26.264,
+   "end": 26.458
+  },
+  {
+   "text": "aguantó.",
+   "start": 26.469,
+   "end": 26.986
+  },
+  {
+   "text": "Años",
+   "start": 27.046,
+   "end": 27.349
+  },
+  {
+   "text": "después",
+   "start": 27.36,
+   "end": 27.705
+  },
+  {
+   "text": "se",
+   "start": 27.715,
+   "end": 27.802
+  },
+  {
+   "text": "rapó,",
+   "start": 27.812,
+   "end": 28.125
+  },
+  {
+   "text": "y",
+   "start": 28.265,
+   "end": 28.287
+  },
+  {
+   "text": "ganó",
+   "start": 28.297,
+   "end": 28.534
+  },
+  {
+   "text": "en",
+   "start": 28.545,
+   "end": 28.61
+  },
+  {
+   "text": "Australia.",
+   "start": 28.621,
+   "end": 29.256
+  },
+  {
+   "text": "¿Y",
+   "start": 29.336,
+   "end": 29.475
+  },
+  {
+   "text": "tú?",
+   "start": 29.486,
+   "end": 29.766
+  },
+  {
+   "text": "¿Qué",
+   "start": 29.886,
+   "end": 30.054
+  },
+  {
+   "text": "haces",
+   "start": 30.065,
+   "end": 30.291
+  },
+  {
+   "text": "muy",
+   "start": 30.302,
+   "end": 30.431
+  },
+  {
+   "text": "bien",
+   "start": 30.442,
+   "end": 30.647
+  },
+  {
+   "text": "pero",
+   "start": 30.658,
+   "end": 30.809
+  },
+  {
+   "text": "no",
+   "start": 30.819,
+   "end": 30.895
+  },
+  {
+   "text": "aguantas?",
+   "start": 30.906,
+   "end": 31.509
+  },
+  {
+   "text": "Dímelo",
+   "start": 31.586,
+   "end": 31.983
+  },
+  {
+   "text": "en",
+   "start": 31.994,
+   "end": 32.069
+  },
+  {
+   "text": "comentarios.",
+   "start": 32.08,
+   "end": 32.845
+  }
+ ]
+}

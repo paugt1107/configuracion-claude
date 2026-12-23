@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes por qué gastas bromas el veintiocho? La historia no tiene ninguna gracia. Míralo antes de picar.",
+   "start": 0.06,
+   "end": 5.039,
+   "style": "narracion"
+  },
+  {
+   "text": "Según la Biblia, al rey Herodes le dijeron que había nacido otro rey.",
+   "start": 5.106,
+   "end": 8.222,
+   "style": "narracion"
+  },
+  {
+   "text": "Y le entró tanto miedo que mandó matar a los niños pequeños de Belén.",
+   "start": 8.306,
+   "end": 11.26,
+   "style": "narracion"
+  },
+  {
+   "text": "Esos niños son los santos inocentes.",
+   "start": 11.356,
+   "end": 13.115,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y las bromas? Pues nadie lo sabe seguro.",
+   "start": 13.176,
+   "end": 15.343,
+   "style": "narracion"
+  },
+  {
+   "text": "Una teoría dice que la primera broma se la colaron los Reyes Magos.",
+   "start": 15.426,
+   "end": 18.451,
+   "style": "narracion"
+  },
+  {
+   "text": "Herodes les pidió que volvieran a contárselo, y ellos se fueron por otro camino.",
+   "start": 18.566,
+   "end": 22.101,
+   "style": "narracion"
+  },
+  {
+   "text": "Y en Ibi, un pueblo de Alicante, ese día se lían a harina y huevos.",
+   "start": 22.166,
+   "end": 25.323,
+   "style": "narracion"
+  },
+  {
+   "text": "Unos vecinos disfrazados mandan en el pueblo y hasta ponen multas.",
+   "start": 25.436,
+   "end": 28.459,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que mírate la espalda, que igual llevas un monigote. Y mándaselo al que siempre pica.",
+   "start": 28.546,
+   "end": 32.77,
+   "style": "narracion"
+  }
+ ]
+}

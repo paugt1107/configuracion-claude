@@ -1,0 +1,639 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.369
+  },
+  {
+   "text": "por",
+   "start": 0.38,
+   "end": 0.52
+  },
+  {
+   "text": "qué",
+   "start": 0.531,
+   "end": 0.617
+  },
+  {
+   "text": "gastas",
+   "start": 0.628,
+   "end": 0.93
+  },
+  {
+   "text": "bromas",
+   "start": 0.941,
+   "end": 1.221
+  },
+  {
+   "text": "el",
+   "start": 1.232,
+   "end": 1.307
+  },
+  {
+   "text": "veintiocho?",
+   "start": 1.318,
+   "end": 1.964
+  },
+  {
+   "text": "La",
+   "start": 2.046,
+   "end": 2.204
+  },
+  {
+   "text": "historia",
+   "start": 2.215,
+   "end": 2.56
+  },
+  {
+   "text": "no",
+   "start": 2.57,
+   "end": 2.711
+  },
+  {
+   "text": "tiene",
+   "start": 2.721,
+   "end": 2.926
+  },
+  {
+   "text": "ninguna",
+   "start": 2.937,
+   "end": 3.271
+  },
+  {
+   "text": "gracia.",
+   "start": 3.282,
+   "end": 3.767
+  },
+  {
+   "text": "Míralo",
+   "start": 3.865,
+   "end": 4.231
+  },
+  {
+   "text": "antes",
+   "start": 4.242,
+   "end": 4.49
+  },
+  {
+   "text": "de",
+   "start": 4.501,
+   "end": 4.565
+  },
+  {
+   "text": "picar.",
+   "start": 4.576,
+   "end": 5.039
+  },
+  {
+   "text": "Según",
+   "start": 5.106,
+   "end": 5.453
+  },
+  {
+   "text": "la",
+   "start": 5.464,
+   "end": 5.55
+  },
+  {
+   "text": "Biblia,",
+   "start": 5.561,
+   "end": 5.916
+  },
+  {
+   "text": "al",
+   "start": 6.014,
+   "end": 6.132
+  },
+  {
+   "text": "rey",
+   "start": 6.143,
+   "end": 6.293
+  },
+  {
+   "text": "Herodes",
+   "start": 6.304,
+   "end": 6.606
+  },
+  {
+   "text": "le",
+   "start": 6.617,
+   "end": 6.692
+  },
+  {
+   "text": "dijeron",
+   "start": 6.703,
+   "end": 7.058
+  },
+  {
+   "text": "que",
+   "start": 7.069,
+   "end": 7.145
+  },
+  {
+   "text": "había",
+   "start": 7.155,
+   "end": 7.328
+  },
+  {
+   "text": "nacido",
+   "start": 7.339,
+   "end": 7.673
+  },
+  {
+   "text": "otro",
+   "start": 7.683,
+   "end": 7.856
+  },
+  {
+   "text": "rey.",
+   "start": 7.867,
+   "end": 8.222
+  },
+  {
+   "text": "Y",
+   "start": 8.306,
+   "end": 8.426
+  },
+  {
+   "text": "le",
+   "start": 8.437,
+   "end": 8.523
+  },
+  {
+   "text": "entró",
+   "start": 8.534,
+   "end": 8.738
+  },
+  {
+   "text": "tanto",
+   "start": 8.749,
+   "end": 9.029
+  },
+  {
+   "text": "miedo",
+   "start": 9.04,
+   "end": 9.277
+  },
+  {
+   "text": "que",
+   "start": 9.288,
+   "end": 9.385
+  },
+  {
+   "text": "mandó",
+   "start": 9.396,
+   "end": 9.633
+  },
+  {
+   "text": "matar",
+   "start": 9.644,
+   "end": 9.924
+  },
+  {
+   "text": "a",
+   "start": 9.935,
+   "end": 9.956
+  },
+  {
+   "text": "los",
+   "start": 9.967,
+   "end": 10.118
+  },
+  {
+   "text": "niños",
+   "start": 10.128,
+   "end": 10.376
+  },
+  {
+   "text": "pequeños",
+   "start": 10.387,
+   "end": 10.743
+  },
+  {
+   "text": "de",
+   "start": 10.753,
+   "end": 10.818
+  },
+  {
+   "text": "Belén.",
+   "start": 10.829,
+   "end": 11.26
+  },
+  {
+   "text": "Esos",
+   "start": 11.356,
+   "end": 11.639
+  },
+  {
+   "text": "niños",
+   "start": 11.649,
+   "end": 11.908
+  },
+  {
+   "text": "son",
+   "start": 11.919,
+   "end": 12.048
+  },
+  {
+   "text": "los",
+   "start": 12.059,
+   "end": 12.177
+  },
+  {
+   "text": "santos",
+   "start": 12.188,
+   "end": 12.458
+  },
+  {
+   "text": "inocentes.",
+   "start": 12.468,
+   "end": 13.115
+  },
+  {
+   "text": "¿Y",
+   "start": 13.176,
+   "end": 13.284
+  },
+  {
+   "text": "las",
+   "start": 13.294,
+   "end": 13.434
+  },
+  {
+   "text": "bromas?",
+   "start": 13.445,
+   "end": 13.952
+  },
+  {
+   "text": "Pues",
+   "start": 14.046,
+   "end": 14.276
+  },
+  {
+   "text": "nadie",
+   "start": 14.287,
+   "end": 14.503
+  },
+  {
+   "text": "lo",
+   "start": 14.514,
+   "end": 14.611
+  },
+  {
+   "text": "sabe",
+   "start": 14.621,
+   "end": 14.837
+  },
+  {
+   "text": "seguro.",
+   "start": 14.848,
+   "end": 15.343
+  },
+  {
+   "text": "Una",
+   "start": 15.426,
+   "end": 15.66
+  },
+  {
+   "text": "teoría",
+   "start": 15.671,
+   "end": 16.005
+  },
+  {
+   "text": "dice",
+   "start": 16.016,
+   "end": 16.275
+  },
+  {
+   "text": "que",
+   "start": 16.285,
+   "end": 16.382
+  },
+  {
+   "text": "la",
+   "start": 16.393,
+   "end": 16.479
+  },
+  {
+   "text": "primera",
+   "start": 16.49,
+   "end": 16.781
+  },
+  {
+   "text": "broma",
+   "start": 16.792,
+   "end": 17.051
+  },
+  {
+   "text": "se",
+   "start": 17.061,
+   "end": 17.169
+  },
+  {
+   "text": "la",
+   "start": 17.18,
+   "end": 17.255
+  },
+  {
+   "text": "colaron",
+   "start": 17.266,
+   "end": 17.579
+  },
+  {
+   "text": "los",
+   "start": 17.589,
+   "end": 17.708
+  },
+  {
+   "text": "Reyes",
+   "start": 17.719,
+   "end": 17.966
+  },
+  {
+   "text": "Magos.",
+   "start": 17.977,
+   "end": 18.451
+  },
+  {
+   "text": "Herodes",
+   "start": 18.566,
+   "end": 18.969
+  },
+  {
+   "text": "les",
+   "start": 18.979,
+   "end": 19.141
+  },
+  {
+   "text": "pidió",
+   "start": 19.152,
+   "end": 19.4
+  },
+  {
+   "text": "que",
+   "start": 19.41,
+   "end": 19.507
+  },
+  {
+   "text": "volvieran",
+   "start": 19.518,
+   "end": 19.874
+  },
+  {
+   "text": "a",
+   "start": 19.885,
+   "end": 19.917
+  },
+  {
+   "text": "contárselo,",
+   "start": 19.928,
+   "end": 20.477
+  },
+  {
+   "text": "y",
+   "start": 20.614,
+   "end": 20.679
+  },
+  {
+   "text": "ellos",
+   "start": 20.69,
+   "end": 20.895
+  },
+  {
+   "text": "se",
+   "start": 20.905,
+   "end": 21.002
+  },
+  {
+   "text": "fueron",
+   "start": 21.013,
+   "end": 21.293
+  },
+  {
+   "text": "por",
+   "start": 21.304,
+   "end": 21.433
+  },
+  {
+   "text": "otro",
+   "start": 21.444,
+   "end": 21.595
+  },
+  {
+   "text": "camino.",
+   "start": 21.606,
+   "end": 22.101
+  },
+  {
+   "text": "Y",
+   "start": 22.166,
+   "end": 22.292
+  },
+  {
+   "text": "en",
+   "start": 22.302,
+   "end": 22.41
+  },
+  {
+   "text": "Ibi,",
+   "start": 22.421,
+   "end": 22.647
+  },
+  {
+   "text": "un",
+   "start": 22.793,
+   "end": 22.9
+  },
+  {
+   "text": "pueblo",
+   "start": 22.911,
+   "end": 23.116
+  },
+  {
+   "text": "de",
+   "start": 23.127,
+   "end": 23.191
+  },
+  {
+   "text": "Alicante,",
+   "start": 23.202,
+   "end": 23.676
+  },
+  {
+   "text": "ese",
+   "start": 23.782,
+   "end": 23.933
+  },
+  {
+   "text": "día",
+   "start": 23.943,
+   "end": 24.127
+  },
+  {
+   "text": "se",
+   "start": 24.137,
+   "end": 24.256
+  },
+  {
+   "text": "lían",
+   "start": 24.267,
+   "end": 24.493
+  },
+  {
+   "text": "a",
+   "start": 24.504,
+   "end": 24.536
+  },
+  {
+   "text": "harina",
+   "start": 24.547,
+   "end": 24.795
+  },
+  {
+   "text": "y",
+   "start": 24.805,
+   "end": 24.849
+  },
+  {
+   "text": "huevos.",
+   "start": 24.859,
+   "end": 25.323
+  },
+  {
+   "text": "Unos",
+   "start": 25.436,
+   "end": 25.711
+  },
+  {
+   "text": "vecinos",
+   "start": 25.721,
+   "end": 26.055
+  },
+  {
+   "text": "disfrazados",
+   "start": 26.066,
+   "end": 26.605
+  },
+  {
+   "text": "mandan",
+   "start": 26.616,
+   "end": 26.875
+  },
+  {
+   "text": "en",
+   "start": 26.885,
+   "end": 26.95
+  },
+  {
+   "text": "el",
+   "start": 26.961,
+   "end": 27.058
+  },
+  {
+   "text": "pueblo",
+   "start": 27.068,
+   "end": 27.381
+  },
+  {
+   "text": "y",
+   "start": 27.392,
+   "end": 27.446
+  },
+  {
+   "text": "hasta",
+   "start": 27.456,
+   "end": 27.65
+  },
+  {
+   "text": "ponen",
+   "start": 27.661,
+   "end": 27.909
+  },
+  {
+   "text": "multas.",
+   "start": 27.92,
+   "end": 28.459
+  },
+  {
+   "text": "Así",
+   "start": 28.546,
+   "end": 28.83
+  },
+  {
+   "text": "que",
+   "start": 28.84,
+   "end": 28.948
+  },
+  {
+   "text": "mírate",
+   "start": 28.959,
+   "end": 29.207
+  },
+  {
+   "text": "la",
+   "start": 29.218,
+   "end": 29.293
+  },
+  {
+   "text": "espalda,",
+   "start": 29.304,
+   "end": 29.735
+  },
+  {
+   "text": "que",
+   "start": 29.834,
+   "end": 29.905
+  },
+  {
+   "text": "igual",
+   "start": 29.916,
+   "end": 30.142
+  },
+  {
+   "text": "llevas",
+   "start": 30.153,
+   "end": 30.444
+  },
+  {
+   "text": "un",
+   "start": 30.455,
+   "end": 30.541
+  },
+  {
+   "text": "monigote.",
+   "start": 30.551,
+   "end": 31.101
+  },
+  {
+   "text": "Y",
+   "start": 31.176,
+   "end": 31.315
+  },
+  {
+   "text": "mándaselo",
+   "start": 31.326,
+   "end": 31.822
+  },
+  {
+   "text": "al",
+   "start": 31.833,
+   "end": 31.908
+  },
+  {
+   "text": "que",
+   "start": 31.919,
+   "end": 32.027
+  },
+  {
+   "text": "siempre",
+   "start": 32.037,
+   "end": 32.328
+  },
+  {
+   "text": "pica.",
+   "start": 32.339,
+   "end": 32.77
+  }
+ ]
+}

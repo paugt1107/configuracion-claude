@@ -1,0 +1,634 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.369
+  },
+  {
+   "text": "qué",
+   "start": 0.38,
+   "end": 0.466
+  },
+  {
+   "text": "tres",
+   "start": 0.477,
+   "end": 0.682
+  },
+  {
+   "text": "cosas",
+   "start": 0.693,
+   "end": 0.984
+  },
+  {
+   "text": "te",
+   "start": 0.995,
+   "end": 1.081
+  },
+  {
+   "text": "cambian",
+   "start": 1.091,
+   "end": 1.404
+  },
+  {
+   "text": "el",
+   "start": 1.415,
+   "end": 1.501
+  },
+  {
+   "text": "uno",
+   "start": 1.512,
+   "end": 1.641
+  },
+  {
+   "text": "de",
+   "start": 1.652,
+   "end": 1.727
+  },
+  {
+   "text": "enero?",
+   "start": 1.738,
+   "end": 2.137
+  },
+  {
+   "text": "Míralo",
+   "start": 2.226,
+   "end": 2.63
+  },
+  {
+   "text": "antes",
+   "start": 2.641,
+   "end": 2.91
+  },
+  {
+   "text": "de",
+   "start": 2.921,
+   "end": 2.986
+  },
+  {
+   "text": "que",
+   "start": 2.997,
+   "end": 3.083
+  },
+  {
+   "text": "te",
+   "start": 3.094,
+   "end": 3.18
+  },
+  {
+   "text": "pillen.",
+   "start": 3.191,
+   "end": 3.654
+  },
+  {
+   "text": "Uno.",
+   "start": 3.756,
+   "end": 4.096
+  },
+  {
+   "text": "El",
+   "start": 4.226,
+   "end": 4.39
+  },
+  {
+   "text": "salario",
+   "start": 4.401,
+   "end": 4.724
+  },
+  {
+   "text": "mínimo",
+   "start": 4.735,
+   "end": 5.047
+  },
+  {
+   "text": "sube",
+   "start": 5.058,
+   "end": 5.273
+  },
+  {
+   "text": "a",
+   "start": 5.284,
+   "end": 5.306
+  },
+  {
+   "text": "mil",
+   "start": 5.316,
+   "end": 5.467
+  },
+  {
+   "text": "doscientos",
+   "start": 5.478,
+   "end": 5.909
+  },
+  {
+   "text": "ochenta",
+   "start": 5.92,
+   "end": 6.2
+  },
+  {
+   "text": "y",
+   "start": 6.211,
+   "end": 6.265
+  },
+  {
+   "text": "seis",
+   "start": 6.276,
+   "end": 6.513
+  },
+  {
+   "text": "euros",
+   "start": 6.523,
+   "end": 6.782
+  },
+  {
+   "text": "al",
+   "start": 6.793,
+   "end": 6.879
+  },
+  {
+   "text": "mes,",
+   "start": 6.89,
+   "end": 7.138
+  },
+  {
+   "text": "en",
+   "start": 7.242,
+   "end": 7.328
+  },
+  {
+   "text": "catorce",
+   "start": 7.339,
+   "end": 7.716
+  },
+  {
+   "text": "pagas.",
+   "start": 7.726,
+   "end": 8.254
+  },
+  {
+   "text": "Son",
+   "start": 8.356,
+   "end": 8.645
+  },
+  {
+   "text": "sesenta",
+   "start": 8.655,
+   "end": 9.0
+  },
+  {
+   "text": "y",
+   "start": 9.011,
+   "end": 9.054
+  },
+  {
+   "text": "cinco",
+   "start": 9.065,
+   "end": 9.378
+  },
+  {
+   "text": "euros",
+   "start": 9.388,
+   "end": 9.647
+  },
+  {
+   "text": "más",
+   "start": 9.658,
+   "end": 9.83
+  },
+  {
+   "text": "que",
+   "start": 9.841,
+   "end": 9.927
+  },
+  {
+   "text": "ahora.",
+   "start": 9.938,
+   "end": 10.337
+  },
+  {
+   "text": "Dos.",
+   "start": 10.416,
+   "end": 10.907
+  },
+  {
+   "text": "La",
+   "start": 11.026,
+   "end": 11.18
+  },
+  {
+   "text": "jubilación.",
+   "start": 11.191,
+   "end": 11.848
+  },
+  {
+   "text": "La",
+   "start": 11.956,
+   "end": 12.136
+  },
+  {
+   "text": "edad",
+   "start": 12.147,
+   "end": 12.363
+  },
+  {
+   "text": "normal",
+   "start": 12.373,
+   "end": 12.707
+  },
+  {
+   "text": "llega",
+   "start": 12.718,
+   "end": 12.944
+  },
+  {
+   "text": "a",
+   "start": 12.955,
+   "end": 12.987
+  },
+  {
+   "text": "los",
+   "start": 12.998,
+   "end": 13.128
+  },
+  {
+   "text": "sesenta",
+   "start": 13.138,
+   "end": 13.462
+  },
+  {
+   "text": "y",
+   "start": 13.472,
+   "end": 13.526
+  },
+  {
+   "text": "siete",
+   "start": 13.537,
+   "end": 13.796
+  },
+  {
+   "text": "años.",
+   "start": 13.806,
+   "end": 14.281
+  },
+  {
+   "text": "Pero",
+   "start": 14.376,
+   "end": 14.585
+  },
+  {
+   "text": "si",
+   "start": 14.595,
+   "end": 14.714
+  },
+  {
+   "text": "has",
+   "start": 14.725,
+   "end": 14.822
+  },
+  {
+   "text": "cotizado",
+   "start": 14.833,
+   "end": 15.264
+  },
+  {
+   "text": "treinta",
+   "start": 15.274,
+   "end": 15.533
+  },
+  {
+   "text": "y",
+   "start": 15.544,
+   "end": 15.608
+  },
+  {
+   "text": "ocho",
+   "start": 15.619,
+   "end": 15.835
+  },
+  {
+   "text": "años",
+   "start": 15.845,
+   "end": 16.082
+  },
+  {
+   "text": "y",
+   "start": 16.093,
+   "end": 16.136
+  },
+  {
+   "text": "medio,",
+   "start": 16.147,
+   "end": 16.514
+  },
+  {
+   "text": "puedes",
+   "start": 16.574,
+   "end": 16.829
+  },
+  {
+   "text": "irte",
+   "start": 16.84,
+   "end": 17.023
+  },
+  {
+   "text": "a",
+   "start": 17.034,
+   "end": 17.055
+  },
+  {
+   "text": "los",
+   "start": 17.066,
+   "end": 17.174
+  },
+  {
+   "text": "sesenta",
+   "start": 17.185,
+   "end": 17.476
+  },
+  {
+   "text": "y",
+   "start": 17.487,
+   "end": 17.519
+  },
+  {
+   "text": "cinco.",
+   "start": 17.53,
+   "end": 17.982
+  },
+  {
+   "text": "Tres.",
+   "start": 18.076,
+   "end": 18.498
+  },
+  {
+   "text": "Las",
+   "start": 18.606,
+   "end": 18.836
+  },
+  {
+   "text": "pensiones",
+   "start": 18.847,
+   "end": 19.267
+  },
+  {
+   "text": "también",
+   "start": 19.278,
+   "end": 19.601
+  },
+  {
+   "text": "suben.",
+   "start": 19.612,
+   "end": 20.076
+  },
+  {
+   "text": "Se",
+   "start": 20.156,
+   "end": 20.355
+  },
+  {
+   "text": "espera",
+   "start": 20.365,
+   "end": 20.645
+  },
+  {
+   "text": "alrededor",
+   "start": 20.656,
+   "end": 21.066
+  },
+  {
+   "text": "de",
+   "start": 21.077,
+   "end": 21.152
+  },
+  {
+   "text": "un",
+   "start": 21.163,
+   "end": 21.281
+  },
+  {
+   "text": "tres",
+   "start": 21.292,
+   "end": 21.518
+  },
+  {
+   "text": "y",
+   "start": 21.529,
+   "end": 21.572
+  },
+  {
+   "text": "medio",
+   "start": 21.583,
+   "end": 21.82
+  },
+  {
+   "text": "por",
+   "start": 21.831,
+   "end": 21.982
+  },
+  {
+   "text": "ciento,",
+   "start": 21.992,
+   "end": 22.37
+  },
+  {
+   "text": "pero",
+   "start": 22.444,
+   "end": 22.587
+  },
+  {
+   "text": "falta",
+   "start": 22.598,
+   "end": 22.856
+  },
+  {
+   "text": "confirmarlo.",
+   "start": 22.867,
+   "end": 23.632
+  },
+  {
+   "text": "O",
+   "start": 23.706,
+   "end": 23.836
+  },
+  {
+   "text": "sea,",
+   "start": 23.846,
+   "end": 24.148
+  },
+  {
+   "text": "si",
+   "start": 24.294,
+   "end": 24.391
+  },
+  {
+   "text": "cobras",
+   "start": 24.402,
+   "end": 24.693
+  },
+  {
+   "text": "el",
+   "start": 24.704,
+   "end": 24.779
+  },
+  {
+   "text": "mínimo",
+   "start": 24.79,
+   "end": 25.092
+  },
+  {
+   "text": "o",
+   "start": 25.103,
+   "end": 25.146
+  },
+  {
+   "text": "una",
+   "start": 25.157,
+   "end": 25.307
+  },
+  {
+   "text": "pensión,",
+   "start": 25.318,
+   "end": 25.771
+  },
+  {
+   "text": "más",
+   "start": 25.929,
+   "end": 26.079
+  },
+  {
+   "text": "dinero.",
+   "start": 26.09,
+   "end": 26.564
+  },
+  {
+   "text": "Y",
+   "start": 26.626,
+   "end": 26.758
+  },
+  {
+   "text": "si",
+   "start": 26.769,
+   "end": 26.877
+  },
+  {
+   "text": "te",
+   "start": 26.887,
+   "end": 26.974
+  },
+  {
+   "text": "vas",
+   "start": 26.984,
+   "end": 27.157
+  },
+  {
+   "text": "a",
+   "start": 27.167,
+   "end": 27.2
+  },
+  {
+   "text": "jubilar,",
+   "start": 27.211,
+   "end": 27.62
+  },
+  {
+   "text": "haz",
+   "start": 27.761,
+   "end": 27.869
+  },
+  {
+   "text": "cuentas.",
+   "start": 27.88,
+   "end": 28.451
+  },
+  {
+   "text": "Mándaselo",
+   "start": 28.536,
+   "end": 29.127
+  },
+  {
+   "text": "al",
+   "start": 29.138,
+   "end": 29.235
+  },
+  {
+   "text": "que",
+   "start": 29.245,
+   "end": 29.342
+  },
+  {
+   "text": "dice",
+   "start": 29.353,
+   "end": 29.612
+  },
+  {
+   "text": "que",
+   "start": 29.623,
+   "end": 29.72
+  },
+  {
+   "text": "en",
+   "start": 29.73,
+   "end": 29.817
+  },
+  {
+   "text": "enero",
+   "start": 29.827,
+   "end": 30.075
+  },
+  {
+   "text": "nunca",
+   "start": 30.086,
+   "end": 30.345
+  },
+  {
+   "text": "cambia",
+   "start": 30.355,
+   "end": 30.614
+  },
+  {
+   "text": "nada.",
+   "start": 30.625,
+   "end": 31.023
+  },
+  {
+   "text": "¿Cuál",
+   "start": 31.106,
+   "end": 31.349
+  },
+  {
+   "text": "te",
+   "start": 31.36,
+   "end": 31.424
+  },
+  {
+   "text": "afecta",
+   "start": 31.435,
+   "end": 31.705
+  },
+  {
+   "text": "a",
+   "start": 31.715,
+   "end": 31.748
+  },
+  {
+   "text": "ti?",
+   "start": 31.759,
+   "end": 32.039
+  },
+  {
+   "text": "Dímelo",
+   "start": 32.136,
+   "end": 32.543
+  },
+  {
+   "text": "en",
+   "start": 32.553,
+   "end": 32.629
+  },
+  {
+   "text": "comentarios.",
+   "start": 32.639,
+   "end": 33.405
+  }
+ ]
+}

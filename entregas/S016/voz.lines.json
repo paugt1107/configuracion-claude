@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes quién es la marquesa que manda ahora en el Congreso? Míralo antes de opinar.",
+   "start": 0.06,
+   "end": 3.784,
+   "style": "narracion"
+  },
+  {
+   "text": "Se llama Cayetana Álvarez de Toledo y tiene cincuenta y dos años.",
+   "start": 3.856,
+   "end": 6.946,
+   "style": "narracion"
+  },
+  {
+   "text": "Nació en Madrid, pero creció entre Londres y Buenos Aires.",
+   "start": 7.046,
+   "end": 9.648,
+   "style": "narracion"
+  },
+  {
+   "text": "Y tiene tres nacionalidades: española, argentina y francesa.",
+   "start": 9.746,
+   "end": 12.877,
+   "style": "narracion"
+  },
+  {
+   "text": "Estudió Historia en Oxford y se sacó hasta el doctorado.",
+   "start": 12.956,
+   "end": 15.512,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y lo de marquesa? Heredó el título de su padre.",
+   "start": 15.586,
+   "end": 17.902,
+   "style": "narracion"
+  },
+  {
+   "text": "Antes de la política fue periodista en un periódico, El Mundo.",
+   "start": 17.976,
+   "end": 20.861,
+   "style": "narracion"
+  },
+  {
+   "text": "Entró en el PP en dos mil seis, y veinte años después preside el Congreso.",
+   "start": 20.946,
+   "end": 24.413,
+   "style": "narracion"
+  },
+  {
+   "text": "La eligieron con ciento ochenta y seis votos.",
+   "start": 24.476,
+   "end": 26.6,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Qué es lo que más te ha sorprendido? Dímelo en comentarios.",
+   "start": 26.696,
+   "end": 29.445,
+   "style": "narracion"
+  }
+ ]
+}
