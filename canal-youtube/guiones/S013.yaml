@@ -64,7 +64,7 @@ escenas:
       textos:
       - t: CAYETANA
         x: 540
-        y: 1010
+        y: 1215
         f: azul
         tam: 110
     - dibujo: presidenta
@@ -89,7 +89,7 @@ escenas:
       textos:
       - t: PEPA MILLÁN
         x: 540
-        y: 1010
+        y: 1215
         f: verde
         tam: 104
     - dibujo: pepa
