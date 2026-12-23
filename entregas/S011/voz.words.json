@@ -1,0 +1,689 @@
+{
+ "words": [
+  {
+   "text": "¿Para",
+   "start": 0.06,
+   "end": 0.207
+  },
+  {
+   "text": "qué",
+   "start": 0.218,
+   "end": 0.315
+  },
+  {
+   "text": "sirve",
+   "start": 0.326,
+   "end": 0.552
+  },
+  {
+   "text": "el",
+   "start": 0.563,
+   "end": 0.627
+  },
+  {
+   "text": "bolsillo",
+   "start": 0.638,
+   "end": 1.015
+  },
+  {
+   "text": "enano",
+   "start": 1.026,
+   "end": 1.242
+  },
+  {
+   "text": "de",
+   "start": 1.252,
+   "end": 1.328
+  },
+  {
+   "text": "tus",
+   "start": 1.339,
+   "end": 1.479
+  },
+  {
+   "text": "vaqueros?",
+   "start": 1.489,
+   "end": 2.007
+  },
+  {
+   "text": "Steve",
+   "start": 2.096,
+   "end": 2.479
+  },
+  {
+   "text": "Jobs",
+   "start": 2.489,
+   "end": 2.737
+  },
+  {
+   "text": "lo",
+   "start": 2.748,
+   "end": 2.823
+  },
+  {
+   "text": "sabía.",
+   "start": 2.834,
+   "end": 3.308
+  },
+  {
+   "text": "Quédate,",
+   "start": 3.406,
+   "end": 3.859
+  },
+  {
+   "text": "que",
+   "start": 3.934,
+   "end": 3.989
+  },
+  {
+   "text": "si",
+   "start": 4.0,
+   "end": 4.097
+  },
+  {
+   "text": "no",
+   "start": 4.107,
+   "end": 4.204
+  },
+  {
+   "text": "te",
+   "start": 4.215,
+   "end": 4.28
+  },
+  {
+   "text": "lo",
+   "start": 4.291,
+   "end": 4.377
+  },
+  {
+   "text": "pierdes.",
+   "start": 4.388,
+   "end": 4.894
+  },
+  {
+   "text": "Pista:",
+   "start": 4.996,
+   "end": 5.355
+  },
+  {
+   "text": "no",
+   "start": 5.512,
+   "end": 5.609
+  },
+  {
+   "text": "es",
+   "start": 5.62,
+   "end": 5.716
+  },
+  {
+   "text": "para",
+   "start": 5.727,
+   "end": 5.867
+  },
+  {
+   "text": "las",
+   "start": 5.878,
+   "end": 6.007
+  },
+  {
+   "text": "monedas",
+   "start": 6.018,
+   "end": 6.363
+  },
+  {
+   "text": "ni",
+   "start": 6.374,
+   "end": 6.46
+  },
+  {
+   "text": "para",
+   "start": 6.471,
+   "end": 6.6
+  },
+  {
+   "text": "el",
+   "start": 6.611,
+   "end": 6.676
+  },
+  {
+   "text": "mechero.",
+   "start": 6.686,
+   "end": 7.204
+  },
+  {
+   "text": "Tiene",
+   "start": 7.286,
+   "end": 7.537
+  },
+  {
+   "text": "casi",
+   "start": 7.548,
+   "end": 7.796
+  },
+  {
+   "text": "ciento",
+   "start": 7.807,
+   "end": 8.076
+  },
+  {
+   "text": "cincuenta",
+   "start": 8.087,
+   "end": 8.496
+  },
+  {
+   "text": "años",
+   "start": 8.507,
+   "end": 8.798
+  },
+  {
+   "text": "y",
+   "start": 8.809,
+   "end": 8.863
+  },
+  {
+   "text": "era",
+   "start": 8.873,
+   "end": 9.003
+  },
+  {
+   "text": "para",
+   "start": 9.014,
+   "end": 9.175
+  },
+  {
+   "text": "guardar",
+   "start": 9.186,
+   "end": 9.445
+  },
+  {
+   "text": "el",
+   "start": 9.455,
+   "end": 9.542
+  },
+  {
+   "text": "reloj.",
+   "start": 9.552,
+   "end": 9.994
+  },
+  {
+   "text": "Entonces",
+   "start": 10.076,
+   "end": 10.615
+  },
+  {
+   "text": "no",
+   "start": 10.625,
+   "end": 10.712
+  },
+  {
+   "text": "había",
+   "start": 10.722,
+   "end": 10.906
+  },
+  {
+   "text": "relojes",
+   "start": 10.916,
+   "end": 11.283
+  },
+  {
+   "text": "de",
+   "start": 11.293,
+   "end": 11.369
+  },
+  {
+   "text": "pulsera.",
+   "start": 11.38,
+   "end": 11.929
+  },
+  {
+   "text": "Se",
+   "start": 12.016,
+   "end": 12.212
+  },
+  {
+   "text": "llevaban",
+   "start": 12.223,
+   "end": 12.557
+  },
+  {
+   "text": "con",
+   "start": 12.568,
+   "end": 12.708
+  },
+  {
+   "text": "cadena,",
+   "start": 12.719,
+   "end": 13.075
+  },
+  {
+   "text": "y",
+   "start": 13.225,
+   "end": 13.258
+  },
+  {
+   "text": "si",
+   "start": 13.269,
+   "end": 13.387
+  },
+  {
+   "text": "iban",
+   "start": 13.398,
+   "end": 13.592
+  },
+  {
+   "text": "sueltos",
+   "start": 13.603,
+   "end": 13.915
+  },
+  {
+   "text": "se",
+   "start": 13.926,
+   "end": 14.023
+  },
+  {
+   "text": "rompían.",
+   "start": 14.034,
+   "end": 14.626
+  },
+  {
+   "text": "Así",
+   "start": 14.696,
+   "end": 14.95
+  },
+  {
+   "text": "que",
+   "start": 14.961,
+   "end": 15.058
+  },
+  {
+   "text": "Levi's",
+   "start": 15.069,
+   "end": 15.381
+  },
+  {
+   "text": "les",
+   "start": 15.392,
+   "end": 15.543
+  },
+  {
+   "text": "cosió",
+   "start": 15.554,
+   "end": 15.801
+  },
+  {
+   "text": "un",
+   "start": 15.812,
+   "end": 15.888
+  },
+  {
+   "text": "bolsillo",
+   "start": 15.898,
+   "end": 16.265
+  },
+  {
+   "text": "a",
+   "start": 16.276,
+   "end": 16.297
+  },
+  {
+   "text": "medida.",
+   "start": 16.308,
+   "end": 16.76
+  },
+  {
+   "text": "Y",
+   "start": 16.846,
+   "end": 17.002
+  },
+  {
+   "text": "es",
+   "start": 17.013,
+   "end": 17.121
+  },
+  {
+   "text": "más",
+   "start": 17.131,
+   "end": 17.282
+  },
+  {
+   "text": "viejo",
+   "start": 17.293,
+   "end": 17.562
+  },
+  {
+   "text": "que",
+   "start": 17.573,
+   "end": 17.692
+  },
+  {
+   "text": "uno",
+   "start": 17.703,
+   "end": 17.864
+  },
+  {
+   "text": "de",
+   "start": 17.875,
+   "end": 17.94
+  },
+  {
+   "text": "los",
+   "start": 17.95,
+   "end": 18.058
+  },
+  {
+   "text": "bolsillos",
+   "start": 18.069,
+   "end": 18.478
+  },
+  {
+   "text": "de",
+   "start": 18.489,
+   "end": 18.532
+  },
+  {
+   "text": "atrás.",
+   "start": 18.543,
+   "end": 18.985
+  },
+  {
+   "text": "Luego",
+   "start": 19.066,
+   "end": 19.371
+  },
+  {
+   "text": "llegó",
+   "start": 19.382,
+   "end": 19.619
+  },
+  {
+   "text": "el",
+   "start": 19.63,
+   "end": 19.705
+  },
+  {
+   "text": "reloj",
+   "start": 19.716,
+   "end": 19.953
+  },
+  {
+   "text": "de",
+   "start": 19.964,
+   "end": 20.05
+  },
+  {
+   "text": "pulsera",
+   "start": 20.061,
+   "end": 20.492
+  },
+  {
+   "text": "y",
+   "start": 20.502,
+   "end": 20.567
+  },
+  {
+   "text": "el",
+   "start": 20.578,
+   "end": 20.675
+  },
+  {
+   "text": "pobre",
+   "start": 20.686,
+   "end": 20.923
+  },
+  {
+   "text": "bolsillo",
+   "start": 20.933,
+   "end": 21.332
+  },
+  {
+   "text": "se",
+   "start": 21.343,
+   "end": 21.461
+  },
+  {
+   "text": "quedó",
+   "start": 21.472,
+   "end": 21.677
+  },
+  {
+   "text": "sin",
+   "start": 21.688,
+   "end": 21.839
+  },
+  {
+   "text": "trabajo.",
+   "start": 21.849,
+   "end": 22.367
+  },
+  {
+   "text": "Hasta",
+   "start": 22.456,
+   "end": 22.752
+  },
+  {
+   "text": "dos",
+   "start": 22.763,
+   "end": 22.924
+  },
+  {
+   "text": "mil",
+   "start": 22.935,
+   "end": 23.086
+  },
+  {
+   "text": "cinco.",
+   "start": 23.097,
+   "end": 23.538
+  },
+  {
+   "text": "Steve",
+   "start": 23.626,
+   "end": 24.0
+  },
+  {
+   "text": "Jobs",
+   "start": 24.011,
+   "end": 24.237
+  },
+  {
+   "text": "sale",
+   "start": 24.248,
+   "end": 24.431
+  },
+  {
+   "text": "al",
+   "start": 24.442,
+   "end": 24.506
+  },
+  {
+   "text": "escenario,",
+   "start": 24.517,
+   "end": 25.045
+  },
+  {
+   "text": "se",
+   "start": 25.13,
+   "end": 25.238
+  },
+  {
+   "text": "señala",
+   "start": 25.249,
+   "end": 25.539
+  },
+  {
+   "text": "el",
+   "start": 25.55,
+   "end": 25.615
+  },
+  {
+   "text": "bolsillo",
+   "start": 25.626,
+   "end": 26.035
+  },
+  {
+   "text": "y",
+   "start": 26.046,
+   "end": 26.1
+  },
+  {
+   "text": "pregunta",
+   "start": 26.111,
+   "end": 26.499
+  },
+  {
+   "text": "para",
+   "start": 26.509,
+   "end": 26.671
+  },
+  {
+   "text": "qué",
+   "start": 26.682,
+   "end": 26.779
+  },
+  {
+   "text": "sirve.",
+   "start": 26.79,
+   "end": 27.231
+  },
+  {
+   "text": "Mete",
+   "start": 27.306,
+   "end": 27.597
+  },
+  {
+   "text": "los",
+   "start": 27.607,
+   "end": 27.737
+  },
+  {
+   "text": "dedos",
+   "start": 27.747,
+   "end": 28.006
+  },
+  {
+   "text": "y",
+   "start": 28.017,
+   "end": 28.071
+  },
+  {
+   "text": "saca",
+   "start": 28.081,
+   "end": 28.319
+  },
+  {
+   "text": "un",
+   "start": 28.329,
+   "end": 28.437
+  },
+  {
+   "text": "iPod",
+   "start": 28.448,
+   "end": 28.717
+  },
+  {
+   "text": "con",
+   "start": 28.728,
+   "end": 28.89
+  },
+  {
+   "text": "mil",
+   "start": 28.9,
+   "end": 29.04
+  },
+  {
+   "text": "canciones.",
+   "start": 29.051,
+   "end": 29.741
+  },
+  {
+   "text": "Vendieron",
+   "start": 29.826,
+   "end": 30.299
+  },
+  {
+   "text": "un",
+   "start": 30.309,
+   "end": 30.385
+  },
+  {
+   "text": "millón",
+   "start": 30.396,
+   "end": 30.654
+  },
+  {
+   "text": "en",
+   "start": 30.665,
+   "end": 30.784
+  },
+  {
+   "text": "poco",
+   "start": 30.794,
+   "end": 30.999
+  },
+  {
+   "text": "más",
+   "start": 31.01,
+   "end": 31.182
+  },
+  {
+   "text": "de",
+   "start": 31.193,
+   "end": 31.258
+  },
+  {
+   "text": "dos",
+   "start": 31.268,
+   "end": 31.419
+  },
+  {
+   "text": "semanas.",
+   "start": 31.43,
+   "end": 32.001
+  },
+  {
+   "text": "¿Y",
+   "start": 32.086,
+   "end": 32.229
+  },
+  {
+   "text": "tú",
+   "start": 32.24,
+   "end": 32.337
+  },
+  {
+   "text": "qué",
+   "start": 32.348,
+   "end": 32.445
+  },
+  {
+   "text": "llevas",
+   "start": 32.455,
+   "end": 32.714
+  },
+  {
+   "text": "ahí",
+   "start": 32.725,
+   "end": 32.843
+  },
+  {
+   "text": "dentro?",
+   "start": 32.854,
+   "end": 33.274
+  },
+  {
+   "text": "Dímelo",
+   "start": 33.356,
+   "end": 33.758
+  },
+  {
+   "text": "en",
+   "start": 33.769,
+   "end": 33.844
+  },
+  {
+   "text": "comentarios.",
+   "start": 33.855,
+   "end": 34.62
+  }
+ ]
+}
