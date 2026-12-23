@@ -61,14 +61,14 @@ def styles_for(n: int) -> list[str]:
 
 
 # ---------------- proveedores: devuelven palabras con tiempos o None ----------------
-async def _edge(text, style, out):
+async def _edge(text, style, out, voz=None):
     import edge_tts
 
-    rate, pitch = EDGE_STYLE[style]
+    rate, pitch = EDGE_STYLE.get(style) or style
     try:
-        comm = edge_tts.Communicate(text, voice=EDGE_VOICE, rate=rate, pitch=pitch, boundary="WordBoundary")
+        comm = edge_tts.Communicate(text, voice=voz or EDGE_VOICE, rate=rate, pitch=pitch, boundary="WordBoundary")
     except TypeError:
-        comm = edge_tts.Communicate(text, voice=EDGE_VOICE, rate=rate, pitch=pitch)
+        comm = edge_tts.Communicate(text, voice=voz or EDGE_VOICE, rate=rate, pitch=pitch)
     words = []
     with open(out, "wb") as fh:
         async for ch in comm.stream():
@@ -182,12 +182,13 @@ def produce(
     log=print,
     styles: list[str] | None = None,
     corrida: bool = False,
+    frases: list[dict] | None = None,
 ) -> dict:
     """Locución completa con respaldo automático de proveedor. Toda la pieza usa UNA sola voz (sin mezclar)."""
     errors = []
     for prov in provider_chain(provider):
         try:
-            return _corrida(lines, out_dir, prov) if corrida else _produce(lines, out_dir, prov, lead, styles)
+            return _corrida(lines, out_dir, prov, frases) if corrida else _produce(lines, out_dir, prov, lead, styles)
         except Exception as e:  # noqa: BLE001 - se informa y se pasa al siguiente proveedor
             errors.append(f"{prov}: {e}")
             log(f"[voz] {prov} falló ({e}); probando el siguiente proveedor")
@@ -269,6 +270,86 @@ def con_signos(texto: str, words: list[dict]) -> list[dict]:
     return out
 
 
+# ---------------- voz con vida: cada frase con su tono (velocidad, altura y volumen respecto a la voz normal del vídeo)
+TONOS = {  # (% de velocidad, Hz, dB)
+    "gancho": (4, 16, 1.0),
+    "normal": (0, 0, 0.0),
+    "agil": (7, 7, 0.0),  # lista, acumula datos
+    "calma": (-5, -8, -0.5),  # cuenta algo en confianza
+    "pregunta": (0, 20, 0.5),
+    "grito": (5, 30, 2.0),
+    "golpe": (-12, -12, 1.0),  # frase corta que remata
+    "susurro": (-8, -16, -3.5),
+}
+VOCES = {"ella": "es-ES-XimenaNeural", "elvira": "es-ES-ElviraNeural", "alvaro": "es-ES-AlvaroNeural"}
+
+
+def actuar(lines: list[str], escenas: list[dict] | None = None) -> list[dict]:
+    """Reparte el guion en frases con tono propio, para que la voz no sea plana. La escena puede mandar: `tono:` y `voz:` (ella, elvira…)."""
+    import re
+
+    out = []
+    for i, linea in enumerate(lines):
+        e = (escenas or [{}] * len(lines))[i]
+        for f in re.findall(r"[^.?!…]+[.?!…]+[»\"]?|[^.?!…]+$", linea):
+            f = f.strip()
+            if not f:
+                continue
+            if e.get("tono"):
+                tono = e["tono"]
+            elif "!" in f:
+                tono = "grito"
+            elif f.endswith("?"):
+                tono = "gancho" if i == 0 else "pregunta"
+            elif len(f.split()) <= 4 and i:
+                tono = "golpe"
+            else:
+                antes = out[-1]["tono"] if out else ""
+                tono = "gancho" if i == 0 else "calma" if antes in ("agil", "grito") else "agil" if antes in ("calma", "golpe") else "normal" if antes == "pregunta" else "calma"
+            out.append({"texto": f, "tono": tono, "voz": VOCES.get(e.get("voz"), e.get("voz"))})
+    return out
+
+
+def _actuada(frases: list[dict], sr: int, tmp: Path):
+    """Graba cada frase con su tono y las une. Los silencios los recorta después _corrida, igual en todas: así no se pierde el hilo."""
+    import numpy as np
+
+    base, hz = (int(q) for q in (EDGE_STYLE["narracion"][0].rstrip("%"), EDGE_STYLE["narracion"][1].removesuffix("Hz")))
+
+    async def una(i, f, cola):
+        v, a, _ = TONOS[f["tono"]]
+        async with cola:
+            for intento in range(4):
+                try:
+                    ws = await _edge(pronunciar(f["texto"]), (f"{base + v:+d}%", f"{hz + a:+d}Hz"), tmp / f"f{i:02d}.mp3", f["voz"])
+                    if ws:
+                        return ws
+                except Exception:  # noqa: BLE001 - la voz gratuita a veces corta: se reintenta
+                    if intento == 3:
+                        raise
+                await asyncio.sleep(1 + intento * 2)
+        raise RuntimeError(f"la voz no devolvió «{f['texto']}»")
+
+    async def todas():
+        cola = asyncio.Semaphore(3)
+        return await asyncio.gather(*(una(i, f, cola) for i, f in enumerate(frases)))
+
+    grabadas, trozos, palabras, t = asyncio.run(todas()), [], [], 0.0
+    for i, (f, ws) in enumerate(zip(frases, grabadas)):
+        pcm = subprocess.run(
+            [media.require("ffmpeg"), "-loglevel", "error", "-i", str(tmp / f"f{i:02d}.mp3"), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+            check=True, capture_output=True,
+        ).stdout  # fmt: skip
+        x = np.frombuffer(pcm, np.float32).copy()
+        fuerte = x[np.abs(x) > 0.02]
+        nivel = np.sqrt((fuerte**2).mean()) if len(fuerte) else 0.1
+        x *= 0.13 / nivel * 10 ** (TONOS[f["tono"]][2] / 20)  # todas las voces al mismo nivel, y encima el gesto del tono
+        trozos.append(np.clip(x, -0.99, 0.99))
+        palabras += [{"text": w["text"], "start": w["start"] + t, "end": w["end"] + t} for w in con_signos(f["texto"], restaurar(ws))]
+        t += len(x) / sr
+    return np.concatenate(trozos), palabras
+
+
 PAUSA_FRASE, PAUSA_DENTRO = 0.26, 0.09  # segundos de silencio que se dejan
 
 
@@ -304,25 +385,28 @@ def recortes(x, sr: int, ws: list[dict]) -> tuple[list[tuple[float, float]], flo
     return cortes, fin
 
 
-def _corrida(lines: list[str], out_dir: str | Path, provider: str) -> dict:
+def _corrida(lines: list[str], out_dir: str | Path, provider: str, frases: list[dict] | None = None) -> dict:
     """Narra el guion ENTERO de una vez: entonación con hilo, sin cortes entre frases. Las pausas se acortan (ver recortes)."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     texto = " ".join(x.strip() for x in lines)
     final = out_dir / "voz.wav"
     with tempfile.TemporaryDirectory(prefix="voz-") as tmp:
-        raw = Path(tmp) / "todo.mp3"
-        ws = synth_line(provider, pronunciar(texto), "narracion", raw)
-        ws = con_signos(texto, restaurar(ws) if ws else align.align_words(texto, str(raw)))
-        # el SONIDO manda: busca los silencios de verdad y quita lo que sobra; los tiempos se mueven exactamente igual
         import numpy as np
 
         sr = 48000
-        pcm = subprocess.run(
-            [media.require("ffmpeg"), "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
-            check=True, capture_output=True,
-        ).stdout  # fmt: skip
-        x = np.frombuffer(pcm, np.float32)
+        if frases and provider == "edge":
+            x, ws = _actuada(frases, sr, Path(tmp))
+        else:
+            raw = Path(tmp) / "todo.mp3"
+            ws = synth_line(provider, pronunciar(texto), "narracion", raw)
+            ws = con_signos(texto, restaurar(ws) if ws else align.align_words(texto, str(raw)))
+            pcm = subprocess.run(
+                [media.require("ffmpeg"), "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                check=True, capture_output=True,
+            ).stdout  # fmt: skip
+            x = np.frombuffer(pcm, np.float32)
+        # el SONIDO manda: busca los silencios de verdad y quita lo que sobra; los tiempos se mueven exactamente igual
         cortes, fin = recortes(x, sr, ws)
 
         def nuevo(t: float) -> float:

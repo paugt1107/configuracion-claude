@@ -76,3 +76,23 @@ def test_voz_corrida_corta_el_sonido_igual_que_los_tiempos(tmp_path, monkeypatch
 def test_con_signos_devuelve_la_puntuacion():
     ws = [{"text": t, "start": 0, "end": 0} for t in ["Sabes", "algo", "Hay", "100.000", "bolas"]]
     assert [w["text"] for w in voice.con_signos("¿Sabes algo? Hay cien mil bolas.", ws)] == ["¿Sabes", "algo?", "Hay", "100.000", "bolas."]
+
+
+def test_actuar_no_es_monotona_y_no_pierde_texto():
+    lines = ["¿Sabes esto? Míralo.", "Un dato largo que se cuenta con calma.", "Otro dato largo que se cuenta deprisa.", "¡Toma ya!", "Mentira."]
+    f = voice.actuar(lines, [{}, {}, {}, {}, {"tono": "susurro", "voz": "ella"}])
+    assert " ".join(x["texto"] for x in f) == " ".join(lines)
+    tonos = [x["tono"] for x in f]
+    assert tonos[-1] == "susurro" and f[-1]["voz"] == "es-ES-XimenaNeural" and set(tonos) <= set(voice.TONOS)
+    assert all(a != b for a, b in zip(tonos[1:], tonos[2:]))
+
+
+def test_actuada_une_frases_con_sus_tiempos(tmp_path, monkeypatch):
+    async def falsa(text, style, out, voz=None):
+        r = voice._tono(text, "narracion", out)
+        return r or [{"text": w, "start": 0.05 + i * 0.1, "end": 0.12 + i * 0.1} for i, w in enumerate(text.rstrip(".?!").split())]
+
+    monkeypatch.setattr(voice, "_edge", falsa)
+    x, ws = voice._actuada(voice.actuar(["Hola mundo.", "Dos frases."]), 48000, tmp_path)
+    assert [w["text"] for w in ws] == ["Hola", "mundo.", "Dos", "frases."]
+    assert all(a["start"] < b["start"] for a, b in zip(ws, ws[1:])) and ws[-1]["end"] <= len(x) / 48000 + 0.5

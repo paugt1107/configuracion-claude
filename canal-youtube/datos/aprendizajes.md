@@ -45,3 +45,4 @@ Reglas: solo lecciones con evidencia o error real; marca "hipótesis" lo no prob
 - Propuesta de prueba (pendiente del OK del dueño): 14 días, 1 vídeo al día, misma hora (~20:00), un solo tipo de tema, y mirar % visto entero, segundo de abandono y % de tráfico de Para ti.
 - 23-dic-2026 · Para escribir dibujos nuevos sin programar: `dibujo: libre` con `fondo` y `piezas: [{p, x, y, s, a: palabra en que entra, z: palabra en que se va, de, mov, …}]` (tipos en PIEZA y EXTRA de escenas.js; ejemplos S016-S020). No repetir la gallina con la cabeza explotando en todos los vídeos.
 - 23-dic-2026 · El dueño sube 6-7 vídeos al día para probar cuál se hace viral: no darle calendario; tener siempre tandas listas y avisar solo de lo que caduca.
+- 23-dic-2026 · Al dueño la voz le sonaba monótona. Ahora `voice.actuar` da un tono a cada frase (gancho, pregunta, grito, golpe, susurro…); una escena puede mandar con `tono:` y `voz: ella`. Se quita con `voz_viva: false`.

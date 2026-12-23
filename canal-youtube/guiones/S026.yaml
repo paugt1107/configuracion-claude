@@ -1,0 +1,573 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S026
+arranque: ¿CAJERO O|ENFERMERA?
+titulos:
+- ¿Un cajero de Mercadona cobra más que una enfermera?
+- 'Mercadona sube los sueldos: ¿quién cobra menos?'
+- Quién gana menos que un cajero de Mercadona
+hashtags:
+- '#mercadona'
+- '#sueldos'
+- '#enfermeria'
+comentario: ¿Cobra mucho el cajero o cobran poco los demás? 👇
+escenas:
+- texto: ¿Sabes que un cajero de Mercadona puede cobrar más que una enfermera? Míralo antes de elegir carrera.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cajero
+    - enfermera
+    - carrera
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 290
+        y: 800
+        s: 0.95
+        o:
+          ropa: '#fff'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: chulo
+          md:
+          - 150
+          - -240
+          cd:
+          - 210
+          - -50
+        con:
+        - delantal
+        habla: 1
+        fijo: 1
+      - p: persona
+        x: 800
+        y: 820
+        s: 0.95
+        o:
+          ropa: '#8FD0FF'
+          pant: '#8FD0FF'
+          pelo: '#C96A2B'
+          melena: 1
+          ojos: enfado
+          boca: triste
+        con:
+        - fonendo
+        - cruzroja
+        mov: tiembla
+        fijo: 1
+      - p: billete
+        x: 420
+        y: 470
+        s: 0.6
+        gi: -14
+        mov: bota
+        fijo: 1
+      - p: billete
+        x: 300
+        y: 330
+        s: 0.6
+        gi: 8
+        mov: bota
+        fijo: 1
+    - dibujo: libre
+      fondo: biblioteca
+      en: miralo
+      piezas:
+      - p: persona
+        x: 540
+        y: 850
+        s: 1
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          boca: triste
+        con:
+        - birrete
+      - p: letra
+        x: 250
+        y: 520
+        s: 1
+        txt: '?'
+        tam: 320
+        mov: balancea
+      - p: letra
+        x: 830
+        y: 520
+        s: 1
+        txt: '?'
+        tam: 320
+        f: azul
+        mov: balancea
+- texto: Mercadona sube los sueldos un seis y medio por ciento. ¡Y encima le suma el IPC!
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mercadona
+    - seis
+    - ipc
+    planos:
+    - dibujo: libre
+      fondo: plato
+      confeti: encima
+      piezas:
+      - p: caja
+        x: 540
+        y: 800
+        s: 1.35
+        de: abajo
+      - p: flecha
+        x: 880
+        y: 470
+        s: 1
+        a: seis
+        mov: bota
+      - p: chapa
+        x: 440
+        y: 330
+        s: 1
+        txt: +6,5 %
+        f: verde
+        tam: 170
+        a: seis
+        chispas: 1
+      - p: sello
+        x: 540
+        y: 1140
+        s: 0.62
+        gi: -5
+        txt: + EL IPC
+        a: encima
+- texto: Un cajero nuevo pasará de mil ochocientos euros brutos al mes. Y con cuatro años, roza los dos mil quinientos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mil
+    - cuatro
+    - quinientos
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: persona
+        x: 290
+        y: 860
+        s: 0.85
+        o:
+          ropa: '#fff'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+        con:
+        - delantal
+        saluda: 1
+      - p: pila
+        x: 760
+        y: 1130
+        s: 1.05
+        e: 1847
+        txt: 1.847 €
+        a: mil
+      - p: chapa
+        x: 290
+        y: 250
+        s: 1
+        txt: NUEVO
+        f: azul
+        tam: 84
+    - dibujo: libre
+      fondo: playa
+      en: con
+      piezas:
+      - p: persona
+        x: 290
+        y: 860
+        s: 0.85
+        o:
+          ropa: '#fff'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: chulo
+        con:
+        - delantal
+        habla: 1
+      - p: pila
+        x: 760
+        y: 1130
+        s: 1.05
+        e: 2499
+        txt: 2.499 €
+        a: roza
+      - p: chapa
+        x: 290
+        y: 250
+        s: 1
+        txt: 4 AÑOS
+        f: verde
+        tam: 84
+- texto: Y ahora, agárrate.
+  tono: susurro
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agarrate
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1250
+        s: 1.35
+        o:
+          ojos: sorpresa
+          izq: 150
+          der: 150
+        mov: tiembla
+- texto: 'Auxiliar de enfermería, en Madrid: unos mil setecientos.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - auxiliar
+    - mil
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: hospital
+        x: 300
+        y: 560
+        s: 0.75
+      - p: persona
+        x: 300
+        y: 900
+        s: 0.75
+        o:
+          ropa: '#fff'
+          pant: '#fff'
+          pelo: '#2B2333'
+          melena: 1
+        con:
+        - cruzroja
+        - fonendo
+      - p: pila
+        x: 770
+        y: 1130
+        s: 1.05
+        e: 1721
+        f: coral
+        txt: 1.721 €
+        a: unos
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: AUXILIAR
+        tam: 100
+- texto: ¿Y el que te lleva en ambulancia? En Extremadura, unos mil seiscientos cincuenta de base.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ambulancia
+    - extremadura
+    - mil
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: ambulancia
+        x: 350
+        y: 960
+        s: 0.95
+        de: izq
+      - p: persona
+        x: 330
+        y: 600
+        s: 0.5
+        o:
+          ropa: '#FFB03A'
+          pant: '#34406B'
+          pelo: '#2B2333'
+        con:
+        - cruzroja
+        habla: 1
+      - p: pila
+        x: 850
+        y: 1130
+        s: 0.95
+        e: 1657
+        f: coral
+        txt: 1.657 €
+        a: unos
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: AMBULANCIA
+        tam: 100
+- texto: ¿Y el que apaga incendios en el monte? El sueldo base ronda los mil seiscientos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - incendios
+    - monte
+    - mil
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: fuego
+        x: 200
+        y: 1010
+        s: 1
+        fijo: 1
+      - p: fuego
+        x: 420
+        y: 1060
+        s: 0.7
+        fijo: 1
+      - p: persona
+        x: 360
+        y: 780
+        s: 0.85
+        o:
+          ropa: '#FFC83D'
+          pant: '#4F7A4A'
+          pelo: '#7A4A2B'
+          ojos: enfado
+        con:
+        - cascoB
+      - p: pila
+        x: 820
+        y: 1130
+        s: 1
+        e: 1625
+        f: coral
+        txt: 1.625 €
+        a: ronda
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: BOMBERO FORESTAL
+        tam: 100
+- texto: ¿Y la enfermera? Si empieza en un centro de salud de Madrid, unos dos mil trescientos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - enfermera
+    - empieza
+    - dos
+    planos:
+    - dibujo: libre
+      fondo: pasillo
+      piezas:
+      - p: persona
+        x: 290
+        y: 860
+        s: 0.9
+        o:
+          ropa: '#8FD0FF'
+          pant: '#8FD0FF'
+          pelo: '#C96A2B'
+          melena: 1
+        con:
+        - fonendo
+        - cruzroja
+        habla: 1
+      - p: pila
+        x: 780
+        y: 1130
+        s: 1.05
+        e: 2344
+        f: coral
+        txt: 2.344 €
+        a: unos
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ENFERMERA NUEVA
+        tam: 100
+- texto: Menos que ese cajero.
+  tono: golpe
+  tarjeta:
+    kind: dibujo
+    clave:
+    - menos
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: pila
+        x: 300
+        y: 1080
+        s: 1.2
+        e: 2499
+        txt: 2.499 €
+        pie: CAJERO|4 AÑOS
+        a: 0.02
+      - p: pila
+        x: 780
+        y: 1080
+        s: 1.2
+        e: 2344
+        f: coral
+        txt: 2.344 €
+        pie: ENFERMERA|NUEVA
+        a: 0.1
+- texto: Ojo, un bombero de ciudad suele ganar bastante más.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - bombero
+    - mas
+    planos:
+    - dibujo: libre
+      fondo: estadio
+      piezas:
+      - p: persona
+        x: 400
+        y: 840
+        s: 1.02
+        o:
+          ropa: '#34406B'
+          pant: '#34406B'
+          pelo: '#2B2333'
+          ojos: chulo
+          md:
+          - 200
+          - -230
+          cd:
+          - 220
+          - -40
+        con:
+        - cascoB
+        habla: 1
+      - p: trofeo
+        x: 790
+        y: 560
+        s: 0.8
+        a: ganar
+        mov: bota
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 1190
+        s: 1
+        txt: BOMBERO DE CIUDAD
+        f: azul
+        tam: 84
+- texto: 'Así que dime: ¿cobra mucho el cajero, o cobran poco los demás?'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mucho
+    - poco
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: balanza
+        x: 540
+        y: 800
+        s: 1.45
+        mov: balancea
+      - p: chapa
+        x: 270
+        y: 1130
+        s: 1
+        txt: ¿MUCHO?
+        f: verde
+        tam: 84
+        a: mucho
+      - p: chapa
+        x: 800
+        y: 1130
+        s: 1
+        txt: ¿POCO?
+        f: coral
+        tam: 84
+        a: poco
+- texto: Te leo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - leo
+    planos:
+    - dibujo: comenta
+      fondo: plato
+portada:
+  texto: ¿QUIÉN COBRA MÁS?
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: ciudad
+    texto: ¿QUIÉN|COBRA MÁS?
+    piezas:
+    - p: persona
+      x: 290
+      y: 830
+      s: 1.02
+      o:
+        ropa: '#fff'
+        pant: '#3B3E63'
+        pelo: '#7A4A2B'
+        melena: 1
+        ojos: chulo
+        md:
+        - 150
+        - -240
+        cd:
+        - 210
+        - -50
+      con:
+      - delantal
+    - p: persona
+      x: 800
+      y: 840
+      s: 1.02
+      o:
+        ropa: '#8FD0FF'
+        pant: '#8FD0FF'
+        pelo: '#C96A2B'
+        melena: 1
+        ojos: enfado
+        boca: triste
+      con:
+      - fonendo
+      - cruzroja
+    - p: billete
+      x: 430
+      y: 440
+      s: 0.65
+      gi: -14
+    - p: billete
+      x: 300
+      y: 290
+      s: 0.65
+      gi: 8
+pie: 'Un cajero de Mercadona con 4 años va a cobrar más que una enfermera que empieza 🛒🩺
+
+
+  Y espera a ver la ambulancia 🚑
+
+
+  ¿Cobra MUCHO el cajero o cobran POCO los demás? 👇'
+descripcion: 'Sueldos brutos al mes, con las pagas repartidas en 12 meses y sin pluses de noches o festivos. Mercadona: cifras de 2027 con la subida del 6,5 %, sin contar el IPC. El resto: tablas de 2026 (bomberos forestales, base del convenio de 2024). Cambian según la comunidad y la antigüedad.'
+fuentes:
+- Deia, 18-dic-2026 (subida del 6,5 % más IPC; 1.734,23 € en 12 pagas) — https://www.deia.eus/economia/2026/12/18/mercadona-subira-sueldos-6-5-11870669.html
+- Iberoeconomía (1.846,95 € y 2.499,12 € en 2027) — https://www.iberoeconomia.es/mercados/mercadona-elevara-los-salarios-hasta-casi-un-11-en-2027-un-cajero-podra-cobrar-mas-de-1-900-euros-al-mes/
+- 'Enfermera, atención primaria Madrid: 28.129,16 €/año — https://redopositor.com/blog/es-tabla-salarial-sermas-2026/'
+- 'Auxiliar (TCAE) Madrid: 1.529 €/mes + 2 pagas de 1.152 € — https://calculadornomina.es/funcionarios/tcae/madrid/'
+- 'Técnico de ambulancia, Extremadura: 19.890 €/año de base — https://essaeformacion.com/sueldo-tecnico-emergencias-sanitarias'
+- 'Bombero forestal, base del convenio Tragsa/BRIF: 19.498,56 €/año — https://cuantocobras.com/sueldo-bombero-forestal/'
+- 'Bombero de ciudad: de 37.300 €/año en Granada — https://formacion.ninja/blog/cuanto-cobra-un-bombero'
