@@ -1,0 +1,138 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S013
+titulos:
+- 'Vaya Congreso: ¿qué mandan Cayetana y Pepa Millán?'
+- ¿Cuándo empiezan a gobernar PP y Vox?
+- Pepa Millán es vicepresidenta, pero no del Gobierno
+hashtags:
+- '#congreso'
+- '#españa'
+- '#politica'
+comentario: ¿Sabías que era vicepresidenta del Congreso y no del Gobierno? 👇
+escenas:
+- texto: ¡Vaya Congreso de guapas vamos a tener! Cayetana y Pepa Millán. ¿Pero sabes lo que mandan? No te líes.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - guapas
+    - cayetana
+    - pepa
+    - mandan
+    planos:
+    - dibujo: guapas
+    - dibujo: cabeza
+      en: pero
+- texto: Cayetana Álvarez de Toledo, del PP, es la presidenta del Congreso. Salió con ciento ochenta y seis votos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - presidenta
+    - votos
+    planos:
+    - dibujo: presidenta
+- texto: 'Pepa Millán, de Vox, es vicepresidenta, pero ojo: del Congreso, no del Gobierno.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - pepa
+    - millan
+    - vicepresidenta
+    - gobierno
+    planos:
+    - dibujo: puertas
+- texto: ¿Y cuándo empiezan a gobernar PP y Vox? Aún no.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - gobernar
+    - aun
+    planos:
+    - dibujo: sillon
+- texto: Primero el Rey habla con los partidos, y se espera para el veintiocho y el veintinueve.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - rey
+    - veintiocho
+    - veintinueve
+    planos:
+    - dibujo: rey
+- texto: Después Feijóo necesita ciento setenta y seis votos, y PP y Vox suman más.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - feijoo
+    - votos
+    - suman
+    planos:
+    - dibujo: escanos
+- texto: ¿Qué día? Se habla de enero, pero no hay fecha oficial.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - enero
+    - oficial
+    planos:
+    - dibujo: enero
+- texto: ¿Y Vox entrará en el Gobierno? Dice que votará a Feijóo, pero lo otro no está decidido.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - entrara
+    - votara
+    - decidido
+    planos:
+    - dibujo: entrara
+- texto: Hasta entonces sigue el Gobierno de antes, en funciones.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - antes
+    - funciones
+    planos:
+    - dibujo: funciones
+- texto: ¿Y tú, sabías quién mandaba en el Congreso? Dímelo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - sabias
+    - comentarios
+    planos:
+    - dibujo: comenta
+portada:
+  texto: VAYA CONGRESO
+  dibujos:
+  - dibujo: guapas
+    texto: ¡VAYA|CONGRESO!
+    fondo: rosa
+  - dibujo: sillon
+    texto: ¿CUÁNDO|EMPIEZAN?
+    fondo: sol
+  - dibujo: puertas
+    texto: ¿VICEPRESIDENTA|DE QUÉ?
+    fondo: crema
+pie: 'Vaya Congreso nos ha quedado 😎 ¿Pero sabes quién manda qué?
+
+
+  🔨 Cayetana es la presidenta del Congreso
+
+  🏛️ Pepa Millán es vicepresidenta… del Congreso, no del Gobierno
+
+  👑 Falta que el Rey hable con los partidos
+
+  🗳️ Y la votación, que aún no tiene fecha oficial
+
+
+  Mándaselo a quien siempre dice «yo de política no me entero» 😅'
+descripcion: 'Qué falta para que haya nuevo Gobierno en España, explicado fácil y sin opinar. Datos a 23 de diciembre de 2026: las fechas pueden cambiar.'
+fuentes:
+- Infobae/agencias, 23-dic-2026 — Cayetana Álvarez de Toledo, presidenta del Congreso con 186 votos (PP 133, Vox 52, UPN 1)
+- Infobae/agencias, La Región, El Debate y Libertad Digital, 23-dic-2026 — Pepa Millán, vicepresidenta primera del Congreso
+- Infobae, 22-dic-2026, y moncloa.com, 20-dic-2026 — consultas del Rey previstas el 28 y 29 de diciembre (sin confirmar por la Casa del Rey)
+- elnacional.cat, 23-dic-2026 — calendario de investidura abierto; el PP la situaba en enero
+- COPE, El Debate, OKdiario y The Objective, 22-dic-2026 — Vox garantiza su voto; sin decidir si entra en el Gobierno
+- Constitución Española, arts. 99 y 101 (boe.es) — 176 votos en la primera votación; Gobierno en funciones
