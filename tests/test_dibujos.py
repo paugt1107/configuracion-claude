@@ -18,7 +18,9 @@ def test_guiones_usan_dibujos_que_existen():
     import yaml
 
     js = Path("clipfactory/escena3d/dibujos/escenas.js").read_text(encoding="utf-8")
-    hay = set(re.findall(r"^  (\w+)\(t, w, d(?:, q)?\)", js, re.M))
+    hay = set(re.findall(r"^  (\w+)\(t, w, d(?:, q)?\)", js, re.M)) | set(re.findall(r"^E\.(\w+) = ", js, re.M))
+    piezas, extras = (set(re.findall(r"(?:^  |, )(\w+): \((?:t|\)|k)", js.split(f"const {n} = {{")[1].split("\n};")[0], re.M)) for n in ("PIEZA", "EXTRA"))
+    decorados = set(re.findall(r"^  (\w+): \(", Path("clipfactory/escena3d/dibujos/decorados.js").read_text(encoding="utf-8"), re.M))
     for f in Path("canal-youtube/guiones").glob("S*.yaml"):
         for e in yaml.safe_load(f.read_text(encoding="utf-8")).get("escenas") or []:
             t = e.get("tarjeta") or {}
@@ -27,6 +29,12 @@ def test_guiones_usan_dibujos_que_existen():
             planos = t.get("planos") or [{"dibujo": t.get("escena")}]
             for p in planos:
                 assert p.get("foto") or p.get("video") or p["dibujo"] in hay, f"{f.name}: falta el dibujo {p}"
+                assert p.get("fondo", "noche") in decorados, f"{f.name}: falta el fondo {p['fondo']}"
+                for z in p.get("piezas") or []:
+                    assert z["p"] in piezas and set(z.get("con") or []) <= extras, f"{f.name}: falta la pieza {z}"
+                    for k in ("a", "z"):  # la palabra que la hace entrar o salir se dice en la frase
+                        if isinstance(z.get(k), str):
+                            assert short_job.cortes_de({"ini": 0, "planos": [{"en": z[k]}], "palabras": [{"w": w, "a": i, "b": i} for i, w in enumerate(e["texto"].split())]})
             ws = [{"w": w, "a": i, "b": i + 0.9} for i, w in enumerate(e["texto"].replace("cien mil", "100.000").split())]
             cortes = short_job.cortes_de({"ini": 0, "planos": planos, "palabras": ws})  # falla si una palabra no se dice
             assert cortes == sorted(cortes), f"{f.name}: planos desordenados en «{e['texto']}»"
