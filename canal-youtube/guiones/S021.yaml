@@ -1,0 +1,477 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S021
+arranque: NO LO|MUERDAS
+titulos:
+- ¿Para qué sirve el agujero del tapón del boli?
+- El agujero del boli que puede salvarte la vida
+- El secreto del tapón de tu boli
+hashtags:
+- '#curiosidades'
+- '#boli'
+- '#sabiasque'
+comentario: ¿Eres de los que muerden el tapón? Confiesa 👇
+escenas:
+- texto: ¿Sabes para qué sirve el agujero del tapón del boli? Te puede salvar la vida. Míralo antes de morderlo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agujero
+    - vida
+    - morderlo
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: persona
+        x: 330
+        y: 830
+        s: 1
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 210
+          - -250
+          cd:
+          - 210
+          - -40
+        habla: 1
+        mov: tiembla
+        fijo: 1
+      - p: tapon
+        x: 760
+        y: 640
+        s: 1.35
+        mov: balancea
+        fijo: 1
+      - p: chapa
+        x: 540
+        y: 205
+        s: 1
+        txt: ¿Y ESTE AGUJERO?
+        tam: 92
+        fijo: 1
+    - dibujo: libre
+      fondo: noche
+      en: te
+      piezas:
+      - p: rayo
+        x: 540
+        y: 700
+        s: 1
+      - p: tapon
+        x: 540
+        y: 760
+        s: 1.6
+        mov: flota
+      - p: corona
+        x: 540
+        y: 330
+        s: 1
+        a: 0.05
+    - dibujo: libre
+      fondo: pasillo
+      en: miralo
+      piezas:
+      - p: persona
+        x: 540
+        y: 830
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          cara: '#A9D66B'
+          boca: triste
+          mi:
+          - -30
+          - -130
+          ci:
+          - -200
+          - -60
+          md:
+          - 30
+          - -130
+          cd:
+          - 200
+          - -60
+        mov: tiembla
+      - p: sello
+        x: 540
+        y: 300
+        s: 0.8
+        gi: -6
+        txt: ¡NO MUERDAS!
+        a: morderlo
+- texto: Todos hemos tenido un boli así, y casi todos hemos mordido el tapón.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - boli
+    - mordido
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: boli
+        x: 520
+        y: 420
+        s: 1
+        gi: -8
+        de: izq
+      - p: boli
+        x: 560
+        y: 690
+        s: 1
+        gi: 5
+        f: coral
+        de: der
+        a: 0.15
+      - p: boli
+        x: 520
+        y: 960
+        s: 1
+        gi: -4
+        f: verde
+        de: izq
+        a: 0.3
+      - p: sello
+        x: 540
+        y: 690
+        s: 0.85
+        gi: -8
+        txt: ÑAM, ÑAM
+        a: mordido
+        chispas: 1
+- texto: El problema es que hay gente que se lo traga sin querer y se le queda atascado.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - traga
+    - atascado
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 400
+        y: 830
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          cara: '#A9D66B'
+          boca: triste
+          mi:
+          - -30
+          - -130
+          ci:
+          - -200
+          - -60
+          md:
+          - 30
+          - -130
+          cd:
+          - 200
+          - -60
+        mov: tiembla
+      - p: tapon
+        x: 820
+        y: 560
+        s: 0.8
+        a: traga
+        de: der
+      - p: chapa
+        x: 540
+        y: 1190
+        s: 1
+        txt: ¡ATASCADO!
+        f: coral
+        a: atascado
+        chispas: 1
+- texto: 'Por eso lleva un agujero arriba: para que pueda seguir pasando algo de aire.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agujero
+    - aire
+    planos:
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: tapon
+        x: 540
+        y: 860
+        s: 1.6
+      - p: aire
+        x: 540
+        y: 480
+        s: 1.35
+        a: pasando
+        fijo: 1
+      - p: chapa
+        x: 250
+        y: 420
+        s: 1
+        txt: AIRE
+        f: azul
+        a: aire
+      - p: flecha
+        x: 820
+        y: 470
+        s: 0.8
+        gi: -100
+        a: agujero
+- texto: Y lo dice la propia marca, BIC.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - marca
+    - bic
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: gallina
+        x: 360
+        y: 1240
+        s: 1
+        o:
+          gafas: 1
+      - p: periodico
+        x: 780
+        y: 640
+        s: 0.95
+        gi: 6
+        txt: LO DICE BIC
+        a: marca
+        de: der
+- texto: 'No es un capricho: hay una norma internacional de seguridad para los tapones.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - norma
+    - seguridad
+    planos:
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: mundo
+        x: 540
+        y: 520
+        s: 1
+        mov: flota
+      - p: tapon
+        x: 250
+        y: 980
+        s: 0.7
+        a: tapones
+      - p: tapon
+        x: 830
+        y: 980
+        s: 0.7
+        f: coral
+        a: tapones
+      - p: sello
+        x: 540
+        y: 800
+        s: 0.8
+        gi: -6
+        txt: SEGURIDAD
+        f: verde
+        a: seguridad
+        chispas: 1
+- texto: O llevan agujero, o son tan grandes que no caben por la garganta.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agujero
+    - grandes
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: tapon
+        x: 250
+        y: 900
+        s: 0.7
+        a: agujero
+      - p: chapa
+        x: 250
+        y: 1130
+        s: 1
+        txt: CON AGUJERO
+        tam: 62
+        a: agujero
+      - p: tapon
+        x: 730
+        y: 780
+        s: 1.75
+        f: coral
+        a: grandes
+        de: abajo
+      - p: chapa
+        x: 730
+        y: 1210
+        s: 1
+        txt: GIGANTE
+        tam: 80
+        f: coral
+        a: grandes
+- texto: ¿Y el otro agujerito, el del lateral del boli? Ese iguala la presión del aire para que la tinta baje bien.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agujerito
+    - presion
+    - tinta
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: boli
+        x: 560
+        y: 680
+        s: 1.15
+        gi: 0
+      - p: flecha
+        x: 480
+        y: 460
+        s: 0.8
+        gi: 180
+        a: agujerito
+        mov: bota
+      - p: chapa
+        x: 540
+        y: 230
+        s: 1
+        txt: ¿Y ESTE OTRO?
+        a: agujerito
+    - dibujo: libre
+      fondo: atardecer
+      en: ese
+      piezas:
+      - p: boli
+        x: 540
+        y: 800
+        s: 1.15
+        gi: 50
+        mov: flota
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: LA TINTA BAJA
+        f: azul
+        a: tinta
+- texto: Ojo, que el agujero ayuda, pero no hace milagros. Así que deja de morderlo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - milagros
+    - morderlo
+    planos:
+    - dibujo: libre
+      fondo: pasillo
+      piezas:
+      - p: gallina
+        x: 400
+        y: 1240
+        s: 1.1
+        o:
+          ojos: normal
+      - p: tapon
+        x: 830
+        y: 700
+        s: 1
+        gi: 10
+      - p: cruz
+        x: 830
+        y: 700
+        s: 1.1
+        a: deja
+        chispas: 1
+- texto: Y mándaselo al que te devuelve los bolis mordidos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mandaselo
+    - mordidos
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 330
+        y: 840
+        s: 1
+        o:
+          ropa: '#FF9A3D'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: chulo
+          md:
+          - 230
+          - -120
+          cd:
+          - 210
+          - 0
+        habla: 1
+      - p: boli
+        x: 790
+        y: 560
+        s: 0.62
+        gi: -60
+        a: bolis
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: TOMA, TU BOLI
+        a: devuelve
+portada:
+  texto: ¿Y ESTE AGUJERO?
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: habitacion
+    texto: ¿Y ESTE|AGUJERO?
+    piezas:
+    - p: persona
+      x: 330
+      y: 860
+      s: 1.1
+      o:
+        ropa: '#23B99A'
+        pant: '#4A4668'
+        pelo: '#2B2333'
+        md:
+        - 210
+        - -250
+        cd:
+        - 210
+        - -40
+        hab: 0.8
+    - p: tapon
+      x: 780
+      y: 660
+      s: 1.5
+      gi: 8
+pie: 'Lo has mordido mil veces y no sabías para qué era ese agujero 🖊️😳
+
+
+  Mándaselo al que te devuelve los bolis mordidos 😂
+
+  ¿Tú también lo muerdes? 👇'
+descripcion: Por qué los tapones de los bolis llevan un agujero, según BIC y la norma ISO 11540.
+fuentes:
+- Yahoo/Snopes (cita a BIC) — https://www.yahoo.com/lifestyle/fact-check-posts-claim-ballpoint-180000251.html
+- Mental Floss — https://www.mentalfloss.com/article/545682/surprising-reason-why-pen-caps-have-tiny-holes-top
+- Make Tech Easier (ISO 11540) — https://maketecheasier.com/bic-cristal-cap-hole-iso-11540/

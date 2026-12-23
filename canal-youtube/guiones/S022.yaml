@@ -1,0 +1,417 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S022
+arranque: NO ES|EL AGUA
+titulos:
+- ¿Por qué se te arrugan los dedos en el agua?
+- Tus dedos se arrugan a propósito
+- 'No es el agua: el secreto de los dedos arrugados'
+hashtags:
+- '#curiosidades'
+- '#cuerpohumano'
+- '#sabiasque'
+comentario: ¿Cuánto tardas tú en la ducha? Sin mentir 👇
+escenas:
+- texto: ¿Sabes por qué se te arrugan los dedos en el agua? No es por el agua. Míralo antes de ducharte.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - dedos
+    - agua
+    - 'no'
+    planos:
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: manota
+        x: 540
+        y: 740
+        s: 1.18
+        mov: tiembla
+        fijo: 1
+    - dibujo: libre
+      fondo: habitacion
+      en: 'no'
+      piezas:
+      - p: banera
+        x: 540
+        y: 960
+        s: 1.15
+      - p: sello
+        x: 540
+        y: 480
+        s: 0.95
+        gi: -7
+        txt: ¡MENTIRA!
+        a: por
+        chispas: 1
+    - dibujo: cabeza
+      en: miralo
+- texto: Casi todo el mundo cree que la piel se hincha porque chupa agua.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mundo
+    - chupa
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 300
+        y: 830
+        s: 0.95
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: chulo
+        habla: 1
+      - p: globo
+        x: 640
+        y: 280
+        s: 0.95
+        txt: ES DEL AGUA,|HOMBRE
+        lado: -1
+      - p: manota
+        x: 790
+        y: 800
+        s: 0.75
+        a: piel
+      - p: cruz
+        x: 640
+        y: 280
+        s: 1.1
+        a: chupa
+- texto: Pues hace casi un siglo, unos médicos vieron algo rarísimo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - siglo
+    - rarisimo
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1.02
+        o:
+          ropa: '#fff'
+          pant: '#4A4668'
+          pelo: '#C9C6D6'
+          boca: sonrisa
+          md:
+          - 190
+          - -260
+          cd:
+          - 220
+          - -60
+        con:
+        - bigote
+        habla: 1
+      - p: letra
+        x: 210
+        y: 560
+        s: 1
+        txt: '?'
+        tam: 360
+        a: rarisimo
+        mov: balancea
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: '1936'
+        a: siglo
+        tam: 130
+- texto: A los pacientes con los nervios de la mano dañados no se les arrugaban los dedos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - nervios
+    - 'no'
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: manota
+        x: 290
+        y: 780
+        s: 0.85
+      - p: manota
+        x: 790
+        y: 780
+        s: 0.85
+        lisa: 1
+        manga: coral
+        a: nervios
+        de: der
+      - p: chapa
+        x: 290
+        y: 1190
+        s: 1
+        txt: NORMAL
+        tam: 72
+      - p: chapa
+        x: 790
+        y: 1190
+        s: 1
+        txt: SIN ARRUGAS
+        f: coral
+        tam: 66
+        a: arrugaban
+- texto: O sea, que la orden la da tu cuerpo. Los nervios encogen los vasos sanguíneos y la piel se pliega.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - orden
+    - nervios
+    - pliega
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: rayo
+        x: 540
+        y: 640
+        s: 1
+        f: sol
+      - p: cerebro
+        x: 540
+        y: 640
+        s: 1.5
+        mov: flota
+      - p: globo
+        x: 540
+        y: 250
+        s: 0.95
+        txt: ¡ARRUGAOS!
+        a: orden
+    - dibujo: libre
+      fondo: espacio
+      en: encogen
+      piezas:
+      - p: manota
+        x: 540
+        y: 810
+        s: 1.08
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: ES UNA ORDEN
+        f: verde
+        a: pliega
+- texto: ¿Y para qué? Una teoría dice que funciona como el dibujo de una rueda.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - teoria
+    - rueda
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: manota
+        x: 290
+        y: 800
+        s: 0.85
+      - p: letra
+        x: 555
+        y: 830
+        s: 1
+        txt: '='
+        tam: 220
+        a: como
+      - p: rueda
+        x: 800
+        y: 790
+        s: 1.05
+        a: dibujo
+        de: der
+- texto: El agua se escapa por los surcos y agarras mejor.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agua
+    - agarras
+    planos:
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: manota
+        x: 540
+        y: 800
+        s: 1.08
+      - p: aire
+        x: 540
+        y: 330
+        s: 1.2
+        fijo: 1
+      - p: sello
+        x: 540
+        y: 960
+        s: 0.75
+        gi: -5
+        txt: AGARRE TOTAL
+        f: verde
+        a: agarras
+- texto: En un experimento, la gente cogía canicas mojadas más rápido con los dedos arrugados.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - canicas
+    - rapido
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: persona
+        x: 290
+        y: 840
+        s: 0.95
+        o:
+          ropa: '#FF9A3D'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+          md:
+          - 260
+          - -40
+          cd:
+          - 230
+          - 60
+        habla: 1
+      - p: uva
+        x: 620
+        y: 980
+        s: 0.8
+        a: canicas
+        de: arriba
+      - p: uva
+        x: 760
+        y: 980
+        s: 0.8
+        a: canicas
+        de: arriba
+      - p: uva
+        x: 900
+        y: 980
+        s: 0.8
+        a: canicas
+        de: arriba
+      - p: uva
+        x: 620
+        y: 830
+        s: 0.8
+        a: canicas
+        de: arriba
+      - p: uva
+        x: 760
+        y: 830
+        s: 0.8
+        a: canicas
+        de: arriba
+      - p: uva
+        x: 900
+        y: 830
+        s: 0.8
+        a: canicas
+        de: arriba
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ¡MÁS RÁPIDO!
+        f: verde
+        a: rapido
+- texto: Pero otro estudio no vio ninguna diferencia, así que todavía se discute.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ninguna
+    - discute
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: balanza
+        x: 540
+        y: 800
+        s: 1.3
+        mov: balancea
+      - p: letra
+        x: 540
+        y: 420
+        s: 1
+        txt: '?'
+        tam: 300
+        a: discute
+- texto: Etiqueta al que tarda una hora en la ducha.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - etiqueta
+    - hora
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: persona
+        x: 540
+        y: 760
+        s: 0.95
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          md:
+          - 190
+          - -250
+          cd:
+          - 220
+          - -60
+        habla: 1
+      - p: banera
+        x: 540
+        y: 1010
+        s: 1.2
+        fijo: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: 1 HORA LLEVA
+        f: coral
+        a: hora
+portada:
+  texto: NO ES EL AGUA
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: playa
+    texto: NO ES|EL AGUA
+    piezas:
+    - p: manota
+      x: 540
+      y: 740
+      s: 1.45
+pie: 'Siempre te han dicho que es por el agua. Pues no 🛁🤯
+
+
+  Lo ordena tu propio cuerpo, y puede que sirva para algo 👀
+
+
+  Etiqueta al que tarda UNA HORA en la ducha 😂'
+descripcion: 'Por qué se arrugan los dedos en el agua. Para qué sirve todavía se discute: hay estudios a favor y en contra.'
+fuentes:
+- Nature News, 2013 — https://www.nature.com/articles/nature.2013.12175
+- Scientific American — https://www.scientificamerican.com/article/water-logged-prune-fingers-grip-better/
+- PLoS One, 2014 (no ve diferencia) — https://pubmed.ncbi.nlm.nih.gov/24416318/
+- Popular Science — https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/

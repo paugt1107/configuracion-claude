@@ -1,0 +1,549 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S023
+arranque: NO|BOSTECES
+titulos:
+- Te reto a ver este vídeo sin bostezar
+- 'Reto: no bosteces'
+- ¿Por qué se contagian los bostezos?
+hashtags:
+- '#reto'
+- '#curiosidades'
+- '#sabiasque'
+comentario: ¿En qué segundo has caído? 👇
+escenas:
+- texto: ¿Aguantas este vídeo sin bostezar? Seguro que pierdes antes de treinta segundos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - bostezar
+    - pierdes
+    - treinta
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1250
+        s: 1.35
+        o:
+          ojos: cerrados
+          habla: 1.5
+          izq: 150
+          der: 60
+        mov: balancea
+        fijo: 1
+      - p: zeta
+        x: 800
+        y: 420
+        s: 1
+        fijo: 1
+    - dibujo: libre
+      fondo: plato
+      en: seguro
+      piezas:
+      - p: persona
+        x: 540
+        y: 830
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 70
+          - -190
+          cd:
+          - 210
+          - -30
+        mov: tiembla
+      - p: letra
+        x: 540
+        y: 1130
+        s: 1
+        txt: 30 s
+        tam: 230
+        a: treinta
+- texto: Empezamos flojito. Mira esta gallina.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - gallina
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1250
+        s: 1.4
+        o:
+          ojos: cerrados
+          habla: 1.5
+          izq: 150
+          der: 60
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: NIVEL 1
+        f: verde
+- texto: ¿Nada todavía? Pues ahora, un perro.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - nada
+    - perro
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: perro
+        x: 540
+        y: 760
+        s: 1.75
+        boca: 1
+        a: ahora
+        de: abajo
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: NIVEL 2
+- texto: Los bostezos se pegan. Según el estudio, les pasa a entre cuatro y siete de cada diez personas.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - pegan
+    - cuatro
+    - siete
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 165
+        y: 620
+        s: 0.42
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.95
+        a: 0.0
+      - p: persona
+        x: 353
+        y: 620
+        s: 0.42
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.95
+        a: 0.07
+      - p: persona
+        x: 541
+        y: 620
+        s: 0.42
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.95
+        a: 0.14
+      - p: persona
+        x: 729
+        y: 620
+        s: 0.42
+        o:
+          ropa: '#8B62F0'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.95
+        a: 0.21000000000000002
+      - p: persona
+        x: 917
+        y: 620
+        s: 0.42
+        o:
+          ropa: '#4C8DFF'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.8
+        a: 0.28
+      - p: persona
+        x: 165
+        y: 1040
+        s: 0.42
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.8
+        a: 0.35000000000000003
+      - p: persona
+        x: 353
+        y: 1040
+        s: 0.42
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.8
+        a: 0.42000000000000004
+      - p: persona
+        x: 541
+        y: 1040
+        s: 0.42
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: normal
+          hab: 0
+        a: 0.49000000000000005
+      - p: persona
+        x: 729
+        y: 1040
+        s: 0.42
+        o:
+          ropa: '#8B62F0'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: normal
+          hab: 0
+        a: 0.56
+      - p: persona
+        x: 917
+        y: 1040
+        s: 0.42
+        o:
+          ropa: '#4C8DFF'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: normal
+          hab: 0
+        a: 0.6300000000000001
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: DE 4 A 7 DE CADA 10
+        a: cuatro
+- texto: Y hasta se le pega a tu perro. En una prueba, veintiuno de veintinueve bostezaron al ver bostezar a una persona.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - perro
+    - veintiuno
+    - persona
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: persona
+        x: 290
+        y: 840
+        s: 0.95
+        o:
+          ropa: '#FF9A3D'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: cerrados
+          hab: 1
+      - p: perro
+        x: 760
+        y: 960
+        s: 0.95
+        z: una
+      - p: perro
+        x: 760
+        y: 960
+        s: 0.95
+        boca: 1
+        a: una
+        fijo: 1
+    - dibujo: libre
+      fondo: atardecer
+      en: veintiuno
+      piezas:
+      - p: perro
+        x: 200
+        y: 480
+        s: 0.62
+        boca: 1
+        a: 0.0
+      - p: perro
+        x: 540
+        y: 480
+        s: 0.62
+        boca: 1
+        a: 0.08
+      - p: perro
+        x: 880
+        y: 480
+        s: 0.62
+        boca: 1
+        a: 0.16
+      - p: perro
+        x: 200
+        y: 810
+        s: 0.62
+        boca: 1
+        a: 0.24
+      - p: perro
+        x: 540
+        y: 810
+        s: 0.62
+        boca: 0
+        a: 0.32
+      - p: perro
+        x: 880
+        y: 810
+        s: 0.62
+        boca: 1
+        a: 0.4
+      - p: perro
+        x: 200
+        y: 1140
+        s: 0.62
+        boca: 1
+        a: 0.48
+      - p: perro
+        x: 540
+        y: 1140
+        s: 0.62
+        boca: 1
+        a: 0.56
+      - p: perro
+        x: 880
+        y: 1140
+        s: 0.62
+        boca: 1
+        a: 0.64
+      - p: chapa
+        x: 540
+        y: 220
+        s: 1
+        txt: 21 DE 29
+        f: verde
+        a: 0.05
+        tam: 130
+- texto: ¿Por qué? Nadie lo sabe seguro. Una teoría dice que es por empatía.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - nadie
+    - empatia
+    planos:
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: cerebro
+        x: 540
+        y: 680
+        s: 1.6
+        mov: flota
+      - p: letra
+        x: 210
+        y: 440
+        s: 1
+        txt: '?'
+        tam: 300
+        f: azul
+        mov: balancea
+      - p: letra
+        x: 870
+        y: 440
+        s: 1
+        txt: '?'
+        tam: 300
+        mov: balancea
+      - p: chapa
+        x: 540
+        y: 1120
+        s: 1
+        txt: ¿EMPATÍA?
+        f: verde
+        a: empatia
+- texto: Así que, si has caído, igual es que eres buena gente.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - caido
+    - buena
+    planos:
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          boca: sonrisa
+      - p: trofeo
+        x: 860
+        y: 900
+        s: 0.7
+        a: buena
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: BUENA GENTE
+        f: verde
+        a: buena
+- texto: Último intento. Abre la boca. Despacito. Y coge aire.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ultimo
+    - boca
+    - aire
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: gallina
+        x: 260
+        y: 1240
+        s: 0.8
+        o:
+          ojos: cerrados
+          habla: 1.5
+          izq: 150
+          der: 60
+      - p: perro
+        x: 800
+        y: 1010
+        s: 0.85
+        boca: 1
+        a: boca
+      - p: persona
+        x: 540
+        y: 690
+        s: 0.8
+        o:
+          ropa: '#FF9A3D'
+          pant: '#3B3E63'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: cerrados
+          hab: 1
+        a: despacito
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: NIVEL FINAL
+        f: coral
+- texto: ¿Has bostezado? Pues has perdido. Escribe «he caído» en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - perdido
+    - caido
+    planos:
+    - dibujo: libre
+      fondo: estadio
+      piezas:
+      - p: sello
+        x: 540
+        y: 560
+        s: 1.15
+        gi: -8
+        txt: HAS PERDIDO
+        a: perdido
+        chispas: 1
+      - p: gallina
+        x: 540
+        y: 1250
+        s: 0.85
+        o:
+          ojos: feliz
+    - dibujo: comenta
+      en: escribe
+      fondo: palacio
+- texto: Y mándaselo a alguien que esté en clase.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mandaselo
+    - clase
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: cerrados
+          hab: 0.9
+      - p: zeta
+        x: 720
+        y: 420
+        s: 1.1
+        fijo: 1
+      - p: libro
+        x: 830
+        y: 980
+        s: 0.6
+        gi: 8
+        f: coral
+        txt: MATES
+        sub: TEMA 7
+portada:
+  texto: 'RETO: NO BOSTECES'
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: noche
+    texto: 'RETO: NO|BOSTECES'
+    piezas:
+    - p: gallina
+      x: 540
+      y: 1230
+      s: 1.35
+      o:
+        ojos: cerrados
+        habla: 1.5
+        izq: 150
+        der: 60
+    - p: zeta
+      x: 830
+      y: 480
+      s: 1.1
+pie: 'RETO: no bosteces 🥱
+
+
+  Tienes medio minuto
+
+  Si has caído, dilo 👇 y mándaselo a alguien que esté en clase 😂'
+descripcion: 'Por qué se contagian los bostezos: lo que se sabe y lo que no.'
+fuentes:
+- Scientific American (45-60 %) — https://www.scientificamerican.com/blog/thoughtful-animal/yawn-yawn-yawn-yawn-yawn-contagious-yawn/
+- PMC, 2022 — https://pmc.ncbi.nlm.nih.gov/articles/PMC9332820
+- National Geographic (21 de 29 perros) — https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans

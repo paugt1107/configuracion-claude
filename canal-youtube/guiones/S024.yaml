@@ -1,0 +1,410 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S024
+arranque: ¿CON QUIÉN|LAS UVAS?
+titulos:
+- ¿Con quién te comes las uvas este año?
+- Quién da las Campanadas en cada cadena
+- 'La 1, Antena 3 o Telecinco: elige'
+hashtags:
+- '#campanadas'
+- '#nochevieja'
+- '#pedroche'
+comentario: ¿La 1, Antena 3 o Telecinco? 👇
+escenas:
+- texto: ¿Con quién vas a comerte las uvas? Decide antes de que tu madre coja el mando.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - uvas
+    - madre
+    - mando
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: tele
+        x: 540
+        y: 560
+        s: 1.1
+        txt: ¿LA 1? ¿LA 3?
+        mov: tiembla
+        fijo: 1
+      - p: racimo
+        x: 250
+        y: 1010
+        s: 0.75
+        mov: balancea
+        fijo: 1
+      - p: mando
+        x: 820
+        y: 1000
+        s: 0.7
+        mov: tiembla
+        fijo: 1
+    - dibujo: libre
+      fondo: pasillo
+      en: decide
+      piezas:
+      - p: persona
+        x: 400
+        y: 830
+        s: 1.02
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: enfado
+          md:
+          - 250
+          - -170
+          cd:
+          - 210
+          - -10
+        habla: 1
+      - p: mando
+        x: 770
+        y: 560
+        s: 0.75
+        a: coja
+        mov: tiembla
+        chispas: 1
+- texto: 'En La Uno, trío nuevo: Silvia Abril, Manuel Carrasco y Jesús Vázquez, desde la Puerta del Sol.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - trio
+    - abril
+    - carrasco
+    - vazquez
+    num: 1
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: torre
+        x: 540
+        y: 560
+        s: 0.85
+      - p: persona
+        x: 200
+        y: 880
+        s: 0.8
+        o:
+          ropa: '#8B62F0'
+          pant: '#26242E'
+          pelo: '#7A4A2B'
+          melena: 1
+        a: silvia
+      - p: persona
+        x: 540
+        y: 930
+        s: 0.8
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          pelo: '#2B2333'
+          melena: 0
+        a: manuel
+      - p: persona
+        x: 880
+        y: 880
+        s: 0.8
+        o:
+          ropa: '#23B99A'
+          pant: '#26242E'
+          pelo: '#C9C6D6'
+          melena: 0
+        a: jesus
+      - p: chapa
+        x: 540
+        y: 1215
+        s: 1
+        txt: LA 1 · SOL
+        a: desde
+        tam: 88
+- texto: 'En Antena Tres y laSexta, los de siempre: Pedroche y Chicote, por undécimo año seguido.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - siempre
+    - pedroche
+    - undecimo
+    num: 2
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 330
+        y: 880
+        s: 0.95
+        o:
+          ropa: '#FFC83D'
+          pant: '#26242E'
+          pelo: '#2B2333'
+          melena: 1
+        a: pedroche
+        saluda: 1
+      - p: persona
+        x: 760
+        y: 880
+        s: 0.95
+        o:
+          ropa: '#4C8DFF'
+          pant: '#26242E'
+          pelo: '#2B2333'
+          melena: 0
+          cara: '#F7B78C'
+        a: chicote
+      - p: sello
+        x: 540
+        y: 430
+        s: 0.75
+        gi: -6
+        txt: 11 AÑOS
+        a: undecimo
+        chispas: 1
+- texto: 'Y la duda de cada año: ¿con qué vestido sale la Pedroche?'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - duda
+    - vestido
+    num: 2
+    planos:
+    - dibujo: libre
+      fondo: peluqueria
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1240
+        s: 1.15
+        o:
+          ojos: sorpresa
+      - p: letra
+        x: 210
+        y: 560
+        s: 1
+        txt: '?'
+        tam: 340
+        mov: balancea
+        a: vestido
+      - p: letra
+        x: 880
+        y: 560
+        s: 1
+        txt: '?'
+        tam: 340
+        f: azul
+        mov: balancea
+        a: vestido
+- texto: En Telecinco y Cuatro, Ion Aramendi y María Lamela.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - aramendi
+    - lamela
+    num: 3
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: persona
+        x: 330
+        y: 880
+        s: 0.95
+        o:
+          ropa: '#23B99A'
+          pant: '#26242E'
+          pelo: '#2B2333'
+          melena: 0
+        a: ion
+      - p: persona
+        x: 760
+        y: 880
+        s: 0.95
+        o:
+          ropa: '#FF6B5E'
+          pant: '#26242E'
+          pelo: '#E8C77A'
+          melena: 1
+        a: maria
+        saluda: 1
+- texto: Y ojo, que no las dan desde Madrid, sino desde Santiago de Compostela.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - madrid
+    - santiago
+    num: 3
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: mapa
+        x: 540
+        y: 760
+        s: 1.4
+      - p: sello
+        x: 540
+        y: 420
+        s: 0.7
+        gi: -5
+        txt: MADRID
+        a: madrid
+      - p: cruz
+        x: 540
+        y: 420
+        s: 1
+        a: sino
+      - p: chapa
+        x: 540
+        y: 1130
+        s: 1
+        txt: ¡SANTIAGO!
+        f: verde
+        a: santiago
+        tam: 120
+        chispas: 1
+- texto: Y si eres de TV Tres, repiten Miki Núñez y Laura Escanes.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - tres
+    - repiten
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: tele
+        x: 540
+        y: 520
+        s: 0.95
+        txt: TV3
+        f: coral
+      - p: persona
+        x: 330
+        y: 960
+        s: 0.62
+        o:
+          ropa: '#FF9A3D'
+          pant: '#26242E'
+          pelo: '#7A4A2B'
+          melena: 0
+        a: miki
+      - p: persona
+        x: 750
+        y: 960
+        s: 0.62
+        o:
+          ropa: '#8B62F0'
+          pant: '#26242E'
+          pelo: '#C96A2B'
+          melena: 1
+        a: laura
+- texto: 'Resumen: un mando, un sofá y una bronca asegurada.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mando
+    - bronca
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: persona
+        x: 250
+        y: 850
+        s: 0.92
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          ojos: enfado
+          md:
+          - 210
+          - -80
+          cd:
+          - 200
+          - 30
+        habla: 1
+      - p: persona
+        x: 830
+        y: 850
+        s: 0.92
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#7A4A2B'
+          melena: 1
+          ojos: enfado
+          mi:
+          - -210
+          - -80
+          ci:
+          - -200
+          - 30
+        habla: 1
+      - p: mando
+        x: 540
+        y: 740
+        s: 0.7
+        mov: tiembla
+      - p: sello
+        x: 540
+        y: 300
+        s: 0.8
+        gi: -6
+        txt: ¡BRONCA!
+        a: bronca
+        chispas: 1
+- texto: ¿Tú cuál pones? ¿La Uno, Antena Tres o Telecinco? Vota en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cual
+    - vota
+    planos:
+    - dibujo: comenta
+portada:
+  texto: ¿CON QUIÉN LAS UVAS?
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: habitacion
+    texto: ¿CON QUIÉN|LAS UVAS?
+    piezas:
+    - p: tele
+      x: 540
+      y: 520
+      s: 1.15
+      txt: ¿LA 1? ¿LA 3?
+    - p: racimo
+      x: 270
+      y: 1020
+      s: 0.85
+    - p: mando
+      x: 810
+      y: 1010
+      s: 0.75
+pie: 'Decide antes de que tu madre coja el mando 📺🍇
+
+
+  1️⃣ La 1: Silvia Abril, Manuel Carrasco y Jesús Vázquez
+
+  2️⃣ Antena 3 y laSexta: Pedroche y Chicote
+
+  3️⃣ Telecinco y Cuatro: Ion Aramendi y María Lamela
+
+
+  ¿Cuál se pone en tu casa? 👇'
+descripcion: Presentadores de las Campanadas 2026-2027 en las principales cadenas (anunciados a 23-dic-2026).
+fuentes:
+- Noticias de Gipuzkoa, 26-nov-2026 — https://www.noticiasdegipuzkoa.eus/vivir/television/2026/11/26/presentadores-campanadas-2026-27-principales-cadenas-television-11797275.html
+- La Región, 20-dic-2026 — https://www.laregion.es/sociedad/campanadas-2027-presenta-cadena-uvas_1_20261220-4538530.html
+- FormulaTV (La 1) — https://www.formulatv.com/noticias/jesus-vazquez-silvia-abril-manuel-carrasco-2026-138850/
