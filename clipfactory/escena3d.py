@@ -180,6 +180,24 @@ def fotos_reales(escenas: list[dict]) -> dict:
     return out
 
 
+def escudos(nombres) -> dict:
+    """Escudos de media/escudos (<nombre>.png) incrustados para el navegador. Solo para identificar al equipo del que se habla."""
+    import base64
+
+    from . import rutas
+
+    return {
+        n: "data:image/png;base64," + base64.b64encode((rutas.MEDIA / "escudos" / f"{n}.png").read_bytes()).decode()
+        for n in dict.fromkeys(nombres or [])
+    }
+
+
+def escudos_de(escenas: list[dict]) -> dict:
+    planos = [p for e in escenas for p in e.get("planos") or []]
+    agenda = ["liverpool", "chelsea", "city", "villa", "barca", "madrid"] if any(p.get("dibujo") == "agenda" for p in planos) else []
+    return escudos([n for p in planos for n in (p.get("local"), p.get("visita"), *(p.get("esc") or [])) if n] + agenda)
+
+
 def foto_dibujo(spec: dict, out: Path) -> Path:
     """Un solo fotograma de los dibujos (portadas)."""
     with tempfile.TemporaryDirectory(prefix="dib-") as tmp:
@@ -219,6 +237,7 @@ def clip(spec: dict, dur: float, out: Path, fps: int = 30, crf: int = 19, trozos
     if s.get("tipo") == "dibujos":
         s["pagina"] = "dibujos/index.html"
         s["fotos"] = fotos_reales(s["escenas"])
+        s["escudos"] = escudos_de(s["escenas"])
     if s.get("tipo") not in TIPOS:
         raise ValueError(f"Escena 3D desconocida: {s.get('tipo')} (usa {sorted(TIPOS)})")
     with tempfile.TemporaryDirectory(prefix="e3d-") as tmp:

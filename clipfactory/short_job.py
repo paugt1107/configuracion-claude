@@ -115,7 +115,7 @@ def unir_dibujos(scenes: list[dict], words: list[dict], starts: list[float], end
             {
                 "escena": sc.get("escena", ""),
                 "etiqueta": sc.get("etiqueta", ""),
-                **{k: sc[k] for k in ("planos", "num", "dato") if sc.get(k)},
+                **{k: sc[k] for k in ("planos", "num", "dato", "chapa") if sc.get(k)},
                 "clave": [re.sub(r"[^a-z0-9]", "", numeros._n(str(k))) for k in sc.get("clave") or []],
                 "ini": round(ini, 3),
                 "fin": round(fin, 3),
@@ -351,7 +351,7 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
 
         for k, c in enumerate(spec["portada"]["dibujos"], 1):
             fotos = escena3d.fotos_reales([{"planos": [{"foto": c["foto"]}]}]) if c.get("foto") else {}
-            escena3d.foto_dibujo({"portada": c, "escenas": [], "fotos": fotos}, out_dir / f"portada-{k}.png")
+            escena3d.foto_dibujo({"portada": c, "escenas": [], "fotos": fotos, "escudos": escena3d.escudos(c.get("escudos"))}, out_dir / f"portada-{k}.png")
     elif (spec.get("portada") or {}).get("reales"):  # portadas con foto real
         from . import real
 

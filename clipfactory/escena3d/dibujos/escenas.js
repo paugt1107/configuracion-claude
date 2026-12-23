@@ -192,9 +192,80 @@ Object.assign(E, {
   },
 });
 
+// ---------- fútbol: escudos (media/escudos), balón y gorro de Navidad
+const EQ = { hull: ["#F59A1F", "HULL"], liverpool: ["#D3182C", "LIVERPOOL"], newcastle: ["#2B2B33", "NEWCASTLE"], city: ["#6CB4EE", "MAN. CITY"], coventry: ["#59B5E8", "COVENTRY"], chelsea: ["#1846B8", "CHELSEA"], united: ["#D81E2A", "MAN. UNITED"], forest: ["#C8102E", "FOREST"], palace: ["#2458C5", "C. PALACE"], arsenal: ["#E3202F", "ARSENAL"], everton: ["#1D4FB4", "EVERTON"], villa: ["#7A1F45", "ASTON VILLA"], espanyol: ["#2F7FD0", "ESPANYOL"], barca: ["#A3123F", "BARÇA"], madrid: ["#F2F2F7", "REAL MADRID"], getafe: ["#2059B0", "GETAFE"] };
+const otro = (a, b) => EQ[a][0] === EQ[b][0] || ["#D3182C", "#C8102E", "#D81E2A", "#E3202F"].filter((x) => x === EQ[a][0] || x === EQ[b][0]).length > 1 || (EQ[a][0].slice(5) > "9" && EQ[b][0].slice(5) > "9" && EQ[a][0][1] < "4" && EQ[b][0][1] < "4") ? "#F7C948" : EQ[b][0];
+const escudo = (k, x, y, s = 1, gi = 0) => s <= 0.01 ? "" : g(mv(x, y, s, gi), c(0, 12, 190, T, 0), c(0, 0, 190, "#fff", 13), `<use href="#esc-${k}"/>`);
+const nombre = (k, x, y, s) => pastilla(EQ[k][1], x, y, s, T, "#fff", 50);
+const balon = (x, y, R, gi = 0) => g(mv(x, y, R / 100, gi), c(0, 0, 100, "#fff", 11), p("M0 -38 L36 -12 L22 31 L-22 31 L-36 -12Z", T, 4), ...[0, 72, 144, 216, 288].map((a) => g(`rotate(${a})`, p("M0 -38 V-68", "none", 8), p("M-24 -93 L0 -68 L24 -93 Q0 -101 -24 -93Z", T, 3))));
+const gorro = (x, y, s, gi = 0, t = 0) => g(mv(x, y, s, gi), p(`M-130 0 C-110 -150 -10 -210 90 -170 C150 -150 ${190 + onda(t, 1.5) * 10} -90 180 -30 C140 -90 110 -90 130 0Z`, C.coral), c(182 + onda(t, 1.5) * 10, -14, 36, "#fff"), r(-156, -34, 312, 68, 34, "#fff"));
+const nieve = (t, n = 26) => { let o = ""; for (let i = 0; i < n; i++) o += `<circle cx="${azar(i) * 1080 + onda(t, 0.5, i) * 30}" cy="${(azar(i + 9) * 1920 + t * (170 + azar(i + 4) * 160)) % 1960 - 20}" r="${8 + azar(i + 2) * 12}" fill="#fff"/>`; return o; };
+const cesped = (y) => `<rect y="${y}" width="1080" height="${1920 - y}" fill="#4FBF6B"/>` + [0, 2, 4].map((i) => `<path d="M${i * 216 - 90} 1920 L${330 + i * 90 - 20} ${y} h70 L${i * 216 + 170} 1920Z" fill="#45B061"/>`).join("") + p(`M-10 ${y} H1090`, "none", 10);
+const hora = (h, x, y, k, t, tam = 120) => k <= 0.01 ? "" : g(mv(x, y, k * (1 + onda(t, 2.2) * 0.03), -3), r(-tam * 1.75, -tam * 0.72, tam * 3.5, tam * 1.44, 46, C.sol, 12), txt(h, 0, tam * 0.37, tam * 1.05));
+Object.assign(E, {
+  // sin fútbol en Navidad: la gallina con gorro y el balón pinchado
+  sinfutbol(t, w, d) {
+    const a = 1 - 0.18 * Math.abs(onda(t, 0.7));
+    return nieve(t) + sombra(540, 1262, 360) + gallina({ x: 540, y: 1250, s: 1.15, t, habla: habla(t + S0), ojos: t % 1.6 > 1.45 ? "cerrados" : "normal", mira: [0.1, 0.9], izq: 14 + onda(t, 0.8) * 5, der: 14 - onda(t, 0.8) * 5, giro: onda(t, 0.5) * 4, ceja: -1 }) + gorro(540 + onda(t, 0.5) * 48, 545, 1.05, -6 + onda(t, 0.5) * 4, t) +
+      g(`translate(850 1200) scale(${1.06 + (1 - a) * 0.4} ${a * 0.6})`, balon(0, 0, 130, 14)) + pastilla("PFFF…", 900, 1010 - ((t * 60) % 60), 0.9, "#fff", T, 54) + pastilla("¿SIN FÚTBOL?", 540, 330, muelle(t, 0.25, 0.4), C.coral, "#fff", 96);
+  },
+  // ¡MENTIRA!: balonazo contra la pantalla
+  mentira(t, w, d) {
+    const k = lim(t / 0.24), R = mez(20, 330, k * k), gol = t > 0.24 ? Math.exp(-(t - 0.24) * 7) : 0; let gr = "";
+    if (t > 0.24) for (let i = 0; i < 11; i++) { const a = i * 0.571 + 0.2, L = 560 + azar(i) * 420; gr += p(`M${540 + Math.cos(a) * 300} ${760 + Math.sin(a) * 300} L${540 + Math.cos(a + 0.09) * L * 0.75} ${760 + Math.sin(a + 0.09) * L * 0.75} L${540 + Math.cos(a) * L} ${760 + Math.sin(a) * L}`, "none", 9); }
+    return rayos(540, 760, 1500, t * 6, C.sol, 0.9) + gr + g(`translate(${onda(t, 23) * 34 * gol} ${onda(t, 19) * 26 * gol})`, balon(540, 760, R * (1 + gol * 0.12), t * 200)) + (t > 0.24 ? g(mv(540, 780, 1 + gol * 1.2, -7), r(-470, -135, 940, 270, 46, C.coral, 16), txt("¡MENTIRA!", 0, 66, 184, "#fff")) : "") + chispas(540, 760, t, 0.24, 20, 640);
+  },
+  // calendario donde van cayendo los escudos
+  agenda(t, w, d) {
+    const L = [[26, "liverpool"], [27, "chelsea"], [28, ""], [29, "city"], [30, "villa"], [31, ""], [1, ""], [2, "barca"], [3, "madrid"]], ke = muelle(t, 0, 0.4); let o = "", n = 0;
+    L.forEach(([dia, k], i) => { const x = -280 + (i % 3) * 280, y = -150 + Math.floor(i / 3) * 270, a = 0.12 + n * Math.min(0.13, (d * 0.6) / 6); if (k) n++; o += r(x - 126, y - 120, 252, 240, 24, k ? "#FFF1C9" : "#F3F1F8", 7) + (k && t > a ? escudo(k, x, y + 8, 0.52 * muelle(t, a, 0.35) * (1 + 0.8 * Math.exp(-(t - a) * 12)), onda(t, 1, i) * 6) + g(`translate(${x - 88} ${y - 82})`, c(0, 0, 40, C.coral, 7), txt(dia, 0, 17, 48, "#fff")) : txt(dia, x, y + 34, 100, k ? T : "#C9C4D8")); });
+    return rayos(540, 780, 1400, t * 3, "#fff", 0.45) + g(mv(540, 700, ke, onda(t, 0.7) * 1.4), r(-450, -430, 900, 970, 50, "#fff", 13), `<path d="M-443 -385 a42 42 0 0 1 42 -38 h802 a42 42 0 0 1 42 38 v92 h-886Z" fill="${C.coral}"/>`, txt("FÚTBOL EN NAVIDAD", 0, -330, 78, "#fff"), o);
+  },
+  // choque de escudos. q = {local, visita, h, forma, di}: h entra con la palabra «di»
+  partido(t, w, d, q) {
+    const A = q.local, B = q.visita, ca = EQ[A][0], cb = otro(A, B), kh = muelle(t, q.di ? w(q.di, 0.6) - 0.05 : 0.45, 0.4), z = 0.2, im = t > z ? Math.exp(-(t - z) * 8) : 0, sac = `translate(${onda(t, 21) * 20 * im} ${onda(t, 17) * 16 * im})`;
+    if (q.forma === "campo") { // los escudos con piernas se pasan el balón
+      const f = (t * 1.25) % 1, ida = Math.floor(t * 1.25) % 2 === 0, bx = mez(ida ? 330 : 750, ida ? 750 : 330, f), by = 1120 - Math.sin(f * Math.PI) * 330;
+      const jug = (k, x, dir, col) => { const chut = (ida === (dir > 0)) ? Math.exp(-f * 6) : 0, b = Math.abs(onda(t, 2.5, x)) * 22 * (1 - chut), K = muelle(t, dir > 0 ? 0 : 0.1, 0.4), X = x - dir * 500 * (1 - K); return sombra(X, 1216, 150) + miembros([[[[X - 60, 960 - b], [X - 64, 1080], [X - 60, 1190]], 46, col], [[[X + 60, 960 - b], [X + 64 + dir * 70 * chut, 1080 - 30 * chut], [X + 60 + dir * 150 * chut, 1190 - 90 * chut]], 46, col], [[[X - 170, 770 - b], [X - 230, 790 - b], [X - 235, 700 - b + onda(t, 3) * 22]], 40, C.piel], [[[X + 170, 770 - b], [X + 230, 790 - b], [X + 235, 700 - b - onda(t, 3) * 22]], 40, C.piel]]) + e(X - 48, 1196, 46, 25, T, 0) + e(X + 72 + dir * 150 * chut, 1196 - 90 * chut, 46, 25, T, 0) + escudo(k, X, 770 - b, 0.98, dir * chut * -9); };
+      return `<rect width="1080" height="1920" fill="#9ADCF7"/>` + `<g opacity=".9">${[...Array(16)].map((_, i) => c(i * 74, 1010 - Math.abs(onda(t, 1.6, i * 2)) * 24, 40, [ca, cb, "#fff"][i % 3], 6)).join("")}</g>` + cesped(1040) + jug(A, 285, 1, ca) + jug(B, 795, -1, cb) + balon(bx, by, 62, t * 420) + nombre(A, 285, 530, muelle(t, 0.15, 0.35)) + nombre(B, 795, 530, muelle(t, 0.25, 0.35)) + hora(q.h, 540, 1232, kh, t, 92);
+    }
+    if (q.forma === "vertical") { // uno cae de arriba y otro sube de abajo
+      const k = suave(t / z), pul = 1 + 0.05 * Math.abs(onda(t, 1.4));
+      return `<rect width="1080" height="1920" fill="${ca}"/>` + p("M-20 960 L420 800 L380 900 L1100 640 V1940 H-20Z", cb, 16, "#fff") + `<g opacity=".5">${rayos(540, 820, 1500, t * 5, "#fff", 0.35)}</g>` + g(sac, escudo(A, mez(-300, 315, k), 630, 1.18 * pul, -8 + onda(t, 1.2) * 4), escudo(B, mez(1380, 765, k), 1030, 1.18 * pul, 8 - onda(t, 1.2) * 4)) + nombre(A, 755, 560, muelle(t, 0.22, 0.35)) + nombre(B, 300, 1130, muelle(t, 0.32, 0.35)) + hora(q.h, 540, 830, kh, t, 118) + chispas(540, 830, t, z, 18, 620);
+    }
+    const k = suave(t / z), ch = 1 + im * 0.18; // choque
+    return `<rect width="1080" height="1920" fill="${ca}"/>` + p("M620 -20 L460 1940 H1100 V-20Z", cb, 16, "#fff") + `<g opacity=".5">${rayos(540, 740, 1500, t * 5, "#fff", 0.35)}</g>` +
+      persona(200, 1130 - Math.abs(onda(t, 1.9)) * 46, 0.82, 4, t, { brazo: 1, boca: "abierta", ropa: ca === "#F2F2F7" ? "#fff" : ca }) + persona(880, 1130 - Math.abs(onda(t, 1.9, 1.4)) * 46, 0.82, 9, t, { brazo: 1, boca: "abierta", ropa: cb }) +
+      g(sac, escudo(A, mez(-260, 272, k), 690, 1.2 * ch, -6 + onda(t, 1.1) * 4), escudo(B, mez(1340, 808, k), 690, 1.2 * ch, 6 - onda(t, 1.1) * 4)) + (t > z ? balon(540, 690 - Math.abs(onda(t, 1.3)) * 60, 74 * muelle(t, z, 0.35), t * 260) : "") + nombre(A, 272, 960, muelle(t, 0.25, 0.35)) + nombre(B, 808, 960, muelle(t, 0.32, 0.35)) + hora(q.h, 540, 1165, kh, t, 104) + chispas(540, 690, t, z, 18, 560);
+  },
+  // día 28: la cena familiar, con el partido en el móvil por debajo de la mesa
+  cena(t, w, d) {
+    const k = muelle(t, 0, 0.4), v = w("familia", 0.7);
+    return nieve(t, 14) + persona(180, 830, 1.05, 3, t, { boca: Math.abs(onda(t, 2.4)) > 0.5 ? "abierta" : "sonrisa", mira: 1 }) + persona(900, 830, 1.05, 5, t, { boca: Math.abs(onda(t, 2, 1)) > 0.5 ? "abierta" : "sonrisa", mira: -1 }) + g(mv(0, 0, 1), gallina({ x: 540, y: 1190, s: 0.98 * k, t, habla: 0, mira: [0, 1], izq: 20, der: 20, ceja: 0.5, ojos: t > v ? "feliz" : "normal" })) + gorro(540, 590, 0.9 * k, -5, t) +
+      p("M-20 1010 H1100 V1960 H-20Z", "#fff") + p("M-20 1010 H1100 V1060 Q1010 1100 920 1060 T740 1060 T560 1060 T380 1060 T200 1060 T20 1060 L-20 1060Z", C.coral) + e(190, 1005, 130, 30, "#E9E5F2") + p("M90 990 C90 900 290 900 290 990Z", "#D98B45") + p("M280 950 L330 915", "none", 24, "#fff") + e(890, 1005, 120, 28, "#E9E5F2") + p("M820 990 C830 930 950 930 960 990Z", "#8A4B1F") + p("M826 968 C850 920 930 920 954 968 Q930 990 910 968 Q890 992 870 968 Q850 988 826 968Z", "#fff", 7) +
+      g(mv(540, 1185, 0.98 * muelle(t, 0.15, 0.4), onda(t, 1.1) * 3), r(-190, -110, 380, 220, 30, T), r(-166, -92, 332, 184, 12, "#4FBF6B", 0), p("M0 -92 V92", "none", 6, "#fff"), c(0, 0, 40, "none", 6, "#fff"), balon(onda(t, 0.8) * 130, onda(t, 1.3) * 50, 22, t * 400)) + pastilla("¿ME ESCUCHAS?", 292, 470, muelle(t, 0.35, 0.35), "#fff", T, 62) + pastilla("SÍ, SÍ…", 860, 500, muelle(t, Math.max(0.6, v), 0.35), C.sol, T, 66);
+  },
+  // tres horas que caen seguidas, cada una con su balón
+  triple(t, w, d) {
+    const H = [["15:00", C.coral], ["17:30", C.verde], ["20:00", C.morado]];
+    return rayos(540, 800, 1500, t * 6, "#fff", 0.45) + H.map(([h, f], i) => { const a = 0.05 + i * Math.min(0.32, d * 0.2), k = lim((t - a) / 0.16), go = t > a + 0.16 ? Math.exp(-(t - a - 0.16) * 9) : 0, y = 580 + i * 250; return k <= 0 ? "" : g(mv(mez(i % 2 ? 1700 : -700, 540, k), y, 1 + go * 0.25, (i % 2 ? 3 : -3) + onda(t, 1, i) * 1.5), r(-400, -100, 800, 200, 100, f, 13), balon(-300, 0, 84, t * 240), txt(h, 90, 62, 176, "#fff")); }).join("") + chispas(540, 1080, t, 0.05 + 2 * Math.min(0.32, d * 0.2) + 0.16, 18, 600);
+  },
+  // la Liga vuelve: arranca la hoja del calendario
+  vuelve(t, w, d) {
+    const a = Math.min(0.45, d * 0.35), k = tramo(t, a, 0.4), hoja = (m, n, f) => r(-300, -330, 600, 660, 44, "#fff", 13) + `<path d="M-293 -290 a36 36 0 0 1 36 -33 h514 a36 36 0 0 1 36 33 v112 h-586Z" fill="${f}"/>` + txt(m, 0, -212, 112, "#fff") + txt(n, 0, 210, 400);
+    return rayos(540, 780, 1400, t * 4, "#fff", 0.5) + g(mv(540, 760, 1 + 0.12 * Math.exp(-Math.max(0, t - a) * 5) * (t > a ? 1 : 0), onda(t, 0.8) * 2), hoja("ENERO", "2", C.verde)) + (k < 1 ? g(`translate(${540 - k * 900} ${760 - k * 700}) rotate(${-k * 70})`, hoja("DIC", "31", C.coral)) : "") + (t > a ? balon(880, 1010 - Math.abs(onda(t, 1.2)) * 190, 96, t * 200) + pastilla("¡VUELVE LA LIGA!", 540, 1200, muelle(t, a + 0.1, 0.4), C.coral, "#fff", 88) + confeti(t, a, 40) : "");
+  },
+  // pelea por el mando
+  mando(t, w, d) {
+    const x = 540 + onda(t, 1.6) * 70, gi = onda(t, 1.6) * 7;
+    return rayos(540, 760, 1400, t * 2, "#fff", 0.45) + g(`rotate(${gi} ${x} 760)`, mano({ x: x - 245, y: 780, giro: 0, s: 1.15, pose: "puno", manga: C.azul }), g(mv(x, 760, 1.1), r(-270, -86, 540, 172, 60, T), c(-190, 0, 44, C.coral, 0), ...[-80, 0, 80, 160].flatMap((u) => [c(u, -34, 24, "#fff", 0), c(u, 34, 24, C.sol, 0)])), g(`translate(${x + 245} 0) scale(-1 1)`, mano({ x: 0, y: 780, giro: 0, s: 1.15, pose: "puno", manga: C.verde }))) + pastilla("¡ES MÍO!", 270, 470, muelle(t, 0.15, 0.35) * (1 + onda(t, 3) * 0.04), C.coral, "#fff", 84) + pastilla("¡HAY FÚTBOL!", 770, 1110, muelle(t, 0.4, 0.35) * (1 + onda(t, 3, 1) * 0.04), C.verde, "#fff", 76);
+  },
+});
+
 const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo,
   cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo,
-  llora: C.lila, anios: C.menta, neandertal: "#FFD9A0", todos: C.cielo, cuentas: C.crema, quince: C.menta, comenta: C.cielo, pizarra: C.crema };
+  llora: C.lila, anios: C.menta, neandertal: "#FFD9A0", todos: C.cielo, cuentas: C.crema, quince: C.menta, comenta: C.cielo, pizarra: C.crema,
+  sinfutbol: "#A9D8F5", mentira: C.sol, agenda: C.menta, partido: C.cielo, cena: "#C9B8F5", vuelve: C.cielo, mando: C.lila, triple: C.sol };
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando
 
@@ -237,13 +308,14 @@ function capa(q, l) { // pegatinas encima de la foto
   if (q.anillo) { const [x, y, R] = q.anillo, k = muelle(l, 0.08, 0.4); o += `<circle cx="${x}" cy="${y}" r="${R * k * (1 + onda(l, 2.5) * 0.04)}" fill="none" stroke="${T}" stroke-width="30"/><circle cx="${x}" cy="${y}" r="${R * k * (1 + onda(l, 2.5) * 0.04)}" fill="none" stroke="${C.sol}" stroke-width="16"/>`; }
   if (q.moneda) { const [x, y, R] = q.moneda, u = lim(l / 1.6), al = Math.sin(u * Math.PI); o += moneda(x, y - al * 330, R, u * 6, true); }
   for (const b of q.textos || []) o += g(`rotate(${b.r || -4} ${b.x} ${b.y})`, pastilla(b.t, b.x, b.y, muelle(l, b.s || 0.05, 0.32) * (1 + onda(l, 2) * 0.02), C[b.f] || C.coral, b.f === "sol" ? T : "#fff", b.tam || 84));
+  if (q.esc) q.esc.forEach((n, i) => { const a = 0.05 + i * 0.16, x = q.esc.length > 1 ? (i ? 790 : 290) : 540; o += escudo(n, x + (i ? 1 : -1) * 600 * (1 - lim((l - a) / 0.16)) * (q.esc.length > 1 ? 1 : 0), q.ey || 760, 1.1 * (1 + 0.5 * Math.exp(-Math.max(0, l - a) * 11)), onda(l, 1.1, i * 2) * 6); });
   return o;
 }
 const NUM = [C.coral, C.azul, C.verde, C.morado, C.naranja];
 function numero(s, t) { // chapa con el puesto y barra de avance: siempre se sabe por dónde va
   if (!s.num) return ""; const pri = S.escenas.find((q) => q.num === s.num), l = t - pri.ini, k = muelle(l, 0, 0.45), n = S.escenas.reduce((a, q) => Math.max(a, q.num || 0), 0), gr = 1 + 0.9 * Math.exp(-Math.max(0, l) * 7); let o = "";
-  for (let i = 1; i <= n; i++) o += r(540 + (i - (n + 1) / 2) * 118 - 50, 108, 100, 20, 10, i < s.num ? NUM[i - 1] : i === s.num ? NUM[i - 1] : "#fff", 6);
-  return o + g(mv(540, 232, k * gr, onda(t, 0.9) * 5), c(0, 0, 82, NUM[(s.num - 1) % 5]), txt(s.num, 0, 40, 116, "#fff")) + (s.dato ? pastilla(s.dato, 540, 374, muelle(t - s.ini, s.num === pri.num && s === pri ? 0.35 : 0, 0.4), "#fff", T, 54) : "");
+  for (let i = 1; i <= n; i++) o += r(540 + (i - (n + 1) / 2) * 118 - 50, 108, 100, 20, 10, i <= s.num ? NUM[(i - 1) % 5] : "#fff", 6);
+  return o + g(mv(540, 232, k * gr, onda(t, 0.9) * 5), c(0, 0, 82, NUM[(s.num - 1) % 5]), txt(s.chapa || s.num, 0, String(s.chapa || "").length > 1 ? 36 : 40, String(s.chapa || "").length > 1 ? 98 : 116, "#fff")) + (s.dato ? pastilla(s.dato, 540, 374, muelle(t - s.ini, s.num === pri.num && s === pri ? 0.35 : 0, 0.4), "#fff", T, 54) : "");
 }
 function plano(s, t) { // corte vigente de la escena
   const L = s.planos.map((q) => ({ ...q, t: typeof q.en === "string" ? cuando(s)(q.en, 0.5, q.vez || 1) - 0.08 : (q.en || 0) })), l = t - s.ini; let i = 0; L.forEach((q, n) => { if (l >= q.t) i = n; });
@@ -256,12 +328,14 @@ function pinta(s, t) {
   else {
     for (let i = 0; i < 15; i++) { const x = azar(i + 31) * 1080 + onda(t, 0.12, i) * 40, y = (azar(i + 77) * 1920 + t * 16) % 2000 - 40; m += `<circle cx="${x}" cy="${y}" r="${14 + azar(i) * 46}" fill="#fff" opacity="${osc ? 0.05 : 0.3}"/>`; }
     const z = pl ? 1 + 0.06 * Math.exp(-l * 13) : 1;
-    m = `<rect width="1080" height="1920" fill="${f}"/>` + m + `<g transform="translate(540 850) scale(${z}) translate(-540 -850)">` + E[nom](l, cuando({ ...s, ini, fin }), fin - ini) + "</g>";
+    m = `<rect width="1080" height="1920" fill="${f}"/>` + m + `<g transform="translate(540 850) scale(${z}) translate(-540 -850)">` + E[nom](l, cuando({ ...s, ini, fin }), fin - ini, pl ? pl.q : {}) + "</g>";
   }
   const destello = pl && t > 0.1 ? 0.55 * Math.exp(-l * 22) : 0;
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+  futbol: () => `<rect width="1080" height="1920" fill="#D3182C"/>` + p("M620 -20 L460 1940 H1100 V-20Z", "#1846B8", 18, "#fff") + rayos(540, 760, 1500, 0.3, "#fff", 0.25) + escudo("liverpool", 262, 560, 1.22, -8) + escudo("chelsea", 818, 560, 1.22, 8) + escudo("barca", 262, 1050, 1.22, 7) + escudo("madrid", 818, 1050, 1.22, -7) + balon(540, 805, 150, 20) + gorro(540, 672, 0.8, -8),
+  gorro: () => nieve(1, 40) + gallina({ x: 540, y: 1330, s: 1.36, t: 0.6, habla: 0.9, ojos: "sorpresa", izq: 150, der: 150, ceja: 1 }) + gorro(540, 500, 1.25, -8) + balon(870, 1180, 130, 20),
   avatar: () => `<rect width="1080" height="1920" fill="${C.sol}"/>` + rayos(540, 540, 1200, 0, "#fff", 0.35) + gallina({ x: 540, y: 1500, s: 1.9, t: 0.6, habla: 0.9, ojos: "normal", izq: 20, der: 20, ceja: 1 }),
   neandertal: () => `<rect width="1080" height="1920" fill="#FFD9A0"/>` + g("translate(-60 -70) scale(1.1)", E.neandertal(0.8, () => 0, 2)), // portadas: gesto grande de la gallina + dos líneas
   gallina: () => gallina({ x: 540, y: 1330, s: 1.42, t: 0.6, habla: 0.9, ojos: "sorpresa", izq: 150, der: 150, ceja: 1 }),
@@ -290,4 +364,8 @@ window.frame = (t) => {
   svg.innerHTML = h + frase(t, claro && k > 0.6);
 };
 await Promise.all(["700 80px Fredoka", "600 80px Fredoka"].map((f) => document.fonts.load(f, "Aá¿¡1")));
+for (const [k, u] of Object.entries(S.escudos || {})) { // viven fuera del svg que se repinta: siempre decodificados
+  const m = new Image(); m.src = u; await m.decode();
+  document.body.insertAdjacentHTML("beforeend", `<svg width="0" height="0"><image id="esc-${k}" href="${u}" x="-138" y="-138" width="276" height="276"/></svg>`);
+}
 await cargaFotos(); prepara(); window.LISTO = true;

@@ -1,0 +1,243 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S010
+titulos:
+- Todos los partidazos de esta Navidad (con hora)
+- ¿Navidad sin fútbol? Guárdate estos 9 partidos
+- 'Fútbol en Navidad 2026: Liverpool, City, Arsenal, Barça y Madrid'
+hashtags:
+- '#futbol'
+- '#premierleague'
+- '#laliga'
+comentario: ¿Cuál no te pierdes? Yo ya he avisado en casa 👇
+escenas:
+- texto: ¿Crees que en Navidad no hay fútbol? Mentira. Guárdate estos partidos o te los pierdes.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mentira
+    - partidos
+    planos:
+    - dibujo: sinfutbol
+    - dibujo: mentira
+      en: mentira
+    - dibujo: agenda
+      en: guardate
+- texto: El veintiséis, el Liverpool visita al Hull a las seis y media.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - liverpool
+    - hull
+    planos:
+    - dibujo: partido
+      local: hull
+      visita: liverpool
+      h: '18:30'
+      di: seis
+      forma: campo
+    num: 1
+    chapa: '26'
+    dato: SÁBADO
+- texto: Y a las nueve, Newcastle contra Manchester City.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - newcastle
+    - city
+    planos:
+    - dibujo: partido
+      local: newcastle
+      visita: city
+      h: '21:00'
+      di: nueve
+      forma: vertical
+    num: 1
+    chapa: '26'
+    dato: SÁBADO
+- texto: El veintisiete hay triple sesión.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - triple
+    planos:
+    - dibujo: triple
+    num: 2
+    chapa: '27'
+    dato: DOMINGO
+- texto: Coventry Chelsea a las tres, Manchester United Nottingham Forest a las cinco y media y Crystal Palace Arsenal a las ocho.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - chelsea
+    - united
+    - arsenal
+    planos:
+    - dibujo: partido
+      local: coventry
+      visita: chelsea
+      h: '15:00'
+      di: tres
+    - dibujo: partido
+      local: united
+      visita: forest
+      h: '17:30'
+      di: cinco
+      forma: vertical
+      en: manchester
+    - dibujo: partido
+      local: palace
+      visita: arsenal
+      h: '20:00'
+      di: ocho
+      forma: campo
+      en: crystal
+    num: 2
+    chapa: '27'
+    dato: DOMINGO
+- texto: El veintiocho descansas y le haces caso a tu familia.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - familia
+    planos:
+    - dibujo: cena
+    num: 3
+    chapa: '28'
+    dato: LUNES
+- texto: El veintinueve, Everton Manchester City a las nueve y cuarto.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - everton
+    - city
+    planos:
+    - dibujo: partido
+      local: everton
+      visita: city
+      h: '21:15'
+      di: nueve
+    num: 4
+    chapa: '29'
+    dato: MARTES
+- texto: 'Y el treinta, partidazo: Aston Villa Liverpool a la misma hora.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - partidazo
+    - liverpool
+    planos:
+    - dibujo: partido
+      local: villa
+      visita: liverpool
+      h: '21:15'
+      di: misma
+      forma: vertical
+    num: 5
+    chapa: '30'
+    dato: MIÉRCOLES
+- texto: '¿Y la Liga? Vuelve el dos de enero y con derbi: Espanyol Barça a las nueve de la noche.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - liga
+    - derbi
+    - barca
+    planos:
+    - dibujo: vuelve
+    - dibujo: partido
+      local: espanyol
+      visita: barca
+      h: '21:00'
+      di: nueve
+      en: derbi
+    num: 6
+    chapa: '2'
+    dato: SÁBADO · ENERO
+- texto: Y el tres, Real Madrid Getafe a las cuatro y cuarto.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - madrid
+    - getafe
+    planos:
+    - dibujo: partido
+      local: madrid
+      visita: getafe
+      h: '16:15'
+      di: cuatro
+      forma: campo
+    num: 7
+    chapa: '3'
+    dato: DOMINGO · ENERO
+- texto: Etiqueta al que nunca te deja el mando. ¿Cuál no te pierdes?
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mando
+    - cual
+    planos:
+    - dibujo: mando
+    - dibujo: comenta
+      en: cual
+portada:
+  texto: SÍ HAY FÚTBOL
+  dibujos:
+  - dibujo: futbol
+    texto: ¿SIN FÚTBOL?|MENTIRA
+    escudos:
+    - liverpool
+    - chelsea
+    - barca
+    - madrid
+  - dibujo: gorro
+    texto: SÍ HAY|FÚTBOL
+    fondo: menta
+  - dibujo: gorro
+    texto: 9 PARTIDOS|EN NAVIDAD
+    fondo: sol
+pie: 'Tu familia: «en Navidad no hay fútbol». Tú: 😏
+
+
+  📌 Guárdatelo (hora peninsular):
+
+  26 dic · Hull-Liverpool 18:30 | Newcastle-City 21:00
+
+  27 dic · Coventry-Chelsea 15:00 | United-Forest 17:30 | Palace-Arsenal 20:00
+
+  29 dic · Everton-City 21:15
+
+  30 dic · Aston Villa-Liverpool 21:15
+
+  2 ene · Espanyol-Barça 21:00
+
+  3 ene · Real Madrid-Getafe 16:15
+
+
+  Etiqueta al que nunca te deja el mando 😂'
+descripcion: 'Los partidos que no te puedes perder esta Navidad, en hora peninsular española:
+
+
+  - 26 dic: Hull City-Liverpool (18:30) y Newcastle-Manchester City (21:00)
+
+  - 27 dic: Coventry-Chelsea (15:00), Manchester United-Nottingham Forest (17:30) y Crystal Palace-Arsenal (20:00)
+
+  - 29 dic: Everton-Manchester City (21:15)
+
+  - 30 dic: Aston Villa-Liverpool (21:15)
+
+  - 2 ene: Espanyol-Barcelona (21:00)
+
+  - 3 ene: Real Madrid-Getafe (16:15)
+
+
+  Horarios consultados el 23 de diciembre de 2026; pueden cambiar. Canal no oficial, sin relación con los clubes ni con las ligas.'
+fuentes:
+- bwin.es y futbolporlatele.com (dic-2026) — Boxing Day, hora peninsular
+- dragonfootball.co.uk (dic-2026) — 26 y 27 dic, hora británica (+1 h)
+- fanbanter.co.uk y wheresthematch.com — Everton-Man. City, 29 dic, 20:15 GMT
+- liverpoolfc.com — Aston Villa-Liverpool, 30 dic, 20:15 GMT
+- COPE (5-dic-2026) y 101tv — jornada 18 de LaLiga, 2 al 4 de enero
