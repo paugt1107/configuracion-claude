@@ -1,0 +1,584 @@
+{
+ "words": [
+  {
+   "text": "¿Tus",
+   "start": 0.06,
+   "end": 0.185
+  },
+  {
+   "text": "stickers",
+   "start": 0.196,
+   "end": 0.53
+  },
+  {
+   "text": "todavía",
+   "start": 0.541,
+   "end": 0.864
+  },
+  {
+   "text": "no",
+   "start": 0.875,
+   "end": 0.983
+  },
+  {
+   "text": "hablan?",
+   "start": 0.994,
+   "end": 1.36
+  },
+  {
+   "text": "Mira",
+   "start": 1.446,
+   "end": 1.757
+  },
+  {
+   "text": "cómo",
+   "start": 1.767,
+   "end": 1.983
+  },
+  {
+   "text": "se",
+   "start": 1.994,
+   "end": 2.112
+  },
+  {
+   "text": "hace",
+   "start": 2.123,
+   "end": 2.285
+  },
+  {
+   "text": "antes",
+   "start": 2.295,
+   "end": 2.543
+  },
+  {
+   "text": "de",
+   "start": 2.554,
+   "end": 2.619
+  },
+  {
+   "text": "que",
+   "start": 2.629,
+   "end": 2.716
+  },
+  {
+   "text": "te",
+   "start": 2.726,
+   "end": 2.791
+  },
+  {
+   "text": "lo",
+   "start": 2.802,
+   "end": 2.888
+  },
+  {
+   "text": "mande",
+   "start": 2.899,
+   "end": 3.136
+  },
+  {
+   "text": "tu",
+   "start": 3.147,
+   "end": 3.233
+  },
+  {
+   "text": "cuñado.",
+   "start": 3.244,
+   "end": 3.761
+  },
+  {
+   "text": "Abre",
+   "start": 3.856,
+   "end": 4.104
+  },
+  {
+   "text": "un",
+   "start": 4.115,
+   "end": 4.212
+  },
+  {
+   "text": "chat,",
+   "start": 4.222,
+   "end": 4.47
+  },
+  {
+   "text": "entra",
+   "start": 4.636,
+   "end": 4.83
+  },
+  {
+   "text": "en",
+   "start": 4.84,
+   "end": 4.894
+  },
+  {
+   "text": "los",
+   "start": 4.905,
+   "end": 5.024
+  },
+  {
+   "text": "stickers",
+   "start": 5.034,
+   "end": 5.465
+  },
+  {
+   "text": "y",
+   "start": 5.476,
+   "end": 5.519
+  },
+  {
+   "text": "dale",
+   "start": 5.53,
+   "end": 5.702
+  },
+  {
+   "text": "a",
+   "start": 5.713,
+   "end": 5.756
+  },
+  {
+   "text": "crear.",
+   "start": 5.767,
+   "end": 6.22
+  },
+  {
+   "text": "Elige",
+   "start": 6.286,
+   "end": 6.634
+  },
+  {
+   "text": "una",
+   "start": 6.645,
+   "end": 6.774
+  },
+  {
+   "text": "foto.",
+   "start": 6.785,
+   "end": 7.162
+  },
+  {
+   "text": "Por",
+   "start": 7.276,
+   "end": 7.424
+  },
+  {
+   "text": "ejemplo,",
+   "start": 7.435,
+   "end": 7.834
+  },
+  {
+   "text": "la",
+   "start": 7.981,
+   "end": 8.067
+  },
+  {
+   "text": "peor",
+   "start": 8.078,
+   "end": 8.304
+  },
+  {
+   "text": "que",
+   "start": 8.315,
+   "end": 8.412
+  },
+  {
+   "text": "tengas",
+   "start": 8.423,
+   "end": 8.703
+  },
+  {
+   "text": "de",
+   "start": 8.714,
+   "end": 8.789
+  },
+  {
+   "text": "tu",
+   "start": 8.8,
+   "end": 8.886
+  },
+  {
+   "text": "amigo.",
+   "start": 8.897,
+   "end": 9.328
+  },
+  {
+   "text": "Y",
+   "start": 9.426,
+   "end": 9.578
+  },
+  {
+   "text": "ahora",
+   "start": 9.589,
+   "end": 9.837
+  },
+  {
+   "text": "toca",
+   "start": 9.848,
+   "end": 10.074
+  },
+  {
+   "text": "el",
+   "start": 10.085,
+   "end": 10.149
+  },
+  {
+   "text": "botón",
+   "start": 10.16,
+   "end": 10.429
+  },
+  {
+   "text": "de",
+   "start": 10.44,
+   "end": 10.505
+  },
+  {
+   "text": "las",
+   "start": 10.516,
+   "end": 10.666
+  },
+  {
+   "text": "ondas.",
+   "start": 10.677,
+   "end": 11.151
+  },
+  {
+   "text": "Aquí",
+   "start": 11.236,
+   "end": 11.512
+  },
+  {
+   "text": "está",
+   "start": 11.523,
+   "end": 11.717
+  },
+  {
+   "text": "la",
+   "start": 11.728,
+   "end": 11.814
+  },
+  {
+   "text": "magia.",
+   "start": 11.825,
+   "end": 12.288
+  },
+  {
+   "text": "Puedes",
+   "start": 12.406,
+   "end": 12.698
+  },
+  {
+   "text": "grabar",
+   "start": 12.709,
+   "end": 12.989
+  },
+  {
+   "text": "tu",
+   "start": 12.999,
+   "end": 13.096
+  },
+  {
+   "text": "voz,",
+   "start": 13.107,
+   "end": 13.344
+  },
+  {
+   "text": "meter",
+   "start": 13.444,
+   "end": 13.681
+  },
+  {
+   "text": "un",
+   "start": 13.692,
+   "end": 13.767
+  },
+  {
+   "text": "audio",
+   "start": 13.778,
+   "end": 14.036
+  },
+  {
+   "text": "o",
+   "start": 14.047,
+   "end": 14.101
+  },
+  {
+   "text": "ponerle",
+   "start": 14.112,
+   "end": 14.457
+  },
+  {
+   "text": "un",
+   "start": 14.467,
+   "end": 14.564
+  },
+  {
+   "text": "efecto.",
+   "start": 14.575,
+   "end": 15.017
+  },
+  {
+   "text": "Tienes",
+   "start": 15.126,
+   "end": 15.532
+  },
+  {
+   "text": "hasta",
+   "start": 15.542,
+   "end": 15.812
+  },
+  {
+   "text": "diez",
+   "start": 15.822,
+   "end": 16.016
+  },
+  {
+   "text": "segundos.",
+   "start": 16.027,
+   "end": 16.652
+  },
+  {
+   "text": "Recorta",
+   "start": 16.756,
+   "end": 17.227
+  },
+  {
+   "text": "y",
+   "start": 17.238,
+   "end": 17.303
+  },
+  {
+   "text": "envía.",
+   "start": 17.313,
+   "end": 17.766
+  },
+  {
+   "text": "Pero",
+   "start": 17.866,
+   "end": 18.102
+  },
+  {
+   "text": "ojo,",
+   "start": 18.112,
+   "end": 18.403
+  },
+  {
+   "text": "que",
+   "start": 18.474,
+   "end": 18.531
+  },
+  {
+   "text": "no",
+   "start": 18.542,
+   "end": 18.661
+  },
+  {
+   "text": "suena",
+   "start": 18.671,
+   "end": 18.919
+  },
+  {
+   "text": "solo.",
+   "start": 18.93,
+   "end": 19.361
+  },
+  {
+   "text": "Hay",
+   "start": 19.436,
+   "end": 19.641
+  },
+  {
+   "text": "que",
+   "start": 19.652,
+   "end": 19.738
+  },
+  {
+   "text": "tocarlo.",
+   "start": 19.749,
+   "end": 20.277
+  },
+  {
+   "text": "¿No",
+   "start": 20.376,
+   "end": 20.576
+  },
+  {
+   "text": "te",
+   "start": 20.587,
+   "end": 20.673
+  },
+  {
+   "text": "sale",
+   "start": 20.684,
+   "end": 20.878
+  },
+  {
+   "text": "el",
+   "start": 20.889,
+   "end": 20.954
+  },
+  {
+   "text": "botón?",
+   "start": 20.964,
+   "end": 21.417
+  },
+  {
+   "text": "Actualiza",
+   "start": 21.496,
+   "end": 22.037
+  },
+  {
+   "text": "WhatsApp",
+   "start": 22.047,
+   "end": 22.381
+  },
+  {
+   "text": "y",
+   "start": 22.392,
+   "end": 22.424
+  },
+  {
+   "text": "paciencia,",
+   "start": 22.435,
+   "end": 22.963
+  },
+  {
+   "text": "que",
+   "start": 23.054,
+   "end": 23.106
+  },
+  {
+   "text": "está",
+   "start": 23.117,
+   "end": 23.31
+  },
+  {
+   "text": "llegando",
+   "start": 23.321,
+   "end": 23.655
+  },
+  {
+   "text": "poco",
+   "start": 23.666,
+   "end": 23.882
+  },
+  {
+   "text": "a",
+   "start": 23.892,
+   "end": 23.935
+  },
+  {
+   "text": "poco.",
+   "start": 23.946,
+   "end": 24.388
+  },
+  {
+   "text": "Y",
+   "start": 24.476,
+   "end": 24.591
+  },
+  {
+   "text": "no",
+   "start": 24.602,
+   "end": 24.709
+  },
+  {
+   "text": "metas",
+   "start": 24.72,
+   "end": 24.979
+  },
+  {
+   "text": "tu",
+   "start": 24.99,
+   "end": 25.076
+  },
+  {
+   "text": "cuenta",
+   "start": 25.087,
+   "end": 25.334
+  },
+  {
+   "text": "en",
+   "start": 25.345,
+   "end": 25.41
+  },
+  {
+   "text": "webs",
+   "start": 25.421,
+   "end": 25.647
+  },
+  {
+   "text": "raras,",
+   "start": 25.658,
+   "end": 26.024
+  },
+  {
+   "text": "que",
+   "start": 26.094,
+   "end": 26.153
+  },
+  {
+   "text": "no",
+   "start": 26.164,
+   "end": 26.261
+  },
+  {
+   "text": "hace",
+   "start": 26.271,
+   "end": 26.422
+  },
+  {
+   "text": "falta.",
+   "start": 26.433,
+   "end": 26.907
+  },
+  {
+   "text": "Mándaselo",
+   "start": 26.986,
+   "end": 27.573
+  },
+  {
+   "text": "al",
+   "start": 27.584,
+   "end": 27.659
+  },
+  {
+   "text": "que",
+   "start": 27.67,
+   "end": 27.778
+  },
+  {
+   "text": "siempre",
+   "start": 27.789,
+   "end": 28.09
+  },
+  {
+   "text": "te",
+   "start": 28.101,
+   "end": 28.177
+  },
+  {
+   "text": "envía",
+   "start": 28.187,
+   "end": 28.446
+  },
+  {
+   "text": "audios",
+   "start": 28.457,
+   "end": 28.726
+  },
+  {
+   "text": "de",
+   "start": 28.737,
+   "end": 28.823
+  },
+  {
+   "text": "cinco",
+   "start": 28.834,
+   "end": 29.103
+  },
+  {
+   "text": "minutos.",
+   "start": 29.114,
+   "end": 29.675
+  }
+ ]
+}

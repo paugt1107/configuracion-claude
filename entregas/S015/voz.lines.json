@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Tus stickers todavía no hablan? Mira cómo se hace antes de que te lo mande tu cuñado.",
+   "start": 0.06,
+   "end": 3.761,
+   "style": "narracion"
+  },
+  {
+   "text": "Abre un chat, entra en los stickers y dale a crear.",
+   "start": 3.856,
+   "end": 6.22,
+   "style": "narracion"
+  },
+  {
+   "text": "Elige una foto. Por ejemplo, la peor que tengas de tu amigo.",
+   "start": 6.286,
+   "end": 9.328,
+   "style": "narracion"
+  },
+  {
+   "text": "Y ahora toca el botón de las ondas. Aquí está la magia.",
+   "start": 9.426,
+   "end": 12.288,
+   "style": "narracion"
+  },
+  {
+   "text": "Puedes grabar tu voz, meter un audio o ponerle un efecto.",
+   "start": 12.406,
+   "end": 15.017,
+   "style": "narracion"
+  },
+  {
+   "text": "Tienes hasta diez segundos. Recorta y envía.",
+   "start": 15.126,
+   "end": 17.766,
+   "style": "narracion"
+  },
+  {
+   "text": "Pero ojo, que no suena solo. Hay que tocarlo.",
+   "start": 17.866,
+   "end": 20.277,
+   "style": "narracion"
+  },
+  {
+   "text": "¿No te sale el botón? Actualiza WhatsApp y paciencia, que está llegando poco a poco.",
+   "start": 20.376,
+   "end": 24.388,
+   "style": "narracion"
+  },
+  {
+   "text": "Y no metas tu cuenta en webs raras, que no hace falta.",
+   "start": 24.476,
+   "end": 26.907,
+   "style": "narracion"
+  },
+  {
+   "text": "Mándaselo al que siempre te envía audios de cinco minutos.",
+   "start": 26.986,
+   "end": 29.675,
+   "style": "narracion"
+  }
+ ]
+}
