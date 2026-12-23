@@ -1,0 +1,71 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Crees que en Navidad no hay fútbol? Mentira. Guárdate estos partidos o te los pierdes.",
+   "start": 0.06,
+   "end": 4.096,
+   "style": "narracion"
+  },
+  {
+   "text": "El veintiséis, el Liverpool visita al Hull a las seis y media.",
+   "start": 4.186,
+   "end": 6.969,
+   "style": "narracion"
+  },
+  {
+   "text": "Y a las nueve, Newcastle contra Manchester City.",
+   "start": 7.046,
+   "end": 9.379,
+   "style": "narracion"
+  },
+  {
+   "text": "El veintisiete hay triple sesión.",
+   "start": 9.466,
+   "end": 11.051,
+   "style": "narracion"
+  },
+  {
+   "text": "Coventry Chelsea a las tres, Manchester United Nottingham Forest a las cinco y media y Crystal Palace Arsenal a las ocho.",
+   "start": 11.146,
+   "end": 16.633,
+   "style": "narracion"
+  },
+  {
+   "text": "El veintiocho descansas y le haces caso a tu familia.",
+   "start": 16.716,
+   "end": 19.268,
+   "style": "narracion"
+  },
+  {
+   "text": "El veintinueve, Everton Manchester City a las nueve y cuarto.",
+   "start": 19.356,
+   "end": 22.219,
+   "style": "narracion"
+  },
+  {
+   "text": "Y el treinta, partidazo: Aston Villa Liverpool a la misma hora.",
+   "start": 22.286,
+   "end": 25.297,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y la Liga? Vuelve el dos de enero y con derbi: Espanyol Barça a las nueve de la noche.",
+   "start": 25.376,
+   "end": 29.342,
+   "style": "narracion"
+  },
+  {
+   "text": "Y el tres, Real Madrid Getafe a las cuatro y cuarto.",
+   "start": 29.426,
+   "end": 32.03,
+   "style": "narracion"
+  },
+  {
+   "text": "Etiqueta al que nunca te deja el mando. ¿Cuál no te pierdes?",
+   "start": 32.096,
+   "end": 34.779,
+   "style": "narracion"
+  }
+ ]
+}
