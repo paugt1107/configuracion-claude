@@ -1,549 +1,549 @@
 {
  "words": [
   {
-   "text": "Por",
+   "text": "¿Has",
    "start": 0.06,
-   "end": 0.18
+   "end": 0.185
   },
   {
-   "text": "primera",
-   "start": 0.191,
-   "end": 0.471
+   "text": "visto",
+   "start": 0.196,
+   "end": 0.423
   },
   {
-   "text": "vez",
-   "start": 0.482,
-   "end": 0.655
+   "text": "el",
+   "start": 0.433,
+   "end": 0.498
+  },
+  {
+   "text": "Congreso",
+   "start": 0.509,
+   "end": 0.907
+  },
+  {
+   "text": "de",
+   "start": 0.918,
+   "end": 0.994
+  },
+  {
+   "text": "quesitos",
+   "start": 1.005,
+   "end": 1.392
+  },
+  {
+   "text": "que",
+   "start": 1.403,
+   "end": 1.489
   },
   {
    "text": "vamos",
-   "start": 0.665,
-   "end": 0.935
+   "start": 1.5,
+   "end": 1.748
   },
   {
    "text": "a",
-   "start": 0.946,
-   "end": 0.989
+   "start": 1.759,
+   "end": 1.802
   },
   {
-   "text": "tener",
-   "start": 0.999,
-   "end": 1.215
+   "text": "tener?",
+   "start": 1.813,
+   "end": 2.179
   },
   {
-   "text": "un",
-   "start": 1.226,
-   "end": 1.323
+   "text": "Míralo",
+   "start": 2.266,
+   "end": 2.667
   },
   {
-   "text": "Congreso",
-   "start": 1.334,
-   "end": 1.711
+   "text": "antes",
+   "start": 2.677,
+   "end": 2.947
   },
   {
    "text": "de",
-   "start": 1.721,
-   "end": 1.786
-  },
-  {
-   "text": "guapas.",
-   "start": 1.797,
-   "end": 2.336
-  },
-  {
-   "text": "Cayetana",
-   "start": 2.426,
-   "end": 2.913
-  },
-  {
-   "text": "y",
-   "start": 2.924,
-   "end": 2.988
-  },
-  {
-   "text": "Pepa",
-   "start": 2.999,
-   "end": 3.215
-  },
-  {
-   "text": "Millán.",
-   "start": 3.226,
-   "end": 3.7
-  },
-  {
-   "text": "Mira",
-   "start": 3.796,
-   "end": 4.086
-  },
-  {
-   "text": "la",
-   "start": 4.096,
-   "end": 4.193
+   "start": 2.958,
+   "end": 3.022
   },
   {
    "text": "que",
-   "start": 4.204,
-   "end": 4.312
+   "start": 3.033,
+   "end": 3.119
   },
   {
-   "text": "han",
-   "start": 4.323,
-   "end": 4.387
+   "text": "te",
+   "start": 3.13,
+   "end": 3.195
   },
   {
-   "text": "liado.",
-   "start": 4.398,
-   "end": 4.872
+   "text": "lo",
+   "start": 3.206,
+   "end": 3.292
+  },
+  {
+   "text": "cuente",
+   "start": 3.302,
+   "end": 3.561
+  },
+  {
+   "text": "tu",
+   "start": 3.572,
+   "end": 3.658
+  },
+  {
+   "text": "cuñado.",
+   "start": 3.669,
+   "end": 4.175
   },
   {
    "text": "Cayetana",
-   "start": 4.956,
-   "end": 5.438
+   "start": 4.266,
+   "end": 4.741
   },
   {
    "text": "Álvarez",
-   "start": 5.449,
-   "end": 5.783
+   "start": 4.752,
+   "end": 5.086
   },
   {
    "text": "de",
-   "start": 5.794,
-   "end": 5.869
+   "start": 5.097,
+   "end": 5.172
   },
   {
    "text": "Toledo",
-   "start": 5.88,
-   "end": 6.225
+   "start": 5.183,
+   "end": 5.528
   },
   {
    "text": "es",
-   "start": 6.236,
-   "end": 6.343
+   "start": 5.539,
+   "end": 5.646
   },
   {
    "text": "la",
-   "start": 6.354,
-   "end": 6.429
+   "start": 5.657,
+   "end": 5.732
   },
   {
    "text": "presidenta.",
-   "start": 6.44,
-   "end": 7.108
+   "start": 5.743,
+   "end": 6.411
   },
   {
    "text": "Pide",
-   "start": 7.176,
-   "end": 7.415
+   "start": 6.476,
+   "end": 6.718
   },
   {
    "text": "silencio",
-   "start": 7.425,
-   "end": 7.846
+   "start": 6.729,
+   "end": 7.149
   },
   {
    "text": "y",
-   "start": 7.857,
-   "end": 7.9
+   "start": 7.16,
+   "end": 7.203
   },
   {
    "text": "se",
-   "start": 7.91,
-   "end": 8.018
+   "start": 7.213,
+   "end": 7.321
   },
   {
    "text": "calla",
-   "start": 8.029,
-   "end": 8.266
+   "start": 7.332,
+   "end": 7.569
   },
   {
    "text": "hasta",
-   "start": 8.277,
-   "end": 8.428
+   "start": 7.58,
+   "end": 7.731
   },
   {
    "text": "el",
-   "start": 8.438,
-   "end": 8.503
+   "start": 7.741,
+   "end": 7.806
   },
   {
    "text": "wifi.",
-   "start": 8.514,
-   "end": 8.923
+   "start": 7.817,
+   "end": 8.226
   },
   {
    "text": "Y",
-   "start": 9.016,
-   "end": 9.144
+   "start": 8.316,
+   "end": 8.447
   },
   {
    "text": "a",
-   "start": 9.155,
-   "end": 9.209
+   "start": 8.458,
+   "end": 8.512
   },
   {
    "text": "su",
-   "start": 9.22,
-   "end": 9.338
+   "start": 8.523,
+   "end": 8.641
   },
   {
    "text": "lado",
-   "start": 9.349,
-   "end": 9.543
+   "start": 8.652,
+   "end": 8.846
   },
   {
    "text": "Pepa",
-   "start": 9.554,
-   "end": 9.748
+   "start": 8.857,
+   "end": 9.051
   },
   {
    "text": "Millán,",
-   "start": 9.759,
-   "end": 10.093
+   "start": 9.062,
+   "end": 9.396
   },
   {
    "text": "vicepresidenta",
-   "start": 10.249,
-   "end": 10.842
+   "start": 9.552,
+   "end": 10.145
   },
   {
    "text": "del",
-   "start": 10.852,
-   "end": 10.96
+   "start": 10.155,
+   "end": 10.263
   },
   {
    "text": "Congreso.",
-   "start": 10.971,
-   "end": 11.564
+   "start": 10.274,
+   "end": 10.867
   },
   {
    "text": "Ahora",
-   "start": 11.636,
-   "end": 11.908
+   "start": 10.946,
+   "end": 11.221
   },
   {
    "text": "los",
-   "start": 11.919,
-   "end": 12.048
+   "start": 11.232,
+   "end": 11.361
   },
   {
    "text": "diputados",
-   "start": 12.059,
-   "end": 12.511
+   "start": 11.372,
+   "end": 11.824
   },
   {
    "text": "llegan",
-   "start": 12.522,
-   "end": 12.781
+   "start": 11.835,
+   "end": 12.094
   },
   {
    "text": "puntuales,",
-   "start": 12.792,
-   "end": 13.374
+   "start": 12.105,
+   "end": 12.687
   },
   {
    "text": "peinados",
-   "start": 13.444,
-   "end": 13.872
+   "start": 12.764,
+   "end": 13.195
   },
   {
    "text": "y",
-   "start": 13.882,
-   "end": 13.936
+   "start": 13.205,
+   "end": 13.259
   },
   {
    "text": "hasta",
-   "start": 13.947,
-   "end": 14.119
+   "start": 13.27,
+   "end": 13.442
   },
   {
    "text": "con",
-   "start": 14.13,
-   "end": 14.281
+   "start": 13.453,
+   "end": 13.604
   },
   {
    "text": "colonia.",
-   "start": 14.292,
-   "end": 14.82
+   "start": 13.615,
+   "end": 14.143
   },
   {
    "text": "El",
-   "start": 14.906,
-   "end": 15.087
+   "start": 14.236,
+   "end": 14.41
   },
   {
    "text": "que",
-   "start": 15.098,
-   "end": 15.195
+   "start": 14.421,
+   "end": 14.518
   },
   {
    "text": "se",
-   "start": 15.206,
-   "end": 15.303
+   "start": 14.529,
+   "end": 14.626
   },
   {
    "text": "echaba",
-   "start": 15.314,
-   "end": 15.572
+   "start": 14.637,
+   "end": 14.895
   },
   {
    "text": "la",
-   "start": 15.583,
-   "end": 15.669
+   "start": 14.906,
+   "end": 14.992
   },
   {
    "text": "siesta",
-   "start": 15.68,
-   "end": 15.971
+   "start": 15.003,
+   "end": 15.294
   },
   {
    "text": "en",
-   "start": 15.982,
-   "end": 16.046
+   "start": 15.305,
+   "end": 15.369
   },
   {
    "text": "el",
-   "start": 16.057,
-   "end": 16.133
+   "start": 15.38,
+   "end": 15.456
   },
   {
    "text": "escaño",
-   "start": 16.143,
-   "end": 16.531
+   "start": 15.466,
+   "end": 15.854
   },
   {
    "text": "ya",
-   "start": 16.542,
-   "end": 16.661
+   "start": 15.865,
+   "end": 15.984
   },
   {
    "text": "ni",
-   "start": 16.671,
-   "end": 16.747
+   "start": 15.995,
+   "end": 16.07
   },
   {
    "text": "parpadea.",
-   "start": 16.758,
-   "end": 17.372
+   "start": 16.081,
+   "end": 16.695
   },
   {
    "text": "Mi",
-   "start": 17.446,
-   "end": 17.63
+   "start": 16.776,
+   "end": 16.963
   },
   {
    "text": "padre",
-   "start": 17.641,
-   "end": 17.878
+   "start": 16.974,
+   "end": 17.211
   },
   {
    "text": "llevaba",
-   "start": 17.889,
-   "end": 18.169
+   "start": 17.222,
+   "end": 17.502
   },
   {
    "text": "veinte",
-   "start": 18.18,
-   "end": 18.46
+   "start": 17.513,
+   "end": 17.793
   },
   {
    "text": "años",
-   "start": 18.471,
-   "end": 18.719
+   "start": 17.804,
+   "end": 18.052
   },
   {
    "text": "sin",
-   "start": 18.729,
-   "end": 18.88
+   "start": 18.062,
+   "end": 18.213
   },
   {
    "text": "ver",
-   "start": 18.891,
-   "end": 18.999
+   "start": 18.224,
+   "end": 18.332
   },
   {
    "text": "un",
-   "start": 19.009,
-   "end": 19.107
+   "start": 18.343,
+   "end": 18.44
   },
   {
    "text": "pleno,",
-   "start": 19.117,
-   "end": 19.43
+   "start": 18.45,
+   "end": 18.763
   },
   {
    "text": "y",
-   "start": 19.557,
-   "end": 19.589
+   "start": 18.89,
+   "end": 18.922
   },
   {
    "text": "ya",
-   "start": 19.6,
-   "end": 19.708
+   "start": 18.933,
+   "end": 19.041
   },
   {
    "text": "ha",
-   "start": 19.718,
-   "end": 19.762
+   "start": 19.051,
+   "end": 19.095
   },
   {
    "text": "puesto",
-   "start": 19.772,
-   "end": 20.02
+   "start": 19.105,
+   "end": 19.353
   },
   {
    "text": "el",
-   "start": 20.031,
-   "end": 20.096
+   "start": 19.364,
+   "end": 19.429
   },
   {
    "text": "canal",
-   "start": 20.106,
-   "end": 20.354
+   "start": 19.439,
+   "end": 19.687
   },
   {
    "text": "del",
-   "start": 20.365,
-   "end": 20.473
+   "start": 19.698,
+   "end": 19.806
   },
   {
    "text": "Congreso",
-   "start": 20.484,
-   "end": 20.882
+   "start": 19.817,
+   "end": 20.215
   },
   {
    "text": "en",
-   "start": 20.893,
-   "end": 20.947
+   "start": 20.226,
+   "end": 20.28
   },
   {
    "text": "el",
-   "start": 20.958,
-   "end": 21.044
+   "start": 20.291,
+   "end": 20.377
   },
   {
    "text": "salón.",
-   "start": 21.055,
-   "end": 21.529
+   "start": 20.388,
+   "end": 20.862
   },
   {
    "text": "Y",
-   "start": 21.586,
-   "end": 21.712
+   "start": 20.916,
+   "end": 21.045
   },
   {
    "text": "mi",
-   "start": 21.723,
-   "end": 21.831
+   "start": 21.056,
+   "end": 21.164
   },
   {
    "text": "madre",
-   "start": 21.842,
-   "end": 22.1
+   "start": 21.175,
+   "end": 21.433
   },
   {
    "text": "le",
-   "start": 22.111,
-   "end": 22.208
+   "start": 21.444,
+   "end": 21.541
   },
   {
    "text": "ha",
-   "start": 22.219,
-   "end": 22.262
+   "start": 21.552,
+   "end": 21.595
   },
   {
    "text": "cambiado",
-   "start": 22.273,
-   "end": 22.628
+   "start": 21.606,
+   "end": 21.961
   },
   {
    "text": "la",
-   "start": 22.639,
-   "end": 22.715
+   "start": 21.972,
+   "end": 22.048
   },
   {
    "text": "contraseña",
-   "start": 22.725,
-   "end": 23.189
+   "start": 22.058,
+   "end": 22.522
   },
   {
    "text": "de",
-   "start": 23.199,
-   "end": 23.264
+   "start": 22.532,
+   "end": 22.597
   },
   {
    "text": "la",
-   "start": 23.275,
-   "end": 23.361
+   "start": 22.608,
+   "end": 22.694
   },
   {
    "text": "tele.",
-   "start": 23.372,
-   "end": 23.76
+   "start": 22.705,
+   "end": 23.093
   },
   {
    "text": "¿Y",
-   "start": 23.826,
-   "end": 23.953
+   "start": 23.156,
+   "end": 23.286
   },
   {
    "text": "tú",
-   "start": 23.964,
-   "end": 24.061
+   "start": 23.297,
+   "end": 23.394
   },
   {
    "text": "con",
-   "start": 24.072,
-   "end": 24.234
+   "start": 23.405,
+   "end": 23.567
   },
   {
    "text": "quién",
-   "start": 24.244,
-   "end": 24.417
+   "start": 23.577,
+   "end": 23.75
   },
   {
    "text": "vas,",
-   "start": 24.428,
-   "end": 24.708
+   "start": 23.761,
+   "end": 24.041
   },
   {
    "text": "con",
-   "start": 24.774,
-   "end": 24.895
+   "start": 24.104,
+   "end": 24.228
   },
   {
    "text": "Cayetana",
-   "start": 24.906,
-   "end": 25.294
+   "start": 24.239,
+   "end": 24.627
   },
   {
    "text": "o",
-   "start": 25.304,
-   "end": 25.358
+   "start": 24.637,
+   "end": 24.691
   },
   {
    "text": "con",
-   "start": 25.369,
-   "end": 25.541
+   "start": 24.702,
+   "end": 24.874
   },
   {
    "text": "Pepa?",
-   "start": 25.552,
-   "end": 25.94
+   "start": 24.885,
+   "end": 25.273
   },
   {
    "text": "Vota",
-   "start": 26.026,
-   "end": 26.326
+   "start": 25.356,
+   "end": 25.659
   },
   {
    "text": "en",
-   "start": 26.337,
-   "end": 26.402
+   "start": 25.67,
+   "end": 25.735
   },
   {
    "text": "comentarios.",
-   "start": 26.412,
-   "end": 27.134
+   "start": 25.745,
+   "end": 26.467
   }
  ]
 }

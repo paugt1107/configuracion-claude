@@ -2,51 +2,51 @@
  "provider": "edge",
  "lines": [
   {
-   "text": "Por primera vez vamos a tener un Congreso de guapas. Cayetana y Pepa Millán. Mira la que han liado.",
+   "text": "¿Has visto el Congreso de quesitos que vamos a tener? Míralo antes de que te lo cuente tu cuñado.",
    "start": 0.06,
-   "end": 4.872,
+   "end": 4.175,
    "style": "narracion"
   },
   {
    "text": "Cayetana Álvarez de Toledo es la presidenta. Pide silencio y se calla hasta el wifi.",
-   "start": 4.956,
-   "end": 8.923,
+   "start": 4.266,
+   "end": 8.226,
    "style": "narracion"
   },
   {
    "text": "Y a su lado Pepa Millán, vicepresidenta del Congreso.",
-   "start": 9.016,
-   "end": 11.564,
+   "start": 8.316,
+   "end": 10.867,
    "style": "narracion"
   },
   {
    "text": "Ahora los diputados llegan puntuales, peinados y hasta con colonia.",
-   "start": 11.636,
-   "end": 14.82,
+   "start": 10.946,
+   "end": 14.143,
    "style": "narracion"
   },
   {
    "text": "El que se echaba la siesta en el escaño ya ni parpadea.",
-   "start": 14.906,
-   "end": 17.372,
+   "start": 14.236,
+   "end": 16.695,
    "style": "narracion"
   },
   {
    "text": "Mi padre llevaba veinte años sin ver un pleno, y ya ha puesto el canal del Congreso en el salón.",
-   "start": 17.446,
-   "end": 21.529,
+   "start": 16.776,
+   "end": 20.862,
    "style": "narracion"
   },
   {
    "text": "Y mi madre le ha cambiado la contraseña de la tele.",
-   "start": 21.586,
-   "end": 23.76,
+   "start": 20.916,
+   "end": 23.093,
    "style": "narracion"
   },
   {
    "text": "¿Y tú con quién vas, con Cayetana o con Pepa? Vota en comentarios.",
-   "start": 23.826,
-   "end": 27.134,
+   "start": 23.156,
+   "end": 26.467,
    "style": "narracion"
   }
  ]
