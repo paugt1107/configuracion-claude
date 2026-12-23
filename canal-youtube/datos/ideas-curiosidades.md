@@ -18,3 +18,6 @@ Molde: objeto que todos tienen → «no es para lo que crees» → historia cort
 
 ## Humor (etiqueta a tu amigo)
 - S012: el amigo que siempre llega tarde y sus excusas (hecho). Si funciona, serie: el que nunca paga, el que deja en visto, el que dice «una y me voy», el que se duerme en las pelis.
+
+## Frases de famosos (gancho F9 de docs/ganchos.md)
+- [2026-12-23] "He ganado 2 mundiales y me he sentido un fracasado" (ejemplo del dueño, de memoria: falta buscar quién lo dijo, la frase exacta y la fuente). Si funciona, serie de frases con contradicción de deportistas, músicos y empresarios.

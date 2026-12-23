@@ -26,6 +26,12 @@ Patrón que más puntúa: **tú + qué pierdes + dato concreto + hueco de curios
 - 58 · "¿A qué hora juegas GTA 6 mañana? Depende de tu país"
 - "Si juegas GTA 6 [mañana], no hagas esto en la primera hora"
 
+### F9 Frase de alguien (pista del dueño, 23-dic-2026)
+- Modelo: "He ganado dos mundiales y me he sentido un fracasado." Se abre con la frase dicha tal cual, sin "¿Sabías que…?", y se cuenta después quién la dijo y por qué.
+- Funciona por la contradicción (éxito + fracaso, rico + arruinado, famoso + solo). Titular de arranque con las 2 mitades: "2 MUNDIALES|Y FRACASADO".
+- OBLIGATORIO: frase real y literal, con entrevista o medio y fecha en `fuentes`. Si no se encuentra el original, no se usa. Nada de frases recortadas que cambien el sentido.
+- `hookscore_es` puntúa bajo este formato (33-38) porque la fórmula no lo conoce: no descartarlo solo por eso.
+
 ## Re-ganchos (cada 5-8 s)
 "Pero eso no es lo raro." · "Y aquí viene lo que nadie cuenta." · "Fíjate en la esquina." · "Ahora mira esto otra vez." · "Lo segundo es peor." · "Espera al final, que cambia todo."
 
