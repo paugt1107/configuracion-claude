@@ -21,11 +21,11 @@ Los partidos que no te puedes perder esta Navidad, en hora peninsular española:
 Horarios consultados el 23 de diciembre de 2026; pueden cambiar. Canal no oficial, sin relación con los clubes ni con las ligas.
 
 Fuentes:
-- bwin.es y futbolporlatele.com (dic-2026) — Boxing Day, hora peninsular
-- dragonfootball.co.uk (dic-2026) — 26 y 27 dic, hora británica (+1 h)
-- fanbanter.co.uk y wheresthematch.com — Everton-Man. City, 29 dic, 20:15 GMT
-- liverpoolfc.com — Aston Villa-Liverpool, 30 dic, 20:15 GMT
-- COPE (5-dic-2026) y 101tv — jornada 18 de LaLiga, 2 al 4 de enero
+- premierleague.com, «Festive TV selections» (10-sep-2026) — Hull-Liverpool, Newcastle-Man. City, Coventry-Chelsea, Man. United-Forest, Palace-Arsenal y Everton-Man. City, en GMT (+1 h en España)
+- mancity.com/fixtures — Everton-Man. City, 29 dic, 21:15 CET
+- liverpoolfc.com, entradas visitantes — Aston Villa-Liverpool, 30 dic, 20:15 GMT
+- fcbarcelona.es, calendario — Espanyol-Barcelona, 2 ene, 21:00
+- laliga.com, ficha del partido (versión Reino Unido) — Real Madrid-Getafe, 3 ene, 15:15 GMT = 16:15 en España
 Música: "Investigations" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
 Voz generada con IA.
 #futbol #premierleague #laliga #sabiasque #shorts
