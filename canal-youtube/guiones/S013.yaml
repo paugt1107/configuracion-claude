@@ -104,12 +104,13 @@ escenas:
     - derecho
     planos:
     - dibujo: formacion
-- texto: Sin pelo morado, sin flequillo y oliendo de maravilla.
+- texto: Sin pelo morado, sin flequillo, sin pelo en los sobacos y oliendo de maravilla.
   tarjeta:
     kind: dibujo
     clave:
     - morado
     - flequillo
+    - sobacos
     - maravilla
     planos:
     - dibujo: pelucas
