@@ -454,6 +454,7 @@ const AMIGO = { ropa: C.naranja, pant: "#4A7FC4" };
 
 // ---------- el Congreso, explicado para todos (neutral: sin logos ni caras reales)
 const BAJA = (h) => g("translate(540 1235) scale(.85) translate(-540 -1235)", h); // deja sitio arriba a la chapa con el número de paso
+const quesito = (x, y, k, gi = 0) => g(mv(x, y, k, gi), p("M-100 50 L70 -70 Q112 -20 100 50Z", "#FFE27A", 10), p("M-100 50 H100 V98 H-100Z", C.sol, 10), c(30, 0, 17, "#F2B63C", 6), c(-20, 28, 10, "#F2B63C", 5), c(66, -28, 9, "#F2B63C", 5), c(-40, 75, 9, "#F2B63C", 5), c(44, 74, 12, "#F2B63C", 5));
 const PPA = "#2F8FE0", VXV = "#5DB83B", PIED = "#EFE3C8";
 const ESC = (() => { const L = []; [150, 200, 250, 300, 350, 400, 450].forEach((R, f) => { const n = [25, 34, 42, 50, 58, 67, 74][f]; for (let i = 0; i < n; i++) { const an = Math.PI * (1 - i / (n - 1)); L.push([Math.cos(an) * R, -Math.sin(an) * R, an]); } }); return L.sort((a, b) => a[2] - b[2]); })(); // 350 escaños de derecha a izquierda
 const hemi = (x, y, s, n, col) => g(mv(x, y, s), ...ESC.map(([a, b], i) => `<circle cx="${a}" cy="${b}" r="10.5" fill="${i < n ? col(i) : "#fff"}" stroke="${T}" stroke-width="3"/>`));
@@ -461,6 +462,12 @@ const colPV = (i) => i < 52 ? VXV : i < 185 ? PPA : C.gris;
 const fachada = (x, y, s, ab = 0) => g(mv(x, y, s), r(-440, -380, 880, 400, 6, PIED, 11), p("M-480 -380 L0 -590 L480 -380Z", PIED, 11), p("M-390 -400 L0 -556 L390 -400Z", "#E0CFA6", 6), estrella(0, -450, 44, C.sol, 0, 7), ...[-370, -250, 250, 370].map((q) => r(q - 32, -350, 64, 350, 8, "#fff", 8) + r(q - 44, -366, 88, 30, 6, "#fff", 8)), r(-150, -300, 300, 320, 10, C.sol, 9), g(`translate(-150 0) scale(${1 - ab * 0.85} 1)`, r(0, -300, 150, 320, 6, "#A9693B", 9), c(122, -140, 11, C.sol, 5)), g(`translate(150 0) scale(${-(1 - ab * 0.85)} 1)`, r(0, -300, 150, 320, 6, "#A9693B", 9), c(122, -140, 11, C.sol, 5)), r(-500, 0, 1000, 44, 8, "#fff", 10), r(-540, 40, 1080, 50, 8, "#fff", 10));
 const hojita = (mes, dia, x, y, k, f = C.coral, gi = 0) => k <= 0.01 ? "" : g(mv(x, y, k, gi), r(-170, -190, 340, 380, 34, "#fff", 12), p("M-170 -90 V-156 Q-170 -190 -136 -190 H136 Q170 -190 170 -156 V-90Z", f, 12), txt(mes, 0, -116, 66, "#fff"), txt(dia, 0, 108, 190));
 Object.assign(E, {
+  // alfombra roja con lluvia de quesitos y una caja que se abre en porciones
+  quesitos(t, w, d) {
+    const a = w("quesitos", 0.45) - 0.12, k = muelle(t, a, 0.35); let o = "";
+    if (t > a) for (let i = 0; i < 22; i++) { const q = (t - a) * (0.55 + azar(i) * 0.4) - azar(i + 30) * 0.9; if (q > 0) o += quesito(40 + azar(i + 4) * 1000, -120 + (q % 1.25) * 1650, 0.55 + azar(i + 11) * 0.35, i * 40 + t * 120 * (i % 2 ? 1 : -1)); }
+    return o + E.guapas(t, (x, r, v) => x === "guapas" ? 99 : x === "cayetana" || x === "pepa" ? 99 : w(x, r, v), 999) + pastilla("¡QUESITOS!", 540, 235, k * (1 + onda(t, 2.2) * 0.03), C.sol, T, 134) + chispas(540, 235, t, a, 18, 480);
+  },
   // alfombra roja: las dos, con flashes
   guapas(t, w, d) {
     const a = Math.min(w("cayetana", 0.4) - 0.15, d * 0.6), b = Math.min(w("pepa", 0.6) - 0.15, d * 0.8), e1 = muelle(t, 0.05, 0.45), e2 = muelle(t, 0.2, 0.45); let f = "";
@@ -560,7 +567,7 @@ const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche,
   enano: C.crema, sorpresa: C.menta, nomonedas: C.rosa, relojdentro: C.menta, crac: "#FFD9A0", cadena: C.lila, aguja: C.lila, atras: C.sol, paro: "#CFE0EE", escenario: C.noche, saca: C.menta, millon: C.cielo,
   esperando: C.cielo, encama: "#C9B8F5", chat: C.sol, calcetin: C.rosa, ducha: "#BDE6F7", esqueleto: "#CFC9E6", tortuga: C.cielo, nacer: C.menta, aparece: C.crema, excusas: C.morado, melon: C.menta, truco: C.sol, etiqueta: C.lila,
   pepa: C.menta, puntuales: C.crema, siesta: C.lila, padre: C.crema, clave: C.sol, equipos: C.cielo, ministros: C.lila,
-  guapas: C.rosa, sillon: C.sol, estreno: C.cielo, presidenta: C.lila, puertas: C.crema, rey: C.menta, escanos: C.cielo, enero: C.rosa, entrara: C.crema, funciones: C.cielo };
+  quesitos: C.rosa, guapas: C.rosa, sillon: C.sol, estreno: C.cielo, presidenta: C.lila, puertas: C.crema, rey: C.menta, escanos: C.cielo, enero: C.rosa, entrara: C.crema, funciones: C.cielo };
 const OSCUROS = ["gordo", "escenario"]; // piden subtítulos claros
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando
@@ -630,6 +637,7 @@ function pinta(s, t) {
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+  quesitos: () => E.quesitos(2, () => 0.2, 9),
   equipos: () => E.equipos(3, (q) => q === "vota" ? 9 : 0.1, 9),
   guapas: () => E.guapas(2.95, () => 0.1, 9),
   sillon: () => E.sillon(2, (q) => q === "aun" ? 9 : 0, 3),

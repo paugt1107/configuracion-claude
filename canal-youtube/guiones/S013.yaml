@@ -5,7 +5,7 @@ musica: true
 velocidad: +16%
 id: S013
 titulos:
-- Por primera vez, un Congreso de guapas
+- Vaya Congreso de quesitos 🧀
 - 'Cayetana y Pepa Millán: vaya Congreso'
 - ¿Cayetana o Pepa Millán?
 hashtags:
@@ -14,17 +14,16 @@ hashtags:
 - '#españa'
 comentario: ¿Cayetana o Pepa? 👇
 escenas:
-- texto: Por primera vez vamos a tener un Congreso de guapas. Cayetana y Pepa Millán. Mira la que han liado.
+- texto: ¿Has visto el Congreso de quesitos que vamos a tener? Míralo antes de que te lo cuente tu cuñado.
   tarjeta:
     kind: dibujo
     clave:
-    - guapas
-    - cayetana
-    - pepa
+    - quesitos
+    - cunado
     planos:
-    - dibujo: guapas
+    - dibujo: quesitos
     - dibujo: cabeza
-      en: mira
+      en: miralo
 - texto: Cayetana Álvarez de Toledo es la presidenta. Pide silencio y se calla hasta el wifi.
   tarjeta:
     kind: dibujo
@@ -89,8 +88,8 @@ escenas:
 portada:
   texto: CONGRESO DE GUAPAS
   dibujos:
-  - dibujo: guapas
-    texto: CONGRESO|DE GUAPAS
+  - dibujo: quesitos
+    texto: CONGRESO DE|QUESITOS
     fondo: rosa
   - dibujo: equipos
     texto: ¿CAYETANA|O PEPA?
@@ -98,7 +97,7 @@ portada:
   - dibujo: guapas
     texto: ¡VAYA|CONGRESO!
     fondo: sol
-pie: 'Por primera vez, un Congreso de guapas 😎🔥
+pie: 'Vaya Congreso de quesitos vamos a tener 🧀🔥
 
 
   Los diputados ya llegan peinados y con colonia 💈
