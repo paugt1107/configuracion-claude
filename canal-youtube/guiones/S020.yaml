@@ -1,0 +1,629 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S020
+arranque: ¿POR QUÉ|12 UVAS?
+titulos:
+- ¿Por qué comemos 12 uvas en Nochevieja?
+- Las 12 uvas empezaron como una burla
+- El truco para no atragantarte con las uvas
+hashtags:
+- '#nochevieja'
+- '#uvas'
+- '#curiosidades'
+comentario: ¿Llegas a las 12 o te rindes en la 7? 👇
+escenas:
+- texto: ¿Sabes por qué comes doce uvas en Nochevieja? Puede que empezara como una burla. Míralo antes de atragantarte.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - doce
+    - uvas
+    - burla
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: torre
+        x: 800
+        y: 700
+        s: 0.92
+        mov: tiembla
+        fijo: 1
+      - p: persona
+        x: 340
+        y: 840
+        s: 1
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          cara: '#F7A08C'
+          ojos: normal
+        con:
+        - gorrofiesta
+        habla: 1
+        mov: tiembla
+        fijo: 1
+      - p: racimo
+        x: 340
+        y: 1040
+        s: 0.62
+        fijo: 1
+      - p: uva
+        x: 150
+        y: 300
+        s: 0.5
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 270
+        y: 390
+        s: 0.5
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 390
+        y: 300
+        s: 0.5
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 510
+        y: 390
+        s: 0.5
+        mov: bota
+        fijo: 1
+    - dibujo: libre
+      fondo: pasillo
+      en: puede
+      piezas:
+      - p: persona
+        x: 540
+        y: 860
+        s: 0.88
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: cerrados
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - bigote
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ¿UNA BURLA?
+        f: coral
+        a: burla
+    - dibujo: libre
+      fondo: habitacion
+      en: miralo
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          cara: '#A9D66B'
+          boca: triste
+          mi:
+          - -30
+          - -130
+          ci:
+          - -200
+          - -60
+          md:
+          - 30
+          - -130
+          cd:
+          - 200
+          - -60
+        con:
+        - gorrofiesta
+        mov: tiembla
+      - p: uva
+        x: 200
+        y: 560
+        s: 0.9
+        mov: bota
+      - p: uva
+        x: 880
+        y: 560
+        s: 0.9
+        mov: bota
+- texto: Hace más de cien años, los ricos de Madrid despedían el año con uvas y champán.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ricos
+    - uvas
+    - champan
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 300
+        y: 860
+        s: 0.88
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: cerrados
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - bigote
+      - p: persona
+        x: 790
+        y: 860
+        s: 0.88
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: cerrados
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - bigote
+        a: 0.15
+      - p: racimo
+        x: 540
+        y: 560
+        s: 0.75
+        a: uvas
+        de: arriba
+      - p: copa
+        x: 540
+        y: 960
+        s: 1.1
+        a: champan
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: LOS RICOS
+        a: ricos
+- texto: Y cuentan que la gente se fue a la Puerta del Sol a hacer lo mismo para reírse de ellos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - gente
+    - sol
+    - reirse
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: torre
+        x: 540
+        y: 620
+        s: 0.85
+      - p: persona
+        x: 170
+        y: 960
+        s: 0.6
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
+        habla: 1
+        mov: bota
+        a: 0.1
+      - p: persona
+        x: 420
+        y: 960
+        s: 0.6
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#7A4A2B'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
+        habla: 1
+        mov: bota
+        a: 0.2
+      - p: persona
+        x: 670
+        y: 960
+        s: 0.6
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
+        habla: 1
+        mov: bota
+        a: 0.30000000000000004
+      - p: persona
+        x: 910
+        y: 960
+        s: 0.6
+        o:
+          ropa: '#4C8DFF'
+          pant: '#4A4668'
+          pelo: '#7A4A2B'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
+        habla: 1
+        mov: bota
+        a: 0.4
+      - p: globo
+        x: 300
+        y: 330
+        s: 0.85
+        txt: ¡JA, JA, JA!
+        a: reirse
+        tam: 84
+- texto: La broma gustó tanto que se quedó.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - broma
+    - quedo
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      confeti: quedo
+      piezas:
+      - p: rayo
+        x: 540
+        y: 720
+        s: 1
+        f: sol
+      - p: plato
+        x: 540
+        y: 880
+        s: 1.5
+      - p: sello
+        x: 540
+        y: 480
+        s: 0.85
+        gi: -6
+        txt: TRADICIÓN
+        f: verde
+        a: quedo
+        chispas: 1
+- texto: Y en mil novecientos nueve, en Alicante hubo tantas uvas que las vendieron como uvas de la suerte.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - alicante
+    - vendieron
+    - suerte
+    planos:
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: racimo
+        x: 200
+        y: 980
+        s: 0.95
+        a: 0.05
+        de: arriba
+      - p: racimo
+        x: 540
+        y: 1010
+        s: 1
+        a: 0.14
+        de: arriba
+      - p: racimo
+        x: 880
+        y: 980
+        s: 0.95
+        a: 0.22999999999999998
+        de: arriba
+      - p: racimo
+        x: 360
+        y: 720
+        s: 0.95
+        a: 0.32
+        de: arriba
+      - p: racimo
+        x: 720
+        y: 720
+        s: 0.95
+        a: 0.41
+        de: arriba
+      - p: racimo
+        x: 540
+        y: 470
+        s: 0.95
+        a: 0.49999999999999994
+        de: arriba
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ALICANTE, 1909
+        a: alicante
+      - p: sello
+        x: 540
+        y: 760
+        s: 0.7
+        gi: -6
+        txt: DE LA SUERTE
+        f: verde
+        a: suerte
+        chispas: 1
+- texto: Ahora, el truco. Primero suenan los cuartos. Ahí no se come.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - truco
+    - cuartos
+    - 'no'
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1240
+        s: 1.15
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: EL TRUCO
+        tam: 130
+    - dibujo: libre
+      fondo: noche
+      en: primero
+      piezas:
+      - p: campana
+        x: 310
+        y: 560
+        s: 1
+      - p: campana
+        x: 770
+        y: 560
+        s: 1
+        a: 0.15
+      - p: chapa
+        x: 540
+        y: 820
+        s: 1
+        txt: LOS CUARTOS
+        a: cuartos
+      - p: uva
+        x: 540
+        y: 1030
+        s: 1.3
+        a: ahi
+      - p: cruz
+        x: 540
+        y: 1030
+        s: 0.9
+        a: 'no'
+        chispas: 1
+- texto: Luego vienen las doce, una cada tres segundos más o menos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - doce
+    - tres
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: torre
+        x: 540
+        y: 680
+        s: 0.86
+        h: 0
+      - p: letra
+        x: 230
+        y: 560
+        s: 1
+        txt: '12'
+        tam: 260
+        a: doce
+      - p: chapa
+        x: 540
+        y: 1210
+        s: 1
+        txt: 1 CADA 3 SEGUNDOS
+        a: tres
+        f: coral
+        tam: 86
+- texto: Quítales antes la piel y las pepitas. Y a los niños pequeños, uvas enteras no.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - pepitas
+    - ninos
+    - 'no'
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: plato
+        x: 540
+        y: 900
+        s: 1.6
+      - p: chapa
+        x: 540
+        y: 470
+        s: 1
+        txt: SIN PIEL NI PEPITAS
+        f: verde
+        a: pepitas
+        tam: 92
+    - dibujo: libre
+      fondo: habitacion
+      en: ninos
+      piezas:
+      - p: persona
+        x: 360
+        y: 980
+        s: 0.62
+        o:
+          ropa: '#FFC83D'
+          pant: '#4C8DFF'
+          pelo: '#7A4A2B'
+      - p: uva
+        x: 760
+        y: 760
+        s: 1.9
+        a: uvas
+      - p: cruz
+        x: 760
+        y: 760
+        s: 1.35
+        a: enteras
+        chispas: 1
+- texto: Y etiqueta al que siempre se atraganta en la tercera.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - etiqueta
+    - tercera
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1.08
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          cara: '#A9D66B'
+          boca: triste
+          mi:
+          - -30
+          - -130
+          ci:
+          - -200
+          - -60
+          md:
+          - 30
+          - -130
+          cd:
+          - 200
+          - -60
+        con:
+        - gorrofiesta
+        mov: tiembla
+      - p: chapa
+        x: 540
+        y: 1200
+        s: 1
+        txt: UVA 3 DE 12
+        f: coral
+        a: tercera
+portada:
+  texto: ¿POR QUÉ 12 UVAS?
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: noche
+    texto: ¿POR QUÉ|12 UVAS?
+    piezas:
+    - p: torre
+      x: 810
+      y: 760
+      s: 1
+    - p: persona
+      x: 340
+      y: 900
+      s: 1.1
+      o:
+        ropa: '#23B99A'
+        pant: '#4A4668'
+        pelo: '#2B2333'
+        hab: 0.8
+      con:
+      - gorrofiesta
+    - p: racimo
+      x: 340
+      y: 1150
+      s: 0.7
+  - fondo: sol
+    dibujo: libre
+    deco: palacio
+    texto: UNA BURLA|A LOS RICOS
+    piezas:
+    - p: persona
+      x: 540
+      y: 900
+      s: 1.15
+      o:
+        ropa: '#26242E'
+        pant: '#26242E'
+        ojos: cerrados
+      con:
+      - chistera
+      - bigote
+    - p: racimo
+      x: 860
+      y: 820
+      s: 0.8
+pie: 'Las 12 uvas empezaron como una burla a los ricos 🍇🎩
+
+
+  Y mucha gente se equivoca con los cuartos ⏰
+
+  Mira el truco antes del 31
+
+
+  Etiqueta al que siempre empieza antes de tiempo 😂'
+descripcion: 'El origen de las doce uvas no está cerrado: contamos las dos versiones más citadas (la burla de los madrileños en 1882 y la cosecha de Alicante de 1909).'
+fuentes:
+- elDiario.es — https://www.eldiario.es/spin/espana-toman-12-uvas-nochevieja-origen-tradicion-pm_1_12850253.html
+- Newtral/info-veritas — https://info-veritas.com/explicativos-origen-12-uvas-nochevieja/
+- El Economista — https://www.eleconomista.es/evasion/noticias/13709083/12/25/por-que-comemos-doce-uvas-en-nochevieja-y-cual-es-el-origen-de-esta-tradicion-pocos-lo-saben.html
+- Consejos de seguridad — https://www.tucanaldesalud.com/es/tusaludaldia/articulos/evitar-atragantamientos-12-uvas-campanadas

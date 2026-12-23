@@ -1,0 +1,611 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S018
+arranque: NO TIENE|NI GRACIA
+titulos:
+- ¿Por qué se gastan bromas el 28 de diciembre?
+- El origen del Día de los Inocentes
+- La broma que le gastaron a Herodes
+hashtags:
+- '#inocentes'
+- '#navidad'
+- '#curiosidades'
+comentario: ¿Cuál es la mejor broma que te han colado? 👇
+escenas:
+- texto: ¿Sabes por qué gastas bromas el veintiocho? La historia no tiene ninguna gracia. Míralo antes de picar.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - bromas
+    - veintiocho
+    - gracia
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 430
+        y: 800
+        s: 1.02
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          mira: 1
+        mov: tiembla
+        fijo: 1
+      - p: monigote
+        x: 800
+        y: 560
+        s: 1
+        mov: balancea
+        fijo: 1
+      - p: hoja
+        x: 830
+        y: 970
+        s: 0.8
+        mes: DIC
+        dia: '28'
+        gi: 6
+        fijo: 1
+      - p: chapa
+        x: 400
+        y: 215
+        s: 1
+        txt: ¡INOCENTE!
+        tam: 110
+        f: coral
+        fijo: 1
+    - dibujo: libre
+      fondo: atardecer
+      en: historia
+      piezas:
+      - p: persona
+        x: 540
+        y: 820
+        s: 1.05
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          boca: triste
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: CERO GRACIA
+        f: coral
+        a: ninguna
+    - dibujo: libre
+      fondo: playa
+      en: miralo
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1240
+        s: 1.12
+        o:
+          ojos: sorpresa
+      - p: monigote
+        x: 540
+        y: 900
+        s: 0.7
+        de: der
+        a: 0.15
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: ¡PICASTE!
+        f: coral
+        a: picar
+        tam: 120
+- texto: Según la Biblia, al rey Herodes le dijeron que había nacido otro rey.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - herodes
+    - otro
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 400
+        y: 830
+        s: 1
+        o:
+          ropa: '#8B62F0'
+          pant: '#4A2E7A'
+          pelo: '#2B2333'
+          ojos: enfado
+        con:
+        - corona
+        - barba
+        habla: 1
+      - p: chapa
+        x: 400
+        y: 215
+        s: 1
+        txt: HERODES
+        f: morado
+      - p: globo
+        x: 780
+        y: 430
+        s: 0.9
+        txt: ¿OTRO|REY?
+        a: otro
+        lado: -1
+        tam: 90
+- texto: Y le entró tanto miedo que mandó matar a los niños pequeños de Belén.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - miedo
+    - belen
+    planos:
+    - dibujo: libre
+      fondo: pasillo
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1.05
+        o:
+          ropa: '#8B62F0'
+          pant: '#4A2E7A'
+          pelo: '#2B2333'
+          boca: triste
+          mi:
+          - -84
+          - -230
+          ci:
+          - -220
+          - -60
+          md:
+          - 84
+          - -230
+          cd:
+          - 220
+          - -60
+        con:
+        - corona
+        mov: tiembla
+    - dibujo: libre
+      fondo: nieve
+      en: mando
+      piezas:
+      - p: noche
+        x: 540
+        y: 760
+        s: 1
+        fijo: 1
+      - p: casa
+        x: 250
+        y: 1010
+        s: 1.1
+      - p: casa
+        x: 560
+        y: 1040
+        s: 1
+        f: '#E9C08A'
+      - p: casa
+        x: 860
+        y: 1000
+        s: 1.15
+      - p: estrellaB
+        x: 540
+        y: 430
+        s: 1
+      - p: chapa
+        x: 540
+        y: 720
+        s: 1
+        txt: BELÉN
+        a: belen
+- texto: Esos niños son los santos inocentes.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - santos
+    - inocentes
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: noche
+        x: 540
+        y: 760
+        s: 1
+        fijo: 1
+      - p: estrellaB
+        x: 540
+        y: 520
+        s: 1.5
+        mov: flota
+      - p: hoja
+        x: 540
+        y: 950
+        s: 1.05
+        mes: DIC
+        dia: '28'
+        a: santos
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: SANTOS INOCENTES
+        a: inocentes
+        tam: 96
+- texto: ¿Y las bromas? Pues nadie lo sabe seguro.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - bromas
+    - nadie
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1240
+        s: 1.1
+        o:
+          ojos: normal
+          gafas: 1
+      - p: letra
+        x: 200
+        y: 560
+        s: 1
+        txt: '?'
+        tam: 380
+        mov: balancea
+        a: nadie
+      - p: letra
+        x: 880
+        y: 560
+        s: 1
+        txt: '?'
+        tam: 380
+        f: azul
+        mov: balancea
+        a: nadie
+- texto: Una teoría dice que la primera broma se la colaron los Reyes Magos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - primera
+    - reyes
+    - magos
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: persona
+        x: 230
+        y: 860
+        s: 0.78
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#fff'
+          cara: '#F7B78C'
+        con:
+        - corona
+        - blanca
+        a: reyes
+      - p: persona
+        x: 540
+        y: 860
+        s: 0.78
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#C96A2B'
+          cara: '#F7B78C'
+        con:
+        - corona
+        - barba
+        a: reyes
+      - p: persona
+        x: 850
+        y: 860
+        s: 0.78
+        o:
+          ropa: '#4C8DFF'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          cara: '#A8704A'
+        con:
+        - corona
+        a: reyes
+      - p: estrellaB
+        x: 540
+        y: 250
+        s: 0.6
+      - p: chapa
+        x: 540
+        y: 1200
+        s: 1
+        txt: 1.ª BROMA
+        a: primera
+        f: coral
+- texto: Herodes les pidió que volvieran a contárselo, y ellos se fueron por otro camino.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - volvieran
+    - otro
+    - camino
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 760
+        y: 850
+        s: 0.95
+        o:
+          ropa: '#8B62F0'
+          pant: '#4A2E7A'
+          pelo: '#2B2333'
+          ojos: enfado
+          md:
+          - 60
+          - -20
+          cd:
+          - 190
+          - 40
+        con:
+        - corona
+        - barba
+      - p: torre
+        x: 270
+        y: 900
+        s: 0.5
+        h: 9
+      - p: globo
+        x: 330
+        y: 360
+        s: 0.85
+        txt: ¿VUELVEN|O QUÉ?
+        a: volvieran
+        lado: 1
+    - dibujo: libre
+      fondo: playa
+      en: ellos
+      piezas:
+      - p: mapa
+        x: 540
+        y: 740
+        s: 1.4
+        de: abajo
+      - p: chapa
+        x: 540
+        y: 320
+        s: 1
+        txt: POR DETRÁS
+        f: verde
+        a: otro
+      - p: sello
+        x: 540
+        y: 1110
+        s: 0.8
+        gi: -6
+        txt: ¡PICÓ!
+        a: camino
+        chispas: 1
+- texto: Y en Ibi, un pueblo de Alicante, ese día se lían a harina y huevos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ibi
+    - harina
+    - huevos
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: persona
+        x: 250
+        y: 860
+        s: 0.85
+        o:
+          ropa: '#4C8DFF'
+          pant: '#4A4668'
+          md:
+          - 230
+          - -140
+          cd:
+          - 200
+          - 0
+        con:
+        - harina
+        - chistera
+        habla: 1
+      - p: persona
+        x: 830
+        y: 860
+        s: 0.85
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          mi:
+          - -230
+          - -140
+          ci:
+          - -200
+          - 0
+        con:
+        - harina
+        - boina
+      - p: harina
+        x: 540
+        y: 1020
+        s: 0.75
+        a: harina
+        mov: tiembla
+      - p: nubeharina
+        x: 540
+        y: 640
+        s: 1.2
+        a: harina
+        fijo: 1
+      - p: huevo
+        x: 330
+        y: 640
+        s: 1
+        hasta:
+        - 800
+        - 560
+        arco: 160
+        a: huevos
+      - p: huevo
+        x: 760
+        y: 700
+        s: 1
+        hasta:
+        - 270
+        - 560
+        arco: 220
+        a: huevos
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: IBI, ALICANTE
+        a: ibi
+- texto: Unos vecinos disfrazados mandan en el pueblo y hasta ponen multas.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mandan
+    - multas
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 360
+        y: 850
+        s: 0.98
+        o:
+          ropa: '#8B62F0'
+          pant: '#4A4668'
+          md:
+          - 230
+          - -60
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - harina
+        - bigote
+        habla: 1
+      - p: multa
+        x: 800
+        y: 680
+        s: 1.05
+        gi: 8
+        a: multas
+        de: der
+        chispas: 1
+- texto: Así que mírate la espalda, que igual llevas un monigote. Y mándaselo al que siempre pica.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - espalda
+    - monigote
+    - mandaselo
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: persona
+        x: 540
+        y: 830
+        s: 1.08
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          mira: 1
+        con:
+        - monigote
+        mov: balancea
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ¡LLEVAS UNO!
+        f: coral
+        a: monigote
+    - dibujo: comenta
+      en: mandaselo
+      fondo: playa
+portada:
+  texto: '28 DICIEMBRE: SIN GRACIA'
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: ciudad
+    texto: 28 DICIEMBRE:|SIN GRACIA
+    piezas:
+    - p: persona
+      x: 400
+      y: 860
+      s: 1.1
+      o:
+        ropa: '#23B99A'
+        pant: '#4A4668'
+        pelo: '#2B2333'
+        mira: 1
+    - p: monigote
+      x: 800
+      y: 560
+      s: 1.1
+      gi: 8
+    - p: hoja
+      x: 830
+      y: 1010
+      s: 0.9
+      mes: DIC
+      dia: '28'
+      gi: 6
+  - fondo: sol
+    dibujo: libre
+    deco: palacio
+    texto: LA BROMA|A HERODES
+    piezas:
+    - p: persona
+      x: 540
+      y: 850
+      s: 1.15
+      o:
+        ropa: '#8B62F0'
+        pant: '#4A2E7A'
+        pelo: '#2B2333'
+        ojos: enfado
+        hab: 0.8
+      con:
+      - corona
+pie: 'El 28 gastas bromas por una historia que no tiene ninguna gracia 😳
+
+
+  Y en un pueblo de Alicante se lían a harina y huevos 🥚
+
+
+  Mándaselo al que SIEMPRE pica 😂'
+descripcion: 'De dónde viene el Día de los Santos Inocentes. El origen de las bromas no está claro: contamos una de las teorías.'
+fuentes:
+- Evangelio de Mateo, capítulo 2
+- Diario de Granada — https://diariodegranada.es/dia-de-los-santos-inocentes-por-que-se-hacen-bromas-el-28-de-diciembre-en-espana/
+- Siempre Navidad — https://www.siemprenavidad.com/dia-de-los-inocentes/
+- Todo Alicante, 5-dic-2026 (Els Enfarinats) — https://www.todoalicante.es/english/enfarinats-flour-battle-taking-20261205091240-nt.html
+- https://en.wikipedia.org/wiki/Els_Enfarinats

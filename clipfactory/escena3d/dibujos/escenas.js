@@ -352,12 +352,12 @@ Object.assign(E, {
 // ---------- el amigo que siempre llega tarde
 const corazon = (x, y, k, f = C.coral) => g(mv(x, y, k), p("M0 22 C-46 -10 -26 -44 0 -20 C26 -44 46 -10 0 22Z", f, 0));
 // figura de cuerpo entero (origen en el pecho: cabeza en -296, pies en 452)
-const figura = (x, y, s, t, { ropa = "#fff", pant = null, pelo = "#7A4A2B", md = [120, 120], mi = [-120, 120], cd = [190, 10], ci = [-190, 10], boca = "sonrisa", ojos = "normal", hab = 0, anda = 0, cara = "#F7B78C", melon = 0, giro = 0, mira = 0, melena = 0 } = {}) => {
+const figura = (x, y, s, t, { ropa = "#fff", pant = null, pelo = "#7A4A2B", md = [120, 120], mi = [-120, 120], cd = [190, 10], ci = [-190, 10], boca = "sonrisa", ojos = "normal", hab = 0, anda = 0, cara = "#F7B78C", melon = 0, giro = 0, mira = 0, melena = 0, calvo = 0 } = {}) => {
   const a = onda(t, 1.5) * 46 * anda, pi = "#F7B78C", col = pant || pi, parp = ojos === "normal" && t % 2.6 < 0.12 ? 0.1 : 1;
   return g(mv(x, y + Math.abs(onda(t, 1.5)) * -10 * anda, s, giro), melena ? p("M-112 -300 C-124 -450 124 -450 112 -300 C122 -210 128 -150 104 -110 H-104 C-128 -150 -122 -210 -112 -300Z", pelo) : "", miembros([[[[-52, 130], [-60 + a * 0.4, 300], [-62 + a, 440]], 78, col], [[[52, 130], [60 - a * 0.4, 300], [62 - a, 440]], 78, col]]), e(-74 + a, 452, 62, 28, pant ? "#fff" : pi), e(74 - a, 452, 62, 28, pant ? "#fff" : pi),
     miembros([[[[-110, -106], ci, mi], 54, ropa === "#fff" ? pi : ropa], [[[110, -106], cd, md], 54, ropa === "#fff" ? pi : ropa]]), p("M-120 150 V-90 C-120 -150 -70 -170 0 -170 C70 -170 120 -150 120 -90 V150Z", ropa),
     pant ? r(-120, 126, 240, 56, 10, pant) : p("M-122 120 H122 L134 232 H12 L0 186 L-12 232 H-134Z", "#8FD0FF") + corazon(-76, 180, 0.8) + corazon(74, 184, 0.8) + corazon(0, 150, 0.7), c(mi[0], mi[1], 33, pi), c(md[0], md[1], 33, pi), r(-34, -210, 68, 60, 18, pi),
-    melon > 0.5 ? e(0, -300, 128, 136, "#8FCB5A", 11) + [-70, -28, 28, 70].map((q) => p(`M${q * 0.3} -434 Q${q * 1.9} -300 ${q * 0.3} -166`, "none", 9, "#5E9A35")).join("") + p("M0 -434 q4 -40 34 -46", "none", 18, "#6B4A25") : e(0, -296, 94, 108, cara) + (melena ? p("M-96 -300 C-104 -424 104 -424 96 -300 C74 -352 30 -376 -14 -380 C-34 -344 -70 -324 -96 -300Z", pelo) : p("M-98 -306 C-130 -400 -88 -424 -78 -452 L-44 -424 L-18 -470 L8 -426 L46 -462 L58 -418 L100 -420 C118 -380 106 -340 96 -306 C70 -352 40 -366 0 -364 C-46 -362 -80 -346 -98 -306Z", pelo)),
+    melon > 0.5 ? e(0, -300, 128, 136, "#8FCB5A", 11) + [-70, -28, 28, 70].map((q) => p(`M${q * 0.3} -434 Q${q * 1.9} -300 ${q * 0.3} -166`, "none", 9, "#5E9A35")).join("") + p("M0 -434 q4 -40 34 -46", "none", 18, "#6B4A25") : e(0, -296, 94, 108, cara) + (melena ? p("M-96 -300 C-104 -424 104 -424 96 -300 C74 -352 30 -376 -14 -380 C-34 -344 -70 -324 -96 -300Z", pelo) : calvo ? p("M-50 -372 q18 -14 40 -16","none",9,"#fff") : p("M-98 -306 C-130 -400 -88 -424 -78 -452 L-44 -424 L-18 -470 L8 -426 L46 -462 L58 -418 L100 -420 C118 -380 106 -340 96 -306 C70 -352 40 -366 0 -364 C-46 -362 -80 -346 -98 -306Z", pelo)),
     ojos === "chulo" ? p("M-84 -322 H84 L74 -272 Q38 -254 12 -290 H-12 Q-38 -254 -74 -272Z", T, 6) + p("M-62 -308 l18 0 M28 -308 l18 0", "none", 7, "#fff") : ojos === "cerrados" ? p("M-56 -296 Q-36 -280 -16 -296 M16 -296 Q36 -280 56 -296", "none", 8) : g(`translate(0 -298) scale(1 ${parp})`, e(-36, 0, 25, 27, "#fff", 7), e(36, 0, 25, 27, "#fff", 7), c(-36 + mira * 10, 2, 10, T, 0), c(36 + mira * 10, 2, 10, T, 0)) + (ojos === "enfado" ? p("M-70 -346 L-14 -322 M70 -346 L14 -322", "none", 13) : p("M-58 -340 Q-36 -352 -16 -340 M16 -340 Q36 -352 58 -340", "none", 9)),
     hab > 0.05 ? e(0, -230, 28, 6 + 20 * hab, "#7A1F33", 7) : boca === "triste" ? p("M-30 -222 Q0 -248 30 -222", "none", 9) : p("M-30 -240 Q0 -212 30 -240", "none", 9));
 };
@@ -601,6 +601,82 @@ Object.assign(E, {
   },
 });
 
+// ---------- caja de piezas: escenas montadas desde el guion con «dibujo: libre» y una lista de «piezas»
+// pieza = {p: tipo, x, y, s, gi, a: palabra o segundo en que entra, z: palabra en que se va, de: izq|der|arriba|abajo, mov: bota|flota|tiembla|gira|balancea, …}
+const cruz = (k) => k <= 0 ? "" : g(`scale(${k})`, p("M-120 -120 L120 120 M120 -120 L-120 120", "none", 62), p("M-120 -120 L120 120 M120 -120 L-120 120", "none", 40, C.coral));
+const uva1 = (x, y, R = 46, f = "#A6D65B") => c(x, y, R, f, 8) + e(x - R * 0.35, y - R * 0.35, R * 0.22, R * 0.3, "#E6F7BF", 0);
+const coronaP = p("M-90 40 L-110 -60 L-50 -10 L0 -90 L50 -10 L110 -60 L90 40Z", "#F2B63C", 11) + c(-110, -68, 14, "#fff", 6) + c(0, -98, 16, C.coral, 6) + c(110, -68, 14, "#fff", 6) + r(-92, 26, 184, 32, 10, "#FFD766", 8);
+const PIEZA = {
+  persona: (t, o) => { const q = { pant: "#3B3E63", ...o.o }; if (o.habla) q.hab = habla(t + S0) * 0.7; if (o.saluda) q.md = [240, -150 + onda(t, 1.8) * 50], q.cd = [210, 0]; return sombra(0, 462, 170) + figura(0, 0, 1, t + (o.x || 0), q) + (o.con || []).map((n) => EXTRA[n](t)).join(""); },
+  gallina: (t, o) => gallina({ x: 0, y: 0, s: 1, t, habla: habla(t + S0), izq: 40 + onda(t, 1.6) * 16, der: 90 + onda(t, 2.4) * 14, ceja: 1, ...o.o }),
+  globo: (t, o) => bocadillo(0, 0, 1, o.txt.split("|"), { f: C[o.f] || o.f || "#fff", col: o.col || T, tam: o.tam || 76, lado: o.lado || -1 }),
+  chapa: (t, o) => pastilla(o.txt, 0, 0, 1, C[o.f] || o.f || C.sol, o.col || (o.f && o.f !== "sol" ? "#fff" : T), Math.min(o.tam || 100, (o.tam || 100) * 900 / ancho(o.txt, o.tam || 100))),
+  hoja: (t, o) => hojita(o.mes, o.dia, 0, 0, 1, C[o.f] || C.coral),
+  sello: (t, o) => { const w = ancho(o.txt, 140) / 2 + 50; return r(-w, -96, w * 2, 192, 26, "#fff", 16, C[o.f] || C.coral) + txt(o.txt, 0, 50, 140, C[o.f] || C.coral); },
+  letra: (t, o) => `<g stroke="#fff" stroke-width="30" stroke-linejoin="round" paint-order="stroke">${txt(o.txt, 0, 0, o.tam || 300, C[o.f] || C.coral)}</g>`,
+  rayo: (t, o) => rayosD(0, 0, 700, t * 2, C[o.f] || C.sol, 0.75),
+  cruz: () => cruz(1),
+  corona: () => coronaP,
+  uva: (t) => uva1(0, 0, 90),
+  racimo: () => p("M0 -190 q10 -60 50 -80", "none", 20, "#7A5A34") + p("M10 -190 C60 -270 150 -240 160 -180 C110 -150 50 -150 10 -190Z", "#5DB074", 9) + [[-100, -130], [0, -150], [100, -130], [-60, -60], [50, -66], [-104, -20], [0, 14], [104, -10], [-50, 80], [56, 76], [0, 150]].map(([x, y]) => uva1(x, y, 58)).join(""),
+  copa: (t) => p("M-60 -170 H60 L46 10 Q0 60 -46 10Z", "#EAF6FF", 10) + p("M-54 -100 H54 L45 8 Q0 54 -45 8Z", "#FFD766", 0) + [0, 1, 2, 3].map((i) => { const q = (t * 0.7 + i / 4) % 1; return c(-26 + i * 17, 20 - q * 110, 7, "#fff", 0); }).join("") + p("M0 40 V150 M-56 154 H56", "none", 13),
+  torre: (t, o) => r(-170, -120, 340, 760, 10, "#E9A57F", 12) + r(-200, -160, 400, 50, 8, "#fff", 10) + r(-130, -440, 260, 290, 10, "#fff", 12) + relojP(0, -300, 104, o.h == null ? 11.93 : o.h) + p("M-150 -440 L0 -580 L150 -440Z", "#8A8FB5", 11) + c(0, -610, 30, o.bola || C.sol, 9) + [[-90, 0], [90, 0], [-90, 220], [90, 220]].map(([x, y]) => r(x - 44, y - 40, 88, 150, 44, "#8FD0FF", 9)).join(""),
+  campana: (t) => g(`rotate(${onda(t, 1.4) * 16})`, c(0, -170, 26, "none", 14), p("M-130 100 C-90 60 -110 -140 0 -150 C110 -140 90 60 130 100Z", "#F2B63C", 13), c(0, 126, 30, "#C98A2B", 10), p("M-60 -60 q-10 60 -20 110", "none", 12, "#FFE49A")),
+  plato: (t, o) => e(0, 60, 250, 62, "#fff", 12) + e(0, 50, 180, 38, "#E8EEF8", 6) + [...Array(o.n || 12)].map((_, i) => uva1(-130 + (i % 6) * 52, 30 - Math.floor(i / 6) * 50 + (i % 2) * 8, 32)).join(""),
+  libro: (t, o) => r(-190, -240, 380, 480, 16, C[o.f] || o.f || C.azul, 13) + r(-190, -240, 46, 480, 12, "#00000022", 0) + r(-120, -170, 270, 130, 12, "#FFF4DC", 8) + txt(o.txt || "", 15, -82, Math.min(80, 80 * 230 / ancho(o.txt || "a", 80))) + (o.sub ? txt(o.sub, 15, 60, Math.min(60, 60 * 250 / ancho(o.sub, 60)), "#fff") : ""),
+  pasaporte: (t, o) => r(-150, -200, 300, 400, 24, o.f, 12) + c(0, -20, 74, "none", 10, "#FFD766") + p("M-74 -20 H74 M0 -94 V54 M-52 -66 Q0 -40 52 -66 M-52 26 Q0 0 52 26", "none", 7, "#FFD766") + txt(o.txt, 0, 136, Math.min(52, 52 * 250 / ancho(o.txt, 52)), "#FFD766") + txt("PASAPORTE", 0, -140, 40, "#FFD766"),
+  avion: () => p("M-230 10 C-230 -50 130 -70 220 -20 C260 10 220 50 130 54 H-170 C-214 54 -230 40 -230 10Z", "#fff", 12) + p("M-230 0 L-270 -120 H-200 L-140 -34Z", C.coral, 11) + p("M-20 30 L-120 170 H-50 L90 40Z", C.azul, 11) + [-90, -30, 30, 90].map((x) => c(x, -12, 15, "#8FD0FF", 6)).join("") + p("M150 -30 L196 -20 L200 2 H150Z", "#8FD0FF", 6),
+  mundo: (t) => c(0, 0, 230, "#5CC4F0", 14) + p("M-150 -110 C-90 -190 10 -170 20 -110 C-10 -70 -70 -80 -60 -20 C-30 40 -40 120 -80 150 C-130 90 -190 -10 -150 -110Z", "#7CC47A", 8) + p("M70 -150 C140 -140 200 -70 190 0 C150 20 120 -20 90 0 C60 -20 50 -110 70 -150Z M80 60 C130 50 150 90 110 150 C80 150 60 100 80 60Z", "#7CC47A", 8),
+  big: () => r(-80, -330, 160, 640, 8, "#F2D29A", 12) + relojP(0, -210, 66, 4.2) + p("M-96 -330 L0 -520 L96 -330Z", "#8A8FB5", 12) + r(-100, 280, 200, 60, 8, "#D9B26E", 11) + [-30, 30].map((x) => r(x - 14, -90, 28, 330, 10, "#D9B26E", 7)).join(""),
+  obelisco: () => p("M-60 340 L-44 -330 L0 -420 L44 -330 L60 340Z", "#fff", 13) + r(-110, 310, 220, 50, 8, "#D8DCE8", 11) + r(-14, -290, 28, 40, 4, "#8FD0FF", 6),
+  periodico: (t, o) => r(-230, -170, 460, 360, 12, "#fff", 12) + txt(o.txt || "NOTICIAS", 0, -88, Math.min(92, 92 * 400 / ancho(o.txt || "NOTICIAS", 92))) + r(-200, -50, 180, 140, 8, "#C9D2F0", 7) + p("M10 -40 H200 M10 0 H200 M10 40 H170 M10 80 H200 M-200 130 H200", "none", 12, C.gris),
+  maza: () => g("rotate(-35)", r(-20, -40, 40, 330, 14, "#A9693B", 11), r(-130, -140, 260, 120, 22, "#7A4A2B", 12), r(-150, -150, 34, 140, 10, "#F2B63C", 9), r(116, -150, 34, 140, 10, "#F2B63C", 9)),
+  escudo: () => p("M-150 -170 H150 V20 C150 120 70 180 0 210 C-70 180 -150 120 -150 20Z", C.azul, 13) + p("M0 -164 V200 M-146 10 H146", "none", 9) + g("translate(0 -230) scale(1.1)", coronaP) + estrella(-76, -80, 44, C.sol, 0, 7) + estrella(76, 96, 38, C.sol, 0, 7),
+  raqueta: () => p("M0 90 V300", "none", 58) + p("M0 100 V296", "none", 34, C.coral) + e(0, -90, 150, 190, "#ffffff66", 34) + e(0, -90, 150, 190, "none", 16, C.sol) + p("M-80 -230 V50 M-27 -266 V86 M27 -266 V86 M80 -230 V50 M-130 -160 H130 M-140 -90 H140 M-130 -20 H130", "none", 5, "#8A8FB5"),
+  pelota: () => c(0, 0, 60, "#D9EE4B", 10) + p("M-50 -30 Q0 0 -46 38 M50 -30 Q0 0 46 38", "none", 8, "#fff"),
+  trofeo: (t, o = {}) => p("M-110 -120 C-220 -120 -190 40 -70 40 M110 -120 C220 -120 190 40 70 40", "none", 44) + p("M-110 -120 C-220 -120 -190 40 -70 40 M110 -120 C220 -120 190 40 70 40", "none", 24, "#F2B63C") + p("M-120 -170 H120 C120 0 80 70 0 90 C-80 70 -120 0 -120 -170Z", "#FFD766", 13) + r(-24, 84, 48, 70, 6, "#F2B63C", 10) + r(-100, 150, 200, 60, 12, "#7A4A2B", 11) + (o.txt ? txt(o.txt, 0, 0, 170, C.coral) : estrella(0, -60, 50, "#fff", 0, 7)),
+  dragon: (t) => p("M-60 330 L-100 420 M60 330 L100 420", "none", 30) + r(-150, 80, 300, 270, 30, "#3E3A55", 13) + p("M40 90 C40 -60 -40 -80 -120 -90", "none", 96) + p("M40 90 C40 -60 -40 -80 -120 -90", "none", 74, "#4FA68A") + p("M-90 -170 L-250 -130 V-20 L-90 -20 C-40 -40 -40 -150 -90 -170Z", "#4FA68A", 13) + e(-250, -76, 24, 54, "#231B36", 8) + c(-110, -126, 26, "#fff", 8) + c(-116, -124, 11, C.coral, 0) + p("M-150 -170 L-100 -148", "none", 13) + p("M-40 -150 l40 -50 l10 60 l50 -30 l-10 66", C.sol, 10) + [-60, 0, 60].map((x) => c(x, 210, 28, "#D9EE4B", 8)).join("") + nubes(-280, -100, t),
+  tiros: (t) => [...Array(7)].map((_, i) => { const q = (t * 1.5 + i / 7) % 1; return g(mv(-q * 760, Math.sin(q * Math.PI) * -190 + q * 240 + (i % 3) * 36, 0.7 + q * 0.7), PIEZA.pelota()); }).join(""),
+  peluquin: (t) => p("M-170 60 C-210 -140 -80 -210 0 -190 C90 -210 210 -130 172 70 C200 130 170 190 130 200 C140 130 120 60 80 10 C40 -30 -40 -30 -80 10 C-120 60 -140 130 -130 200 C-170 190 -200 130 -170 60Z", "#E8C77A", 13) + p("M-110 -60 C-90 -120 -50 -140 -10 -140 M50 -140 C100 -130 130 -90 136 -40", "none", 9, "#B98F3E") + r(-150, -36, 300, 50, 18, C.coral, 10),
+  horquilla: () => p("M-24 90 V-60 Q-24 -100 0 -100 Q24 -100 24 -60 V20 L34 40 L24 60 V90", "none", 26) + p("M-24 90 V-60 Q-24 -100 0 -100 Q24 -100 24 -60 V20 L34 40 L24 60 V90", "none", 12, "#C9D2F0"),
+  estrellaB: (t) => rayosD(0, 0, 330, t, "#FFF3C4", 0.5, 8) + estrella(0, 0, 110, C.sol, onda(t, 0.4) * 8, 11) + p("M90 40 Q300 110 420 40 Q300 170 60 90Z", "#FFE49A", 9),
+  casa: (t, o) => r(-150, -120, 300, 300, 8, o.f || "#F2D29A", 12) + r(-164, -156, 328, 50, 10, "#D9B26E", 11) + p("M-50 180 V40 Q-50 -10 0 -10 Q50 -10 50 40 V180Z", "#7A4A2B", 10) + c(28, 100, 8, C.sol, 4) + [-96, 96].map((x) => r(x - 26, -70, 52, 60, 8, o.luz ? "#FFD766" : "#4A4F96", 8)).join(""),
+  candado: () => p("M-60 -20 V-80 Q-60 -150 0 -150 Q60 -150 60 -80 V-20", "none", 46) + p("M-60 -20 V-80 Q-60 -150 0 -150 Q60 -150 60 -80 V-20", "none", 26, "#C9D2F0") + r(-100, -30, 200, 170, 24, C.sol, 13) + c(0, 40, 20, T, 0) + p("M0 40 V90", "none", 14),
+  mapa: (t) => r(-280, -200, 560, 400, 26, "#FBE3AE", 13) + p("M-200 120 C-120 20 -60 160 20 40", "none", 14, C.gris, 'stroke-dasharray="4 30"') + p("M-200 120 C-100 -160 120 -160 210 -90", "none", 18, C.coral, 'stroke-dasharray="36 26"') + p("M-10 10 l60 60 m0 -60 l-60 60", "none", 18, C.coral) + estrella(210, -90, 40, C.sol, 0, 7),
+  harina: () => p("M-130 -130 C-190 40 -190 190 -120 210 H120 C190 190 190 40 130 -130Z", "#fff", 13) + p("M-140 -130 H140 L110 -190 H-110Z", "#F1E6D0", 11) + txt("HARINA", 0, 70, 78, C.coral),
+  huevo: () => e(0, 0, 56, 72, "#FFF4DC", 10) + e(-18, -26, 12, 18, "#fff", 0),
+  nubeharina: (t) => [...Array(9)].map((_, i) => { const q = (t * 0.8 + i / 9) % 1; return c(Math.cos(i * 2.2) * 230 * q, Math.sin(i * 1.7) * 200 * q, 60 + 70 * q, "#fff", 0).replace("/>", ` opacity="${0.85 * (1 - q)}"/>`); }).join(""),
+  monigote: () => c(0, -130, 62, "#fff", 10) + p("M-34 -70 H34 L38 -40 L150 -70 V-6 L40 20 V60 L80 190 H24 L0 100 L-24 190 H-80 L-40 60 V20 L-150 -6 V-70 L-38 -40Z", "#fff", 10) + p("M-26 -140 v10 M26 -140 v10 M-26 -112 Q0 -88 26 -112", "none", 9),
+  multa: () => r(-150, -200, 300, 400, 12, "#fff", 12) + r(-150, -200, 300, 90, 12, C.coral, 12) + txt("MULTA", 0, -128, 72, "#fff") + p("M-104 -60 H104 M-104 -10 H104 M-104 40 H40", "none", 12, C.gris) + txt("¡Por feo!", 0, 140, 56, C.coral),
+  billete: (t, o) => r(-190, -96, 380, 192, 18, o.f || "#8CE0B8", 12) + r(-164, -72, 328, 144, 10, "none", 6) + c(0, 0, 54, "#fff", 9) + txt("€", 0, 28, 80, "#2F9A74"),
+  monedas: (t, o) => [...Array(o.n || 5)].map((_, i) => e(0, -i * 34, 96, 34, "#F2B63C", 10) + e(0, -i * 34 - 10, 96, 30, "#FFD766", 8)).join(""),
+  hucha: (t) => e(0, 0, 210, 150, "#FF9FB4", 13) + [-110, 100].map((x) => r(x - 30, 110, 60, 80, 16, "#FF9FB4", 11)).join("") + e(-196, 10, 46, 56, "#FF87A0", 10) + c(-210, -4, 7, T, 0) + c(-210, 24, 7, T, 0) + c(-110, -40, 13, T, 0) + p("M-90 -130 L-60 -196 L-10 -146Z", "#FF87A0", 10) + r(10, -150, 110, 20, 10, T, 0) + p("M206 -10 q60 -30 40 40 q-30 30 -40 -10", "none", 13),
+  nomina: (t, o) => r(-230, -270, 460, 540, 18, "#fff", 13) + txt(o.tit || "NÓMINA", 0, -178, Math.min(80, 80 * 390 / ancho(o.tit || "NÓMINA", 80))) + p("M-180 -120 H180 M-180 -60 H60 M-180 0 H100", "none", 13, C.gris) + r(-190, 60, 380, 150, 24, C.verde, 10) + txt(o.txt || "", 0, 166, Math.min(110, 110 * 340 / ancho(o.txt || "a", 110)), "#fff"),
+  flecha: (t, o) => p("M-60 150 V-20 H-140 L0 -180 L140 -20 H60 V150Z", C[o.f] || C.verde, 13),
+  tarta: () => r(-180, -20, 360, 190, 24, "#FFD3D0", 13) + p("M-180 40 Q-150 90 -120 40 T-60 40 T0 40 T60 40 T120 40 T180 40 V0 Q180 -20 156 -20 H-156 Q-180 -20 -180 0Z", "#fff", 10),
+  balanza: (t, o) => { const q = onda(t, 0.5) * 7; return r(-16, -170, 32, 380, 10, "#A9693B", 10) + r(-110, 200, 220, 40, 14, "#7A4A2B", 10) + g(`translate(0 -170) rotate(${q})`, r(-250, -14, 500, 28, 12, "#F2B63C", 10)) + [-1, 1].map((l) => g(`translate(${l * 236} ${-170 + l * q * 4})`, p("M0 0 L-80 150 M0 0 L80 150", "none", 7), p("M-100 150 H100 Q80 220 0 220 Q-80 220 -100 150Z", "#FFD766", 10))).join(""); },
+  mecedora: (t) => g(`rotate(${onda(t, 0.7) * 6} 0 200)`, p("M-190 200 Q0 280 190 200", "none", 22, "#A9693B"), p("M-120 200 V20 M110 210 V20 M-130 20 H130 M110 20 L160 -260", "none", 26, "#A9693B")),
+  noche: () => `<rect x="-1200" y="-1400" width="2400" height="2800" fill="#17133A" opacity=".45"/>`,
+};
+const EXTRA = {
+  corona: () => g("translate(0 -440)", coronaP), birrete: () => p("M-150 -410 L0 -470 L150 -410 L0 -350Z", "#26242E", 11) + p("M-84 -386 V-340 Q0 -306 84 -340 V-386 L0 -352Z", "#26242E", 10) + p("M100 -400 V-310", "none", 8, C.sol) + c(100, -304, 12, C.sol, 5),
+  barba: () => p("M-92 -280 C-90 -120 -50 -70 0 -60 C50 -70 90 -120 92 -280 C70 -236 40 -262 0 -262 C-40 -262 -70 -236 -92 -280Z", "#5A3B28", 9) + e(0, -218, 24, 9, "#7A1F33", 6), blanca: () => p("M-92 -280 C-90 -120 -50 -70 0 -60 C50 -70 90 -120 92 -280 C70 -236 40 -262 0 -262 C-40 -262 -70 -236 -92 -280Z", "#fff", 9) + e(0, -218, 24, 9, "#7A1F33", 6),
+  chistera: () => r(-150, -400, 300, 30, 14, "#26242E", 9) + r(-92, -560, 184, 166, 12, "#26242E", 10) + r(-92, -430, 184, 30, 0, C.coral, 6), boina: () => p("M-120 -380 C-130 -460 110 -480 122 -390 Q0 -360 -120 -380Z", "#4A4668", 10) + p("M0 -446 v-20", "none", 12),
+  cinta: () => r(-104, -372, 208, 40, 14, C.coral, 9), monigote: () => g("translate(0 0) scale(.75)", PIEZA.monigote()), bigote: () => p("M0 -252 C-30 -276 -66 -262 -78 -232 C-46 -238 -20 -226 0 -240 C20 -226 46 -238 78 -232 C66 -262 30 -276 0 -252Z", "#2B2333", 6),
+  harina: () => c(-60, -430, 34, "#fff", 0) + c(0, -450, 44, "#fff", 0) + c(60, -430, 34, "#fff", 0) + c(-50, -40, 40, "#fff", 0) + c(50, 60, 46, "#fff", 0), gorrofiesta: () => p("M-70 -390 L0 -570 L70 -390Z", C.morado, 10) + c(0, -574, 22, C.sol, 8),
+  raqueta: () => g("translate(220 -170) rotate(18) scale(.72)", PIEZA.raqueta()), horquillas: () => [-60, -10, 44].map((x, i) => g(mv(x, -420, 0.42, i * 25 - 25), PIEZA.horquilla())).join(""),
+};
+E.libre = (t, w, d, q) => (q.piezas || []).map((o, i) => {
+  const a = typeof o.a === "string" ? w(o.a, 0.4) - 0.1 : o.a == null ? i * 0.07 : o.a; if (t <= a) return "";
+  const z = typeof o.z === "string" ? w(o.z, 9) - 0.1 : 99; if (t > z + 0.22) return "";
+  const l = t - a, k = muelle(t, a, 0.42) * (1 - tramo(t, z, 0.2)), en = Math.exp(-l * 7), D0 = { izq: [-900, 0], der: [900, 0], arriba: [0, -1100], abajo: [0, 1000] }[o.de];
+  let x = o.x ?? 540, y = o.y ?? 760, gi = o.gi || 0, s = o.s ?? 1;
+  if (o.mov === "bota") y -= Math.abs(onda(t, 1.3, i)) * 46; if (o.mov === "flota") y += onda(t, 0.6, i) * 18, gi += onda(t, 0.4, i) * 3; if (o.mov === "tiembla") x += onda(t, 13, i) * 7; if (o.mov === "gira") gi += l * 90; if (o.mov === "balancea") gi += onda(t, 0.9, i) * 9;
+  if (o.hasta) { const u = lim(l / Math.max(0.4, d - a)); x = mez(x, o.hasta[0], u); y = mez(y, o.hasta[1], u) - Math.sin(u * Math.PI) * (o.arco || 0); }
+  if (D0) x += D0[0] * en, y += D0[1] * en; else if (!o.fijo) s *= k; if (D0) s *= 1 - tramo(t, z, 0.2);
+  return s <= 0.01 ? "" : g(mv(x, y, s, gi), PIEZA[o.p](t, o)) + (o.chispas ? chispas(x, y, t, a, 16, 420) : "");
+}).join("") + (q.confeti ? confeti(t, typeof q.confeti === "string" ? w(q.confeti, 0.4) : 0.2, 50) : "");
+
 const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo,
   cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo,
   llora: C.lila, anios: C.menta, neandertal: "#FFD9A0", todos: C.cielo, cuentas: C.crema, quince: C.menta, comenta: C.cielo, pizarra: C.crema,
@@ -750,6 +826,7 @@ function pinta(s, t) {
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+  libre: (q) => (DECORADOS[q.deco] ? DECORADOS[q.deco](1) : "") + E.libre(3, () => 0, 9, q),
   asalto: () => E.asalto(0.22, () => 9, 9),
   stickerhabla: () => E.stickerhabla(1.3, () => 0, 9),
   tocar: () => E.tocar(2.1, () => 0.5, 9),
@@ -781,7 +858,7 @@ function portadaFoto(q) {
 }
 function portada(q) {
   if (q.foto) return portadaFoto(q);
-  let o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](); if (!q.texto) return o; const L = q.texto.split("|");
+  let o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](q); if (!q.texto) return o; const L = q.texto.split("|");
   L.forEach((s, i) => { const tam = Math.min(170, 170 * 940 / ancho(s, 170)), w = ancho(s, tam); o += g(mv(540, 1520 + i * 190, 1, -2), i === L.length - 1 ? r(-w / 2 - 36, -tam * 0.86, w + 72, tam * 1.18, 40, C.coral) : "", `<g stroke="${i === L.length - 1 ? "none" : "#fff"}" stroke-width="26" stroke-linejoin="round" paint-order="stroke">${txt(s, 0, 0, tam, i === L.length - 1 ? "#fff" : T)}</g>`); });
   return o;
 }

@@ -1,0 +1,479 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S019
+arranque: 1 DE ENERO:|3 CAMBIOS
+titulos:
+- 3 cosas que cambian el 1 de enero
+- '1 de enero de 2027: sueldo, jubilación y pensiones'
+- Qué te cambia en enero de 2027
+hashtags:
+- '#salario'
+- '#pensiones'
+- '#2027'
+comentario: '¿Cuál te afecta a ti: 1, 2 o 3? 👇'
+escenas:
+- texto: ¿Sabes qué tres cosas te cambian el uno de enero? Míralo antes de que te pillen.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - tres
+    - enero
+    planos:
+    - dibujo: libre
+      fondo: nieve
+      piezas:
+      - p: hoja
+        x: 540
+        y: 560
+        s: 1.5
+        mes: ENE
+        dia: '1'
+        mov: tiembla
+        fijo: 1
+      - p: nomina
+        x: 190
+        y: 960
+        s: 0.62
+        gi: -10
+        txt: ¿+?
+        fijo: 1
+      - p: hucha
+        x: 540
+        y: 1080
+        s: 0.72
+        fijo: 1
+      - p: mecedora
+        x: 890
+        y: 960
+        s: 0.75
+        fijo: 1
+    - dibujo: libre
+      fondo: ciudad
+      en: miralo
+      piezas:
+      - p: hoja
+        x: 800
+        y: 520
+        s: 1.35
+        mes: ENE
+        dia: '1'
+        de: der
+        mov: tiembla
+        gi: 8
+      - p: persona
+        x: 300
+        y: 860
+        s: 0.95
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          anda: 1
+          mi:
+          - -190
+          - -150
+          ci:
+          - -200
+          - 0
+          md:
+          - 190
+          - -150
+          cd:
+          - 200
+          - 0
+          mira: 1
+        habla: 1
+        hasta:
+        - 250
+        - 860
+- texto: Uno. El salario mínimo sube a mil doscientos ochenta y seis euros al mes, en catorce pagas.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - salario
+    - mil
+    - catorce
+    num: 1
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: nomina
+        x: 540
+        y: 840
+        s: 1.15
+        txt: 1.286 €
+        de: abajo
+      - p: flecha
+        x: 880
+        y: 620
+        s: 0.75
+        a: sube
+        mov: bota
+      - p: chapa
+        x: 540
+        y: 1210
+        s: 1
+        txt: EN 14 PAGAS
+        a: catorce
+        tam: 80
+- texto: Son sesenta y cinco euros más que ahora.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - sesenta
+    - mas
+    num: 1
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 300
+        y: 900
+        s: 0.8
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 200
+          - -120
+          cd:
+          - 190
+          - 0
+        habla: 1
+      - p: billete
+        x: 720
+        y: 1090
+        s: 0.95
+        gi: 4
+        a: 0.1
+        de: arriba
+      - p: billete
+        x: 720
+        y: 985
+        s: 0.95
+        gi: -4
+        a: 0.24000000000000002
+        de: arriba
+      - p: billete
+        x: 720
+        y: 880
+        s: 0.95
+        gi: 4
+        a: 0.38
+        de: arriba
+      - p: billete
+        x: 720
+        y: 775
+        s: 0.95
+        gi: -4
+        a: 0.52
+        de: arriba
+      - p: billete
+        x: 720
+        y: 670
+        s: 0.95
+        gi: 4
+        a: 0.66
+        de: arriba
+      - p: chapa
+        x: 720
+        y: 480
+        s: 1
+        txt: +65 €
+        f: verde
+        tam: 130
+        a: sesenta
+        chispas: 1
+- texto: Dos. La jubilación. La edad normal llega a los sesenta y siete años.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - jubilacion
+    - sesenta
+    num: 2
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: mecedora
+        x: 300
+        y: 960
+        s: 1
+      - p: persona
+        x: 760
+        y: 900
+        s: 0.8
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          pelo: '#C9C6D6'
+          boca: triste
+        con:
+        - boina
+      - p: letra
+        x: 400
+        y: 640
+        s: 1
+        txt: '67'
+        tam: 360
+        a: sesenta
+      - p: chapa
+        x: 540
+        y: 1200
+        s: 1
+        txt: AÑOS
+        a: anos
+- texto: Pero si has cotizado treinta y ocho años y medio, puedes irte a los sesenta y cinco.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - treinta
+    - medio
+    - sesenta
+    num: 2
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: nomina
+        x: 540
+        y: 880
+        s: 0.95
+        tit: VIDA LABORAL
+        txt: 38 Y MEDIO
+        a: 0.05
+      - p: chapa
+        x: 540
+        y: 1210
+        s: 1
+        txt: AÑOS COTIZADOS
+        tam: 80
+        a: treinta
+    - dibujo: libre
+      fondo: playa
+      en: puedes
+      confeti: sesenta
+      piezas:
+      - p: persona
+        x: 420
+        y: 900
+        s: 0.82
+        o:
+          ropa: '#23B99A'
+          pant: '#8FD0FF'
+          pelo: '#C9C6D6'
+          ojos: chulo
+          md:
+          - 240
+          - -150
+          cd:
+          - 210
+          - 0
+        habla: 1
+      - p: copa
+        x: 800
+        y: 950
+        s: 1
+        mov: flota
+      - p: letra
+        x: 700
+        y: 600
+        s: 1
+        txt: '65'
+        tam: 300
+        f: verde
+        a: sesenta
+- texto: Tres. Las pensiones también suben. Se espera alrededor de un tres y medio por ciento, pero falta confirmarlo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - pensiones
+    - suben
+    - confirmarlo
+    num: 3
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: hucha
+        x: 540
+        y: 960
+        s: 1.05
+        mov: bota
+      - p: flecha
+        x: 890
+        y: 700
+        s: 0.7
+        a: suben
+        mov: bota
+      - p: letra
+        x: 430
+        y: 570
+        s: 1
+        txt: ≈3,5 %
+        tam: 190
+        a: medio
+        f: verde
+      - p: sello
+        x: 540
+        y: 1130
+        s: 0.72
+        gi: -5
+        txt: SIN CONFIRMAR
+        a: falta
+- texto: O sea, si cobras el mínimo o una pensión, más dinero. Y si te vas a jubilar, haz cuentas.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - dinero
+    - cuentas
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: balanza
+        x: 540
+        y: 840
+        s: 1.35
+      - p: monedas
+        x: 222
+        y: 860
+        s: 0.8
+        a: cobras
+        n: 6
+      - p: monedas
+        x: 858
+        y: 860
+        s: 0.8
+        a: pension
+        n: 5
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: MÁS DINERO
+        f: verde
+        a: mas
+    - dibujo: libre
+      fondo: biblioteca
+      en: jubilar
+      piezas:
+      - p: gallina
+        x: 540
+        y: 1240
+        s: 1.12
+        o:
+          gafas: 1
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: HAZ CUENTAS
+        a: haz
+- texto: Mándaselo al que dice que en enero nunca cambia nada.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mandaselo
+    - nada
+    planos:
+    - dibujo: libre
+      fondo: pasillo
+      piezas:
+      - p: persona
+        x: 430
+        y: 840
+        s: 1
+        o:
+          ropa: '#4C8DFF'
+          pant: '#4A4668'
+          ojos: chulo
+        habla: 1
+      - p: globo
+        x: 700
+        y: 260
+        s: 0.95
+        txt: SIEMPRE|IGUAL…
+        a: nunca
+        lado: -1
+      - p: cruz
+        x: 700
+        y: 260
+        s: 1.1
+        a: nada
+        chispas: 1
+- texto: ¿Cuál te afecta a ti? Dímelo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cual
+    - comentarios
+    planos:
+    - dibujo: comenta
+      fondo: habitacion
+portada:
+  texto: '1 DE ENERO: 3 CAMBIOS'
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: nieve
+    texto: 1 DE ENERO:|3 CAMBIOS
+    piezas:
+    - p: hoja
+      x: 540
+      y: 560
+      s: 1.6
+      mes: ENE
+      dia: '1'
+    - p: nomina
+      x: 220
+      y: 1040
+      s: 0.72
+      gi: -10
+      txt: ¿+?
+    - p: hucha
+      x: 560
+      y: 1140
+      s: 0.8
+    - p: mecedora
+      x: 900
+      y: 1030
+      s: 0.8
+  - fondo: sol
+    dibujo: libre
+    deco: plato
+    texto: TU SUELDO|EN 2027
+    piezas:
+    - p: nomina
+      x: 460
+      y: 820
+      s: 1.4
+      gi: -4
+      txt: 1.286 €
+    - p: flecha
+      x: 880
+      y: 700
+      s: 1.1
+pie: '3 cosas que cambian el 1 de enero 📅
+
+
+  1️⃣ Salario mínimo: 1.286 € al mes (14 pagas)
+
+  2️⃣ Jubilación: 67 años (65 si has cotizado 38 y medio)
+
+  3️⃣ Pensiones: suben, cifra final por confirmar
+
+
+  Guárdatelo y mándaselo a quien le toque 👇'
+descripcion: 'Salario mínimo, jubilación y pensiones: lo que cambia el 1 de enero de 2027. Datos a 23-dic-2026; la subida de las pensiones es provisional (en torno al 3,5 %).'
+fuentes:
+- Real Decreto 1013/2026, BOE 19-nov-2026 (SMI), citado por Cuatrecasas — https://www.cuatrecasas.com/es/spain/laboral/art/aprobado-smi-2027
+- Noticias Jurídicas (SMI) — https://noticias.juridicas.com/actualidad/noticias/21382-el-consejo-de-ministros-aprueba-la-subida-del-smi-en-un-5-3-en-2027-hasta-los-1-286-euros-mensuales/
+- BBVA Mi jubilación — https://www.bbvamijubilacion.es/blog/anos-cotizados-cobrar-cien-por-cien-pension/
+- Infobae, 12-dic-2026 (pensiones) — https://www.infobae.com/espana/2026/12/12/todos-los-cambios-en-las-pensiones-para-2027-edad-de-jubilacion-cotizaciones-y-revalorizacion-de-las-cuantias/

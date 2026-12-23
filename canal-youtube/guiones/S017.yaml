@@ -1,0 +1,606 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S017
+arranque: NÚMERO UNO|Y LO ODIA
+titulos:
+- '«Odio el tenis»: lo dijo el número 1'
+- El número 1 que odiaba el tenis
+- La peluca que casi se cae en una final
+hashtags:
+- '#tenis'
+- '#agassi'
+- '#historias'
+comentario: ¿Qué haces tú muy bien pero no aguantas? 👇
+escenas:
+- texto: «Odio el tenis.» Lo dijo el número uno del mundo. ¿Sabes por qué? Míralo antes de rendirte.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - odio
+    - tenis
+    - uno
+    planos:
+    - dibujo: libre
+      fondo: estadio
+      piezas:
+      - p: persona
+        x: 400
+        y: 800
+        s: 1
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+          ojos: enfado
+          boca: triste
+          md:
+          - 240
+          - -120
+          cd:
+          - 210
+          - 0
+        con:
+        - cinta
+        habla: 1
+        mov: tiembla
+        fijo: 1
+      - p: raqueta
+        x: 790
+        y: 640
+        s: 0.9
+        gi: 24
+        mov: balancea
+        fijo: 1
+      - p: globo
+        x: 560
+        y: 215
+        s: 1
+        txt: ¡ODIO EL TENIS!
+        tam: 96
+        lado: -1
+        fijo: 1
+    - dibujo: libre
+      fondo: noche
+      en: uno
+      confeti: mundo
+      piezas:
+      - p: rayo
+        x: 540
+        y: 700
+        s: 1
+        f: sol
+      - p: trofeo
+        x: 540
+        y: 740
+        s: 1.9
+        txt: '1'
+        mov: flota
+    - dibujo: libre
+      fondo: playa
+      en: sabes
+      piezas:
+      - p: persona
+        x: 380
+        y: 830
+        s: 1
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+          boca: triste
+          mira: 1
+        con:
+        - cinta
+      - p: raqueta
+        x: 800
+        y: 960
+        s: 0.95
+        gi: 72
+        de: arriba
+      - p: letra
+        x: 780
+        y: 560
+        s: 1
+        txt: '?'
+        tam: 420
+        mov: balancea
+- texto: Se llama Andre Agassi y ganó ocho Grand Slams.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - agassi
+    - ocho
+    planos:
+    - dibujo: libre
+      fondo: plato
+      piezas:
+      - p: persona
+        x: 540
+        y: 830
+        s: 0.9
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+        con:
+        - cinta
+        saluda: 1
+      - p: trofeo
+        x: 140
+        y: 420
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 140
+        y: 700
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 140
+        y: 980
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 940
+        y: 420
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 940
+        y: 700
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 940
+        y: 980
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 330
+        y: 330
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: trofeo
+        x: 750
+        y: 330
+        s: 0.55
+        a: ocho
+        de: arriba
+      - p: chapa
+        x: 540
+        y: 205
+        s: 1
+        txt: ANDRE AGASSI
+        tam: 104
+- texto: 'Y en su libro lo confiesa: odia el tenis con una pasión oscura y secreta.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - libro
+    - odia
+    - oscura
+    - secreta
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: libro
+        x: 540
+        y: 720
+        s: 1.7
+        f: '#26242E'
+        txt: OPEN
+        sub: AGASSI
+        de: abajo
+      - p: candado
+        x: 830
+        y: 1010
+        s: 0.9
+        a: secreta
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ¡LO ODIA!
+        f: coral
+        a: odia
+- texto: Todo empezó con su padre, que montó una máquina que le lanzaba dos mil quinientas bolas al día.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - padre
+    - maquina
+    - dos
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: dragon
+        x: 820
+        y: 760
+        s: 0.95
+        de: der
+        a: padre
+      - p: tiros
+        x: 600
+        y: 650
+        s: 1
+        a: lanzaba
+        fijo: 1
+      - p: persona
+        x: 190
+        y: 960
+        s: 0.55
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+          ojos: enfado
+        con:
+        - raqueta
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: 2.500 AL DÍA
+        a: quinientas
+        f: coral
+- texto: Él la llamaba el dragón.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - dragon
+    planos:
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: dragon
+        x: 640
+        y: 780
+        s: 1.45
+        mov: tiembla
+        fijo: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: EL DRAGÓN
+        a: dragon
+        tam: 130
+        f: verde
+- texto: ¿Y esa melena de león? Era un peluquín.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - melena
+    - peluquin
+    planos:
+    - dibujo: libre
+      fondo: peluqueria
+      piezas:
+      - p: persona
+        x: 540
+        y: 820
+        s: 1.05
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+        con:
+        - cinta
+        z: era
+      - p: persona
+        x: 540
+        y: 820
+        s: 1.05
+        o:
+          ropa: '#FF6B5E'
+          pant: '#3B3E63'
+          calvo: 1
+          boca: triste
+          ojos: normal
+        a: era
+        fijo: 1
+      - p: peluquin
+        x: 540
+        y: 300
+        s: 1
+        a: era
+        mov: flota
+        de: abajo
+      - p: chapa
+        x: 540
+        y: 1160
+        s: 1
+        txt: ¡PELUQUÍN!
+        a: peluquin
+        f: coral
+        chispas: 1
+- texto: La noche antes de su primera gran final, en París, se le rompió.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - noche
+    - final
+    - rompio
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: peluquin
+        x: 330
+        y: 680
+        s: 1
+        gi: -26
+        mov: tiembla
+        a: rompio
+        fijo: 1
+      - p: peluquin
+        x: 540
+        y: 680
+        s: 1.3
+        z: rompio
+        mov: balancea
+      - p: peluquin
+        x: 760
+        y: 740
+        s: 1
+        gi: 30
+        mov: tiembla
+        a: rompio
+        fijo: 1
+      - p: sello
+        x: 540
+        y: 1000
+        s: 0.9
+        gi: -8
+        txt: ¡CRAC!
+        a: rompio
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: PARÍS, 1990
+        a: paris
+- texto: Lo pegó con horquillas y salió a la pista rezando. No para ganar, sino para que no se le cayera.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - horquillas
+    - rezando
+    - cayera
+    planos:
+    - dibujo: libre
+      fondo: peluqueria
+      piezas:
+      - p: peluquin
+        x: 540
+        y: 640
+        s: 1.5
+      - p: horquilla
+        x: 330
+        y: 520
+        s: 1.1
+        gi: -40
+        a: horquillas
+        de: izq
+      - p: horquilla
+        x: 540
+        y: 430
+        s: 1.1
+        gi: 0
+        a: horquillas
+        de: arriba
+      - p: horquilla
+        x: 750
+        y: 520
+        s: 1.1
+        gi: 40
+        a: horquillas
+        de: der
+    - dibujo: libre
+      fondo: estadio
+      en: salio
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+          ojos: cerrados
+          mi:
+          - -24
+          - 40
+          ci:
+          - -170
+          - 60
+          md:
+          - 24
+          - 40
+          cd:
+          - 170
+          - 60
+        con:
+        - cinta
+        - horquillas
+      - p: globo
+        x: 620
+        y: 250
+        s: 0.9
+        txt: QUE NO SE|CAIGA…
+        a: rezando
+        lado: -1
+- texto: Perdió, pero el pelo aguantó. Años después se rapó, y ganó en Australia.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - perdio
+    - pelo
+    - rapo
+    - gano
+    planos:
+    - dibujo: libre
+      fondo: pasillo
+      piezas:
+      - p: persona
+        x: 540
+        y: 840
+        s: 1
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4F96'
+          pelo: '#E8C77A'
+          melena: 1
+          boca: triste
+        con:
+        - cinta
+      - p: sello
+        x: 540
+        y: 330
+        s: 0.8
+        gi: -7
+        txt: PERDIÓ
+        a: 0.05
+      - p: chapa
+        x: 540
+        y: 1140
+        s: 1
+        txt: 'EL PELO: 10/10'
+        a: pelo
+        f: verde
+    - dibujo: libre
+      fondo: playa
+      en: anos
+      confeti: gano
+      piezas:
+      - p: persona
+        x: 420
+        y: 840
+        s: 1
+        o:
+          ropa: '#4C8DFF'
+          pant: '#3B3E63'
+          calvo: 1
+          md:
+          - 250
+          - -150
+          cd:
+          - 220
+          - 0
+        habla: 1
+      - p: trofeo
+        x: 760
+        y: 560
+        s: 0.95
+        a: gano
+        mov: bota
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 215
+        s: 1
+        txt: ¡CALVO Y CAMPEÓN!
+        a: gano
+        f: verde
+- texto: ¿Y tú? ¿Qué haces muy bien pero no aguantas? Dímelo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - tu
+    - aguantas
+    - comentarios
+    planos:
+    - dibujo: comenta
+portada:
+  texto: NÚMERO UNO Y LO ODIA
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: estadio
+    texto: NÚMERO UNO|Y LO ODIA
+    piezas:
+    - p: persona
+      x: 400
+      y: 860
+      s: 1.1
+      o:
+        ropa: '#FF6B5E'
+        pant: '#4A4F96'
+        pelo: '#E8C77A'
+        melena: 1
+        ojos: enfado
+        boca: triste
+        hab: 0.8
+        md:
+        - 240
+        - -120
+        cd:
+        - 210
+        - 0
+      con:
+      - cinta
+    - p: raqueta
+      x: 830
+      y: 690
+      s: 0.95
+      gi: 24
+    - p: globo
+      x: 560
+      y: 250
+      s: 1
+      txt: ¡ODIO EL TENIS!
+      tam: 96
+  - fondo: sol
+    dibujo: libre
+    deco: peluqueria
+    texto: EL NÚMERO 1|EN PELUQUÍN
+    piezas:
+    - p: persona
+      x: 540
+      y: 900
+      s: 1.1
+      o:
+        ropa: '#FF6B5E'
+        pant: '#3B3E63'
+        calvo: 1
+        boca: triste
+    - p: peluquin
+      x: 540
+      y: 340
+      s: 1.2
+      gi: -8
+pie: '«Odio el tenis.» Lo dijo un número 1 del mundo 🎾🤯
+
+
+  Y lo de su pelo es todavía mejor 💇‍♂️
+
+
+  ¿Qué haces tú muy bien pero no aguantas? 👇'
+descripcion: La historia de Andre Agassi, contada por él mismo en su libro «Open» (2009).
+fuentes:
+- 'Andre Agassi, «Open» (2009): «I hate tennis, hate it with a dark and secret passion»'
+- The Philadelphia Inquirer, 3-dic-2009 — https://www.inquirer.com/philly/entertainment/literature/20091203_Agassi_looking_back_in_anger.html
+- News24, 31-oct-2009 (la peluca) — https://www.news24.com/sport/mane-was-a-wig-agassi-20091031
+- Milenio — https://www.milenio.com/deportes/andre-agassi-odiar-el-tenis
+- Final de 1990 — https://en.wikipedia.org/wiki/1990_French_Open_%E2%80%93_Men%27s_singles

@@ -1,0 +1,422 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S016
+arranque: LA MARQUESA|QUE MANDA
+titulos:
+- ¿Quién es Cayetana Álvarez de Toledo?
+- La marquesa que manda en el Congreso
+- 'Tres nacionalidades y un título: quién es Cayetana'
+hashtags:
+- '#congreso'
+- '#españa'
+- '#curiosidades'
+comentario: ¿Qué es lo que más te ha sorprendido? 👇
+escenas:
+- texto: ¿Sabes quién es la marquesa que manda ahora en el Congreso? Míralo antes de opinar.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - marquesa
+    - congreso
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 540
+        y: 815
+        s: 0.92
+        o:
+          ropa: '#5B5F8F'
+          pant: '#3B3E63'
+          pelo: '#E8C77A'
+          melena: 1
+          md:
+          - 250
+          - -90
+          cd:
+          - 220
+          - 60
+        con:
+        - corona
+        habla: 1
+        fijo: 1
+      - p: maza
+        x: 785
+        y: 690
+        s: 0.75
+        mov: balancea
+        fijo: 1
+      - p: chapa
+        x: 540
+        y: 205
+        s: 1
+        txt: ¿QUIÉN ES?
+        tam: 120
+    - dibujo: cabeza
+      en: miralo
+      fondo: noche
+- texto: Se llama Cayetana Álvarez de Toledo y tiene cincuenta y dos años.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cayetana
+    - toledo
+    - cincuenta
+    planos:
+    - foto: cayetana-1
+      de:
+      - 0.45
+      - 0.33
+      - 1
+      a:
+      - 0.45
+      - 0.33
+      - 1.12
+    - dibujo: libre
+      fondo: plato
+      en: tiene
+      confeti: cincuenta
+      piezas:
+      - p: tarta
+        x: 540
+        y: 960
+        s: 1.5
+      - p: letra
+        x: 540
+        y: 640
+        s: 1
+        txt: '52'
+        tam: 420
+        a: cincuenta
+      - p: chapa
+        x: 540
+        y: 240
+        s: 1
+        txt: AÑOS
+        a: cincuenta
+- texto: Nació en Madrid, pero creció entre Londres y Buenos Aires.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - madrid
+    - londres
+    - buenos
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: avion
+        x: 240
+        y: 420
+        s: 0.9
+        hasta:
+        - 840
+        - 300
+        arco: 60
+      - p: torre
+        x: 540
+        y: 830
+        s: 0.62
+        a: madrid
+        z: londres
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 1200
+        s: 1
+        txt: MADRID
+        a: madrid
+        z: londres
+      - p: big
+        x: 310
+        y: 860
+        s: 1
+        a: londres
+        de: abajo
+      - p: chapa
+        x: 310
+        y: 1215
+        s: 1
+        txt: LONDRES
+        f: coral
+        tam: 72
+        a: londres
+      - p: obelisco
+        x: 780
+        y: 800
+        s: 0.95
+        a: buenos
+        de: abajo
+      - p: chapa
+        x: 770
+        y: 1215
+        s: 1
+        txt: BUENOS AIRES
+        f: azul
+        tam: 64
+        a: aires
+- texto: 'Y tiene tres nacionalidades: española, argentina y francesa.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - tres
+    - espanola
+    - argentina
+    - francesa
+    planos:
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: mundo
+        x: 540
+        y: 440
+        s: 0.95
+        mov: flota
+      - p: pasaporte
+        x: 230
+        y: 900
+        s: 0.95
+        gi: -8
+        f: '#B3202F'
+        txt: ESPAÑA
+        a: espanola
+        de: izq
+      - p: pasaporte
+        x: 540
+        y: 960
+        s: 0.95
+        f: '#3D7FC1'
+        txt: ARGENTINA
+        a: argentina
+        de: abajo
+      - p: pasaporte
+        x: 850
+        y: 900
+        s: 0.95
+        gi: 8
+        f: '#27365F'
+        txt: FRANCIA
+        a: francesa
+        de: der
+- texto: Estudió Historia en Oxford y se sacó hasta el doctorado.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - historia
+    - oxford
+    - doctorado
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: persona
+        x: 360
+        y: 800
+        s: 0.95
+        o:
+          ropa: '#5B5F8F'
+          pant: '#3B3E63'
+          pelo: '#E8C77A'
+          melena: 1
+        con:
+        - birrete
+      - p: libro
+        x: 790
+        y: 700
+        s: 0.95
+        gi: 7
+        f: verde
+        txt: HISTORIA
+        sub: OXFORD
+        mov: flota
+        a: historia
+        de: der
+      - p: chapa
+        x: 540
+        y: 205
+        s: 1
+        txt: DOCTORA
+        a: doctorado
+        chispas: 1
+- texto: ¿Y lo de marquesa? Heredó el título de su padre.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - marquesa
+    - titulo
+    - padre
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: rayo
+        x: 540
+        y: 700
+        s: 1
+        f: sol
+      - p: escudo
+        x: 540
+        y: 760
+        s: 1.25
+        a: 0.05
+        de: arriba
+      - p: chapa
+        x: 540
+        y: 1140
+        s: 1
+        txt: CASA FUERTE
+        a: titulo
+        tam: 110
+- texto: Antes de la política fue periodista en un periódico, El Mundo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - periodista
+    - mundo
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: periodico
+        x: 400
+        y: 480
+        s: 1.1
+        gi: -8
+        de: izq
+        txt: ÚLTIMA HORA
+      - p: periodico
+        x: 700
+        y: 760
+        s: 1.1
+        gi: 7
+        de: der
+        a: periodista
+        txt: EXCLUSIVA
+      - p: persona
+        x: 300
+        y: 890
+        s: 0.72
+        o:
+          ropa: '#5B5F8F'
+          pant: '#3B3E63'
+          pelo: '#E8C77A'
+          melena: 1
+        habla: 1
+        a: periodista
+      - p: chapa
+        x: 700
+        y: 1130
+        s: 1
+        txt: PERIODISTA
+        f: coral
+        tam: 84
+        a: periodista
+- texto: Entró en el PP en dos mil seis, y veinte años después preside el Congreso.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - pp
+    - veinte
+    - congreso
+    planos:
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: letra
+        x: 540
+        y: 560
+        s: 1
+        txt: '2006'
+        tam: 330
+        z: veinte
+      - p: chapa
+        x: 540
+        y: 800
+        s: 1
+        txt: ENTRA EN EL PP
+        f: '#2F8FE0'
+        a: pp
+        z: veinte
+      - p: letra
+        x: 540
+        y: 620
+        s: 1
+        txt: 20 AÑOS
+        tam: 230
+        a: veinte
+      - p: flecha
+        x: 540
+        y: 960
+        s: 1
+        gi: 90
+        a: veinte
+        mov: bota
+    - dibujo: estreno
+      en: preside
+- texto: La eligieron con ciento ochenta y seis votos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ciento
+    - votos
+    planos:
+    - dibujo: presidenta
+- texto: ¿Qué es lo que más te ha sorprendido? Dímelo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - sorprendido
+    - comentarios
+    planos:
+    - dibujo: comenta
+portada:
+  texto: ¿QUIÉN ES LA MARQUESA?
+  dibujos:
+  - fondo: sol
+    dibujo: libre
+    deco: palacio
+    texto: ¿QUIÉN ES|LA MARQUESA?
+    piezas:
+    - p: persona
+      x: 540
+      y: 800
+      s: 1.12
+      o:
+        ropa: '#5B5F8F'
+        pant: '#3B3E63'
+        pelo: '#E8C77A'
+        melena: 1
+        md:
+        - 250
+        - -90
+        cd:
+        - 220
+        - 60
+        hab: 0.7
+      con:
+      - corona
+    - p: maza
+      x: 830
+      y: 640
+      s: 0.85
+pie: 'Es marquesa, tiene 3 nacionalidades y ahora preside el Congreso 👑
+
+
+  🌍 Nació en Madrid y creció entre Londres y Buenos Aires
+
+  🎓 Doctora por Oxford
+
+  📰 Fue periodista
+
+
+  ¿Qué es lo que más te ha sorprendido? 👇'
+descripcion: Quién es Cayetana Álvarez de Toledo, presidenta del Congreso desde el 23 de diciembre de 2026. Datos biográficos, sin opinión.
+fuentes:
+- Infobae/agencias, 23-dic-2026 (elegida con 186 votos) — https://www.infobae.com/espana/agencias/2026/12/23/cayetana-alvarez-de-toledo-elegida-nueva-presidenta-del-congreso-con-los-votos-de-pp-vox-y-upn/
+- Partido Popular, ficha — https://www.pp.es/estructura/cayetana-alvarez-de-toledo-peralta-ramos/
+- Forbes España, dic-2026 — https://forbes.es/forbes-women/1095082/cayetana-alvarez-de-toledo-una-aristocrata-de-espiritu-inconformista-nueva-presidenta-del-congreso/
+- Biografía — https://en.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo
