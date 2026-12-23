@@ -1,0 +1,704 @@
+{
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.06,
+   "end": 0.153
+  },
+  {
+   "text": "amigo",
+   "start": 0.164,
+   "end": 0.412
+  },
+  {
+   "text": "dice",
+   "start": 0.423,
+   "end": 0.67
+  },
+  {
+   "text": "que",
+   "start": 0.681,
+   "end": 0.757
+  },
+  {
+   "text": "está",
+   "start": 0.767,
+   "end": 0.94
+  },
+  {
+   "text": "llegando",
+   "start": 0.951,
+   "end": 1.328
+  },
+  {
+   "text": "y",
+   "start": 1.339,
+   "end": 1.371
+  },
+  {
+   "text": "ni",
+   "start": 1.382,
+   "end": 1.489
+  },
+  {
+   "text": "ha",
+   "start": 1.5,
+   "end": 1.543
+  },
+  {
+   "text": "salido",
+   "start": 1.554,
+   "end": 1.834
+  },
+  {
+   "text": "de",
+   "start": 1.845,
+   "end": 1.92
+  },
+  {
+   "text": "casa.",
+   "start": 1.931,
+   "end": 2.341
+  },
+  {
+   "text": "Mira",
+   "start": 2.446,
+   "end": 2.751
+  },
+  {
+   "text": "esto",
+   "start": 2.762,
+   "end": 2.967
+  },
+  {
+   "text": "antes",
+   "start": 2.978,
+   "end": 3.258
+  },
+  {
+   "text": "de",
+   "start": 3.269,
+   "end": 3.344
+  },
+  {
+   "text": "perder",
+   "start": 3.355,
+   "end": 3.635
+  },
+  {
+   "text": "otra",
+   "start": 3.646,
+   "end": 3.829
+  },
+  {
+   "text": "hora",
+   "start": 3.84,
+   "end": 4.001
+  },
+  {
+   "text": "esperando.",
+   "start": 4.012,
+   "end": 4.616
+  },
+  {
+   "text": "Quedáis",
+   "start": 4.716,
+   "end": 5.109
+  },
+  {
+   "text": "a",
+   "start": 5.119,
+   "end": 5.152
+  },
+  {
+   "text": "las",
+   "start": 5.162,
+   "end": 5.313
+  },
+  {
+   "text": "ocho.",
+   "start": 5.324,
+   "end": 5.744
+  },
+  {
+   "text": "A",
+   "start": 5.826,
+   "end": 5.949
+  },
+  {
+   "text": "y",
+   "start": 5.96,
+   "end": 6.035
+  },
+  {
+   "text": "cinco",
+   "start": 6.046,
+   "end": 6.304
+  },
+  {
+   "text": "te",
+   "start": 6.315,
+   "end": 6.412
+  },
+  {
+   "text": "pone:",
+   "start": 6.423,
+   "end": 6.714
+  },
+  {
+   "text": "estoy",
+   "start": 6.827,
+   "end": 7.053
+  },
+  {
+   "text": "saliendo.",
+   "start": 7.064,
+   "end": 7.614
+  },
+  {
+   "text": "Mentira.",
+   "start": 7.706,
+   "end": 8.259
+  },
+  {
+   "text": "Está",
+   "start": 8.356,
+   "end": 8.619
+  },
+  {
+   "text": "en",
+   "start": 8.63,
+   "end": 8.695
+  },
+  {
+   "text": "calzoncillos",
+   "start": 8.706,
+   "end": 9.309
+  },
+  {
+   "text": "buscando",
+   "start": 9.32,
+   "end": 9.719
+  },
+  {
+   "text": "el",
+   "start": 9.729,
+   "end": 9.794
+  },
+  {
+   "text": "otro",
+   "start": 9.805,
+   "end": 9.956
+  },
+  {
+   "text": "calcetín.",
+   "start": 9.966,
+   "end": 10.591
+  },
+  {
+   "text": "A",
+   "start": 10.693,
+   "end": 10.801
+  },
+  {
+   "text": "y",
+   "start": 10.812,
+   "end": 10.865
+  },
+  {
+   "text": "cuarto:",
+   "start": 10.876,
+   "end": 11.243
+  },
+  {
+   "text": "ya",
+   "start": 11.389,
+   "end": 11.54
+  },
+  {
+   "text": "casi",
+   "start": 11.551,
+   "end": 11.809
+  },
+  {
+   "text": "estoy.",
+   "start": 11.82,
+   "end": 12.24
+  },
+  {
+   "text": "Mentira.",
+   "start": 12.346,
+   "end": 12.902
+  },
+  {
+   "text": "Se",
+   "start": 13.006,
+   "end": 13.198
+  },
+  {
+   "text": "acaba",
+   "start": 13.209,
+   "end": 13.435
+  },
+  {
+   "text": "de",
+   "start": 13.446,
+   "end": 13.511
+  },
+  {
+   "text": "meter",
+   "start": 13.521,
+   "end": 13.78
+  },
+  {
+   "text": "en",
+   "start": 13.791,
+   "end": 13.855
+  },
+  {
+   "text": "la",
+   "start": 13.866,
+   "end": 13.952
+  },
+  {
+   "text": "ducha",
+   "start": 13.963,
+   "end": 14.276
+  },
+  {
+   "text": "y",
+   "start": 14.286,
+   "end": 14.34
+  },
+  {
+   "text": "está",
+   "start": 14.351,
+   "end": 14.534
+  },
+  {
+   "text": "dando",
+   "start": 14.545,
+   "end": 14.782
+  },
+  {
+   "text": "un",
+   "start": 14.793,
+   "end": 14.879
+  },
+  {
+   "text": "concierto.",
+   "start": 14.89,
+   "end": 15.558
+  },
+  {
+   "text": "Y",
+   "start": 15.626,
+   "end": 15.762
+  },
+  {
+   "text": "a",
+   "start": 15.773,
+   "end": 15.827
+  },
+  {
+   "text": "y",
+   "start": 15.838,
+   "end": 15.892
+  },
+  {
+   "text": "media,",
+   "start": 15.902,
+   "end": 16.237
+  },
+  {
+   "text": "el",
+   "start": 16.334,
+   "end": 16.438
+  },
+  {
+   "text": "clásico:",
+   "start": 16.449,
+   "end": 16.902
+  },
+  {
+   "text": "cinco",
+   "start": 17.007,
+   "end": 17.277
+  },
+  {
+   "text": "minutos.",
+   "start": 17.287,
+   "end": 17.858
+  },
+  {
+   "text": "Sus",
+   "start": 17.966,
+   "end": 18.233
+  },
+  {
+   "text": "cinco",
+   "start": 18.244,
+   "end": 18.47
+  },
+  {
+   "text": "minutos",
+   "start": 18.481,
+   "end": 18.847
+  },
+  {
+   "text": "duran",
+   "start": 18.858,
+   "end": 19.095
+  },
+  {
+   "text": "más",
+   "start": 19.106,
+   "end": 19.3
+  },
+  {
+   "text": "que",
+   "start": 19.31,
+   "end": 19.397
+  },
+  {
+   "text": "una",
+   "start": 19.407,
+   "end": 19.548
+  },
+  {
+   "text": "boda.",
+   "start": 19.558,
+   "end": 19.957
+  },
+  {
+   "text": "Es",
+   "start": 20.046,
+   "end": 20.225
+  },
+  {
+   "text": "más",
+   "start": 20.235,
+   "end": 20.397
+  },
+  {
+   "text": "lento",
+   "start": 20.408,
+   "end": 20.699
+  },
+  {
+   "text": "que",
+   "start": 20.709,
+   "end": 20.817
+  },
+  {
+   "text": "una",
+   "start": 20.828,
+   "end": 20.979
+  },
+  {
+   "text": "tortuga",
+   "start": 20.99,
+   "end": 21.356
+  },
+  {
+   "text": "marcha",
+   "start": 21.367,
+   "end": 21.658
+  },
+  {
+   "text": "atrás.",
+   "start": 21.669,
+   "end": 22.164
+  },
+  {
+   "text": "Este",
+   "start": 22.246,
+   "end": 22.519
+  },
+  {
+   "text": "llegó",
+   "start": 22.529,
+   "end": 22.745
+  },
+  {
+   "text": "tarde",
+   "start": 22.756,
+   "end": 23.004
+  },
+  {
+   "text": "hasta",
+   "start": 23.014,
+   "end": 23.198
+  },
+  {
+   "text": "a",
+   "start": 23.208,
+   "end": 23.23
+  },
+  {
+   "text": "su",
+   "start": 23.241,
+   "end": 23.359
+  },
+  {
+   "text": "propio",
+   "start": 23.37,
+   "end": 23.629
+  },
+  {
+   "text": "nacimiento.",
+   "start": 23.639,
+   "end": 24.297
+  },
+  {
+   "text": "Y",
+   "start": 24.376,
+   "end": 24.495
+  },
+  {
+   "text": "cuando",
+   "start": 24.505,
+   "end": 24.753
+  },
+  {
+   "text": "por",
+   "start": 24.764,
+   "end": 24.893
+  },
+  {
+   "text": "fin",
+   "start": 24.904,
+   "end": 25.055
+  },
+  {
+   "text": "aparece,",
+   "start": 25.066,
+   "end": 25.54
+  },
+  {
+   "text": "trae",
+   "start": 25.614,
+   "end": 25.788
+  },
+  {
+   "text": "excusas:",
+   "start": 25.799,
+   "end": 26.337
+  },
+  {
+   "text": "que",
+   "start": 26.404,
+   "end": 26.47
+  },
+  {
+   "text": "si",
+   "start": 26.481,
+   "end": 26.588
+  },
+  {
+   "text": "el",
+   "start": 26.599,
+   "end": 26.675
+  },
+  {
+   "text": "tráfico,",
+   "start": 26.685,
+   "end": 27.149
+  },
+  {
+   "text": "que",
+   "start": 27.224,
+   "end": 27.29
+  },
+  {
+   "text": "si",
+   "start": 27.3,
+   "end": 27.419
+  },
+  {
+   "text": "el",
+   "start": 27.43,
+   "end": 27.527
+  },
+  {
+   "text": "perro,",
+   "start": 27.537,
+   "end": 27.882
+  },
+  {
+   "text": "que",
+   "start": 27.944,
+   "end": 28.015
+  },
+  {
+   "text": "si",
+   "start": 28.026,
+   "end": 28.123
+  },
+  {
+   "text": "no",
+   "start": 28.133,
+   "end": 28.23
+  },
+  {
+   "text": "sonó",
+   "start": 28.241,
+   "end": 28.457
+  },
+  {
+   "text": "la",
+   "start": 28.467,
+   "end": 28.543
+  },
+  {
+   "text": "alarma.",
+   "start": 28.554,
+   "end": 29.039
+  },
+  {
+   "text": "¡Pero",
+   "start": 29.106,
+   "end": 29.298
+  },
+  {
+   "text": "si",
+   "start": 29.309,
+   "end": 29.417
+  },
+  {
+   "text": "vives",
+   "start": 29.428,
+   "end": 29.686
+  },
+  {
+   "text": "a",
+   "start": 29.697,
+   "end": 29.729
+  },
+  {
+   "text": "dos",
+   "start": 29.74,
+   "end": 29.902
+  },
+  {
+   "text": "calles,",
+   "start": 29.913,
+   "end": 30.279
+  },
+  {
+   "text": "melón!",
+   "start": 30.381,
+   "end": 30.79
+  },
+  {
+   "text": "Truco:",
+   "start": 30.896,
+   "end": 31.294
+  },
+  {
+   "text": "si",
+   "start": 31.399,
+   "end": 31.517
+  },
+  {
+   "text": "quedáis",
+   "start": 31.528,
+   "end": 31.83
+  },
+  {
+   "text": "a",
+   "start": 31.84,
+   "end": 31.873
+  },
+  {
+   "text": "las",
+   "start": 31.884,
+   "end": 32.045
+  },
+  {
+   "text": "ocho,",
+   "start": 32.056,
+   "end": 32.347
+  },
+  {
+   "text": "dile",
+   "start": 32.487,
+   "end": 32.681
+  },
+  {
+   "text": "que",
+   "start": 32.692,
+   "end": 32.821
+  },
+  {
+   "text": "es",
+   "start": 32.832,
+   "end": 32.961
+  },
+  {
+   "text": "a",
+   "start": 32.972,
+   "end": 33.004
+  },
+  {
+   "text": "las",
+   "start": 33.015,
+   "end": 33.144
+  },
+  {
+   "text": "siete.",
+   "start": 33.155,
+   "end": 33.554
+  },
+  {
+   "text": "Y",
+   "start": 33.636,
+   "end": 33.786
+  },
+  {
+   "text": "ahora",
+   "start": 33.796,
+   "end": 34.001
+  },
+  {
+   "text": "etiqueta",
+   "start": 34.012,
+   "end": 34.421
+  },
+  {
+   "text": "a",
+   "start": 34.432,
+   "end": 34.508
+  },
+  {
+   "text": "ese",
+   "start": 34.518,
+   "end": 34.702
+  },
+  {
+   "text": "tardón.",
+   "start": 34.712,
+   "end": 35.219
+  },
+  {
+   "text": "Tranquilo,",
+   "start": 35.286,
+   "end": 35.795
+  },
+  {
+   "text": "lo",
+   "start": 35.952,
+   "end": 36.017
+  },
+  {
+   "text": "verá",
+   "start": 36.028,
+   "end": 36.189
+  },
+  {
+   "text": "mañana.",
+   "start": 36.2,
+   "end": 36.685
+  }
+ ]
+}

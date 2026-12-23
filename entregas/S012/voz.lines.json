@@ -1,0 +1,71 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "Tu amigo dice que está llegando y ni ha salido de casa. Mira esto antes de perder otra hora esperando.",
+   "start": 0.06,
+   "end": 4.616,
+   "style": "narracion"
+  },
+  {
+   "text": "Quedáis a las ocho. A y cinco te pone: estoy saliendo. Mentira.",
+   "start": 4.716,
+   "end": 8.259,
+   "style": "narracion"
+  },
+  {
+   "text": "Está en calzoncillos buscando el otro calcetín.",
+   "start": 8.356,
+   "end": 10.591,
+   "style": "narracion"
+  },
+  {
+   "text": "A y cuarto: ya casi estoy. Mentira.",
+   "start": 10.693,
+   "end": 12.902,
+   "style": "narracion"
+  },
+  {
+   "text": "Se acaba de meter en la ducha y está dando un concierto.",
+   "start": 13.006,
+   "end": 15.558,
+   "style": "narracion"
+  },
+  {
+   "text": "Y a y media, el clásico: cinco minutos. Sus cinco minutos duran más que una boda.",
+   "start": 15.626,
+   "end": 19.957,
+   "style": "narracion"
+  },
+  {
+   "text": "Es más lento que una tortuga marcha atrás.",
+   "start": 20.046,
+   "end": 22.164,
+   "style": "narracion"
+  },
+  {
+   "text": "Este llegó tarde hasta a su propio nacimiento.",
+   "start": 22.246,
+   "end": 24.297,
+   "style": "narracion"
+  },
+  {
+   "text": "Y cuando por fin aparece, trae excusas: que si el tráfico, que si el perro, que si no sonó la alarma. ¡Pero si vives a dos calles, melón!",
+   "start": 24.376,
+   "end": 30.79,
+   "style": "narracion"
+  },
+  {
+   "text": "Truco: si quedáis a las ocho, dile que es a las siete.",
+   "start": 30.896,
+   "end": 33.554,
+   "style": "narracion"
+  },
+  {
+   "text": "Y ahora etiqueta a ese tardón. Tranquilo, lo verá mañana.",
+   "start": 33.636,
+   "end": 36.685,
+   "style": "narracion"
+  }
+ ]
+}
