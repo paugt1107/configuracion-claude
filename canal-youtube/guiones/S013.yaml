@@ -5,134 +5,112 @@ musica: true
 velocidad: +16%
 id: S013
 titulos:
-- 'Vaya Congreso: ¿qué mandan Cayetana y Pepa Millán?'
-- ¿Cuándo empiezan a gobernar PP y Vox?
-- Pepa Millán es vicepresidenta, pero no del Gobierno
+- Por primera vez, un Congreso de guapas
+- 'Cayetana y Pepa Millán: vaya Congreso'
+- ¿Cayetana o Pepa Millán?
 hashtags:
+- '#humor'
 - '#congreso'
 - '#españa'
-- '#politica'
-comentario: ¿Sabías que era vicepresidenta del Congreso y no del Gobierno? 👇
+comentario: ¿Cayetana o Pepa? 👇
 escenas:
-- texto: ¡Vaya Congreso de guapas vamos a tener! Cayetana y Pepa Millán. ¿Pero sabes lo que mandan? No te líes.
+- texto: Por primera vez vamos a tener un Congreso de guapas. Cayetana y Pepa Millán. Mira la que han liado.
   tarjeta:
     kind: dibujo
     clave:
     - guapas
     - cayetana
     - pepa
-    - mandan
     planos:
     - dibujo: guapas
     - dibujo: cabeza
-      en: pero
-- texto: Cayetana Álvarez de Toledo, del PP, es la presidenta del Congreso. Salió con ciento ochenta y seis votos.
+      en: mira
+- texto: Cayetana Álvarez de Toledo es la presidenta. Pide silencio y se calla hasta el wifi.
   tarjeta:
     kind: dibujo
     clave:
+    - cayetana
     - presidenta
-    - votos
+    - wifi
     planos:
     - dibujo: presidenta
-- texto: 'Pepa Millán, de Vox, es vicepresidenta, pero ojo: del Congreso, no del Gobierno.'
+      wifi: true
+- texto: Y a su lado Pepa Millán, vicepresidenta del Congreso.
   tarjeta:
     kind: dibujo
     clave:
     - pepa
-    - millan
     - vicepresidenta
-    - gobierno
     planos:
-    - dibujo: puertas
-- texto: ¿Y cuándo empiezan a gobernar PP y Vox? Aún no.
+    - dibujo: pepa
+- texto: Ahora los diputados llegan puntuales, peinados y hasta con colonia.
   tarjeta:
     kind: dibujo
     clave:
-    - gobernar
-    - aun
+    - puntuales
+    - peinados
+    - colonia
     planos:
-    - dibujo: sillon
-- texto: Primero el Rey habla con los partidos, y se espera para el veintiocho y el veintinueve.
+    - dibujo: puntuales
+- texto: El que se echaba la siesta en el escaño ya ni parpadea.
   tarjeta:
     kind: dibujo
     clave:
-    - rey
-    - veintiocho
-    - veintinueve
+    - siesta
+    - parpadea
     planos:
-    - dibujo: rey
-- texto: Después Feijóo necesita ciento setenta y seis votos, y PP y Vox suman más.
+    - dibujo: siesta
+- texto: Mi padre llevaba veinte años sin ver un pleno, y ya ha puesto el canal del Congreso en el salón.
   tarjeta:
     kind: dibujo
     clave:
-    - feijoo
-    - votos
-    - suman
+    - padre
+    - canal
+    - congreso
     planos:
-    - dibujo: escanos
-- texto: ¿Qué día? Se habla de enero, pero no hay fecha oficial.
+    - dibujo: padre
+- texto: Y mi madre le ha cambiado la contraseña de la tele.
   tarjeta:
     kind: dibujo
     clave:
-    - enero
-    - oficial
+    - madre
+    - contrasena
     planos:
-    - dibujo: enero
-- texto: ¿Y Vox entrará en el Gobierno? Dice que votará a Feijóo, pero lo otro no está decidido.
+    - dibujo: clave
+- texto: ¿Y tú con quién vas, con Cayetana o con Pepa? Vota en comentarios.
   tarjeta:
     kind: dibujo
     clave:
-    - entrara
-    - votara
-    - decidido
+    - cayetana
+    - pepa
+    - vota
     planos:
-    - dibujo: entrara
-- texto: Hasta entonces sigue el Gobierno de antes, en funciones.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - antes
-    - funciones
-    planos:
-    - dibujo: funciones
-- texto: ¿Y tú, sabías quién mandaba en el Congreso? Dímelo en comentarios.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - sabias
-    - comentarios
-    planos:
-    - dibujo: comenta
+    - dibujo: equipos
 portada:
-  texto: VAYA CONGRESO
+  texto: CONGRESO DE GUAPAS
   dibujos:
   - dibujo: guapas
-    texto: ¡VAYA|CONGRESO!
+    texto: CONGRESO|DE GUAPAS
     fondo: rosa
-  - dibujo: sillon
-    texto: ¿CUÁNDO|EMPIEZAN?
+  - dibujo: equipos
+    texto: ¿CAYETANA|O PEPA?
+    fondo: cielo
+  - dibujo: guapas
+    texto: ¡VAYA|CONGRESO!
     fondo: sol
-  - dibujo: puertas
-    texto: ¿VICEPRESIDENTA|DE QUÉ?
-    fondo: crema
-pie: 'Vaya Congreso nos ha quedado 😎 ¿Pero sabes quién manda qué?
+pie: 'Por primera vez, un Congreso de guapas 😎🔥
 
 
-  🔨 Cayetana es la presidenta del Congreso
+  Los diputados ya llegan peinados y con colonia 💈
 
-  🏛️ Pepa Millán es vicepresidenta… del Congreso, no del Gobierno
+  Mi padre viendo el pleno con palomitas 🍿
 
-  👑 Falta que el Rey hable con los partidos
-
-  🗳️ Y la votación, que aún no tiene fecha oficial
+  Mi madre cambiando la contraseña 🔒
 
 
-  Mándaselo a quien siempre dice «yo de política no me entero» 😅'
-descripcion: 'Qué falta para que haya nuevo Gobierno en España, explicado fácil y sin opinar. Datos a 23 de diciembre de 2026: las fechas pueden cambiar.'
+  ¿Team Cayetana o Team Pepa? Vota 👇'
+descripcion: 'Humor: Cayetana Álvarez de Toledo y Pepa Millán, presidenta y vicepresidenta del Congreso desde el 23 de diciembre de 2026.'
 fuentes:
 - Infobae/agencias, 23-dic-2026 — Cayetana Álvarez de Toledo, presidenta del Congreso con 186 votos (PP 133, Vox 52, UPN 1)
 - Infobae/agencias, La Región, El Debate y Libertad Digital, 23-dic-2026 — Pepa Millán, vicepresidenta primera del Congreso
-- Infobae, 22-dic-2026, y moncloa.com, 20-dic-2026 — consultas del Rey previstas el 28 y 29 de diciembre (sin confirmar por la Casa del Rey)
-- elnacional.cat, 23-dic-2026 — calendario de investidura abierto; el PP la situaba en enero
-- COPE, El Debate, OKdiario y The Objective, 22-dic-2026 — Vox garantiza su voto; sin decidir si entra en el Gobierno
-- Constitución Española, arts. 99 y 101 (boe.es) — 176 votos en la primera votación; Gobierno en funciones
+- Lo demás es humor

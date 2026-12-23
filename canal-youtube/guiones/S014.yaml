@@ -1,0 +1,131 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S014
+titulos:
+- ¿Cuándo empiezan a gobernar PP y Vox?
+- Los 3 pasos que faltan para el nuevo Gobierno
+- ¿Vox entrará en el Gobierno? Lo que se sabe
+hashtags:
+- '#congreso'
+- '#españa'
+- '#politica'
+comentario: ¿Qué día crees que será la votación? 👇
+escenas:
+- texto: ¿Sabes cuándo empiezan a gobernar PP y Vox? Faltan tres pasos. Míralo antes de que te líen.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - gobernar
+    - tres
+    - pasos
+    planos:
+    - dibujo: sillon
+    - dibujo: cabeza
+      en: miralo
+- texto: Ya hay nuevo Congreso, desde el veintitrés de diciembre, pero Gobierno nuevo todavía no.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - congreso
+    - gobierno
+    planos:
+    - dibujo: estreno
+- texto: Paso uno. El Rey habla con los partidos, y se espera para el veintiocho y el veintinueve.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - rey
+    - veintiocho
+    - veintinueve
+    planos:
+    - dibujo: rey
+    num: 1
+- texto: Paso dos. Se vota en el Congreso. Feijóo necesita ciento setenta y seis votos, y PP y Vox suman más.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - feijoo
+    - votos
+    - suman
+    planos:
+    - dibujo: escanos
+    num: 2
+- texto: ¿Qué día? Se habla de enero, pero no hay fecha oficial.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - enero
+    - oficial
+    planos:
+    - dibujo: enero
+    num: 2
+- texto: Paso tres. El Rey le nombra presidente y él elige a sus ministros.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - nombra
+    - ministros
+    planos:
+    - dibujo: ministros
+    num: 3
+- texto: ¿Y Vox entrará en el Gobierno? Dice que votará a Feijóo, pero lo otro no está decidido.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - entrara
+    - votara
+    - decidido
+    planos:
+    - dibujo: entrara
+    num: 3
+- texto: Hasta entonces sigue el Gobierno de antes, en funciones.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - antes
+    - funciones
+    planos:
+    - dibujo: funciones
+- texto: ¿Tú qué día crees que será? Dímelo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - dia
+    - comentarios
+    planos:
+    - dibujo: comenta
+portada:
+  texto: ¿CUÁNDO EMPIEZAN?
+  dibujos:
+  - dibujo: sillon
+    texto: ¿CUÁNDO|EMPIEZAN?
+    fondo: sol
+  - dibujo: escanos
+    texto: FALTAN|3 PASOS
+    fondo: cielo
+  - dibujo: sillon
+    texto: ¿QUIÉN SE|SIENTA AQUÍ?
+    fondo: menta
+pie: '¿Cuándo empiezan a gobernar PP y Vox? Faltan 3 pasos 👀
+
+
+  1️⃣ 👑 El Rey habla con los partidos
+
+  2️⃣ 🗳️ Se vota en el Congreso: hacen falta 176
+
+  3️⃣ 🪑 Nuevo presidente y ministros
+
+
+  Mándaselo a quien dice «yo de política no me entero» 😅
+
+  ¿Qué día crees que será? 👇'
+descripcion: 'Qué falta para que haya nuevo Gobierno en España, explicado fácil y sin opinar. Datos a 23 de diciembre de 2026: las fechas pueden cambiar.'
+fuentes:
+- Infobae/agencias, 23-dic-2026 — Cayetana Álvarez de Toledo, presidenta del Congreso con 186 votos (PP 133, Vox 52, UPN 1)
+- Infobae, 22-dic-2026, y moncloa.com, 20-dic-2026 — consultas del Rey previstas el 28 y 29 de diciembre (sin confirmar por la Casa del Rey)
+- elnacional.cat, 23-dic-2026 — calendario de investidura abierto; el PP la situaba en enero
+- COPE, El Debate, OKdiario y The Objective, 22-dic-2026 — Vox garantiza su voto; sin decidir si entra en el Gobierno
+- Constitución Española, arts. 99, 100 y 101 (boe.es) — 176 votos en la primera votación; el Rey nombra al presidente y, a propuesta suya, a los ministros; Gobierno en funciones

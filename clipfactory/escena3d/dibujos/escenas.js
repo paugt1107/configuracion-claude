@@ -453,6 +453,7 @@ const figuraZ = (x, y, t) => c(x, y, 76, "#F7B78C") + p(`M${x - 40} ${y} q16 14 
 const AMIGO = { ropa: C.naranja, pant: "#4A7FC4" };
 
 // ---------- el Congreso, explicado para todos (neutral: sin logos ni caras reales)
+const BAJA = (h) => g("translate(540 1235) scale(.85) translate(-540 -1235)", h); // deja sitio arriba a la chapa con el número de paso
 const PPA = "#2F8FE0", VXV = "#5DB83B", PIED = "#EFE3C8";
 const ESC = (() => { const L = []; [150, 200, 250, 300, 350, 400, 450].forEach((R, f) => { const n = [25, 34, 42, 50, 58, 67, 74][f]; for (let i = 0; i < n; i++) { const an = Math.PI * (1 - i / (n - 1)); L.push([Math.cos(an) * R, -Math.sin(an) * R, an]); } }); return L.sort((a, b) => a[2] - b[2]); })(); // 350 escaños de derecha a izquierda
 const hemi = (x, y, s, n, col) => g(mv(x, y, s), ...ESC.map(([a, b], i) => `<circle cx="${a}" cy="${b}" r="10.5" fill="${i < n ? col(i) : "#fff"}" stroke="${T}" stroke-width="3"/>`));
@@ -468,6 +469,42 @@ Object.assign(E, {
       figura(320, mez(1500, 800, e1), 0.93, t, { ropa: "#5B5F8F", pant: "#3B3E63", pelo: "#E8C77A", melena: 1, ojos: "chulo", md: [130, 100], cd: [220, 20], mi: [-190 + onda(t, 2.2) * 16, -230], ci: [-220, -40], giro: onda(t, 1) * 2.5 }) + figura(760, mez(1500, 800, e2), 0.93, t, { ropa: C.verde, pant: "#3E3A55", pelo: "#4A2E22", melena: 1, ojos: "chulo", mi: [-130, 100], ci: [-220, 20], md: [190 + onda(t, 2.2, 1) * 16, -230], cd: [220, -40], giro: -onda(t, 1, 1) * 2.5 }) +
       pastilla("CAYETANA", 290, 1080, muelle(t, a, 0.35), "#5B5F8F", "#fff", 74) + pastilla("PEPA MILLÁN", 785, 1080, muelle(t, b, 0.35), C.verde, "#fff", 68) + pastilla("¡GUAPAS!", 540, 250, muelle(t, w("guapas", 0.25) - 0.05, 0.35), C.sol, T, 104) + chispas(540, 600, t, 0.25, 18, 520);
   },
+  // Pepa Millán en la mesa del Congreso
+  pepa(t, w, d) {
+    const k = muelle(t, w("vicepresidenta", 0.5) - 0.1, 0.35);
+    return rayos(540, 640, 1400, t * 3, "#fff", 0.4) + figura(540, 800, 1.02, t, { ropa: C.verde, pant: "#3E3A55", pelo: "#4A2E22", melena: 1, md: [210 + onda(t, 2.4) * 34, -250], cd: [240, -40], mi: [-150, 90], hab: habla(t + S0) * 0.5, giro: onda(t, 0.9) * 3 }) + r(130, 960, 820, 310, 22, "#A9693B", 12) + r(100, 930, 880, 60, 16, "#C98A52", 11) + txt("VICEPRESIDENTA", 540, 1085, 86, "#fff") + txt("DEL CONGRESO", 540, 1175, 78, C.sol) + pastilla("¡HOLA!", 260, 330, muelle(t, 0.2, 0.35), "#fff", T, 92) + (k > 0 ? chispas(540, 1080, t, w("vicepresidenta", 0.5), 14, 480) : "");
+  },
+  // los diputados, de repente, repeinados y con colonia
+  puntuales(t, w, d) {
+    const a = w("peinados", 0.55) - 0.1, co = w("colonia", 0.85) - 0.2, X = [210, 540, 870]; let n = "";
+    for (let i = 0; i < 15; i++) { const q = (t * 0.9 + azar(i)) % 1; if (t > co) n += c(X[i % 3] + 60 + q * 90, 560 - q * 160 + azar(i) * 70, 12 + q * 24, "#D9C9FF", 5); }
+    return hora("08:59", 540, 270, muelle(t, 0.05, 0.35), t, 96) + X.map((x, i) => { const pe = t > a + i * 0.1; return sombra(x, 1222, 130) + figura(x, mez(1400, 820, muelle(t, i * 0.12, 0.45)), 0.84, t, { ropa: ["#4C5F9E", "#7A5AA8", "#3F7F86"][i], pant: "#34314D", pelo: ["#5B3520", "#2B2333", "#8A8490"][i], melena: 0, ojos: "normal", mira: onda(t, 0.8, i), md: [70, -400 + onda(t, 3, i) * 18], cd: [210, -240] }) + (pe ? g(mv(x, 820 - 372 * 0.84, 0.84), p("M-100 60 C-116 -50 -50 -92 30 -84 C100 -76 116 0 100 60 C70 14 30 -8 -50 -14 C-70 10 -84 30 -100 60Z", ["#5B3520", "#2B2333", "#8A8490"][i]), p("M-40 -58 Q30 -64 74 -16", "none", 7, "#fff")) : "") + g(mv(x + 62, 470 + onda(t, 3, i) * 15, 0.9, -20), r(-60, -16, 120, 24, 8, C.coral, 7), ...[-44, -22, 0, 22, 44].map((q) => p(`M${q} 8 V30`, "none", 8))) + g(mv(x, 678, 0.75), p("M-60 -30 L0 0 L-60 30Z M60 -30 L0 0 L60 30Z", C.coral, 8), c(0, 0, 13, C.sol, 6)); }).join("") + n;
+  },
+  // el de la siesta ya no parpadea
+  siesta(t, w, d) {
+    const a = w("ya", 0.7) - 0.05, k = muelle(t, a, 0.3), z = t < a;
+    return r(210, 560, 660, 700, 80, C.coral, 13) + r(260, 610, 560, 420, 50, "#E2503F", 9) + `<clipPath id="mesa"><rect width="1080" height="1200"/></clipPath><g clip-path="url(#mesa)">` + figura(540, 860, 1.12, t, { ropa: "#4C5F9E", pant: "#34314D", pelo: "#8A8490", ojos: z ? "cerrados" : "normal", hab: z ? 0.3 + 0.3 * Math.max(0, onda(t, 0.8)) : 0.8, giro: z ? 6 + onda(t, 0.8) * 3 : onda(t, 18) * 1.2 }) + "</g>" + (z ? [0, 1, 2].map((i) => { const q = (t * 0.6 + i / 3) % 1; return txt("Z", 700 + q * 160, 460 - q * 200, 70 + q * 90, C.azul); }).join("") : [-1, 1].map((l) => g(mv(540 + l * 52, 520, k), c(0, 0, 74 + onda(t, 5) * 3, "#fff", 11), c(0, 4, 24, T, 0))).join("") + chispas(540, 520, t, a, 18, 430) + pastilla("NI PARPADEA", 540, 205, k, C.sol, T, 112)) + r(130, 1160, 820, 115, 18, "#A9693B", 12) + r(100, 1100, 880, 64, 16, "#C98A52", 11);
+  },
+  // el padre, con la tele del Congreso
+  padre(t, w, d) {
+    const a = w("canal", 0.6) - 0.15, k = muelle(t, a, 0.35);
+    return r(0, 1140, 1080, 800, 0, "#C99B73", 0) + p("M-10 1140 H1090", "none", 10) + r(560, 300, 460, 330, 26, T) + r(588, 326, 404, 270, 14, t > a ? C.lila : "#6E8FF0", 0) + (t > a ? hemi(790, 560, 0.4, 350, (i) => [C.coral, C.sol, C.verde, C.azul][Math.floor(i / 88)]) + c(626, 360, 13, C.coral, 0) + txt("EN DIRECTO", 650, 374, 38, T, 700, "start") : balon(790 + onda(t, 1.2) * 110, 470, 50, t * 300)) + r(80, 690, 640, 430, 60, C.morado, 13) + figura(400, 850, 0.86, t, { ropa: "#E9C46A", pant: "#5B5672", pelo: "#B9B5C8", hab: habla(t + S0), mira: 1, md: [230, -90], cd: [200, 60], mi: [-170, 60] }) + g(mv(610, 770, 1, 24), r(-22, -70, 44, 130, 12, T), c(0, -42, 9, C.coral, 0), c(0, -14, 7, "#fff", 0), c(0, 10, 7, "#fff", 0)) + r(60, 860, 100, 290, 44, C.morado, 12) + r(640, 860, 100, 290, 44, C.morado, 12) + g(mv(890, 900, 1), p("M-90 0 L-70 190 H70 L90 0Z", "#fff", 11, C.coral), ...[-60, -20, 25, 62].map((x, i) => c(x, -16 - (i % 2) * 22, 36, "#FFE9A8", 7)), p("M-34 14 L-26 176 M34 14 L26 176", "none", 16, C.coral)) + pastilla("CANAL CONGRESO", 540, 215, k, C.coral, "#fff", 88);
+  },
+  // la madre cambia la contraseña de la tele
+  clave(t, w, d) {
+    const a = Math.min(w("contrasena", 0.6) - 0.1, d - 0.7), k = muelle(t, a, 0.35), n = Math.min(6, Math.floor(t * 7));
+    return r(130, 300, 820, 520, 40, T) + r(170, 340, 740, 440, 22, "#EFECF7", 0) + g(mv(540, 470, 1 + (t > a ? 0.12 * Math.exp(-(t - a) * 6) : 0)), p(`M-46 0 V-46 A46 46 0 0 1 46 -46 V${t > a ? 0 : -14}`, "none", 34), p(`M-46 0 V-46 A46 46 0 0 1 46 -46 V${t > a ? 0 : -14}`, "none", 16, C.gris), r(-76, -10, 152, 116, 20, t > a ? C.coral : C.verde, 10), c(0, 40, 16, T, 0)) + r(250, 630, 580, 100, 30, "#fff", 8) + [...Array(n)].map((_, i) => c(320 + i * 88, 680, 22, T, 0)).join("") + sombra(540, 1222, 180) + figura(540, 990, 0.62, t, { ropa: C.coral, pant: "#4A4668", pelo: "#A34E2B", melena: 1, ojos: "enfado", mi: [-130, 70], ci: [-230, 0], md: [200, -130 + onda(t, 5) * 14], cd: [220, 0] }) + g(mv(664, 895, 0.75, 14), r(-22, -90, 44, 130, 12, T), c(0, -60, 9, C.coral, 0)) + (k > 0 ? g(mv(540, 590, k, -5), r(-400, -86, 800, 172, 26, "#fff", 14, C.coral), txt("BLOQUEADO", 0, 46, 130, C.coral)) : "");
+  },
+  // ¿de quién eres? marcador de los dos equipos
+  equipos(t, w, d) {
+    const a = w("cayetana", 0.3) - 0.1, b = w("pepa", 0.55) - 0.1, v = w("vota", 0.75) - 0.1, m = onda(t, 1.1) * 60;
+    return p(`M-20 -20 H${580 + m} L${500 + m} 1960 H-20Z`, "#C9CCF2", 0) + p(`M${580 + m} -20 H1100 V1960 H${500 + m}Z`, "#A9EBD6", 0) + p(`M${580 + m} -20 L${500 + m} 1960`, "none", 16, "#fff") + figura(275, 800, 0.9 + 0.05 * Math.max(0, onda(t, 1.1)), t, { ropa: "#5B5F8F", pant: "#3B3E63", pelo: "#E8C77A", melena: 1, ojos: "chulo", mi: [-130, 100], md: [120, 100] }) + figura(805, 800, 0.9 + 0.05 * Math.max(0, -onda(t, 1.1)), t, { ropa: C.verde, pant: "#3E3A55", pelo: "#4A2E22", melena: 1, ojos: "chulo", mi: [-120, 100], md: [130, 100] }) + pastilla("CAYETANA", 270, 330, muelle(t, a, 0.35), "#5B5F8F", "#fff", 74) + pastilla("PEPA", 810, 330, muelle(t, b, 0.35), C.verde, "#fff", 84) + g(mv(540, 700, muelle(t, 0.05, 0.35), onda(t, 1.4) * 8), c(0, 0, 92, C.sol, 12), txt("VS", 0, 34, 98)) + pastilla("VOTA EN COMENTARIOS", 540, 1090, muelle(t, v, 0.35), C.coral, "#fff", 76);
+  },
+  // paso 3: el Rey le nombra y elige ministros
+  ministros(t, w, d) {
+    const a = w("ministros", 0.7) - 0.3, X = [150, 345, 735, 930];
+    return BAJA(rayos(540, 700, 1400, t * 3, "#fff", 0.4) + X.map((x, i) => g(mv(x, 890, muelle(t, a + i * 0.12, 0.4) * 0.8), persona(0, 0, 0.95, i * 3 + 1, t, { brazo: 0, ropa: ["#7A5AA8", C.coral, "#3F7F86", C.naranja][i] }), r(-92, 210, 184, 120, 18, "#7A4A2B", 9), c(0, 264, 14, C.sol, 6), p("M-30 210 V186 H30 V210", "none", 13))).join("") + sombra(540, 1222, 190) + figura(540, 770, 0.98, t, { ropa: "#3F4C7A", pant: "#2E375C", pelo: "#8A8490", hab: habla(t + S0) * 0.6, md: [200, -40 + onda(t, 1.8) * 20], cd: [220, 60], mi: [-200, -40 - onda(t, 1.8) * 20], ci: [-220, 60] }) + pastilla("PRESIDENTE", 540, 240, muelle(t, w("nombra", 0.35) - 0.05, 0.35), C.sol, T, 104));
+  },
   // ¿cuándo empiezan? el sillón vacío
   sillon(t, w, d) {
     const q = muelle(t, 0.1, 0.4), n = muelle(t, w("aun", 0.55) - 0.05, 0.35);
@@ -479,9 +516,9 @@ Object.assign(E, {
     return g(`translate(540 900) scale(${z}) translate(-540 -900)`, `<rect y="1110" width="1080" height="820" fill="#C9C2D6"/>`, fachada(540, 1030, 0.92, ab)) + (ab > 0.4 ? [0, 1, 2, 3].map((i) => persona(540 + (i - 1.5) * 190, 1000 + 40 * onda(t, 1.6, i) * 0.2, 0.72 * muelle(t, 0.5 + i * 0.1, 0.4), i + 4, t, { brazo: 1, boca: "abierta" })).join("") : "") + hojita("DIC", "23", 200, 260, muelle(t, 0.1, 0.4) * 0.72, C.coral, -6) + confeti(t, 0.4, 40);
   },
   // la presidenta del Congreso, con sus votos
-  presidenta(t, w, d) {
+  presidenta(t, w, d, q) {
     const a = w("ciento", 0.6) - 0.1, n = Math.round(186 * lim((t - a) / 0.6)), m = Math.max(0, onda(t, 1.5));
-    return rayos(540, 640, 1400, t * 3, "#fff", 0.35) + figura(540, 800, 1.02, t, { ropa: "#5B5F8F", pant: "#3B3E63", pelo: "#E8C77A", melena: 1, hab: habla(t + S0) * 0.6, md: [250, -60 - m * 90], cd: [220, 60], mi: [-150, 90] }) + g(mv(540 + 250 * 1.02, 800 + (-60 - m * 90) * 1.02, 1, -50 + m * 60), r(-14, -160, 28, 180, 10, "#A9693B", 8), r(-70, -230, 140, 86, 16, "#7A4A2B", 9)) + r(130, 960, 820, 310, 22, "#A9693B", 12) + r(100, 930, 880, 60, 16, "#C98A52", 11) + txt("PRESIDENTA", 540, 1085, 92, "#fff") + txt("DEL CONGRESO", 540, 1175, 78, C.sol) + pastilla(`${n} VOTOS`, 540, 200, muelle(t, a, 0.35), C.verde, "#fff", 120);
+    return rayos(540, 640, 1400, t * 3, "#fff", 0.35) + figura(540, 800, 1.02, t, { ropa: "#5B5F8F", pant: "#3B3E63", pelo: "#E8C77A", melena: 1, hab: habla(t + S0) * 0.6, md: [250, -60 - m * 90], cd: [220, 60], mi: [-150, 90] }) + g(mv(540 + 250 * 1.02, 800 + (-60 - m * 90) * 1.02, 1, -50 + m * 60), r(-14, -160, 28, 180, 10, "#A9693B", 8), r(-70, -230, 140, 86, 16, "#7A4A2B", 9)) + r(130, 960, 820, 310, 22, "#A9693B", 12) + r(100, 930, 880, 60, 16, "#C98A52", 11) + txt("PRESIDENTA", 540, 1085, 92, "#fff") + txt("DEL CONGRESO", 540, 1175, 78, C.sol) + (q && q.wifi ? ((k) => pastilla("¡SILENCIO!", 340, 215, muelle(t, w("silencio", 0.5) - 0.1, 0.35), "#fff", T, 96) + (k > 0 ? g(mv(850, 300, k, onda(t, 1.2) * 5), p("M-120 -40 Q0 -140 120 -40 M-78 8 Q0 -56 78 8 M-38 52 Q0 22 38 52", "none", 44), p("M-120 -40 Q0 -140 120 -40 M-78 8 Q0 -56 78 8 M-38 52 Q0 22 38 52", "none", 24, C.azul), c(0, 96, 24, C.azul), p("M-110 110 L110 -110", "none", 46), p("M-110 110 L110 -110", "none", 26, C.coral)) : ""))(muelle(t, w("wifi", 0.85) - 0.15, 0.35)) : pastilla(`${n} VOTOS`, 540, 200, muelle(t, a, 0.35), C.verde, "#fff", 120));
   },
   // vicepresidenta… ¿de qué? dos puertas
   puertas(t, w, d) {
@@ -492,22 +529,22 @@ Object.assign(E, {
   rey(t, w, d) {
     const co = (x, y, s) => g(mv(x, y, s), p("M-90 40 L-110 -60 L-50 -10 L0 -90 L50 -10 L110 -60 L90 40Z", C.sol, 11), c(-110, -68, 15, C.coral, 6), c(0, -98, 17, C.azul, 6), c(110, -68, 15, C.coral, 6), r(-92, 26, 184, 32, 10, "#F2B63C", 8));
     const b = Math.floor(t / 0.55) % 4, N = [["PP", PPA], ["PSOE", "#E0483E"], ["VOX", VXV], ["…", C.gris]];
-    return r(330, 420, 420, 780, 60, C.coral, 12) + sombra(540, 1212, 200) + figura(540, 760, 0.98, t, { ropa: "#3F4C7A", pant: "#2E375C", pelo: "#8A8490", hab: habla(t + S0) * 0.7, mira: onda(t, 0.9), md: [220, -30 + onda(t, 1.8) * 16], cd: [220, 80] }) + co(540, 330, 0.95) + [[190, 520], [890, 520], [190, 820], [890, 820]].map(([x, y], i) => bocadillo(x, y, muelle(t, 0.1 + i * 0.12, 0.35) * (b === i ? 1.12 : 0.95), [N[i][0]], { f: N[i][1], col: "#fff", tam: 78, lado: x < 540 ? -1 : 1 })).join("") + (() => { const a = w("veintiocho", 0.75) - 0.1; return hojita("DIC", "28", 330, 1010, muelle(t, a, 0.35) * 0.82, C.verde, -5) + hojita("DIC", "29", 750, 1010, muelle(t, a + 0.35, 0.35) * 0.82, C.verde, 5); })();
+    return BAJA(r(330, 420, 420, 780, 60, C.coral, 12) + sombra(540, 1212, 200) + figura(540, 760, 0.98, t, { ropa: "#3F4C7A", pant: "#2E375C", pelo: "#8A8490", hab: habla(t + S0) * 0.7, mira: onda(t, 0.9), md: [220, -30 + onda(t, 1.8) * 16], cd: [220, 80] }) + co(540, 330, 0.95) + [[190, 520], [890, 520], [190, 820], [890, 820]].map(([x, y], i) => bocadillo(x, y, muelle(t, 0.1 + i * 0.12, 0.35) * (b === i ? 1.12 : 0.95), [N[i][0]], { f: N[i][1], col: "#fff", tam: 78, lado: x < 540 ? -1 : 1 })).join("") + (() => { const a = w("veintiocho", 0.75) - 0.1; return hojita("DIC", "28", 330, 1010, muelle(t, a, 0.35) * 0.82, C.verde, -5) + hojita("DIC", "29", 750, 1010, muelle(t, a + 0.35, 0.35) * 0.82, C.verde, 5); })());
   },
   // 176: se llenan los escaños
   escanos(t, w, d) {
-    const a = w("suman", 0.6) - 0.1, n = Math.round(185 * lim((t - a) / 0.8));
-    return rayos(540, 780, 1300, t * 2, "#fff", 0.4) + hemi(540, 960, 1.02, n, colPV) + p(`M540 470 V800`, "none", 10, C.coral, 'stroke-dasharray="22 20"') + g(mv(540, 905, 1 + 0.1 * Math.exp(-Math.max(0, t - a - 0.8) * 7)), txt(n > 0 ? n : 176, 0, 40, 150, n >= 176 ? C.verde : C.coral)) + pastilla("HACEN FALTA 176", 540, 290, muelle(t, 0.1, 0.35), C.coral, "#fff", 104) + pastilla("PP 133", 300, 1110, muelle(t, a, 0.35), PPA, "#fff", 84) + pastilla("VOX 52", 770, 1110, muelle(t, a + 0.15, 0.35), VXV, "#fff", 84) + chispas(540, 860, t, a + 0.8, 16, 460);
+    const a = Math.min(w("pp", 0.6), d - 1.3), n = Math.round(185 * lim((t - a) / 0.6));
+    return BAJA(rayos(540, 780, 1300, t * 2, "#fff", 0.4) + hemi(540, 960, 1.02, n, colPV) + p(`M540 470 V800`, "none", 10, C.coral, 'stroke-dasharray="22 20"') + g(mv(540, 905, 1 + 0.1 * Math.exp(-Math.max(0, t - a - 0.6) * 7)), txt(n > 0 ? n : 176, 0, 40, 150, n >= 176 ? C.verde : C.coral)) + pastilla("HACEN FALTA 176", 540, 290, muelle(t, 0.1, 0.35), C.coral, "#fff", 104) + pastilla("PP 133", 300, 1110, muelle(t, a, 0.35), PPA, "#fff", 84) + pastilla("VOX 52", 770, 1110, muelle(t, a + 0.15, 0.35), VXV, "#fff", 84) + chispas(540, 860, t, a + 0.6, 16, 460));
   },
   // enero lleno de interrogaciones
   enero(t, w, d) {
     const j = Math.floor(t * 7) % 28, no = muelle(t, w("oficial", 0.75) - 0.15, 0.35);
-    return g(mv(540, 730, muelle(t, 0, 0.4), onda(t, 0.7)), r(-430, -440, 860, 880, 54, "#fff", 13), p("M-430 -270 V-386 Q-430 -440 -376 -440 H376 Q430 -440 430 -386 V-270Z", C.azul, 13), txt("ENERO", 0, -318, 120, "#fff"), ...[...Array(28)].map((_, i) => { const x = -354 + (i % 7) * 118, y = -180 + Math.floor(i / 7) * 160; return r(x - 48, y - 60, 96, 120, 18, i === j ? C.sol : "#F1EEF8", 6) + txt(i === j ? "?" : i + 1, x, y + 20, 58); })) + (no > 0 ? g(mv(540, 760, no, -9), r(-440, -100, 880, 200, 28, "#fff", 15, C.coral), txt("SIN FECHA OFICIAL", 0, 32, 90, C.coral)) : "");
+    return BAJA(g(mv(540, 730, muelle(t, 0, 0.4), onda(t, 0.7)), r(-430, -440, 860, 880, 54, "#fff", 13), p("M-430 -270 V-386 Q-430 -440 -376 -440 H376 Q430 -440 430 -386 V-270Z", C.azul, 13), txt("ENERO", 0, -318, 120, "#fff"), ...[...Array(28)].map((_, i) => { const x = -354 + (i % 7) * 118, y = -180 + Math.floor(i / 7) * 160; return r(x - 48, y - 60, 96, 120, 18, i === j ? C.sol : "#F1EEF8", 6) + txt(i === j ? "?" : i + 1, x, y + 20, 58); })) + (no > 0 ? g(mv(540, 760, no, -9), r(-440, -100, 880, 200, 28, "#fff", 15, C.coral), txt("SIN FECHA OFICIAL", 0, 32, 90, C.coral)) : ""));
   },
   // ¿entrará Vox?: la puerta entreabierta
   entrara(t, w, d) {
     const ab = 0.35 + 0.18 * onda(t, 0.8), si = muelle(t, w("votara", 0.45) - 0.1, 0.35), q = muelle(t, w("decidido", 0.85) - 0.3, 0.35);
-    return r(300, 330, 480, 800, 20, "#FFE9A8", 13) + txt("?", 560, 830, 330, C.morado) + g(`translate(300 0) scale(${1 - ab * 0.7} 1)`, r(0, 330, 480, 800, 16, C.morado, 13), r(60, 400, 360, 270, 14, "#7A52E0", 8), r(60, 740, 360, 320, 14, "#7A52E0", 8), c(420, 720, 22, C.sol, 8)) + `<rect y="1130" width="1080" height="800" fill="#D9CDEB"/>` + p("M-10 1130 H1090", "none", 10) + pastilla("GOBIERNO", 540, 240, muelle(t, 0.05, 0.35), T, "#fff", 96) + g(mv(190, 640, si, -7), r(-140, -170, 280, 330, 24, "#fff", 11), txt("SÍ", 0, 10, 150, C.verde), txt("a Feijóo", 0, 100, 58)) + pastilla("VOX", 190, 900, muelle(t, 0.15, 0.35), VXV, "#fff", 96) + pastilla("SIN DECIDIR", 700, 1020, q, C.coral, "#fff", 92);
+    return BAJA(r(300, 330, 480, 800, 20, "#FFE9A8", 13) + txt("?", 560, 830, 330, C.morado) + g(`translate(300 0) scale(${1 - ab * 0.7} 1)`, r(0, 330, 480, 800, 16, C.morado, 13), r(60, 400, 360, 270, 14, "#7A52E0", 8), r(60, 740, 360, 320, 14, "#7A52E0", 8), c(420, 720, 22, C.sol, 8)) + `<rect x="-200" y="1130" width="1500" height="1200" fill="#D9CDEB"/>` + p("M-200 1130 H1300", "none", 10) + pastilla("GOBIERNO", 540, 240, muelle(t, 0.05, 0.35), T, "#fff", 96) + g(mv(190, 640, si, -7), r(-140, -170, 280, 330, 24, "#fff", 11), txt("SÍ", 0, 10, 150, C.verde), txt("a Feijóo", 0, 100, 58)) + pastilla("VOX", 190, 900, muelle(t, 0.15, 0.35), VXV, "#fff", 96) + pastilla("SIN DECIDIR", 700, 1020, q, C.coral, "#fff", 92));
   },
   // mientras tanto: Gobierno en funciones
   funciones(t, w, d) {
@@ -522,6 +559,7 @@ const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche,
   sinfutbol: "#A9D8F5", mentira: C.sol, agenda: C.menta, partido: C.cielo, cena: "#C9B8F5", vuelve: C.cielo, mando: C.lila, triple: C.sol,
   enano: C.crema, sorpresa: C.menta, nomonedas: C.rosa, relojdentro: C.menta, crac: "#FFD9A0", cadena: C.lila, aguja: C.lila, atras: C.sol, paro: "#CFE0EE", escenario: C.noche, saca: C.menta, millon: C.cielo,
   esperando: C.cielo, encama: "#C9B8F5", chat: C.sol, calcetin: C.rosa, ducha: "#BDE6F7", esqueleto: "#CFC9E6", tortuga: C.cielo, nacer: C.menta, aparece: C.crema, excusas: C.morado, melon: C.menta, truco: C.sol, etiqueta: C.lila,
+  pepa: C.menta, puntuales: C.crema, siesta: C.lila, padre: C.crema, clave: C.sol, equipos: C.cielo, ministros: C.lila,
   guapas: C.rosa, sillon: C.sol, estreno: C.cielo, presidenta: C.lila, puertas: C.crema, rey: C.menta, escanos: C.cielo, enero: C.rosa, entrara: C.crema, funciones: C.cielo };
 const OSCUROS = ["gordo", "escenario"]; // piden subtítulos claros
 const fondoDe = (n) => FONDO[n] || C.crema;
@@ -592,6 +630,7 @@ function pinta(s, t) {
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+  equipos: () => E.equipos(3, (q) => q === "vota" ? 9 : 0.1, 9),
   guapas: () => E.guapas(2.95, () => 0.1, 9),
   sillon: () => E.sillon(2, (q) => q === "aun" ? 9 : 0, 3),
   puertas: () => g("translate(0 60)", E.puertas(3, () => 0.2, 3)),
