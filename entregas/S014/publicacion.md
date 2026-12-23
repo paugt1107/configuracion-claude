@@ -3,7 +3,7 @@
 Gancho (frase 1): «¿Sabes cuándo empiezan a gobernar PP y Vox? Faltan tres pasos. Míralo antes de que te líen.» → 57 VALE (ESPECIFICIDAD: cambia un adjetivo por un número, un nombre o un lugar)
 
 ## Títulos (elige uno)
-- **¿Cuándo empiezan a gobernar PP y Vox?** — la portada repite palabras del título: cuándo, empiezan
+- **¿Cuándo empiezan a gobernar PP y Vox?** — la portada repite palabras del título: cuándo
 - **Los 3 pasos que faltan para el nuevo Gobierno** — en móvil se ven ~40 caracteres: lo importante al principio
 - **¿Vox entrará en el Gobierno? Lo que se sabe** — en móvil se ven ~40 caracteres: lo importante al principio
 
