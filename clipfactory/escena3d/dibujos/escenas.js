@@ -262,10 +262,96 @@ Object.assign(E, {
   },
 });
 
+// ---------- vaqueros: el bolsillo pequeño
+const DEN = "#4A7FC4", DENO = "#34609C", HILO = "#FFC06A", ORO = "#F2B63C";
+const cose = (d, w = 7) => `<path d="${d}" fill="none" stroke="${HILO}" stroke-width="${w}" stroke-dasharray="24 14" stroke-linecap="round"/>`;
+const remache = (x, y) => c(x, y, 19, "#D98A4A", 7) + c(x, y, 7, "#A85F2B", 0);
+// cadera de unos vaqueros vista de cerca; «dentro» asoma por el bolsillo pequeño (centro 415, boca en y=660)
+const vaquero = (dentro = "", sin = 0) => p("M60 470 H1020 L1060 1980 H20Z", DEN) + p("M96 530 H770 C750 780 470 930 84 940Z", DENO) + (sin ? "" : p("M270 660 H560 V990 H270Z", "#1F3D68")) +
+  (sin ? "" : p("M262 672 Q415 700 568 672 V1010 H262Z", DEN) + cose("M280 712 Q415 738 550 712") + cose("M284 740 V1000 M546 740 V1000", 6) + remache(278, 684) + remache(552, 684)) +
+  p("M84 940 C470 930 750 780 770 530 H1020 L1060 1980 H20Z", DEN) + cose("M88 972 C490 960 784 800 802 545") + cose("M88 1000 C510 986 812 812 830 545") + r(40, 400, 1000, 136, 22, DEN) + cose("M60 424 H1020 M60 512 H1020") + r(150, 380, 66, 176, 12, DENO) + r(700, 380, 66, 176, 12, DENO) + c(930, 468, 42, ORO) + c(930, 468, 22, "#D9901A", 0) + remache(778, 560) + remache(92, 930) +
+  (dentro ? `<clipPath id="boca"><rect x="-200" y="-800" width="1500" height="1484"/></clipPath><g clip-path="url(#boca)">${dentro}</g>` : ""); // lo de dentro sale por delante del cinturón
+const relojB = (x, y, s, gi, t, roto = 0) => g(mv(x, y, s, gi), r(-22, -186, 44, 50, 12, ORO), `<circle cx="0" cy="-206" r="30" fill="none" stroke="${T}" stroke-width="30"/><circle cx="0" cy="-206" r="30" fill="none" stroke="${ORO}" stroke-width="13"/>`, c(0, 0, 146, ORO, 11), c(0, 0, 116, "#FFFDF4", 7), ...[...Array(12)].map((_, i) => g(`rotate(${i * 30})`, `<rect x="-5" y="-102" width="10" height="${i % 3 ? 14 : 26}" rx="5" fill="${T}"/>`)), g(`rotate(${t * 200})`, p("M0 10 V-80", "none", 9)), g(`rotate(${t * 34 + 60})`, p("M0 10 V-54", "none", 13)), c(0, 0, 11, C.coral, 0), roto ? p("M-80 -84 L-20 -20 L-60 24 L10 40 L-10 104 M-20 -20 L66 -50 M10 40 L90 60", "none", 8) : "");
+const cadena = (a, b, cae) => { let o = ""; for (let i = 0; i <= 13; i++) { const k = i / 13, x = mez(a[0], b[0], k), y = mez(a[1], b[1], k) + Math.sin(k * Math.PI) * cae; o += `<circle cx="${x}" cy="${y}" r="15" fill="none" stroke="${T}" stroke-width="16"/><circle cx="${x}" cy="${y}" r="15" fill="none" stroke="${ORO}" stroke-width="7"/>`; } return o; };
+const musica = (x, y, s, gi = 0, luz = 0) => g(mv(x, y, s, gi), r(-86, -190, 172, 380, 24, "#fff", 10), r(-64, -166, 128, 116, 10, luz ? "#8FE0FF" : "#CFE8F5", 7), txt("♪", 0, -78, 84), c(0, 78, 62, "#E4E2EC", 7), c(0, 78, 22, "#fff", 6));
+const nota = (x, y, s, f, gi) => g(mv(x, y, s, gi), p("M-26 40 V-60 L44 -78 V20", "none", 13), e(-44, 42, 25, 19, f, 8), e(26, 22, 25, 19, f, 8));
+// presentador de jersey negro, gafas redondas y vaqueros
+const ponente = (x, y, s, t, { dedo = 0, hab = 0 } = {}) => g(mv(x, y, s), miembros([[[[-52, 130], [-60, 300], [-62, 440]], 84, DEN], [[[52, 130], [60, 300], [62, 440]], 84, DEN]]), e(-74, 452, 62, 28, "#fff"), e(74, 452, 62, 28, "#fff"),
+  miembros([[[[-116, -110], [-190, 20], [mez(-170, -100, 1 - dedo), mez(40, 120, 1)]], 58, "#26242E"], [[[116, -110], [mez(200, 215, dedo), mez(20, -10, dedo)], [mez(170, 82, dedo), mez(130, 118, dedo)]], 58, "#26242E"]]), p("M-124 150 V-90 C-124 -150 -70 -170 0 -170 C70 -170 124 -150 124 -90 V150Z", "#26242E"), r(-122, 138, 244, 34, 8, DENO), r(42, 180, 46, 50, 6, DENO, 6), c(mez(170, 78, dedo), mez(140, 150, dedo), 32, "#F2C29B"), c(-100, 130, 32, "#F2C29B"),
+  r(-52, -206, 104, 60, 20, "#26242E"), e(0, -296, 94, 108, "#F2C29B"), p("M-94 -310 C-104 -420 -40 -428 0 -424 C40 -428 104 -420 94 -310 C84 -366 60 -392 0 -392 C-60 -392 -84 -366 -94 -310Z", "#6B6570"), p("M-84 -262 C-74 -170 74 -170 84 -262 C60 -226 40 -232 0 -232 C-40 -232 -60 -226 -84 -262Z", "#8A8490", 6), c(-36, -300, 29, "#EAF6FF", 7), c(36, -300, 29, "#EAF6FF", 7), p("M-7 -302 H7", "none", 7), c(-34, -299, 9, T, 0), c(38, -299, 9, T, 0), e(0, -222, 24, 5 + 17 * hab, "#7A1F33", 6));
+Object.assign(E, {
+  // este bolsillo enano: dedo, aro y interrogación
+  enano(t, w, d) {
+    const k = muelle(t, 0.1, 0.4), z = 1 + 0.12 * tramo(t, 0, d);
+    return g(`translate(415 780) scale(${z}) translate(-415 -780)`, vaquero(), `<circle cx="415" cy="800" r="${235 * k * (1 + onda(t, 2) * 0.03)}" fill="none" stroke="${T}" stroke-width="34"/><circle cx="415" cy="800" r="${235 * k * (1 + onda(t, 2) * 0.03)}" fill="none" stroke="${C.sol}" stroke-width="19"/>`) + mano({ x: 800 + Math.abs(onda(t, 1.6)) * 38, y: 1010 + Math.abs(onda(t, 1.6)) * 26, giro: 212, s: 1.15, esp: true, pose: "punta", manga: C.coral }) + g(mv(800, 300, muelle(t, 0.25, 0.4), onda(t, 1.3) * 12), c(0, 0, 118, C.coral, 12), txt("?", 0, 64, 190, "#fff"));
+  },
+  // ¿y tú qué llevas ahí?: asoma la gallina
+  sorpresa(t, w, d) {
+    const k = muelle(t, 0.15, 0.6), y = mez(1080, 830, k);
+    return vaquero(gallina({ x: 415, y, s: 0.62, t, habla: habla(t + S0), mira: [0.6, -0.2], izq: 120 + onda(t, 2.6) * 14, der: 120 - onda(t, 2.6) * 14, ceja: 1, ojos: t < 0.5 ? "sorpresa" : "normal" })) + pastilla("¡OCUPADO!", 800, 350, muelle(t, 0.55, 0.4) * (1 + onda(t, 2) * 0.03), C.coral, "#fff", 84) + chispas(415, 640, t, 0.2, 14, 360);
+  },
+  // no es para monedas ni para el mechero: salen despedidos
+  nomonedas(t, w, d) {
+    const m = w("monedas", 0.4) + 0.12, me = w("mechero", 0.7) + 0.12, f = (a) => Math.max(0, t - a); let o = "";
+    for (let i = 0; i < 6; i++) { const q = f(m + i * 0.03), vx = (azar(i) - 0.35) * 900; o += q > 0 ? moneda(415 + vx * q, 640 - 1500 * q + 900 * q * q, 66, q * 3 + i, true) : moneda(360 + i * 22, 640 - (i % 3) * 26 + onda(t, 5, i) * 4, 60, 0.03 * i, true); }
+    const q = f(me), mech = g(mv(415 + q * 700, 650 - 1700 * q + 900 * q * q - (t > m + 0.2 ? 0 : -300), 1, q * 500), r(-46, -130, 92, 220, 18, C.verde), r(-46, -166, 92, 44, 8, "#D5D2DE"), t > m + 0.25 && q <= 0 ? p("M0 -172 C-50 -220 0 -250 0 -300 C40 -250 46 -210 0 -172Z", C.naranja) : "");
+    return vaquero((t > m + 0.2 ? mech : "") + o) + (t > m ? g(mv(790, 330, muelle(t, m, 0.35), 8), p("M-90 -90 L90 90 M90 -90 L-90 90", "none", 74), p("M-90 -90 L90 90 M90 -90 L-90 90", "none", 48, C.coral)) : "");
+  },
+  // el reloj de bolsillo entra en su sitio
+  relojdentro(t, w, d) {
+    const a = Math.min(0.5, d * 0.3), k = tramo(t, a, 0.45), y = mez(330, 700, k), x = mez(610, 415, k), gi = mez(onda(t, 0.9) * 22, 0, k);
+    return vaquero(cadena([x, y - 230], [735, 470], 150) + relojB(x, y, 0.92, gi, t)) + (k >= 1 ? chispas(415, 660, t, a + 0.45, 14, 330) + pastilla("¡ENCAJA!", 415, 330, muelle(t, a + 0.45, 0.35), C.verde, "#fff", 86) : "");
+  },
+  // reloj colgando de la cadena, delante de los ojos
+  cadena(t, w, d) {
+    const a = onda(t, 0.8) * 26, x = 540 + Math.sin(a * Math.PI / 180) * 620, y = 180 + Math.cos(a * Math.PI / 180) * 620;
+    return rayos(540, 800, 1400, t * 2, "#fff", 0.45) + cadena([540, 130], [x - Math.sin(a * Math.PI / 180) * 320, y - Math.cos(a * Math.PI / 180) * 320], 0) + relojB(x, y, 1.45, -a, t) + mano({ x: 700, y: 90, giro: 170, s: 1.15, esp: true, pose: "pinza", manga: "#7A4A2B" });
+  },
+  // reloj suelto: se cae y se rompe
+  crac(t, w, d) {
+    const a = Math.min(0.4, d * 0.4), q = lim(t / a), go = t > a ? Math.exp(-(t - a) * 8) : 0;
+    return `<rect y="1180" width="1080" height="800" fill="#D9A066"/>` + p("M-10 1180 H1090", "none", 10) + g(`translate(${onda(t, 22) * 26 * go} ${onda(t, 18) * 22 * go})`, sombra(540, 1210, 250 * q), relojB(540, mez(60, 1000, q * q), 1.35 * (1 + go * 0.12), mez(-60, 14, q), t < a ? t : a, t >= a)) + (t > a ? g(mv(560, 560, muelle(t, a, 0.35), -8), p("M-330 -40 L-250 -120 L-160 -90 L-60 -160 L40 -100 L170 -150 L230 -70 L340 -40 L270 40 L300 120 L170 110 L60 170 L-40 110 L-170 150 L-220 70 L-340 60Z", C.sol, 12), txt("¡CRAC!", 0, 52, 150, C.coral)) : "") + chispas(540, 1080, t, a, 20, 560);
+  },
+  // aguja cosiendo el bolsillo
+  aguja(t, w, d) {
+    const k = lim(t / Math.max(0.6, d * 0.75)), P = [[270, 672], [270, 1000], [560, 940], [560, 672]], seg = k * 3, i = Math.min(2, Math.floor(seg)), f = seg - i, x = mez(P[i][0], P[i + 1][0], f), y = mez(P[i][1], P[i + 1][1], f) + onda(t, 7) * 16;
+    return vaquero("", k < 0.98) + (k < 0.98 ? g("", p("M262 672 Q415 700 568 672 V880 Q420 940 262 950Z", DEN, 9, T, `opacity="${0.35 + 0.65 * k}"`)) + p(`M${P.slice(0, i + 1).map((q) => q.join(" ")).join(" L")} L${x} ${y}`, "none", 12, HILO) + p(`M${x} ${y} Q${x + 200} ${y - 60} 900 ${y - 330}`, "none", 7, HILO) + g(mv(x, y, 1, 38), p("M0 0 L-13 -46 V-230 Q0 -262 13 -230 V-46Z", "#E4E2EC", 8), e(0, -218, 4, 14, T, 0)) : chispas(415, 800, t, Math.max(0.6, d * 0.75), 16, 360)) + mano({ x: x + 215, y: y - 235, giro: 160, s: 1.05, esp: true, pose: "pinza", manga: C.verde });
+  },
+  // más viejo que uno de los bolsillos de atrás
+  atras(t, w, d) {
+    const a = w("atras", 0.7) - 0.15, k = lim((t - a) / 0.22), go = k >= 1 ? Math.exp(-(t - a - 0.22) * 8) : 0, bol = (x, y, s, gi) => g(mv(x, y, s, gi), p("M-165 -190 H165 V110 L0 200 L-165 110Z", DEN, 11), cose("M-145 -160 H145"), cose("M-145 -120 V98 L0 176 L145 98 V-120", 6), p("M-140 -20 Q-60 60 0 0 Q60 60 140 -20", "none", 8, HILO), remache(-146, -174), remache(146, -174));
+    return p("M120 470 H960 L1000 1980 H560 L540 1500 L520 1980 H80Z", DEN) + r(100, 400, 880, 130, 22, DEN) + cose("M120 424 H960 M120 508 H960") + p("M540 530 V1500", "none", 8) + cose("M556 540 V1480", 6) + r(507, 380, 66, 172, 12, DENO) + bol(765, 850, 1, 0) + (k > 0 ? bol(315, mez(-300, 850, k * k), 1 + go * 0.12, (1 - k) * 60) : `<path d="M150 660 H480 V960 L315 1050 L150 960Z" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="26 20" opacity=".8"/>`) + pastilla("1901", 315, 1180, muelle(t, a + 0.25, 0.35), C.coral, "#fff", 92) + chispas(315, 850, t, a + 0.22, 14, 340);
+  },
+  // llega el reloj de pulsera y el bolsillo se queda en paro
+  paro(t, w, d) {
+    const a = Math.min(w("bolsillo", 0.55), d * 0.7), k = muelle(t, a - 0.05, 0.4);
+    return vaquero() + e(355, 800, 25, 30, "#fff", 7) + e(475, 800, 25, 30, "#fff", 7) + c(355, 810, 11, T, 0) + c(475, 810, 11, T, 0) + p("M368 892 Q415 856 462 892", "none", 11) + p(`M345 ${846 + ((t * 90) % 70)} q-13 24 0 34 q13 -10 0 -34Z`, C.azul, 5) + g(mv(415, 610, k, -5 + onda(t, 1) * 3), r(-200, -62, 400, 124, 18, "#E9C48E", 10), txt("EN PARO", 0, 28, 84)) + g(`translate(0 ${mez(-420, 0, muelle(t, 0, 0.5))})`, miembros([[[[1120, 250], [760, 270]], 150, C.piel]]), mano({ x: 640, y: 270, giro: 180, s: 1.15, esp: true, pose: "puno", manga: C.piel, largo: 10 }), r(790, 176, 96, 190, 20, "#7A4A2B"), c(838, 270, 92, "#E4E2EC", 11), c(838, 270, 66, "#fff", 6), p(`M838 270 V222 M838 270 L${838 + 38 * Math.cos(t * 4)} ${270 + 38 * Math.sin(t * 4)}`, "none", 9));
+  },
+  // el escenario: señala el bolsillo
+  escenario(t, w, d) {
+    const de = tramo(t, w("senala", 0.45) - 0.15, 0.3), q = muelle(t, w("para", 0.7) - 0.05, 0.4);
+    return `<path d="M400 0 L120 1240 H960 L680 0Z" fill="#fff" opacity=".16"/><rect y="1200" width="1080" height="760" fill="#1D1740"/>` + p("M-10 1200 H1090", "none", 10) + e(540, 1214, 330, 46, "#6D5FC0", 0) + ponente(500, 780, 1.02, t, { dedo: de, hab: habla(t + S0) }) + (de > 0.5 ? `<circle cx="566" cy="988" r="${74 * (1 + onda(t, 2.4) * 0.07)}" fill="none" stroke="${T}" stroke-width="26"/><circle cx="566" cy="988" r="${74 * (1 + onda(t, 2.4) * 0.07)}" fill="none" stroke="${C.sol}" stroke-width="14"/>` : "") + (q > 0 ? g(mv(815, 560, q, 4 + onda(t, 1.2) * 3), p("M-200 -130 H200 Q230 -130 230 -100 V70 Q230 100 200 100 H-90 L-190 190 L-160 100 H-200 Q-230 100 -230 70 V-100 Q-230 -130 -200 -130Z", "#fff"), txt("¿PARA QUÉ", 0, -30, 76), txt("SIRVE ESTO?", 0, 54, 72, C.coral)) : "") + [...Array(9)].map((_, i) => c(60 + i * 120, 1350 + Math.abs(onda(t, 1, i)) * -14, 74, "#120E2A", 0)).join("");
+  },
+  // dos dedos sacan el reproductor
+  saca(t, w, d) {
+    const a = w("saca", 0.45) - 0.1, k = muelle(t, a, 0.6), y = mez(850, 480, Math.min(1, k)), mil = muelle(t, w("mil", 0.7) - 0.05, 0.4); let o = "";
+    if (t > a + 0.2) for (let i = 0; i < 9; i++) { const q = ((t - a) * 0.7 + i / 9) % 1, an = -2.7 + i * 0.29; o += g("", nota(415 + Math.cos(an) * q * 620, 480 + Math.sin(an) * q * 560, 0.9 * Math.sin(q * Math.PI), [C.coral, C.verde, C.sol, C.morado][i % 4], onda(t, 1, i) * 20)); }
+    return (t > a ? rayos(415, 480, 900 * Math.min(1, k), t * 5, C.sol, 0.7) : "") + vaquero(musica(415, y, 1, onda(t, 1.2) * 4 * k, 1)) + o + mano({ x: 645 - k * 6, y: y - 175, giro: 148, s: 1.05, esp: true, pose: "pinza", manga: "#26242E" }) + pastilla("1.000 CANCIONES", 540, 1210, mil, C.coral, "#fff", 98);
+  },
+  // un millón vendidos: llueven reproductores
+  millon(t, w, d) {
+    const k = lim(t / Math.max(0.5, d * 0.5)), n = Math.round(1000000 * k ** 1.6); let o = "";
+    for (let i = 0; i < 20; i++) { const q = (t * (0.5 + azar(i) * 0.4) + azar(i + 5)) % 1; o += musica(azar(i + 9) * 1080, -200 + q * 1700, 0.42 + azar(i + 2) * 0.2, q * 260 * (i % 2 ? 1 : -1), 1); }
+    return rayos(540, 780, 1500, t * 4, "#fff", 0.45) + o + g(mv(540, 780, 1 + (k >= 1 ? 0.35 * Math.exp(-(t - Math.max(0.5, d * 0.5)) * 8) : 0), -4), r(-450, -145, 900, 290, 56, k >= 1 ? C.verde : "#fff", 14), txt(String(n).replace(/\B(?=(\d{3})+$)/g, "."), 0, 62, 176, k >= 1 ? "#fff" : T)) + chispas(540, 780, t, Math.max(0.5, d * 0.5), 20, 640);
+  },
+});
+
 const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo,
   cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo,
   llora: C.lila, anios: C.menta, neandertal: "#FFD9A0", todos: C.cielo, cuentas: C.crema, quince: C.menta, comenta: C.cielo, pizarra: C.crema,
-  sinfutbol: "#A9D8F5", mentira: C.sol, agenda: C.menta, partido: C.cielo, cena: "#C9B8F5", vuelve: C.cielo, mando: C.lila, triple: C.sol };
+  sinfutbol: "#A9D8F5", mentira: C.sol, agenda: C.menta, partido: C.cielo, cena: "#C9B8F5", vuelve: C.cielo, mando: C.lila, triple: C.sol,
+  enano: C.crema, sorpresa: C.menta, nomonedas: C.rosa, relojdentro: C.menta, crac: "#FFD9A0", cadena: C.lila, aguja: C.lila, atras: C.sol, paro: "#CFE0EE", escenario: C.noche, saca: C.menta, millon: C.cielo };
+const OSCUROS = ["gordo", "escenario"]; // piden subtítulos claros
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando
 
@@ -322,7 +408,7 @@ function plano(s, t) { // corte vigente de la escena
   return { q: L[i], i, ini: s.ini + L[i].t, fin: i + 1 < L.length ? s.ini + L[i + 1].t : s.fin };
 }
 function pinta(s, t) {
-  const pl = s.planos ? plano(s, t) : null, nom = pl ? pl.q.dibujo : s.escena, ini = pl ? pl.ini : s.ini, fin = pl ? pl.fin : s.fin, l = t - ini, osc = nom === "gordo", f = fondoDe(nom);
+  const pl = s.planos ? plano(s, t) : null, nom = pl ? pl.q.dibujo : s.escena, ini = pl ? pl.ini : s.ini, fin = pl ? pl.fin : s.fin, l = t - ini, osc = OSCUROS.includes(nom), f = fondoDe(nom);
   S0 = ini; let m = "";
   if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l); }
   else {
@@ -334,6 +420,8 @@ function pinta(s, t) {
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+  bolsillo: () => g("translate(-240 -260) scale(1.35)", vaquero(musica(415, 560, 0.95, 5, 1)), `<circle cx="415" cy="800" r="215" fill="none" stroke="${T}" stroke-width="34"/><circle cx="415" cy="800" r="215" fill="none" stroke="${C.sol}" stroke-width="20"/>`) + mano({ x: 860, y: 1130, giro: 205, s: 1.3, esp: true, pose: "punta", manga: C.coral }),
+  relojb: () => g("translate(-240 -260) scale(1.35)", vaquero(relojB(415, 610, 1, 6, 0.3))),
   futbol: () => `<rect width="1080" height="1920" fill="#D3182C"/>` + p("M620 -20 L460 1940 H1100 V-20Z", "#1846B8", 18, "#fff") + rayos(540, 760, 1500, 0.3, "#fff", 0.25) + escudo("liverpool", 262, 560, 1.22, -8) + escudo("chelsea", 818, 560, 1.22, 8) + escudo("barca", 262, 1050, 1.22, 7) + escudo("madrid", 818, 1050, 1.22, -7) + balon(540, 805, 150, 20) + gorro(540, 672, 0.8, -8),
   gorro: () => nieve(1, 40) + gallina({ x: 540, y: 1330, s: 1.36, t: 0.6, habla: 0.9, ojos: "sorpresa", izq: 150, der: 150, ceja: 1 }) + gorro(540, 500, 1.25, -8) + balon(870, 1180, 130, 20),
   avatar: () => `<rect width="1080" height="1920" fill="${C.sol}"/>` + rayos(540, 540, 1200, 0, "#fff", 0.35) + gallina({ x: 540, y: 1500, s: 1.9, t: 0.6, habla: 0.9, ojos: "normal", izq: 20, der: 20, ceja: 1 }),
@@ -357,7 +445,7 @@ function portada(q) {
 }
 window.frame = (t) => {
   if (S.portada) { svg.innerHTML = portada(S.portada); return; }
-  const i = Math.max(0, S.escenas.findLastIndex((q) => t >= q.ini)), s = S.escenas[i], TR = 0.36, pl = s.planos ? plano(s, t) : null, claro = pl ? !!pl.q.foto || pl.q.dibujo === "gordo" : s.escena === "gordo", k = i && !pl ? suave((t - s.ini) / TR) : 1; let h;
+  const i = Math.max(0, S.escenas.findLastIndex((q) => t >= q.ini)), s = S.escenas[i], TR = 0.36, pl = s.planos ? plano(s, t) : null, claro = pl ? !!pl.q.foto || OSCUROS.includes(pl.q.dibujo) : OSCUROS.includes(s.escena), k = i && !pl ? suave((t - s.ini) / TR) : 1; let h;
   if (k < 1) { // la escena nueva se abre como un círculo sobre la anterior
     const R = 1250 * k; h = pinta(S.escenas[i - 1], t) + `<clipPath id="tr"><circle cx="540" cy="820" r="${R}"/></clipPath><g clip-path="url(#tr)">${pinta(s, t)}</g>` + c(540, 820, R, "none", 16);
   } else h = pinta(s, t);
