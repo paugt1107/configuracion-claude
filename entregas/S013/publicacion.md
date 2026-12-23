@@ -14,6 +14,8 @@ Humor: Cayetana Álvarez de Toledo y Pepa Millán, presidenta y vicepresidenta d
 Fuentes:
 - Infobae/agencias, 23-dic-2026 — Cayetana Álvarez de Toledo, presidenta del Congreso con 186 votos (PP 133, Vox 52, UPN 1)
 - Infobae/agencias, La Región, El Debate y Libertad Digital, 23-dic-2026 — Pepa Millán, vicepresidenta primera del Congreso
+- Cayetana Álvarez de Toledo, doctora en Historia por Oxford — https://www.ceeh.es/en/autor/alvarez-de-toledo-cayetana/
+- Pepa Millán, graduada en Derecho — https://www.buscabiografias.com/biografia/verDetalle/12690/Pepa%20Millan
 - Lo demás es humor
 Música: "Spy Glass" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
 Imagen: (Cayetana Álvarez de Toledo) Presentación de los número 1 al congreso por cada provincia. (46489997335) (cropped).jpg — PP Comunidad de Madrid — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:(Cayetana_%C3%81lvarez_de_Toledo)_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._(46489997335)_(cropped).jpg
@@ -28,6 +30,7 @@ Voz generada con IA.
 ```
 Vaya Congreso de quesitos vamos a tener 🧀🔥
 
+Guapas, inteligentes y con carrera 🎓
 Los diputados ya llegan peinados y con colonia 💈
 Mi padre viendo el pleno con palomitas 🍿
 Mi madre cambiando la contraseña 🔒
@@ -41,6 +44,7 @@ Mi madre cambiando la contraseña 🔒
 ```
 Vaya Congreso de quesitos vamos a tener 🧀🔥
 
+Guapas, inteligentes y con carrera 🎓
 Los diputados ya llegan peinados y con colonia 💈
 Mi padre viendo el pleno con palomitas 🍿
 Mi madre cambiando la contraseña 🔒
