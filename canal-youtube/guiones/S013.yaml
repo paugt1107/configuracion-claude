@@ -1,4 +1,5 @@
 juego: ninguno
+arranque: CONGRESO DE|QUESITOS
 estilo: mezcla
 misterio: false
 musica: true
@@ -44,6 +45,7 @@ escenas:
       en: miralo
     - dibujo: cabeza
       en: cuente
+      fondo: playa
 - texto: Cayetana Álvarez de Toledo es la presidenta. Pide silencio y se calla hasta el wifi.
   tarjeta:
     kind: dibujo

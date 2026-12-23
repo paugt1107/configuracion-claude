@@ -1,4 +1,5 @@
 juego: ninguno
+arranque: ¿CUÁNDO|GOBIERNAN?
 estilo: mezcla
 misterio: false
 musica: true
@@ -22,7 +23,7 @@ escenas:
     - tres
     - pasos
     planos:
-    - dibujo: sillon
+    - dibujo: asalto
     - dibujo: cabeza
       en: miralo
 - texto: Ya hay nuevo Congreso, desde el veintitrés de diciembre, pero Gobierno nuevo todavía no.
@@ -98,11 +99,11 @@ escenas:
     planos:
     - dibujo: comenta
 portada:
-  texto: ¿CUÁNDO EMPIEZAN?
+  texto: ¿CUÁNDO GOBIERNAN?
   dibujos:
-  - dibujo: sillon
-    texto: ¿CUÁNDO|EMPIEZAN?
-    fondo: sol
+  - dibujo: asalto
+    texto: ¿CUÁNDO|GOBIERNAN?
+    fondo: rosa
   - dibujo: escanos
     texto: FALTAN|3 PASOS
     fondo: cielo

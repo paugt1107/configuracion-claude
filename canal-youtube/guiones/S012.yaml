@@ -1,4 +1,5 @@
 juego: ninguno
+arranque: TU AMIGO|EL TARDÓN
 estilo: mezcla
 misterio: false
 musica: true
@@ -37,6 +38,7 @@ escenas:
       hora: '20:05'
       yo: ¿Dónde estás?
       el: Estoy|saliendo
+      fondo: noche
 - texto: Está en calzoncillos buscando el otro calcetín.
   tarjeta:
     kind: dibujo
@@ -56,6 +58,7 @@ escenas:
       hora: '20:15'
       yo: ¿¿Hola??
       el: Ya casi|estoy
+      fondo: ciudad
 - texto: Se acaba de meter en la ducha y está dando un concierto.
   tarjeta:
     kind: dibujo
@@ -76,6 +79,7 @@ escenas:
       hora: '20:30'
       yo: ¡¡TÍO!!
       el: 5 minutitos
+      fondo: plato
     - dibujo: esqueleto
       en: sus
 - texto: Es más lento que una tortuga marcha atrás.

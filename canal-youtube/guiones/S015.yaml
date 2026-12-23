@@ -1,0 +1,127 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S015
+arranque: TUS STICKERS|YA HABLAN
+titulos:
+- Haz stickers que hablan en WhatsApp
+- 'Stickers con sonido en WhatsApp: así se hacen'
+- Tus stickers de WhatsApp ya hablan
+hashtags:
+- '#whatsapp'
+- '#stickers'
+- '#trucos'
+comentario: ¿Qué le harías decir a tu amigo? 👇
+escenas:
+- texto: ¿Tus stickers todavía no hablan? Mira cómo se hace antes de que te lo mande tu cuñado.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - stickers
+    - hablan
+    - cunado
+    planos:
+    - dibujo: stickerhabla
+- texto: Abre un chat, entra en los stickers y dale a crear.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - stickers
+    - crear
+    planos:
+    - dibujo: crear
+- texto: Elige una foto. Por ejemplo, la peor que tengas de tu amigo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - foto
+    - peor
+    planos:
+    - dibujo: peorfoto
+- texto: Y ahora toca el botón de las ondas. Aquí está la magia.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ondas
+    - magia
+    planos:
+    - dibujo: ondas
+- texto: Puedes grabar tu voz, meter un audio o ponerle un efecto.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - voz
+    - audio
+    - efecto
+    planos:
+    - dibujo: fuentes
+- texto: Tienes hasta diez segundos. Recorta y envía.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - diez
+    - recorta
+    - envia
+    planos:
+    - dibujo: recorta
+- texto: Pero ojo, que no suena solo. Hay que tocarlo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ojo
+    - tocarlo
+    planos:
+    - dibujo: tocar
+- texto: ¿No te sale el botón? Actualiza WhatsApp y paciencia, que está llegando poco a poco.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - actualiza
+    - paciencia
+    planos:
+    - dibujo: actualiza
+- texto: Y no metas tu cuenta en webs raras, que no hace falta.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - webs
+    - raras
+    planos:
+    - dibujo: webrara
+- texto: Mándaselo al que siempre te envía audios de cinco minutos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - mandaselo
+    - cinco
+    planos:
+    - dibujo: audiolargo
+portada:
+  texto: STICKERS QUE HABLAN
+  dibujos:
+  - dibujo: stickerhabla
+    texto: TUS STICKERS|YA HABLAN
+    fondo: sol
+  - dibujo: tocar
+    texto: STICKERS|CON VOZ
+    fondo: rosa
+pie: 'Tus stickers de WhatsApp ya hablan 🗣️🔥
+
+
+  1️⃣ Chat → stickers → Crear
+
+  2️⃣ Elige una foto
+
+  3️⃣ Toca el botón de las ondas 🎙️
+
+  4️⃣ Graba tu voz y envía
+
+
+  Guárdatelo y haz uno de tu amigo antes de que él lo haga de ti 😂'
+descripcion: 'Cómo hacer stickers con sonido en WhatsApp, sin webs ni apps externas. La función llega poco a poco: si no te sale, actualiza la app.'
+fuentes:
+- Infobae, 25-nov-2026 — https://www.infobae.com/tecno/2026/11/25/stickers-con-audio-en-whatsapp-como-crear-imagenes-con-voz-y-sonidos-de-hasta-10-segundos/
+- FayerWayer, 27-nov-2026 — https://www.fayerwayer.com/internet/2026/11/27/tutorial-como-crear-un-sticker-de-whatsapp-con-audio/
+- WABetaInfo — https://wabetainfo.com/whatsapp-is-rolling-out-new-sound-sticker-messages-on-android/

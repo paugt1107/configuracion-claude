@@ -297,6 +297,8 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
     con_dibujos = bool(scenes) and all(sc.get("kind") == "dibujo" for sc in scenes)
     if con_dibujos:
         scenes = unir_dibujos(scenes, v["words"], starts, end)
+        if spec.get("arranque"):  # titular gigante y escena ya completa desde el fotograma 0
+            scenes[0]["arranque"] = spec["arranque"]
     # efectos: un impacto suave al empezar y un whoosh en cada CAMBIO de plano (en el mundo, solo cuando la cámara vuela)
     cues = [(0.0, "impacto")]
     t = 0.0
