@@ -17,7 +17,7 @@ Fuentes:
 - AppleInsider (7-sep-2018) y Sound & Vision — Steve Jobs presenta el iPod nano desde el bolsillo del reloj, 7-sep-2005; un millón vendidos en poco más de dos semanas
 Música: "Darkling" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
 Voz generada con IA.
-#curiosidades #sabiasque #vaqueros #sabiasque #shorts
+#curiosidades #vaqueros #sabiasque #shorts
 ```
 
 ## TikTok (copiar)
@@ -30,7 +30,7 @@ Y Steve Jobs lo usó para uno de sus mejores trucos 👀
 Mándaselo a alguien que lleve vaqueros ahora mismo 😂
 ¿Tú qué guardas ahí? 👇
 
-#curiosidades #sabiasque #vaqueros #sabiasque
+#curiosidades #vaqueros #sabiasque
 ```
 
 ## Instagram Reels (copiar)
@@ -43,7 +43,7 @@ Y Steve Jobs lo usó para uno de sus mejores trucos 👀
 Mándaselo a alguien que lleve vaqueros ahora mismo 😂
 ¿Tú qué guardas ahí? 👇
 
-#curiosidades #sabiasque #vaqueros #sabiasque
+#curiosidades #vaqueros #sabiasque
 ```
 
 ## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)
