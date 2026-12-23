@@ -1,7 +1,7 @@
 # Control de calidad S020 · ✅ APTO
 
 - ✅ Formato vertical 1080x1920 (1080x1920)
-- ✅ Duración 15-60 s (31.8 s)
+- ✅ Duración 15-60 s (32.0 s)
 - ✅ Tiene audio
 - ✅ Volumen ≈ -14 LUFS (-13.9)
 - ✅ Sin pantallas negras (0)

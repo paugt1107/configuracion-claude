@@ -1,7 +1,7 @@
 # Control de calidad S016 · ✅ APTO
 
 - ✅ Formato vertical 1080x1920 (1080x1920)
-- ✅ Duración 15-60 s (30.0 s)
+- ✅ Duración 15-60 s (30.1 s)
 - ✅ Tiene audio
 - ✅ Volumen ≈ -14 LUFS (-14.0)
 - ✅ Sin pantallas negras (0)

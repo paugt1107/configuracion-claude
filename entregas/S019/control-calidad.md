@@ -1,9 +1,9 @@
 # Control de calidad S019 · ✅ APTO
 
 - ✅ Formato vertical 1080x1920 (1080x1920)
-- ✅ Duración 15-60 s (34.0 s)
+- ✅ Duración 15-60 s (34.1 s)
 - ✅ Tiene audio
-- ✅ Volumen ≈ -14 LUFS (-14.0)
+- ✅ Volumen ≈ -14 LUFS (-13.9)
 - ✅ Sin pantallas negras (0)
 - ✅ Sin silencios largos (0)
 - ✅ Gancho ≥ 55 (58 VALE)

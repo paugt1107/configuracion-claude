@@ -1,7 +1,7 @@
 # Control de calidad S017 · ⚠️ REVISAR
 
 - ✅ Formato vertical 1080x1920 (1080x1920)
-- ✅ Duración 15-60 s (33.4 s)
+- ✅ Duración 15-60 s (33.3 s)
 - ✅ Tiene audio
 - ✅ Volumen ≈ -14 LUFS (-13.9)
 - ✅ Sin pantallas negras (0)

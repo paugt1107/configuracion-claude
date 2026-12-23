@@ -3,552 +3,552 @@
   {
    "text": "¿Sabes",
    "start": 0.06,
-   "end": 0.391
+   "end": 0.387
   },
   {
    "text": "quién",
-   "start": 0.402,
-   "end": 0.542
+   "start": 0.397,
+   "end": 0.532
   },
   {
    "text": "es",
-   "start": 0.553,
-   "end": 0.639
+   "start": 0.543,
+   "end": 0.626
   },
   {
    "text": "la",
-   "start": 0.65,
-   "end": 0.714
+   "start": 0.637,
+   "end": 0.699
   },
   {
    "text": "marquesa",
-   "start": 0.725,
-   "end": 1.113
+   "start": 0.71,
+   "end": 1.085
   },
   {
    "text": "que",
-   "start": 1.124,
-   "end": 1.232
+   "start": 1.095,
+   "end": 1.199
   },
   {
    "text": "manda",
-   "start": 1.242,
-   "end": 1.479
+   "start": 1.21,
+   "end": 1.439
   },
   {
    "text": "ahora",
-   "start": 1.49,
-   "end": 1.716
+   "start": 1.449,
+   "end": 1.668
   },
   {
    "text": "en",
-   "start": 1.727,
-   "end": 1.792
+   "start": 1.678,
+   "end": 1.741
   },
   {
    "text": "el",
-   "start": 1.803,
-   "end": 1.889
+   "start": 1.751,
+   "end": 1.835
   },
   {
    "text": "Congreso?",
-   "start": 1.9,
-   "end": 2.46
+   "start": 1.845,
+   "end": 2.387
   },
   {
    "text": "Míralo",
-   "start": 2.546,
-   "end": 2.954
+   "start": 2.476,
+   "end": 2.892
   },
   {
    "text": "antes",
-   "start": 2.965,
-   "end": 3.234
+   "start": 2.903,
+   "end": 3.163
   },
   {
    "text": "de",
-   "start": 3.245,
-   "end": 3.299
+   "start": 3.174,
+   "end": 3.226
   },
   {
    "text": "opinar.",
-   "start": 3.31,
-   "end": 3.784
+   "start": 3.236,
+   "end": 3.695
   },
   {
    "text": "Se",
-   "start": 3.856,
-   "end": 4.058
+   "start": 3.766,
+   "end": 3.978
   },
   {
    "text": "llama",
-   "start": 4.069,
-   "end": 4.274
+   "start": 3.989,
+   "end": 4.203
   },
   {
    "text": "Cayetana",
-   "start": 4.284,
-   "end": 4.726
+   "start": 4.214,
+   "end": 4.676
   },
   {
    "text": "Álvarez",
-   "start": 4.737,
-   "end": 5.071
+   "start": 4.687,
+   "end": 5.036
   },
   {
    "text": "de",
-   "start": 5.082,
-   "end": 5.168
+   "start": 5.048,
+   "end": 5.138
   },
   {
    "text": "Toledo",
-   "start": 5.179,
-   "end": 5.545
+   "start": 5.149,
+   "end": 5.532
   },
   {
    "text": "y",
-   "start": 5.556,
-   "end": 5.621
+   "start": 5.543,
+   "end": 5.611
   },
   {
    "text": "tiene",
-   "start": 5.631,
+   "start": 5.622,
    "end": 5.858
   },
   {
    "text": "cincuenta",
-   "start": 5.868,
-   "end": 6.224
+   "start": 5.87,
+   "end": 6.241
   },
   {
    "text": "y",
-   "start": 6.235,
-   "end": 6.267
+   "start": 6.253,
+   "end": 6.286
   },
   {
    "text": "dos",
-   "start": 6.278,
-   "end": 6.461
+   "start": 6.298,
+   "end": 6.489
   },
   {
    "text": "años.",
-   "start": 6.472,
-   "end": 6.946
+   "start": 6.5,
+   "end": 6.996
   },
   {
    "text": "Nació",
-   "start": 7.046,
-   "end": 7.393
+   "start": 7.086,
+   "end": 7.433
   },
   {
    "text": "en",
-   "start": 7.404,
-   "end": 7.469
+   "start": 7.443,
+   "end": 7.504
   },
   {
    "text": "Madrid,",
-   "start": 7.479,
-   "end": 7.813
+   "start": 7.514,
+   "end": 7.829
   },
   {
    "text": "pero",
-   "start": 7.874,
-   "end": 7.999
+   "start": 7.884,
+   "end": 8.005
   },
   {
    "text": "creció",
-   "start": 8.01,
-   "end": 8.29
+   "start": 8.015,
+   "end": 8.279
   },
   {
    "text": "entre",
-   "start": 8.301,
-   "end": 8.484
+   "start": 8.289,
+   "end": 8.462
   },
   {
    "text": "Londres",
-   "start": 8.495,
-   "end": 8.829
+   "start": 8.472,
+   "end": 8.787
   },
   {
    "text": "y",
-   "start": 8.84,
-   "end": 8.883
+   "start": 8.797,
+   "end": 8.838
   },
   {
    "text": "Buenos",
-   "start": 8.893,
-   "end": 9.174
+   "start": 8.848,
+   "end": 9.112
   },
   {
    "text": "Aires.",
-   "start": 9.184,
-   "end": 9.648
+   "start": 9.123,
+   "end": 9.56
   },
   {
    "text": "Y",
-   "start": 9.746,
-   "end": 9.886
+   "start": 9.646,
+   "end": 9.783
   },
   {
    "text": "tiene",
-   "start": 9.897,
-   "end": 10.113
+   "start": 9.794,
+   "end": 10.019
   },
   {
    "text": "tres",
-   "start": 10.123,
-   "end": 10.307
+   "start": 10.031,
+   "end": 10.222
   },
   {
    "text": "nacionalidades:",
-   "start": 10.317,
-   "end": 11.039
+   "start": 10.233,
+   "end": 10.988
   },
   {
    "text": "española,",
-   "start": 11.135,
-   "end": 11.62
+   "start": 11.083,
+   "end": 11.59
   },
   {
    "text": "argentina",
-   "start": 11.734,
+   "start": 11.704,
    "end": 12.209
   },
   {
    "text": "y",
-   "start": 12.22,
-   "end": 12.263
+   "start": 12.221,
+   "end": 12.266
   },
   {
    "text": "francesa.",
-   "start": 12.273,
-   "end": 12.877
+   "start": 12.277,
+   "end": 12.907
   },
   {
    "text": "Estudió",
-   "start": 12.956,
-   "end": 13.357
+   "start": 12.996,
+   "end": 13.388
   },
   {
    "text": "Historia",
-   "start": 13.368,
-   "end": 13.702
+   "start": 13.398,
+   "end": 13.713
   },
   {
    "text": "en",
-   "start": 13.713,
-   "end": 13.788
+   "start": 13.723,
+   "end": 13.794
   },
   {
    "text": "Oxford",
-   "start": 13.799,
-   "end": 14.187
+   "start": 13.804,
+   "end": 14.17
   },
   {
    "text": "y",
-   "start": 14.198,
-   "end": 14.23
+   "start": 14.18,
+   "end": 14.211
   },
   {
    "text": "se",
-   "start": 14.241,
-   "end": 14.349
+   "start": 14.221,
+   "end": 14.323
   },
   {
    "text": "sacó",
-   "start": 14.359,
-   "end": 14.639
+   "start": 14.333,
+   "end": 14.597
   },
   {
    "text": "hasta",
-   "start": 14.65,
-   "end": 14.823
+   "start": 14.607,
+   "end": 14.77
   },
   {
    "text": "el",
-   "start": 14.833,
-   "end": 14.877
+   "start": 14.78,
+   "end": 14.821
   },
   {
    "text": "doctorado.",
-   "start": 14.887,
-   "end": 15.512
+   "start": 14.831,
+   "end": 15.42
   },
   {
    "text": "¿Y",
-   "start": 15.586,
-   "end": 15.694
+   "start": 15.486,
+   "end": 15.591
   },
   {
    "text": "lo",
-   "start": 15.705,
-   "end": 15.791
+   "start": 15.602,
+   "end": 15.688
   },
   {
    "text": "de",
-   "start": 15.802,
-   "end": 15.878
+   "start": 15.699,
+   "end": 15.774
   },
   {
    "text": "marquesa?",
-   "start": 15.888,
-   "end": 16.46
+   "start": 15.785,
+   "end": 16.356
   },
   {
    "text": "Heredó",
-   "start": 16.546,
-   "end": 16.867
+   "start": 16.436,
+   "end": 16.759
   },
   {
    "text": "el",
-   "start": 16.878,
-   "end": 16.964
+   "start": 16.769,
+   "end": 16.856
   },
   {
    "text": "título",
-   "start": 16.975,
-   "end": 17.255
+   "start": 16.866,
+   "end": 17.147
   },
   {
    "text": "de",
-   "start": 17.266,
-   "end": 17.341
+   "start": 17.157,
+   "end": 17.233
   },
   {
    "text": "su",
-   "start": 17.352,
-   "end": 17.46
+   "start": 17.244,
+   "end": 17.351
   },
   {
    "text": "padre.",
-   "start": 17.471,
-   "end": 17.902
+   "start": 17.362,
+   "end": 17.793
   },
   {
    "text": "Antes",
-   "start": 17.976,
-   "end": 18.288
+   "start": 17.856,
+   "end": 18.181
   },
   {
    "text": "de",
-   "start": 18.299,
-   "end": 18.364
+   "start": 18.193,
+   "end": 18.26
   },
   {
    "text": "la",
-   "start": 18.375,
-   "end": 18.461
+   "start": 18.271,
+   "end": 18.362
   },
   {
    "text": "política",
-   "start": 18.472,
-   "end": 18.913
+   "start": 18.373,
+   "end": 18.834
   },
   {
    "text": "fue",
-   "start": 18.924,
-   "end": 19.086
+   "start": 18.846,
+   "end": 19.015
   },
   {
    "text": "periodista",
-   "start": 19.097,
-   "end": 19.517
+   "start": 19.026,
+   "end": 19.465
   },
   {
    "text": "en",
-   "start": 19.528,
-   "end": 19.614
+   "start": 19.476,
+   "end": 19.566
   },
   {
    "text": "un",
-   "start": 19.625,
-   "end": 19.722
+   "start": 19.578,
+   "end": 19.679
   },
   {
    "text": "periódico,",
-   "start": 19.732,
-   "end": 20.206
+   "start": 19.69,
+   "end": 20.186
   },
   {
    "text": "El",
-   "start": 20.304,
-   "end": 20.397
+   "start": 20.294,
+   "end": 20.39
   },
   {
    "text": "Mundo.",
-   "start": 20.408,
-   "end": 20.861
+   "start": 20.401,
+   "end": 20.874
   },
   {
    "text": "Entró",
-   "start": 20.946,
-   "end": 21.258
+   "start": 20.956,
+   "end": 21.254
   },
   {
    "text": "en",
-   "start": 21.268,
-   "end": 21.333
+   "start": 21.264,
+   "end": 21.325
   },
   {
    "text": "el",
-   "start": 21.344,
-   "end": 21.43
+   "start": 21.335,
+   "end": 21.417
   },
   {
    "text": "PP",
-   "start": 21.441,
-   "end": 21.689
+   "start": 21.427,
+   "end": 21.661
   },
   {
    "text": "en",
-   "start": 21.699,
-   "end": 21.786
+   "start": 21.671,
+   "end": 21.752
   },
   {
    "text": "dos",
-   "start": 21.796,
-   "end": 21.936
+   "start": 21.762,
+   "end": 21.894
   },
   {
    "text": "mil",
-   "start": 21.947,
-   "end": 22.109
+   "start": 21.905,
+   "end": 22.057
   },
   {
    "text": "seis,",
-   "start": 22.12,
-   "end": 22.432
+   "start": 22.067,
+   "end": 22.362
   },
   {
    "text": "y",
-   "start": 22.527,
-   "end": 22.559
+   "start": 22.455,
+   "end": 22.485
   },
   {
    "text": "veinte",
-   "start": 22.57,
-   "end": 22.839
+   "start": 22.496,
+   "end": 22.75
   },
   {
    "text": "años",
-   "start": 22.85,
-   "end": 23.066
+   "start": 22.76,
+   "end": 22.963
   },
   {
    "text": "después",
-   "start": 23.076,
-   "end": 23.4
+   "start": 22.973,
+   "end": 23.278
   },
   {
    "text": "preside",
-   "start": 23.411,
-   "end": 23.723
+   "start": 23.288,
+   "end": 23.583
   },
   {
    "text": "el",
-   "start": 23.734,
-   "end": 23.788
+   "start": 23.593,
+   "end": 23.644
   },
   {
    "text": "Congreso.",
-   "start": 23.798,
-   "end": 24.413
+   "start": 23.654,
+   "end": 24.233
   },
   {
    "text": "La",
-   "start": 24.476,
-   "end": 24.649
+   "start": 24.306,
+   "end": 24.479
   },
   {
    "text": "eligieron",
-   "start": 24.66,
-   "end": 25.048
+   "start": 24.49,
+   "end": 24.896
   },
   {
    "text": "con",
-   "start": 25.059,
-   "end": 25.231
+   "start": 24.907,
+   "end": 25.087
   },
   {
    "text": "ciento",
-   "start": 25.242,
-   "end": 25.511
+   "start": 25.098,
+   "end": 25.38
   },
   {
    "text": "ochenta",
-   "start": 25.522,
-   "end": 25.802
+   "start": 25.391,
+   "end": 25.684
   },
   {
    "text": "y",
-   "start": 25.813,
-   "end": 25.867
+   "start": 25.695,
+   "end": 25.751
   },
   {
    "text": "seis",
-   "start": 25.878,
-   "end": 26.083
+   "start": 25.763,
+   "end": 25.977
   },
   {
    "text": "votos.",
-   "start": 26.093,
-   "end": 26.6
+   "start": 25.988,
+   "end": 26.517
   },
   {
    "text": "¿Qué",
-   "start": 26.696,
-   "end": 26.871
+   "start": 26.626,
+   "end": 26.794
   },
   {
    "text": "es",
-   "start": 26.882,
-   "end": 26.979
+   "start": 26.805,
+   "end": 26.902
   },
   {
    "text": "lo",
-   "start": 26.989,
-   "end": 27.054
+   "start": 26.912,
+   "end": 26.977
   },
   {
    "text": "que",
-   "start": 27.065,
-   "end": 27.151
+   "start": 26.988,
+   "end": 27.074
   },
   {
    "text": "más",
-   "start": 27.162,
-   "end": 27.313
+   "start": 27.085,
+   "end": 27.236
   },
   {
    "text": "te",
-   "start": 27.323,
-   "end": 27.41
+   "start": 27.247,
+   "end": 27.333
   },
   {
    "text": "ha",
-   "start": 27.42,
-   "end": 27.453
+   "start": 27.344,
+   "end": 27.376
   },
   {
    "text": "sorprendido?",
-   "start": 27.463,
-   "end": 28.099
+   "start": 27.387,
+   "end": 28.022
   },
   {
    "text": "Dímelo",
-   "start": 28.176,
-   "end": 28.583
+   "start": 28.106,
+   "end": 28.535
   },
   {
    "text": "en",
-   "start": 28.594,
-   "end": 28.669
+   "start": 28.547,
+   "end": 28.631
   },
   {
    "text": "comentarios.",
-   "start": 28.68,
-   "end": 29.445
+   "start": 28.643,
+   "end": 29.496
   }
  ]
 }
