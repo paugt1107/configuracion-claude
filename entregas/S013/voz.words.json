@@ -1,0 +1,549 @@
+{
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "text": "primera",
+   "start": 0.191,
+   "end": 0.471
+  },
+  {
+   "text": "vez",
+   "start": 0.482,
+   "end": 0.655
+  },
+  {
+   "text": "vamos",
+   "start": 0.665,
+   "end": 0.935
+  },
+  {
+   "text": "a",
+   "start": 0.946,
+   "end": 0.989
+  },
+  {
+   "text": "tener",
+   "start": 0.999,
+   "end": 1.215
+  },
+  {
+   "text": "un",
+   "start": 1.226,
+   "end": 1.323
+  },
+  {
+   "text": "Congreso",
+   "start": 1.334,
+   "end": 1.711
+  },
+  {
+   "text": "de",
+   "start": 1.721,
+   "end": 1.786
+  },
+  {
+   "text": "guapas.",
+   "start": 1.797,
+   "end": 2.336
+  },
+  {
+   "text": "Cayetana",
+   "start": 2.426,
+   "end": 2.913
+  },
+  {
+   "text": "y",
+   "start": 2.924,
+   "end": 2.988
+  },
+  {
+   "text": "Pepa",
+   "start": 2.999,
+   "end": 3.215
+  },
+  {
+   "text": "Millán.",
+   "start": 3.226,
+   "end": 3.7
+  },
+  {
+   "text": "Mira",
+   "start": 3.796,
+   "end": 4.086
+  },
+  {
+   "text": "la",
+   "start": 4.096,
+   "end": 4.193
+  },
+  {
+   "text": "que",
+   "start": 4.204,
+   "end": 4.312
+  },
+  {
+   "text": "han",
+   "start": 4.323,
+   "end": 4.387
+  },
+  {
+   "text": "liado.",
+   "start": 4.398,
+   "end": 4.872
+  },
+  {
+   "text": "Cayetana",
+   "start": 4.956,
+   "end": 5.438
+  },
+  {
+   "text": "Álvarez",
+   "start": 5.449,
+   "end": 5.783
+  },
+  {
+   "text": "de",
+   "start": 5.794,
+   "end": 5.869
+  },
+  {
+   "text": "Toledo",
+   "start": 5.88,
+   "end": 6.225
+  },
+  {
+   "text": "es",
+   "start": 6.236,
+   "end": 6.343
+  },
+  {
+   "text": "la",
+   "start": 6.354,
+   "end": 6.429
+  },
+  {
+   "text": "presidenta.",
+   "start": 6.44,
+   "end": 7.108
+  },
+  {
+   "text": "Pide",
+   "start": 7.176,
+   "end": 7.415
+  },
+  {
+   "text": "silencio",
+   "start": 7.425,
+   "end": 7.846
+  },
+  {
+   "text": "y",
+   "start": 7.857,
+   "end": 7.9
+  },
+  {
+   "text": "se",
+   "start": 7.91,
+   "end": 8.018
+  },
+  {
+   "text": "calla",
+   "start": 8.029,
+   "end": 8.266
+  },
+  {
+   "text": "hasta",
+   "start": 8.277,
+   "end": 8.428
+  },
+  {
+   "text": "el",
+   "start": 8.438,
+   "end": 8.503
+  },
+  {
+   "text": "wifi.",
+   "start": 8.514,
+   "end": 8.923
+  },
+  {
+   "text": "Y",
+   "start": 9.016,
+   "end": 9.144
+  },
+  {
+   "text": "a",
+   "start": 9.155,
+   "end": 9.209
+  },
+  {
+   "text": "su",
+   "start": 9.22,
+   "end": 9.338
+  },
+  {
+   "text": "lado",
+   "start": 9.349,
+   "end": 9.543
+  },
+  {
+   "text": "Pepa",
+   "start": 9.554,
+   "end": 9.748
+  },
+  {
+   "text": "Millán,",
+   "start": 9.759,
+   "end": 10.093
+  },
+  {
+   "text": "vicepresidenta",
+   "start": 10.249,
+   "end": 10.842
+  },
+  {
+   "text": "del",
+   "start": 10.852,
+   "end": 10.96
+  },
+  {
+   "text": "Congreso.",
+   "start": 10.971,
+   "end": 11.564
+  },
+  {
+   "text": "Ahora",
+   "start": 11.636,
+   "end": 11.908
+  },
+  {
+   "text": "los",
+   "start": 11.919,
+   "end": 12.048
+  },
+  {
+   "text": "diputados",
+   "start": 12.059,
+   "end": 12.511
+  },
+  {
+   "text": "llegan",
+   "start": 12.522,
+   "end": 12.781
+  },
+  {
+   "text": "puntuales,",
+   "start": 12.792,
+   "end": 13.374
+  },
+  {
+   "text": "peinados",
+   "start": 13.444,
+   "end": 13.872
+  },
+  {
+   "text": "y",
+   "start": 13.882,
+   "end": 13.936
+  },
+  {
+   "text": "hasta",
+   "start": 13.947,
+   "end": 14.119
+  },
+  {
+   "text": "con",
+   "start": 14.13,
+   "end": 14.281
+  },
+  {
+   "text": "colonia.",
+   "start": 14.292,
+   "end": 14.82
+  },
+  {
+   "text": "El",
+   "start": 14.906,
+   "end": 15.087
+  },
+  {
+   "text": "que",
+   "start": 15.098,
+   "end": 15.195
+  },
+  {
+   "text": "se",
+   "start": 15.206,
+   "end": 15.303
+  },
+  {
+   "text": "echaba",
+   "start": 15.314,
+   "end": 15.572
+  },
+  {
+   "text": "la",
+   "start": 15.583,
+   "end": 15.669
+  },
+  {
+   "text": "siesta",
+   "start": 15.68,
+   "end": 15.971
+  },
+  {
+   "text": "en",
+   "start": 15.982,
+   "end": 16.046
+  },
+  {
+   "text": "el",
+   "start": 16.057,
+   "end": 16.133
+  },
+  {
+   "text": "escaño",
+   "start": 16.143,
+   "end": 16.531
+  },
+  {
+   "text": "ya",
+   "start": 16.542,
+   "end": 16.661
+  },
+  {
+   "text": "ni",
+   "start": 16.671,
+   "end": 16.747
+  },
+  {
+   "text": "parpadea.",
+   "start": 16.758,
+   "end": 17.372
+  },
+  {
+   "text": "Mi",
+   "start": 17.446,
+   "end": 17.63
+  },
+  {
+   "text": "padre",
+   "start": 17.641,
+   "end": 17.878
+  },
+  {
+   "text": "llevaba",
+   "start": 17.889,
+   "end": 18.169
+  },
+  {
+   "text": "veinte",
+   "start": 18.18,
+   "end": 18.46
+  },
+  {
+   "text": "años",
+   "start": 18.471,
+   "end": 18.719
+  },
+  {
+   "text": "sin",
+   "start": 18.729,
+   "end": 18.88
+  },
+  {
+   "text": "ver",
+   "start": 18.891,
+   "end": 18.999
+  },
+  {
+   "text": "un",
+   "start": 19.009,
+   "end": 19.107
+  },
+  {
+   "text": "pleno,",
+   "start": 19.117,
+   "end": 19.43
+  },
+  {
+   "text": "y",
+   "start": 19.557,
+   "end": 19.589
+  },
+  {
+   "text": "ya",
+   "start": 19.6,
+   "end": 19.708
+  },
+  {
+   "text": "ha",
+   "start": 19.718,
+   "end": 19.762
+  },
+  {
+   "text": "puesto",
+   "start": 19.772,
+   "end": 20.02
+  },
+  {
+   "text": "el",
+   "start": 20.031,
+   "end": 20.096
+  },
+  {
+   "text": "canal",
+   "start": 20.106,
+   "end": 20.354
+  },
+  {
+   "text": "del",
+   "start": 20.365,
+   "end": 20.473
+  },
+  {
+   "text": "Congreso",
+   "start": 20.484,
+   "end": 20.882
+  },
+  {
+   "text": "en",
+   "start": 20.893,
+   "end": 20.947
+  },
+  {
+   "text": "el",
+   "start": 20.958,
+   "end": 21.044
+  },
+  {
+   "text": "salón.",
+   "start": 21.055,
+   "end": 21.529
+  },
+  {
+   "text": "Y",
+   "start": 21.586,
+   "end": 21.712
+  },
+  {
+   "text": "mi",
+   "start": 21.723,
+   "end": 21.831
+  },
+  {
+   "text": "madre",
+   "start": 21.842,
+   "end": 22.1
+  },
+  {
+   "text": "le",
+   "start": 22.111,
+   "end": 22.208
+  },
+  {
+   "text": "ha",
+   "start": 22.219,
+   "end": 22.262
+  },
+  {
+   "text": "cambiado",
+   "start": 22.273,
+   "end": 22.628
+  },
+  {
+   "text": "la",
+   "start": 22.639,
+   "end": 22.715
+  },
+  {
+   "text": "contraseña",
+   "start": 22.725,
+   "end": 23.189
+  },
+  {
+   "text": "de",
+   "start": 23.199,
+   "end": 23.264
+  },
+  {
+   "text": "la",
+   "start": 23.275,
+   "end": 23.361
+  },
+  {
+   "text": "tele.",
+   "start": 23.372,
+   "end": 23.76
+  },
+  {
+   "text": "¿Y",
+   "start": 23.826,
+   "end": 23.953
+  },
+  {
+   "text": "tú",
+   "start": 23.964,
+   "end": 24.061
+  },
+  {
+   "text": "con",
+   "start": 24.072,
+   "end": 24.234
+  },
+  {
+   "text": "quién",
+   "start": 24.244,
+   "end": 24.417
+  },
+  {
+   "text": "vas,",
+   "start": 24.428,
+   "end": 24.708
+  },
+  {
+   "text": "con",
+   "start": 24.774,
+   "end": 24.895
+  },
+  {
+   "text": "Cayetana",
+   "start": 24.906,
+   "end": 25.294
+  },
+  {
+   "text": "o",
+   "start": 25.304,
+   "end": 25.358
+  },
+  {
+   "text": "con",
+   "start": 25.369,
+   "end": 25.541
+  },
+  {
+   "text": "Pepa?",
+   "start": 25.552,
+   "end": 25.94
+  },
+  {
+   "text": "Vota",
+   "start": 26.026,
+   "end": 26.326
+  },
+  {
+   "text": "en",
+   "start": 26.337,
+   "end": 26.402
+  },
+  {
+   "text": "comentarios.",
+   "start": 26.412,
+   "end": 27.134
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes cuándo empiezan a gobernar PP y Vox? Faltan tres pasos. Míralo antes de que te líen.",
+   "start": 0.06,
+   "end": 4.847,
+   "style": "narracion"
+  },
+  {
+   "text": "Ya hay nuevo Congreso, desde el veintitrés de diciembre, pero Gobierno nuevo todavía no.",
+   "start": 4.926,
+   "end": 8.786,
+   "style": "narracion"
+  },
+  {
+   "text": "Paso uno. El Rey habla con los partidos, y se espera para el veintiocho y el veintinueve.",
+   "start": 8.876,
+   "end": 13.069,
+   "style": "narracion"
+  },
+  {
+   "text": "Paso dos. Se vota en el Congreso. Feijóo necesita ciento setenta y seis votos, y PP y Vox suman más.",
+   "start": 13.146,
+   "end": 18.879,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Qué día? Se habla de enero, pero no hay fecha oficial.",
+   "start": 18.966,
+   "end": 21.708,
+   "style": "narracion"
+  },
+  {
+   "text": "Paso tres. El Rey le nombra presidente y él elige a sus ministros.",
+   "start": 21.776,
+   "end": 25.079,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y Vox entrará en el Gobierno? Dice que votará a Feijóo, pero lo otro no está decidido.",
+   "start": 25.166,
+   "end": 29.371,
+   "style": "narracion"
+  },
+  {
+   "text": "Hasta entonces sigue el Gobierno de antes, en funciones.",
+   "start": 29.436,
+   "end": 32.123,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Tú qué día crees que será? Dímelo en comentarios.",
+   "start": 32.186,
+   "end": 34.698,
+   "style": "narracion"
+  }
+ ]
+}

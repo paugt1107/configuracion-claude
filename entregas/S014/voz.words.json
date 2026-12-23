@@ -1,0 +1,639 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.379
+  },
+  {
+   "text": "cuándo",
+   "start": 0.39,
+   "end": 0.606
+  },
+  {
+   "text": "empiezan",
+   "start": 0.617,
+   "end": 0.972
+  },
+  {
+   "text": "a",
+   "start": 0.983,
+   "end": 1.015
+  },
+  {
+   "text": "gobernar",
+   "start": 1.026,
+   "end": 1.414
+  },
+  {
+   "text": "PP",
+   "start": 1.425,
+   "end": 1.651
+  },
+  {
+   "text": "y",
+   "start": 1.662,
+   "end": 1.705
+  },
+  {
+   "text": "Vox?",
+   "start": 1.716,
+   "end": 2.136
+  },
+  {
+   "text": "Faltan",
+   "start": 2.228,
+   "end": 2.605
+  },
+  {
+   "text": "tres",
+   "start": 2.616,
+   "end": 2.81
+  },
+  {
+   "text": "pasos.",
+   "start": 2.821,
+   "end": 3.338
+  },
+  {
+   "text": "Míralo",
+   "start": 3.436,
+   "end": 3.856
+  },
+  {
+   "text": "antes",
+   "start": 3.867,
+   "end": 4.136
+  },
+  {
+   "text": "de",
+   "start": 4.147,
+   "end": 4.212
+  },
+  {
+   "text": "que",
+   "start": 4.222,
+   "end": 4.309
+  },
+  {
+   "text": "te",
+   "start": 4.319,
+   "end": 4.405
+  },
+  {
+   "text": "líen.",
+   "start": 4.416,
+   "end": 4.847
+  },
+  {
+   "text": "Ya",
+   "start": 4.926,
+   "end": 5.137
+  },
+  {
+   "text": "hay",
+   "start": 5.148,
+   "end": 5.234
+  },
+  {
+   "text": "nuevo",
+   "start": 5.245,
+   "end": 5.439
+  },
+  {
+   "text": "Congreso,",
+   "start": 5.45,
+   "end": 5.913
+  },
+  {
+   "text": "desde",
+   "start": 6.069,
+   "end": 6.252
+  },
+  {
+   "text": "el",
+   "start": 6.263,
+   "end": 6.317
+  },
+  {
+   "text": "veintitrés",
+   "start": 6.328,
+   "end": 6.759
+  },
+  {
+   "text": "de",
+   "start": 6.77,
+   "end": 6.834
+  },
+  {
+   "text": "diciembre,",
+   "start": 6.845,
+   "end": 7.309
+  },
+  {
+   "text": "pero",
+   "start": 7.404,
+   "end": 7.526
+  },
+  {
+   "text": "Gobierno",
+   "start": 7.536,
+   "end": 7.881
+  },
+  {
+   "text": "nuevo",
+   "start": 7.892,
+   "end": 8.118
+  },
+  {
+   "text": "todavía",
+   "start": 8.129,
+   "end": 8.495
+  },
+  {
+   "text": "no.",
+   "start": 8.506,
+   "end": 8.786
+  },
+  {
+   "text": "Paso",
+   "start": 8.876,
+   "end": 9.193
+  },
+  {
+   "text": "uno.",
+   "start": 9.204,
+   "end": 9.549
+  },
+  {
+   "text": "El",
+   "start": 9.636,
+   "end": 9.838
+  },
+  {
+   "text": "Rey",
+   "start": 9.849,
+   "end": 10.0
+  },
+  {
+   "text": "habla",
+   "start": 10.01,
+   "end": 10.183
+  },
+  {
+   "text": "con",
+   "start": 10.194,
+   "end": 10.312
+  },
+  {
+   "text": "los",
+   "start": 10.323,
+   "end": 10.452
+  },
+  {
+   "text": "partidos,",
+   "start": 10.463,
+   "end": 10.959
+  },
+  {
+   "text": "y",
+   "start": 11.076,
+   "end": 11.108
+  },
+  {
+   "text": "se",
+   "start": 11.119,
+   "end": 11.227
+  },
+  {
+   "text": "espera",
+   "start": 11.237,
+   "end": 11.528
+  },
+  {
+   "text": "para",
+   "start": 11.539,
+   "end": 11.701
+  },
+  {
+   "text": "el",
+   "start": 11.711,
+   "end": 11.765
+  },
+  {
+   "text": "veintiocho",
+   "start": 11.776,
+   "end": 12.261
+  },
+  {
+   "text": "y",
+   "start": 12.272,
+   "end": 12.326
+  },
+  {
+   "text": "el",
+   "start": 12.336,
+   "end": 12.401
+  },
+  {
+   "text": "veintinueve.",
+   "start": 12.412,
+   "end": 13.069
+  },
+  {
+   "text": "Paso",
+   "start": 13.146,
+   "end": 13.439
+  },
+  {
+   "text": "dos.",
+   "start": 13.45,
+   "end": 13.86
+  },
+  {
+   "text": "Se",
+   "start": 13.966,
+   "end": 14.176
+  },
+  {
+   "text": "vota",
+   "start": 14.187,
+   "end": 14.413
+  },
+  {
+   "text": "en",
+   "start": 14.424,
+   "end": 14.489
+  },
+  {
+   "text": "el",
+   "start": 14.499,
+   "end": 14.586
+  },
+  {
+   "text": "Congreso.",
+   "start": 14.596,
+   "end": 15.211
+  },
+  {
+   "text": "Feijóo",
+   "start": 15.286,
+   "end": 15.727
+  },
+  {
+   "text": "necesita",
+   "start": 15.738,
+   "end": 16.191
+  },
+  {
+   "text": "ciento",
+   "start": 16.202,
+   "end": 16.439
+  },
+  {
+   "text": "setenta",
+   "start": 16.45,
+   "end": 16.762
+  },
+  {
+   "text": "y",
+   "start": 16.773,
+   "end": 16.827
+  },
+  {
+   "text": "seis",
+   "start": 16.837,
+   "end": 17.042
+  },
+  {
+   "text": "votos,",
+   "start": 17.053,
+   "end": 17.43
+  },
+  {
+   "text": "y",
+   "start": 17.554,
+   "end": 17.586
+  },
+  {
+   "text": "PP",
+   "start": 17.597,
+   "end": 17.867
+  },
+  {
+   "text": "y",
+   "start": 17.877,
+   "end": 17.931
+  },
+  {
+   "text": "Vox",
+   "start": 17.942,
+   "end": 18.222
+  },
+  {
+   "text": "suman",
+   "start": 18.233,
+   "end": 18.481
+  },
+  {
+   "text": "más.",
+   "start": 18.492,
+   "end": 18.879
+  },
+  {
+   "text": "¿Qué",
+   "start": 18.966,
+   "end": 19.118
+  },
+  {
+   "text": "día?",
+   "start": 19.129,
+   "end": 19.484
+  },
+  {
+   "text": "Se",
+   "start": 19.576,
+   "end": 19.812
+  },
+  {
+   "text": "habla",
+   "start": 19.823,
+   "end": 19.985
+  },
+  {
+   "text": "de",
+   "start": 19.996,
+   "end": 20.082
+  },
+  {
+   "text": "enero,",
+   "start": 20.093,
+   "end": 20.448
+  },
+  {
+   "text": "pero",
+   "start": 20.514,
+   "end": 20.663
+  },
+  {
+   "text": "no",
+   "start": 20.674,
+   "end": 20.771
+  },
+  {
+   "text": "hay",
+   "start": 20.782,
+   "end": 20.879
+  },
+  {
+   "text": "fecha",
+   "start": 20.889,
+   "end": 21.137
+  },
+  {
+   "text": "oficial.",
+   "start": 21.148,
+   "end": 21.708
+  },
+  {
+   "text": "Paso",
+   "start": 21.776,
+   "end": 22.079
+  },
+  {
+   "text": "tres.",
+   "start": 22.09,
+   "end": 22.456
+  },
+  {
+   "text": "El",
+   "start": 22.556,
+   "end": 22.751
+  },
+  {
+   "text": "Rey",
+   "start": 22.762,
+   "end": 22.891
+  },
+  {
+   "text": "le",
+   "start": 22.902,
+   "end": 22.988
+  },
+  {
+   "text": "nombra",
+   "start": 22.999,
+   "end": 23.269
+  },
+  {
+   "text": "presidente",
+   "start": 23.279,
+   "end": 23.786
+  },
+  {
+   "text": "y",
+   "start": 23.797,
+   "end": 23.883
+  },
+  {
+   "text": "él",
+   "start": 23.894,
+   "end": 23.98
+  },
+  {
+   "text": "elige",
+   "start": 23.99,
+   "end": 24.249
+  },
+  {
+   "text": "a",
+   "start": 24.26,
+   "end": 24.281
+  },
+  {
+   "text": "sus",
+   "start": 24.292,
+   "end": 24.454
+  },
+  {
+   "text": "ministros.",
+   "start": 24.465,
+   "end": 25.079
+  },
+  {
+   "text": "¿Y",
+   "start": 25.166,
+   "end": 25.303
+  },
+  {
+   "text": "Vox",
+   "start": 25.314,
+   "end": 25.573
+  },
+  {
+   "text": "entrará",
+   "start": 25.583,
+   "end": 25.874
+  },
+  {
+   "text": "en",
+   "start": 25.885,
+   "end": 25.95
+  },
+  {
+   "text": "el",
+   "start": 25.961,
+   "end": 26.036
+  },
+  {
+   "text": "Gobierno?",
+   "start": 26.047,
+   "end": 26.596
+  },
+  {
+   "text": "Dice",
+   "start": 26.686,
+   "end": 27.018
+  },
+  {
+   "text": "que",
+   "start": 27.029,
+   "end": 27.115
+  },
+  {
+   "text": "votará",
+   "start": 27.126,
+   "end": 27.406
+  },
+  {
+   "text": "a",
+   "start": 27.417,
+   "end": 27.482
+  },
+  {
+   "text": "Feijóo,",
+   "start": 27.492,
+   "end": 27.956
+  },
+  {
+   "text": "pero",
+   "start": 28.004,
+   "end": 28.143
+  },
+  {
+   "text": "lo",
+   "start": 28.154,
+   "end": 28.251
+  },
+  {
+   "text": "otro",
+   "start": 28.261,
+   "end": 28.445
+  },
+  {
+   "text": "no",
+   "start": 28.455,
+   "end": 28.563
+  },
+  {
+   "text": "está",
+   "start": 28.574,
+   "end": 28.757
+  },
+  {
+   "text": "decidido.",
+   "start": 28.768,
+   "end": 29.371
+  },
+  {
+   "text": "Hasta",
+   "start": 29.436,
+   "end": 29.69
+  },
+  {
+   "text": "entonces",
+   "start": 29.701,
+   "end": 30.121
+  },
+  {
+   "text": "sigue",
+   "start": 30.132,
+   "end": 30.326
+  },
+  {
+   "text": "el",
+   "start": 30.337,
+   "end": 30.401
+  },
+  {
+   "text": "Gobierno",
+   "start": 30.412,
+   "end": 30.757
+  },
+  {
+   "text": "de",
+   "start": 30.768,
+   "end": 30.865
+  },
+  {
+   "text": "antes,",
+   "start": 30.875,
+   "end": 31.22
+  },
+  {
+   "text": "en",
+   "start": 31.315,
+   "end": 31.433
+  },
+  {
+   "text": "funciones.",
+   "start": 31.444,
+   "end": 32.123
+  },
+  {
+   "text": "¿Tú",
+   "start": 32.186,
+   "end": 32.332
+  },
+  {
+   "text": "qué",
+   "start": 32.342,
+   "end": 32.439
+  },
+  {
+   "text": "día",
+   "start": 32.45,
+   "end": 32.633
+  },
+  {
+   "text": "crees",
+   "start": 32.644,
+   "end": 32.881
+  },
+  {
+   "text": "que",
+   "start": 32.892,
+   "end": 32.978
+  },
+  {
+   "text": "será?",
+   "start": 32.989,
+   "end": 33.312
+  },
+  {
+   "text": "Dímelo",
+   "start": 33.426,
+   "end": 33.836
+  },
+  {
+   "text": "en",
+   "start": 33.847,
+   "end": 33.922
+  },
+  {
+   "text": "comentarios.",
+   "start": 33.933,
+   "end": 34.698
+  }
+ ]
+}
