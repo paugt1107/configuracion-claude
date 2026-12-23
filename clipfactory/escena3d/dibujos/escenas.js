@@ -481,6 +481,22 @@ Object.assign(E, {
     const k = muelle(t, w("vicepresidenta", 0.5) - 0.1, 0.35);
     return rayos(540, 640, 1400, t * 3, "#fff", 0.4) + figura(540, 800, 1.02, t, { ropa: C.verde, pant: "#3E3A55", pelo: "#4A2E22", melena: 1, md: [210 + onda(t, 2.4) * 34, -250], cd: [240, -40], mi: [-150, 90], hab: habla(t + S0) * 0.5, giro: onda(t, 0.9) * 3 }) + r(130, 960, 820, 310, 22, "#A9693B", 12) + r(100, 930, 880, 60, 16, "#C98A52", 11) + txt("VICEPRESIDENTA", 540, 1085, 86, "#fff") + txt("DEL CONGRESO", 540, 1175, 78, C.sol) + pastilla("¡HOLA!", 260, 330, muelle(t, 0.2, 0.35), "#fff", T, 92) + (k > 0 ? chispas(540, 1080, t, w("vicepresidenta", 0.5), 14, 480) : "");
   },
+  // las dos con birrete y su título
+  formacion(t, w, d) {
+    const a = w("inteligentes", 0.2) - 0.1, b = w("formacion", 0.35) - 0.15, o = w("oxford", 0.65) - 0.2, de = w("derecho", 0.88) - 0.2;
+    const birrete = (x, k) => g(mv(x, mez(120, 460, k), 0.93, onda(t, 1.2, x) * 3), p("M-80 -10 V36 Q0 70 80 36 V-10Z", T, 8), p("M-150 -26 L0 -84 L150 -26 L0 32Z", "#3A3154", 10), p("M0 -26 L112 4 V62", "none", 9, C.sol), c(112, 70, 14, C.sol, 6));
+    const titulo = (x, k, l1, l2, f) => g(mv(x, 1010, k, onda(t, 1, x) * 2), r(-225, -105, 450, 210, 18, "#FFF6DC", 11), r(-203, -83, 406, 166, 10, "none", 5), txt(l1, 0, -8, 62, T), txt(l2, 0, 54, 50, f), c(176, 78, 30, C.coral, 8));
+    return rayos(540, 700, 1500, t * 4, "#fff", 0.4) + sombra(285, 1222, 170) + sombra(795, 1222, 170) + figura(285, 800, 0.93, t, { ropa: "#5B5F8F", pant: "#3B3E63", pelo: "#E8C77A", melena: 1, mi: [-130, 100], md: [130, 100] }) + figura(795, 800, 0.93, t, { ropa: C.verde, pant: "#3E3A55", pelo: "#4A2E22", melena: 1, mi: [-130, 100], md: [130, 100] }) + (t > b ? birrete(285, muelle(t, b, 0.35)) + birrete(795, muelle(t, b + 0.12, 0.35)) : "") + pastilla("INTELIGENTES", 540, 215, muelle(t, a, 0.35), C.sol, T, 112) + titulo(285, muelle(t, o, 0.35), "DOCTORA", "por Oxford", "#5B5F8F") + titulo(795, muelle(t, de, 0.35), "GRADUADA", "en Derecho", "#1B8F74") + chispas(540, 460, t, b, 16, 500);
+  },
+  // peluquería: pelucas descartadas y frasco de colonia
+  pelucas(t, w, d) {
+    const m = w("morado", 0.25) - 0.1, f = w("flequillo", 0.5) - 0.1, o = w("oliendo", 0.7) - 0.15, X = [285, 795]; let n = "";
+    const busto = (x, col, fl) => g(mv(x, 640, 1.25), p("M-46 90 H46 L70 200 H-70Z", "#E9DCC8", 10), e(0, 10, 94, 112, "#F3E8D6"), fl ? p("M-116 90 C-150 -150 150 -150 116 90 L84 80 V-12 H-84 V80Z", col, 11) + p("M-50 -14 V-60 M-16 -14 V-68 M18 -14 V-68 M52 -14 V-60", "none", 6) : p("M-126 60 C-190 -30 -130 -90 -112 -100 C-120 -180 -20 -190 0 -150 C30 -196 124 -170 112 -100 C160 -80 176 0 126 60 C100 20 104 -30 60 -46 C10 -30 -50 -40 -70 -40 C-100 0 -104 30 -126 60Z", col, 11));
+    const equis = (x, k) => k > 0 ? g(mv(x, 640, k), p("M-140 -140 L140 140 M140 -140 L-140 140", "none", 62), p("M-140 -140 L140 140 M140 -140 L-140 140", "none", 38, C.coral)) : "";
+    if (t < o) return r(60, 885, 960, 60, 16, "#C98A52", 12) + r(110, 945, 860, 260, 18, "#A9693B", 12) + busto(285, C.morado, 0) + busto(795, "#4FC3A1", 1) + equis(285, muelle(t, m + 0.15, 0.3)) + equis(795, muelle(t, f + 0.15, 0.3)) + pastilla("PELO MORADO", 285, 1070, muelle(t, m, 0.35), C.morado, "#fff", 62) + pastilla("FLEQUILLO", 795, 1070, muelle(t, f, 0.35), C.verde, "#fff", 70);
+    for (let i = 0; i < 12; i++) { const q = ((t - o) * 0.9 + azar(i)) % 1; n += g(mv(470 - q * 420, 560 - q * 200 + (azar(i + 5) - 0.5) * 480 * q, 0.5 + q * 0.8, q * 90), i % 2 ? corazon(0, 0, 1.4) : c(0, 0, 26, "#D9C9FF", 6)); }
+    return rayos(660, 760, 1500, t * 5, "#fff", 0.45) + n + sombra(680, 1222, 230) + g(mv(680, 860, muelle(t, o, 0.35), onda(t, 2) * 2), r(-52, -330, 104, 110, 18, C.sol, 11), c(-62, -276, 15, T, 0), r(-76, -230, 152, 56, 12, "#fff", 10), r(-210, -180, 420, 530, 60, "#F7B6CF", 13), r(-150, -40, 300, 210, 20, "#fff", 9), txt("EAU DE", 0, 40, 58, T), txt("CONGRESO", 0, 112, 52, C.coral)) + pastilla("¡QUÉ BIEN HUELE!", 540, 230, muelle(t, o + 0.1, 0.35), C.sol, T, 100);
+  },
   // los diputados, de repente, repeinados y con colonia
   puntuales(t, w, d) {
     const a = w("peinados", 0.55) - 0.1, co = w("colonia", 0.85) - 0.2, X = [210, 540, 870]; let n = "";
@@ -567,7 +583,7 @@ const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche,
   enano: C.crema, sorpresa: C.menta, nomonedas: C.rosa, relojdentro: C.menta, crac: "#FFD9A0", cadena: C.lila, aguja: C.lila, atras: C.sol, paro: "#CFE0EE", escenario: C.noche, saca: C.menta, millon: C.cielo,
   esperando: C.cielo, encama: "#C9B8F5", chat: C.sol, calcetin: C.rosa, ducha: "#BDE6F7", esqueleto: "#CFC9E6", tortuga: C.cielo, nacer: C.menta, aparece: C.crema, excusas: C.morado, melon: C.menta, truco: C.sol, etiqueta: C.lila,
   pepa: C.menta, puntuales: C.crema, siesta: C.lila, padre: C.crema, clave: C.sol, equipos: C.cielo, ministros: C.lila,
-  quesitos: C.rosa, guapas: C.rosa, sillon: C.sol, estreno: C.cielo, presidenta: C.lila, puertas: C.crema, rey: C.menta, escanos: C.cielo, enero: C.rosa, entrara: C.crema, funciones: C.cielo };
+  formacion: C.cielo, pelucas: C.rosa, quesitos: C.rosa, guapas: C.rosa, sillon: C.sol, estreno: C.cielo, presidenta: C.lila, puertas: C.crema, rey: C.menta, escanos: C.cielo, enero: C.rosa, entrara: C.crema, funciones: C.cielo };
 const OSCUROS = ["gordo", "escenario"]; // piden subtítulos claros
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando

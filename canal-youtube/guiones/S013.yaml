@@ -94,6 +94,25 @@ escenas:
         tam: 104
     - dibujo: pepa
       en: vicepresidenta
+- texto: Dos mujeres guapas, inteligentes y con formación. Una es doctora por Oxford y la otra, graduada en Derecho.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - inteligentes
+    - formacion
+    - oxford
+    - derecho
+    planos:
+    - dibujo: formacion
+- texto: Sin pelo morado, sin flequillo y oliendo de maravilla.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - morado
+    - flequillo
+    - maravilla
+    planos:
+    - dibujo: pelucas
 - texto: Ahora los diputados llegan puntuales, peinados y hasta con colonia.
   tarjeta:
     kind: dibujo
@@ -152,6 +171,8 @@ portada:
 pie: 'Vaya Congreso de quesitos vamos a tener 🧀🔥
 
 
+  Guapas, inteligentes y con carrera 🎓
+
   Los diputados ya llegan peinados y con colonia 💈
 
   Mi padre viendo el pleno con palomitas 🍿
@@ -164,4 +185,6 @@ descripcion: 'Humor: Cayetana Álvarez de Toledo y Pepa Millán, presidenta y vi
 fuentes:
 - Infobae/agencias, 23-dic-2026 — Cayetana Álvarez de Toledo, presidenta del Congreso con 186 votos (PP 133, Vox 52, UPN 1)
 - Infobae/agencias, La Región, El Debate y Libertad Digital, 23-dic-2026 — Pepa Millán, vicepresidenta primera del Congreso
+- Cayetana Álvarez de Toledo, doctora en Historia por Oxford — https://www.ceeh.es/en/autor/alvarez-de-toledo-cayetana/
+- Pepa Millán, graduada en Derecho — https://www.buscabiografias.com/biografia/verDetalle/12690/Pepa%20Millan
 - Lo demás es humor
