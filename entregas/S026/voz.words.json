@@ -1,0 +1,689 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.386
+  },
+  {
+   "text": "que",
+   "start": 0.397,
+   "end": 0.48
+  },
+  {
+   "text": "un",
+   "start": 0.49,
+   "end": 0.574
+  },
+  {
+   "text": "cajero",
+   "start": 0.584,
+   "end": 0.855
+  },
+  {
+   "text": "de",
+   "start": 0.865,
+   "end": 0.938
+  },
+  {
+   "text": "Mercadona",
+   "start": 0.949,
+   "end": 1.365
+  },
+  {
+   "text": "puede",
+   "start": 1.376,
+   "end": 1.574
+  },
+  {
+   "text": "cobrar",
+   "start": 1.584,
+   "end": 1.886
+  },
+  {
+   "text": "más",
+   "start": 1.897,
+   "end": 2.074
+  },
+  {
+   "text": "que",
+   "start": 2.084,
+   "end": 2.167
+  },
+  {
+   "text": "una",
+   "start": 2.178,
+   "end": 2.292
+  },
+  {
+   "text": "enfermera?",
+   "start": 2.303,
+   "end": 2.834
+  },
+  {
+   "text": "Míralo",
+   "start": 2.926,
+   "end": 3.334
+  },
+  {
+   "text": "antes",
+   "start": 3.345,
+   "end": 3.616
+  },
+  {
+   "text": "de",
+   "start": 3.626,
+   "end": 3.689
+  },
+  {
+   "text": "elegir",
+   "start": 3.699,
+   "end": 4.012
+  },
+  {
+   "text": "carrera.",
+   "start": 4.022,
+   "end": 4.522
+  },
+  {
+   "text": "Mercadona",
+   "start": 4.606,
+   "end": 5.152
+  },
+  {
+   "text": "sube",
+   "start": 5.163,
+   "end": 5.388
+  },
+  {
+   "text": "los",
+   "start": 5.399,
+   "end": 5.534
+  },
+  {
+   "text": "sueldos",
+   "start": 5.546,
+   "end": 5.884
+  },
+  {
+   "text": "un",
+   "start": 5.895,
+   "end": 6.007
+  },
+  {
+   "text": "seis",
+   "start": 6.019,
+   "end": 6.255
+  },
+  {
+   "text": "y",
+   "start": 6.266,
+   "end": 6.311
+  },
+  {
+   "text": "medio",
+   "start": 6.323,
+   "end": 6.571
+  },
+  {
+   "text": "por",
+   "start": 6.582,
+   "end": 6.728
+  },
+  {
+   "text": "ciento.",
+   "start": 6.739,
+   "end": 7.224
+  },
+  {
+   "text": "¡Y",
+   "start": 7.337,
+   "end": 7.409
+  },
+  {
+   "text": "encima",
+   "start": 7.419,
+   "end": 7.74
+  },
+  {
+   "text": "le",
+   "start": 7.75,
+   "end": 7.843
+  },
+  {
+   "text": "suma",
+   "start": 7.853,
+   "end": 8.08
+  },
+  {
+   "text": "el",
+   "start": 8.091,
+   "end": 8.184
+  },
+  {
+   "text": "IPC!",
+   "start": 8.194,
+   "end": 8.659
+  },
+  {
+   "text": "Un",
+   "start": 8.756,
+   "end": 8.949
+  },
+  {
+   "text": "cajero",
+   "start": 8.961,
+   "end": 9.276
+  },
+  {
+   "text": "nuevo",
+   "start": 9.287,
+   "end": 9.535
+  },
+  {
+   "text": "pasará",
+   "start": 9.546,
+   "end": 9.862
+  },
+  {
+   "text": "de",
+   "start": 9.873,
+   "end": 9.963
+  },
+  {
+   "text": "mil",
+   "start": 9.974,
+   "end": 10.121
+  },
+  {
+   "text": "ochocientos",
+   "start": 10.132,
+   "end": 10.684
+  },
+  {
+   "text": "euros",
+   "start": 10.695,
+   "end": 10.965
+  },
+  {
+   "text": "brutos",
+   "start": 10.977,
+   "end": 11.292
+  },
+  {
+   "text": "al",
+   "start": 11.303,
+   "end": 11.393
+  },
+  {
+   "text": "mes.",
+   "start": 11.404,
+   "end": 11.81
+  },
+  {
+   "text": "Y",
+   "start": 11.896,
+   "end": 12.015
+  },
+  {
+   "text": "con",
+   "start": 12.025,
+   "end": 12.198
+  },
+  {
+   "text": "cuatro",
+   "start": 12.208,
+   "end": 12.462
+  },
+  {
+   "text": "años,",
+   "start": 12.473,
+   "end": 12.777
+  },
+  {
+   "text": "roza",
+   "start": 12.9,
+   "end": 13.154
+  },
+  {
+   "text": "los",
+   "start": 13.165,
+   "end": 13.287
+  },
+  {
+   "text": "dos",
+   "start": 13.297,
+   "end": 13.419
+  },
+  {
+   "text": "mil",
+   "start": 13.429,
+   "end": 13.561
+  },
+  {
+   "text": "quinientos.",
+   "start": 13.571,
+   "end": 14.161
+  },
+  {
+   "text": "Y",
+   "start": 14.266,
+   "end": 14.415
+  },
+  {
+   "text": "ahora,",
+   "start": 14.426,
+   "end": 14.716
+  },
+  {
+   "text": "agárrate.",
+   "start": 14.841,
+   "end": 15.42
+  },
+  {
+   "text": "Auxiliar",
+   "start": 15.516,
+   "end": 15.999
+  },
+  {
+   "text": "de",
+   "start": 16.01,
+   "end": 16.078
+  },
+  {
+   "text": "enfermería,",
+   "start": 16.089,
+   "end": 16.675
+  },
+  {
+   "text": "en",
+   "start": 16.776,
+   "end": 16.889
+  },
+  {
+   "text": "Madrid:",
+   "start": 16.9,
+   "end": 17.193
+  },
+  {
+   "text": "unos",
+   "start": 17.302,
+   "end": 17.504
+  },
+  {
+   "text": "mil",
+   "start": 17.516,
+   "end": 17.673
+  },
+  {
+   "text": "setecientos.",
+   "start": 17.685,
+   "end": 18.439
+  },
+  {
+   "text": "¿Y",
+   "start": 18.536,
+   "end": 18.678
+  },
+  {
+   "text": "el",
+   "start": 18.688,
+   "end": 18.775
+  },
+  {
+   "text": "que",
+   "start": 18.785,
+   "end": 18.882
+  },
+  {
+   "text": "te",
+   "start": 18.893,
+   "end": 18.979
+  },
+  {
+   "text": "lleva",
+   "start": 18.99,
+   "end": 19.173
+  },
+  {
+   "text": "en",
+   "start": 19.184,
+   "end": 19.249
+  },
+  {
+   "text": "ambulancia?",
+   "start": 19.26,
+   "end": 19.917
+  },
+  {
+   "text": "En",
+   "start": 19.966,
+   "end": 20.121
+  },
+  {
+   "text": "Extremadura,",
+   "start": 20.132,
+   "end": 20.714
+  },
+  {
+   "text": "unos",
+   "start": 20.839,
+   "end": 21.022
+  },
+  {
+   "text": "mil",
+   "start": 21.033,
+   "end": 21.184
+  },
+  {
+   "text": "seiscientos",
+   "start": 21.195,
+   "end": 21.68
+  },
+  {
+   "text": "cincuenta",
+   "start": 21.69,
+   "end": 22.046
+  },
+  {
+   "text": "de",
+   "start": 22.057,
+   "end": 22.121
+  },
+  {
+   "text": "base.",
+   "start": 22.132,
+   "end": 22.596
+  },
+  {
+   "text": "¿Y",
+   "start": 22.666,
+   "end": 22.81
+  },
+  {
+   "text": "el",
+   "start": 22.821,
+   "end": 22.918
+  },
+  {
+   "text": "que",
+   "start": 22.929,
+   "end": 23.015
+  },
+  {
+   "text": "apaga",
+   "start": 23.026,
+   "end": 23.274
+  },
+  {
+   "text": "incendios",
+   "start": 23.285,
+   "end": 23.737
+  },
+  {
+   "text": "en",
+   "start": 23.748,
+   "end": 23.823
+  },
+  {
+   "text": "el",
+   "start": 23.834,
+   "end": 23.92
+  },
+  {
+   "text": "monte?",
+   "start": 23.931,
+   "end": 24.362
+  },
+  {
+   "text": "El",
+   "start": 24.426,
+   "end": 24.617
+  },
+  {
+   "text": "sueldo",
+   "start": 24.628,
+   "end": 24.876
+  },
+  {
+   "text": "base",
+   "start": 24.887,
+   "end": 25.135
+  },
+  {
+   "text": "ronda",
+   "start": 25.145,
+   "end": 25.393
+  },
+  {
+   "text": "los",
+   "start": 25.404,
+   "end": 25.555
+  },
+  {
+   "text": "mil",
+   "start": 25.566,
+   "end": 25.716
+  },
+  {
+   "text": "seiscientos.",
+   "start": 25.727,
+   "end": 26.449
+  },
+  {
+   "text": "¿Y",
+   "start": 26.576,
+   "end": 26.691
+  },
+  {
+   "text": "la",
+   "start": 26.702,
+   "end": 26.777
+  },
+  {
+   "text": "enfermera?",
+   "start": 26.788,
+   "end": 27.392
+  },
+  {
+   "text": "Si",
+   "start": 27.466,
+   "end": 27.676
+  },
+  {
+   "text": "empieza",
+   "start": 27.687,
+   "end": 28.021
+  },
+  {
+   "text": "en",
+   "start": 28.031,
+   "end": 28.107
+  },
+  {
+   "text": "un",
+   "start": 28.118,
+   "end": 28.236
+  },
+  {
+   "text": "centro",
+   "start": 28.247,
+   "end": 28.484
+  },
+  {
+   "text": "de",
+   "start": 28.495,
+   "end": 28.57
+  },
+  {
+   "text": "salud",
+   "start": 28.581,
+   "end": 28.818
+  },
+  {
+   "text": "de",
+   "start": 28.829,
+   "end": 28.894
+  },
+  {
+   "text": "Madrid,",
+   "start": 28.904,
+   "end": 29.195
+  },
+  {
+   "text": "unos",
+   "start": 29.298,
+   "end": 29.482
+  },
+  {
+   "text": "dos",
+   "start": 29.492,
+   "end": 29.622
+  },
+  {
+   "text": "mil",
+   "start": 29.633,
+   "end": 29.773
+  },
+  {
+   "text": "trescientos.",
+   "start": 29.783,
+   "end": 30.473
+  },
+  {
+   "text": "Menos",
+   "start": 30.576,
+   "end": 30.98
+  },
+  {
+   "text": "que",
+   "start": 30.992,
+   "end": 31.136
+  },
+  {
+   "text": "ese",
+   "start": 31.148,
+   "end": 31.328
+  },
+  {
+   "text": "cajero.",
+   "start": 31.34,
+   "end": 31.917
+  },
+  {
+   "text": "Ojo,",
+   "start": 32.006,
+   "end": 32.398
+  },
+  {
+   "text": "un",
+   "start": 32.532,
+   "end": 32.593
+  },
+  {
+   "text": "bombero",
+   "start": 32.603,
+   "end": 32.908
+  },
+  {
+   "text": "de",
+   "start": 32.918,
+   "end": 33.009
+  },
+  {
+   "text": "ciudad",
+   "start": 33.019,
+   "end": 33.304
+  },
+  {
+   "text": "suele",
+   "start": 33.314,
+   "end": 33.528
+  },
+  {
+   "text": "ganar",
+   "start": 33.538,
+   "end": 33.782
+  },
+  {
+   "text": "bastante",
+   "start": 33.792,
+   "end": 34.168
+  },
+  {
+   "text": "más.",
+   "start": 34.178,
+   "end": 34.554
+  },
+  {
+   "text": "Así",
+   "start": 34.636,
+   "end": 34.905
+  },
+  {
+   "text": "que",
+   "start": 34.916,
+   "end": 35.013
+  },
+  {
+   "text": "dime:",
+   "start": 35.024,
+   "end": 35.304
+  },
+  {
+   "text": "¿cobra",
+   "start": 35.394,
+   "end": 35.608
+  },
+  {
+   "text": "mucho",
+   "start": 35.619,
+   "end": 35.845
+  },
+  {
+   "text": "el",
+   "start": 35.856,
+   "end": 35.91
+  },
+  {
+   "text": "cajero,",
+   "start": 35.92,
+   "end": 36.308
+  },
+  {
+   "text": "o",
+   "start": 36.432,
+   "end": 36.465
+  },
+  {
+   "text": "cobran",
+   "start": 36.475,
+   "end": 36.766
+  },
+  {
+   "text": "poco",
+   "start": 36.777,
+   "end": 36.96
+  },
+  {
+   "text": "los",
+   "start": 36.971,
+   "end": 37.09
+  },
+  {
+   "text": "demás?",
+   "start": 37.1,
+   "end": 37.564
+  },
+  {
+   "text": "Te",
+   "start": 37.636,
+   "end": 37.776
+  },
+  {
+   "text": "leo.",
+   "start": 37.788,
+   "end": 38.137
+  }
+ ]
+}

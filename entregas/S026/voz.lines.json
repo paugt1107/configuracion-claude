@@ -1,0 +1,77 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes que un cajero de Mercadona puede cobrar más que una enfermera? Míralo antes de elegir carrera.",
+   "start": 0.06,
+   "end": 4.522,
+   "style": "narracion"
+  },
+  {
+   "text": "Mercadona sube los sueldos un seis y medio por ciento. ¡Y encima le suma el IPC!",
+   "start": 4.606,
+   "end": 8.659,
+   "style": "narracion"
+  },
+  {
+   "text": "Un cajero nuevo pasará de mil ochocientos euros brutos al mes. Y con cuatro años, roza los dos mil quinientos.",
+   "start": 8.756,
+   "end": 14.161,
+   "style": "narracion"
+  },
+  {
+   "text": "Y ahora, agárrate.",
+   "start": 14.266,
+   "end": 15.42,
+   "style": "narracion"
+  },
+  {
+   "text": "Auxiliar de enfermería, en Madrid: unos mil setecientos.",
+   "start": 15.516,
+   "end": 18.439,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y el que te lleva en ambulancia? En Extremadura, unos mil seiscientos cincuenta de base.",
+   "start": 18.536,
+   "end": 22.596,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y el que apaga incendios en el monte? El sueldo base ronda los mil seiscientos.",
+   "start": 22.666,
+   "end": 26.449,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y la enfermera? Si empieza en un centro de salud de Madrid, unos dos mil trescientos.",
+   "start": 26.576,
+   "end": 30.473,
+   "style": "narracion"
+  },
+  {
+   "text": "Menos que ese cajero.",
+   "start": 30.576,
+   "end": 31.917,
+   "style": "narracion"
+  },
+  {
+   "text": "Ojo, un bombero de ciudad suele ganar bastante más.",
+   "start": 32.006,
+   "end": 34.554,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que dime: ¿cobra mucho el cajero, o cobran poco los demás?",
+   "start": 34.636,
+   "end": 37.564,
+   "style": "narracion"
+  },
+  {
+   "text": "Te leo.",
+   "start": 37.636,
+   "end": 38.137,
+   "style": "narracion"
+  }
+ ]
+}
