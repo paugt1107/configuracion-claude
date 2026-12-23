@@ -41,9 +41,9 @@ escenas:
       - 0.55
       - 0.42
       - 1.1
-      en: tener
-    - dibujo: cabeza
       en: miralo
+    - dibujo: cabeza
+      en: cuente
 - texto: Cayetana Álvarez de Toledo es la presidenta. Pide silencio y se calla hasta el wifi.
   tarjeta:
     kind: dibujo
