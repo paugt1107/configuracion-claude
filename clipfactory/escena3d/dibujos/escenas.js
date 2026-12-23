@@ -346,11 +346,116 @@ Object.assign(E, {
   },
 });
 
+// ---------- el amigo que siempre llega tarde
+const corazon = (x, y, k, f = C.coral) => g(mv(x, y, k), p("M0 22 C-46 -10 -26 -44 0 -20 C26 -44 46 -10 0 22Z", f, 0));
+// figura de cuerpo entero (origen en el pecho: cabeza en -296, pies en 452)
+const figura = (x, y, s, t, { ropa = "#fff", pant = null, pelo = "#7A4A2B", md = [120, 120], mi = [-120, 120], cd = [190, 10], ci = [-190, 10], boca = "sonrisa", ojos = "normal", hab = 0, anda = 0, cara = "#F7B78C", melon = 0, giro = 0, mira = 0 } = {}) => {
+  const a = onda(t, 1.5) * 46 * anda, pi = "#F7B78C", col = pant || pi, parp = ojos === "normal" && t % 2.6 < 0.12 ? 0.1 : 1;
+  return g(mv(x, y + Math.abs(onda(t, 1.5)) * -10 * anda, s, giro), miembros([[[[-52, 130], [-60 + a * 0.4, 300], [-62 + a, 440]], 78, col], [[[52, 130], [60 - a * 0.4, 300], [62 - a, 440]], 78, col]]), e(-74 + a, 452, 62, 28, pant ? "#fff" : pi), e(74 - a, 452, 62, 28, pant ? "#fff" : pi),
+    miembros([[[[-110, -106], ci, mi], 54, ropa === "#fff" ? pi : ropa], [[[110, -106], cd, md], 54, ropa === "#fff" ? pi : ropa]]), p("M-120 150 V-90 C-120 -150 -70 -170 0 -170 C70 -170 120 -150 120 -90 V150Z", ropa),
+    pant ? r(-120, 126, 240, 56, 10, pant) : p("M-122 120 H122 L134 232 H12 L0 186 L-12 232 H-134Z", "#8FD0FF") + corazon(-76, 180, 0.8) + corazon(74, 184, 0.8) + corazon(0, 150, 0.7), c(mi[0], mi[1], 33, pi), c(md[0], md[1], 33, pi), r(-34, -210, 68, 60, 18, pi),
+    melon > 0.5 ? e(0, -300, 128, 136, "#8FCB5A", 11) + [-70, -28, 28, 70].map((q) => p(`M${q * 0.3} -434 Q${q * 1.9} -300 ${q * 0.3} -166`, "none", 9, "#5E9A35")).join("") + p("M0 -434 q4 -40 34 -46", "none", 18, "#6B4A25") : e(0, -296, 94, 108, cara) + p("M-98 -306 C-130 -400 -88 -424 -78 -452 L-44 -424 L-18 -470 L8 -426 L46 -462 L58 -418 L100 -420 C118 -380 106 -340 96 -306 C70 -352 40 -366 0 -364 C-46 -362 -80 -346 -98 -306Z", pelo),
+    ojos === "chulo" ? p("M-84 -322 H84 L74 -272 Q38 -254 12 -290 H-12 Q-38 -254 -74 -272Z", T, 6) + p("M-62 -308 l18 0 M28 -308 l18 0", "none", 7, "#fff") : ojos === "cerrados" ? p("M-56 -296 Q-36 -280 -16 -296 M16 -296 Q36 -280 56 -296", "none", 8) : g(`translate(0 -298) scale(1 ${parp})`, e(-36, 0, 25, 27, "#fff", 7), e(36, 0, 25, 27, "#fff", 7), c(-36 + mira * 10, 2, 10, T, 0), c(36 + mira * 10, 2, 10, T, 0)) + (ojos === "enfado" ? p("M-70 -346 L-14 -322 M70 -346 L14 -322", "none", 13) : p("M-58 -340 Q-36 -352 -16 -340 M16 -340 Q36 -352 58 -340", "none", 9)),
+    hab > 0.05 ? e(0, -230, 28, 6 + 20 * hab, "#7A1F33", 7) : boca === "triste" ? p("M-30 -222 Q0 -248 30 -222", "none", 9) : p("M-30 -240 Q0 -212 30 -240", "none", 9));
+};
+const movilito = (x, y, s, gi = 0) => g(mv(x, y, s, gi), r(-44, -78, 88, 156, 16, T, 0), r(-34, -64, 68, 128, 8, "#8FE0FF", 0));
+const bocadillo = (x, y, k, L, { f = "#fff", col = T, tam = 66, lado = -1 } = {}) => { if (k <= 0.01) return ""; const an = Math.max(...L.map((q) => D.ancho(q, tam))) / 2 + 48, al = L.length * tam * 0.56 + 34; return g(mv(x, y, k), p(`M${-an + 30} ${-al} H${an - 30} Q${an} ${-al} ${an} ${-al + 30} V${al - 30} Q${an} ${al} ${an - 30} ${al} H${lado < 0 ? -an * 0.1 : an * 0.55} L${lado * an * 0.62} ${al + 84} L${lado < 0 ? -an * 0.55 : an * 0.1} ${al} H${-an + 30} Q${-an} ${al} ${-an} ${al - 30} V${-al + 30} Q${-an} ${-al} ${-an + 30} ${-al}Z`, f), ...L.map((q, i) => txt(q, 0, (i - (L.length - 1) / 2) * tam * 1.1 + tam * 0.35, tam, col))); };
+const calle = (y = 1180, dx = 0) => [0, 1, 2, 3, 4].map((i) => { const x = i * 290 - 60 - (dx % 290), h = 460 + azar(i + 3) * 300; return r(x, y - h, 250, h + 20, 12, ["#F7C9B0", "#BFD8F2", "#F5DE9A", "#CDE8C8", "#D9CBF2"][i], 7) + [0, 1, 2].map((q) => r(x + 40, y - h + 50 + q * 120, 60, 72, 8, "#fff", 6) + r(x + 150, y - h + 50 + q * 120, 60, 72, 8, "#fff", 6)).join(""); }).join("") + `<rect y="${y}" width="1080" height="800" fill="#B9B5C8"/>` + p(`M-10 ${y} H1090`, "none", 10);
+const relojP = (x, y, R, h) => c(x, y, R, "#fff", 13) + [...Array(12)].map((_, i) => g(`translate(${x} ${y}) rotate(${i * 30})`, `<rect x="-5" y="${-R + 16}" width="10" height="${i % 3 ? 14 : 28}" rx="5" fill="${T}"/>`)).join("") + g(`translate(${x} ${y}) rotate(${(h % 12) * 30})`, p(`M0 12 V${-R * 0.5}`, "none", 17)) + g(`translate(${x} ${y}) rotate(${(h % 1) * 360})`, p(`M0 14 V${-R * 0.74}`, "none", 11, C.coral)) + c(x, y, 14, T, 0);
+const telarana = (x, y, s, gi) => s <= 0.02 ? "" : g(mv(x, y, s, gi), p("M0 0 L230 20 M0 0 L170 160 M0 0 L20 230 M90 8 Q92 60 66 62 Q60 94 8 92 M160 14 Q160 100 118 112 Q104 160 14 162", "none", 7, "#fff"));
+const nubes = (x, y, t, f = "#fff") => [0, 1, 2].map((i) => { const q = (t * 0.9 + i / 3) % 1; return g("", c(x + (i % 2 ? 1 : -1) * (30 + q * 70), y - q * 170, 20 + q * 34, f, 7)); }).join("");
+const YO = { ropa: C.verde, pant: "#4A4668", pelo: "#2B2333" };
+Object.assign(E, {
+  // tú, esperando en la calle mientras el reloj vuela
+  esperando(t, w, d) {
+    const h = 20 + lim(t / d) * 1;
+    return calle() + r(800, 560, 26, 640, 8, "#5B5672") + relojP(813, 480, 128, h) + sombra(420, 1212, 190) + figura(420, 745, 0.98, t, { ...YO, md: [40, -40], cd: [190, 60], mi: [-90, 100], ojos: "enfado", boca: "triste", mira: 0.8 }) + r(438, 676, 48, 44, 8, C.sol, 7) + telarana(120, 240, tramo(t, d * 0.35, d * 0.5), 0) + pastilla(h < 20.5 ? "20:00" : "21:00", 813, 710, 1 + 0.2 * Math.exp(-Math.abs(h - 20.5) * 20), h < 20.5 ? "#fff" : C.coral, h < 20.5 ? T : "#fff", 74);
+  },
+  // él, en la cama, diciendo que llega
+  encama(t, w, d) {
+    const k = muelle(t, 0.05, 0.4), re = onda(t, 0.6) * 10;
+    return relojP(160, 330, 96, 20 + t * 0.02) + r(90, 520, 900, 420, 60, "#A9693B") + e(540, 700, 270, 120, "#fff") + `<clipPath id="cama"><rect width="1080" height="1200"/></clipPath><g clip-path="url(#cama)">` + g(`translate(540 ${1010 + re * 0.4}) scale(${k})`, figura(0, 0, 1.02, t, { hab: habla(t + S0), ojos: t % 1.8 < 0.9 ? "cerrados" : "normal" })) + "</g>" + p(`M60 ${860 + re} Q540 ${800 + re} 1020 ${860 + re} L1050 1260 H30Z`, "#6E8FF0") + p(`M60 ${860 + re} Q540 ${800 + re} 1020 ${860 + re} L1024 ${950 + re} Q540 ${890 + re} 56 ${950 + re}Z`, "#fff") + [0, 1, 2, 3, 4].map((i) => estrella(180 + i * 180, 1100 + (i % 2) * 60, 34, "#FFE08A", i * 20, 6)).join("") + miembros([[[[660, 930], [800, 860], [770, 750]], 54, C.piel]]) + movilito(780, 690, 1.05, 10) + c(772, 752, 33, C.piel) + bocadillo(700, 390, muelle(t, 0.2, 0.4) * (1 + onda(t, 2) * 0.02), ["¡ESTOY", "LLEGANDO!"], { f: C.verde, col: "#fff", tam: 84 });
+  },
+  // conversación de móvil: q = {hora, yo, el}; al decir «mentira» cae el sello
+  chat(t, w, d, q) {
+    const a = muelle(t, 0.05, 0.35), b = muelle(t, Math.min(0.75, d * 0.35), 0.35), me = w("mentira", 9), se = me < d ? muelle(t, me - 0.05, 0.3) : 0, puntos = b <= 0.01 && t > 0.35, L = q.el.split("|"), an = Math.max(...L.map((x) => D.ancho(x, 74))) + 90;
+    return g(mv(540, 760 + (1 - muelle(t, 0, 0.4)) * 500, 1, onda(t, 0.7) * 1.2), r(-370, -520, 740, 1010, 70, T), r(-336, -484, 672, 940, 44, "#EAF3EC", 0), `<rect x="-336" y="-484" width="672" height="150" rx="44" fill="${C.verde}"/>`, c(-250, -408, 48, "#F7B78C", 6), p("M-296 -420 L-280 -470 L-256 -444 L-236 -474 L-206 -424Z", "#7A4A2B", 6), txt("El Tardón", -180, -388, 62, "#fff", 700, "start"),
+      pastilla(q.hora, 0, -270, muelle(t, 0, 0.3), T, "#fff", 62), g(mv(300, -90, a), r(-D.ancho(q.yo, 66) - 70, -66, D.ancho(q.yo, 66) + 70, 132, 40, "#C9F2B0"), txt(q.yo, -35, 24, 66, T, 700, "end")),
+      puntos ? g(mv(-300, 110), r(0, -50, 200, 100, 40, "#fff"), ...[0, 1, 2].map((i) => c(50 + i * 50, onda(t, 2.4, -i) * 10, 13, C.gris, 0))) : "", b > 0.01 ? g(mv(-300, 70 + L.length * 44, b), r(0, -50 - L.length * 40, an, L.length * 82 + 64, 40, "#fff"), ...L.map((x, i) => txt(x, 45, 6 + (i - (L.length - 1) / 2) * 86 + 6, 74, T, 700, "start"))) : "") +
+      (se > 0 ? g(mv(560, 930, 2.2 - 1.2 * Math.min(1, se), -14), r(-360, -96, 720, 192, 26, "#fff", 16, C.coral), txt("MENTIRA", 0, 52, 150, C.coral)) + chispas(560, 930, t, me, 16, 440) : "");
+  },
+  // en calzoncillos, buscando el otro calcetín
+  calcetin(t, w, d) {
+    const v = onda(t, 1.2); let o = "";
+    for (let i = 0; i < 9; i++) { const q = (t * 0.8 + i / 9) % 1; o += g(mv(840 + (azar(i) - 0.7) * 700 * q, 1080 - Math.sin(q * Math.PI) * (330 + azar(i + 3) * 250), 0.9, q * 400), i % 3 ? p("M-60 -40 L-26 -60 H26 L60 -40 L44 -6 L30 -14 V60 H-30 V-14 L-44 -6Z", [C.coral, C.azul, C.sol, C.morado][i % 4], 7) : p("M-24 -60 H24 V10 L60 40 Q50 70 10 62 L-24 30Z", [C.verde, C.naranja][i % 2], 7)); }
+    return p("M640 1200 C660 1060 760 1090 800 1010 C880 1020 900 1080 980 1090 C1040 1120 1060 1170 1070 1200Z", "#B7A4F0") + p("M700 1200 C740 1120 840 1140 900 1080 C960 1120 1000 1150 1010 1200Z", C.coral) + o + sombra(400, 1218, 200) + figura(400, 745, 1, t, { md: [230, -170 + v * 26], cd: [240, 0], mi: [-60, -390], ci: [-250, -190], hab: habla(t + S0) * 0.7, mira: v }) + g(mv(632, 560 + v * 26, 1.15, v * 12), p("M-30 -70 H30 V14 L72 48 Q60 84 12 74 L-30 36Z", C.verde), p("M-30 -46 H30", "none", 12, "#fff")) + g(mv(810, 260, muelle(t, 0.15, 0.4), onda(t, 1.1) * 10), txt("¿?", 0, 60, 210, C.coral));
+  },
+  // cantando en la ducha
+  ducha(t, w, d) {
+    const h = Math.max(0.3, Math.abs(onda(t, 1.9))); let ag = "", no = "", es = "";
+    for (let i = 0; i < 26; i++) { const q = (t * 1.5 + azar(i)) % 1, x = mez(500, 340 + azar(i + 5) * 400, q); ag += p(`M${x} ${330 + q * 860} v46`, "none", 9, "#5FB4F5"); }
+    for (let i = 0; i < 5; i++) { const q = (t * 0.6 + i / 5) % 1; no += nota(730 + q * 260, 620 - q * 330 + onda(t, 1, i) * 30, 1.1 * Math.sin(q * Math.PI), [C.coral, C.sol, C.morado][i % 3], onda(t, 1, i) * 20); }
+    for (let i = 0; i < 9; i++) es += c(470 + Math.cos(i * 0.75) * 105, 420 + Math.sin(i * 0.75) * 46, 50, "#fff", 7);
+    return [...Array(8)].map((_, i) => p(`M${i * 160} 0 V1230`, "none", 5, "#fff")).join("") + [...Array(8)].map((_, i) => p(`M0 ${i * 160} H1080`, "none", 5, "#fff")).join("") + p("M900 -20 V230 H520", "none", 40) + p("M900 -20 V230 H520", "none", 22, C.gris) + p("M430 300 Q500 210 590 300Z", C.gris) + ag + figura(500, 760, 1, t, { pelo: "#5B3520", ropa: "#F7B78C", md: [100, -200], cd: [240, -20], mi: [-230, -300 + onda(t, 1.9) * 40], ci: [-250, -80], ojos: "cerrados", hab: h, giro: onda(t, 0.95) * 5 }) + es + g(mv(612, 555, 1, 30 + onda(t, 0.95) * 5), r(-26, -10, 52, 120, 22, C.coral), c(0, -30, 40, "#FFE08A")) + p("M120 900 Q540 940 960 900 L920 1275 H160Z", "#fff") + [...Array(12)].map((_, i) => c(170 + i * 68, 896 + onda(t, 0.8, i) * 10, 46, "#F4FBFF", 6)).join("") + no;
+  },
+  // de tanto esperar, un esqueleto
+  esqueleto(t, w, d) {
+    const n = Math.round(5 + lim(t / d) ** 1.5 * 85), q = onda(t, 0.7) * 4;
+    return calle() + r(190, 930, 700, 60, 16, "#A9693B") + r(190, 800, 700, 54, 16, "#A9693B") + r(250, 990, 44, 210, 8, "#7A4A2B") + r(786, 990, 44, 210, 8, "#7A4A2B") + g(mv(540, 700, 1, q * 0.5), miembros([[[[-40, 210], [-60, 260], [-70, 460]], 34, "#fff"], [[[40, 210], [60, 260], [70, 460]], 34, "#fff"], [[[-90, -40], [-150, 80], [-60, 170]], 30, "#fff"], [[[90, -40], [170, 60], [110, -60]], 30, "#fff"]]), r(-16, -90, 32, 290, 14, "#fff"), ...[0, 1, 2, 3].map((i) => p(`M${-86 + i * 10} ${-40 + i * 46} Q0 ${-70 + i * 46} ${86 - i * 10} ${-40 + i * 46}`, "none", 40) + p(`M${-86 + i * 10} ${-40 + i * 46} Q0 ${-70 + i * 46} ${86 - i * 10} ${-40 + i * 46}`, "none", 22, "#fff")), e(0, 210, 80, 34, "#fff"), g(`translate(0 -190) rotate(${q})`, p("M-110 -40 C-116 -170 116 -170 110 -40 C110 10 70 20 62 50 V84 H-62 V50 C-70 20 -110 10 -110 -40Z", "#fff"), c(-44, -30, 30, T, 0), c(44, -30, 30, T, 0), p("M0 0 l-14 26 h28Z", T, 0), p("M-34 56 V82 M0 56 V82 M34 56 V82", "none", 7), g("translate(0 -124) scale(.8)", p("M-150 10 C-140 -110 140 -110 150 10Z", C.verde), p("M130 0 H240", "none", 26, C.verde)))) + movilito(655, 620, 1, 12) + telarana(560, 500, tramo(t, 0.2, 0.5) * 1.1, 0) + telarana(196, 1000, tramo(t, 0.4, 0.5) * 1.2, 0) + pastilla(`+${n} MIN`, 540, 215, 1 + onda(t, 3) * 0.03, C.coral, "#fff", 118);
+  },
+  // la tortuga lo adelanta marcha atrás
+  tortuga(t, w, d) {
+    const k = tramo(t, 0.1, d * 0.85), x = mez(-160, 860, k), pa = onda(t, 3) * 22;
+    return calle(1180, t * 14) + sombra(470, 1210, 180) + figura(470, 700, 0.92, t, { ...AMIGO, md: [70, -130], cd: [200, 0], anda: 0.45, ojos: "chulo" }) + movilito(536, 566, 0.9, 10) + g(mv(x, 1165, 1.15 - 0, onda(t, 3) * 2), miembros([[[[-90, 0], [-90 - pa, 40], [-96 - pa, 70]], 50, "#8FCB5A"], [[[90, 0], [90 + pa, 40], [96 + pa, 70]], 50, "#8FCB5A"], [[[-140, -30], [-190, -40], [-215, -110]], 56, "#8FCB5A"]]), p("M-170 10 C-170 -190 170 -190 170 10Z", "#4F9A4A", 11), ...[-80, 0, 80].map((q) => p(`M${q - 34} -40 L${q - 18} -84 H${q + 18} L${q + 34} -40 L${q + 18} -8 H${q - 18}Z`, "#7CC468", 7)), r(-182, -8, 364, 34, 17, "#E8D58A"), c(-222, -130, 58, "#8FCB5A"), e(-240, -140, 15, 18, "#fff", 6), c(-236, -138, 7, T, 0), p("M-262 -108 Q-240 -92 -216 -104", "none", 8), g("translate(-222 -178)", p("M-62 8 C-60 -58 60 -58 62 8Z", C.coral))) + pastilla("PI… PI… PI…", lim(x, 260, 820), 930, muelle(t, 0.3, 0.3) * (t % 0.5 < 0.32 ? 1 : 0.9), C.sol, T, 66) + pastilla("MARCHA ATRÁS", 540, 205, muelle(t, w("marcha", 0.6) - 0.05, 0.35), C.coral, "#fff", 104);
+  },
+  // tarde hasta para nacer
+  nacer(t, w, d) {
+    const b = onda(t, 1.2) * 4, k = muelle(t, w("nacimiento", 0.6) - 0.1, 0.4);
+    return persona(190, 900, 1.35, 2, t, { boca: "triste", ropa: "#7FD6C2", mira: 1 }) + persona(900, 900, 1.35, 9, t, { boca: "triste", ropa: "#fff", mira: -1 }) + g(mv(540, 1010, 1.25, b), p("M-170 -110 C-230 60 -120 190 0 190 C120 190 230 60 170 -110Z", "#fff"), p("M-190 30 Q0 110 190 20", "none", 9, C.azul), c(0, -130, 120, "#F7B78C"), p("M-20 -246 q20 -50 50 -14 q-20 -10 -26 16", "none", 13, "#7A4A2B"), p("M-88 -166 H88 L78 -118 Q40 -100 12 -136 H-12 Q-40 -100 -78 -118Z", T, 6), p("M-26 -72 Q0 -50 26 -72", "none", 9), miembros([[[[110, 20], [170, -20], [150, -70]], 44, "#F7B78C"]])) + movilito(745, 880, 0.9, 12) + bocadillo(560, 440, muelle(t, 0.15, 0.4), ["5 MINUTOS", "Y SALGO"], { tam: 86 }) + pastilla("2 SEMANAS TARDE", 540, 1215, k, C.coral, "#fff", 78);
+  },
+  // aparece tan tranquilo con su café
+  aparece(t, w, d) {
+    const k = tramo(t, 0, Math.min(1.1, d * 0.35)), tr = muelle(t, w("aparece", 0.5), 0.35);
+    return calle() + nubes(280, 380, t) + sombra(280, 1212, 180) + figura(280 + onda(t, 11) * 5, 745, 0.95, t, { ...YO, cara: "#FF8A7A", ojos: "enfado", boca: "triste", mira: 1, md: [100, 60], cd: [180, 60], mi: [-100, 60], ci: [-180, 60] }) + sombra(mez(1300, 790, k), 1212, 180) + figura(mez(1300, 790, k), 745, 0.95, t, { ...AMIGO, anda: k < 1 ? 1 : 0, ojos: "chulo", md: [150, 100], mi: [-140, -40], ci: [-200, 60], hab: habla(t + S0) * (k >= 1) }) + g(mv(mez(1300, 790, k) - 133, 660, 1), p("M-34 -60 H34 L24 50 H-24Z", "#fff"), r(-42, -76, 84, 24, 10, "#7A4A2B"), r(-32, -26, 62, 36, 4, C.naranja, 6)) + bocadillo(700, 215, tr, ["¡YA ESTOY!"], { tam: 92, lado: 1 });
+  },
+  // tragaperras de excusas: cada rodillo se para con su palabra
+  excusas(t, w, d) {
+    const X = [250, 540, 830], pal = [w("trafico", 0.35), w("perro", 0.55), w("alarma", 0.85)], nom = ["TRÁFICO", "PERRO", "ALARMA"];
+    const D1 = [
+      () => p("M-92 30 V-10 Q-88 -30 -62 -32 L-42 -76 H42 L62 -32 Q88 -30 92 -10 V30Z", C.coral) + p("M-34 -60 H34 L46 -32 H-46Z", "#CFF0FF", 6) + c(-52, 34, 25, T, 0) + c(52, 34, 25, T, 0) + c(-52, 34, 10, "#fff", 0) + c(52, 34, 10, "#fff", 0),
+      () => p("M-66 -50 C-110 -60 -106 30 -76 36 M66 -50 C110 -60 106 30 76 36", "none", 40) + p("M-66 -50 C-110 -60 -106 30 -76 36 M66 -50 C110 -60 106 30 76 36", "none", 24, "#7A4A2B") + e(0, 0, 74, 80, "#D9A066") + c(-28, -16, 11, T, 0) + c(28, -16, 11, T, 0) + e(0, 20, 18, 13, T, 0) + p("M0 32 V44 M-24 46 Q0 62 24 46", "none", 8) + p("M-4 56 H20 V78 Q8 92 -4 78Z", "#FF8FB1", 6),
+      () => p("M-50 62 L-68 88 M50 62 L68 88", "none", 14) + c(-52, -62, 28, C.sol) + c(52, -62, 28, C.sol) + c(0, 4, 76, C.verde) + c(0, 4, 54, "#fff", 6) + p("M0 6 V-28 M0 6 L24 18", "none", 9)];
+    const pal1 = t < 0.3 ? tramo(t, 0, 0.3) : 1 - tramo(t, 0.3, 0.4);
+    return rayos(540, 700, 1500, t * 5, "#fff", 0.35) + p(`M985 760 L${1030} ${mez(560, 860, pal1)}`, "none", 34) + p(`M985 760 L${1030} ${mez(560, 860, pal1)}`, "none", 18, C.gris) + c(1030, mez(550, 870, pal1), 44, C.coral) + r(70, 330, 920, 830, 70, C.coral, 13) + r(110, 520, 860, 380, 34, C.sol, 10) + txt("EXCUSAS", 540, 470, 128, "#fff") + [...Array(11)].map((_, i) => c(130 + i * 82, 362, 15, (Math.floor(t * 6) + i) % 2 ? C.sol : "#fff", 5)).join("") +
+      X.map((x, i) => { const v = t >= pal[i], k = v ? 1 + 0.35 * Math.exp(-(t - pal[i]) * 9) : 1; return `<clipPath id="rod${i}"><rect x="${x - 130}" y="550" width="260" height="320" rx="24"/></clipPath>` + r(x - 130, 550, 260, 320, 24, "#fff") + `<g clip-path="url(#rod${i})">` + (v ? g(mv(x, 700, 1.15 * k), D1[i]()) : [0, 1, 2].map((q) => { const y = ((t * 1900 + q * 300 + i * 120) % 900) - 250; return g(mv(x, 550 + y, 1), D1[(q + i) % 3]()); }).join("")) + "</g>" + (v ? pastilla(nom[i], x, 905, muelle(t, pal[i], 0.3), T, "#fff", 52) + chispas(x, 700, t, pal[i], 10, 230) : ""); }).join("") + r(240, 1010, 600, 100, 24, "#8E2B25") + (t > pal[2] ? pastilla("¡PREMIO AL CARADURA!", 540, 1060, muelle(t, pal[2] + 0.15, 0.3), C.sol, T, 66) : "");
+  },
+  // vive a dos calles… melón
+  melon(t, w, d) {
+    const a = w("melon", 0.75) - 0.05;
+    if (t < a) { const q = (t * 0.7) % 1; return p("M-20 700 H1100 M-20 1010 H1100 M330 180 V1300 M760 180 V1300", "none", 96, "#fff") + [[60, 250], [470, 250], [890, 250], [60, 800], [470, 800], [890, 800], [60, 1100], [470, 1100], [890, 1100]].map(([x, y], i) => r(x, y, 150, i > 2 && i < 6 ? 130 : 120, 18, ["#F7C9B0", "#CDE8C8", "#F5DE9A"][i % 3], 7)).join("") + `<path d="M330 700 H760" stroke="${C.coral}" stroke-width="26" stroke-dasharray="4 46" stroke-linecap="round" stroke-dashoffset="${-t * 120}"/>` + [[330, "SU CASA", C.azul], [760, "EL BAR", C.coral]].map(([x, n, f], i) => { const k = muelle(t, 0.05 + i * 0.15, 0.4); return g(mv(x, 690, k), p("M0 0 C-30 -70 -90 -100 -90 -170 A90 90 0 0 1 90 -170 C90 -100 30 -70 0 0Z", f, 11), c(0, -170, 38, "#fff", 0)) + pastilla(n, x, 790, k, T, "#fff", 62); }).join("") + pastilla("2 CALLES", 545, 380, muelle(t, w("calles", 0.5) - 0.25, 0.35), C.sol, T, 120); }
+    const u = t - a, go = Math.exp(-u * 7);
+    return rayos(540, 700, 1500, t * 8, C.coral, 0.6) + sombra(540, 1222, 210) + figura(540 + onda(t, 16) * 20 * go, 785, 1.0 * (1 + go * 0.15), t, { ...AMIGO, melon: 1, boca: "triste", md: [230, 40], mi: [-230, 40], cd: [200, -60], ci: [-200, -60], mira: onda(t, 1.4) }) + pastilla("¡MELÓN!", 540, 180, muelle(t, a, 0.3), C.coral, "#fff", 136) + chispas(540, 450, t, a, 18, 440);
+  },
+  // el truco: el reloj vuelve de las ocho a las siete
+  truco(t, w, d) {
+    const a = w("siete", 0.75) - 0.35, k = tramo(t, a, 0.4), v = k >= 1 ? 1 : 0;
+    return rayos(540, 640, 1400, t * 3, "#fff", 0.45) + relojP(400, 620, 270, 20 - k) + g(mv(400, 620, 1), c(-94, -30, 0, T, 0)) + gallina({ x: 800, y: 1245, s: 0.82, t, habla: habla(t + S0), mira: [-0.7, -0.2], izq: 128 + onda(t, 1.8) * 10, der: 24, ceja: 1, ojos: v ? "feliz" : "normal", gafas: 1 }) + pastilla(v ? "DILE A LAS 7" : "HABÉIS QUEDADO A LAS 8", 540, 1000 - 0, v ? muelle(t, a + 0.4, 0.3) : muelle(t, 0.1, 0.35), v ? C.verde : "#fff", v ? "#fff" : T, v ? 112 : 70) + chispas(400, 620, t, a + 0.4, 16, 400);
+  },
+  // etiqueta al tardón; lo verá mañana
+  etiqueta(t, w, d) {
+    const nom = "@el_tardón", n = Math.floor(lim((t - 0.2) / 0.8) * nom.length), a = w("tranquilo", 0.55) - 0.05, m = w("manana", 0.85) - 0.1, da = tramo(t, 0.9, 0.3) - tramo(t, 1.4, 0.3);
+    return g(mv(540, 620, muelle(t, 0, 0.4), onda(t, 0.6)), r(-450, -210, 900, 420, 60, "#fff", 12), c(-350, -100, 62, C.sol), p("M-376 -106 l16 0 M-340 -106 l16 0 M-372 -80 Q-350 -62 -328 -80", "none", 9), txt("Comentarios", -260, -78, 70, T, 700, "start"), r(-410, 10, 820, 150, 44, "#EFECF7", 8), txt(nom.slice(0, n) + (t % 0.6 < 0.35 ? "|" : ""), -370, 112, 84, C.azul, 700, "start"), g(mv(330, 85, 1 + da * 0.1), c(0, 0, 58, C.verde, 8), p("M-22 -24 L30 0 L-22 24 L-12 0Z", "#fff", 5))) + (t < a ? mano({ x: 1010 - da * 20, y: 1010 - da * 90, giro: 232, s: 1, esp: true, pose: "punta", manga: C.coral }) : g(mv(540, 1010, muelle(t, a, 0.35)), r(-400, -110, 800, 220, 110, "#D9D5E6", 10), figuraZ(-290, 0, t), txt(t > m ? "Visto mañana" : "Durmiendo…", 70, 28, 78, t > m ? C.coral : T)));
+  },
+});
+const figuraZ = (x, y, t) => c(x, y, 76, "#F7B78C") + p(`M${x - 40} ${y} q16 14 32 0 M${x + 8} ${y} q16 14 32 0`, "none", 8) + e(x, y + 36, 12 + onda(t, 0.8) * 4, 12 + onda(t, 0.8) * 4, "#7A1F33", 6) + p(`M${x - 78} ${y - 14} L${x - 56} ${y - 84} L${x - 24} ${y - 56} L${x} ${y - 98} L${x + 26} ${y - 56} L${x + 58} ${y - 84} L${x + 78} ${y - 14} Q${x} ${y - 66} ${x - 78} ${y - 14}Z`, "#7A4A2B", 8) + [0, 1, 2].map((i) => { const q = (t * 0.6 + i / 3) % 1; return txt("Z", x + 60 + q * 60, y - 80 - q * 110, 40 + q * 40, C.azul); }).join("");
+const AMIGO = { ropa: C.naranja, pant: "#4A7FC4" };
+
 const FONDO = { gancho: C.cielo, bolsa: C.crema, sacar: C.menta, gordo: C.noche, pollo: C.rosa, gente: C.cielo, dados: C.crema, moneda: C.lila, tranquilo: C.menta, enviar: C.cielo,
   cabeza: C.rosa, nombre: C.sol, seises: C.crema, tu: C.cielo, monedas17: C.lila, cumple: C.menta, vota: C.cielo,
   llora: C.lila, anios: C.menta, neandertal: "#FFD9A0", todos: C.cielo, cuentas: C.crema, quince: C.menta, comenta: C.cielo, pizarra: C.crema,
   sinfutbol: "#A9D8F5", mentira: C.sol, agenda: C.menta, partido: C.cielo, cena: "#C9B8F5", vuelve: C.cielo, mando: C.lila, triple: C.sol,
-  enano: C.crema, sorpresa: C.menta, nomonedas: C.rosa, relojdentro: C.menta, crac: "#FFD9A0", cadena: C.lila, aguja: C.lila, atras: C.sol, paro: "#CFE0EE", escenario: C.noche, saca: C.menta, millon: C.cielo };
+  enano: C.crema, sorpresa: C.menta, nomonedas: C.rosa, relojdentro: C.menta, crac: "#FFD9A0", cadena: C.lila, aguja: C.lila, atras: C.sol, paro: "#CFE0EE", escenario: C.noche, saca: C.menta, millon: C.cielo,
+  esperando: C.cielo, encama: "#C9B8F5", chat: C.sol, calcetin: C.rosa, ducha: "#BDE6F7", esqueleto: "#CFC9E6", tortuga: C.cielo, nacer: C.menta, aparece: C.crema, excusas: C.morado, melon: C.menta, truco: C.sol, etiqueta: C.lila };
 const OSCUROS = ["gordo", "escenario"]; // piden subtítulos claros
 const fondoDe = (n) => FONDO[n] || C.crema;
 let S0 = 0; // segundo en que empieza la escena que se está pintando
@@ -420,6 +525,9 @@ function pinta(s, t) {
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+  tardon: () => g("translate(-108 -40) scale(1.2)", E.encama(1.2, () => 0, 2)),
+  esqueleto: () => g("translate(-70 -10) scale(1.13)", E.esqueleto(1.99, () => 0, 2)),
+  melon: () => g("translate(0 60) scale(1)", E.melon(1, () => 0.4, 3)),
   bolsillo: () => g("translate(-240 -260) scale(1.35)", vaquero(musica(415, 560, 0.95, 5, 1)), `<circle cx="415" cy="800" r="215" fill="none" stroke="${T}" stroke-width="34"/><circle cx="415" cy="800" r="215" fill="none" stroke="${C.sol}" stroke-width="20"/>`) + mano({ x: 860, y: 1130, giro: 205, s: 1.3, esp: true, pose: "punta", manga: C.coral }),
   relojb: () => g("translate(-240 -260) scale(1.35)", vaquero(relojB(415, 610, 1, 6, 0.3))),
   futbol: () => `<rect width="1080" height="1920" fill="#D3182C"/>` + p("M620 -20 L460 1940 H1100 V-20Z", "#1846B8", 18, "#fff") + rayos(540, 760, 1500, 0.3, "#fff", 0.25) + escudo("liverpool", 262, 560, 1.22, -8) + escudo("chelsea", 818, 560, 1.22, 8) + escudo("barca", 262, 1050, 1.22, 7) + escudo("madrid", 818, 1050, 1.22, -7) + balon(540, 805, 150, 20) + gorro(540, 672, 0.8, -8),

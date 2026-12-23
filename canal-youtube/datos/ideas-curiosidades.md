@@ -11,3 +11,9 @@ Molde: objeto que todos tienen → «no es para lo que crees» → historia cort
 8. ¿Qué pesa más, un kilo de plumas o uno de hierro? (debate)
 9. ¿Por qué bostezas cuando ves bostezar? (debate / reto: «aguanta sin bostezar»)
 10. ¿Por qué los botones de hombre y mujer van al revés?
+
+## Ideas del dueño (para más adelante, no empezar sin que lo pida)
+- [2026-12-23] **¿Cuándo empezarían a gobernar PP y Vox?** Lo que pide: si hay acuerdo de gobierno ya hecho, cuándo sería el primer día, cómo funciona el Congreso (investidura, plazos). OJO: el dueño no está seguro de los datos → comprobar TODO el día que se escriba (elecciones, acuerdo, fechas) en fuentes oficiales (congreso.es, BOE, Junta Electoral) y prensa; si no hay acuerdo o fecha, decirlo. Tono neutral: explicar el proceso, sin opinar ni pedir el voto.
+
+## Humor (etiqueta a tu amigo)
+- S012: el amigo que siempre llega tarde y sus excusas (hecho). Si funciona, serie: el que nunca paga, el que deja en visto, el que dice «una y me voy», el que se duerme en las pelis.

@@ -1,0 +1,152 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S012
+titulos:
+- Ese amigo que siempre llega tarde
+- «Estoy llegando» (no ha salido de casa)
+- Etiqueta al amigo que siempre llega tarde
+hashtags:
+- '#humor'
+- '#amigos'
+- '#tarde'
+comentario: ¿Cuánto es lo máximo que te han hecho esperar? 👇
+escenas:
+- texto: Tu amigo dice que está llegando y ni ha salido de casa. Mira esto antes de perder otra hora esperando.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - llegando
+    - casa
+    - hora
+    planos:
+    - dibujo: encama
+    - dibujo: esperando
+      en: mira
+- texto: 'Quedáis a las ocho. A y cinco te pone: estoy saliendo. Mentira.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ocho
+    - saliendo
+    - mentira
+    planos:
+    - dibujo: chat
+      hora: '20:05'
+      yo: ¿Dónde estás?
+      el: Estoy|saliendo
+- texto: Está en calzoncillos buscando el otro calcetín.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - calzoncillos
+    - calcetin
+    planos:
+    - dibujo: calcetin
+- texto: 'A y cuarto: ya casi estoy. Mentira.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - casi
+    - mentira
+    planos:
+    - dibujo: chat
+      hora: '20:15'
+      yo: ¿¿Hola??
+      el: Ya casi|estoy
+- texto: Se acaba de meter en la ducha y está dando un concierto.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ducha
+    - concierto
+    planos:
+    - dibujo: ducha
+- texto: 'Y a y media, el clásico: cinco minutos. Sus cinco minutos duran más que una boda.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cinco
+    - minutos
+    - boda
+    planos:
+    - dibujo: chat
+      hora: '20:30'
+      yo: ¡¡TÍO!!
+      el: 5 minutitos
+    - dibujo: esqueleto
+      en: sus
+- texto: Es más lento que una tortuga marcha atrás.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - lento
+    - tortuga
+    planos:
+    - dibujo: tortuga
+- texto: Este llegó tarde hasta a su propio nacimiento.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - tarde
+    - nacimiento
+    planos:
+    - dibujo: nacer
+- texto: 'Y cuando por fin aparece, trae excusas: que si el tráfico, que si el perro, que si no sonó la alarma. ¡Pero si vives a dos calles, melón!'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - excusas
+    - trafico
+    - perro
+    - alarma
+    - melon
+    planos:
+    - dibujo: aparece
+    - dibujo: excusas
+      en: trae
+    - dibujo: melon
+      en: pero
+- texto: 'Truco: si quedáis a las ocho, dile que es a las siete.'
+  tarjeta:
+    kind: dibujo
+    clave:
+    - truco
+    - siete
+    planos:
+    - dibujo: truco
+- texto: Y ahora etiqueta a ese tardón. Tranquilo, lo verá mañana.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - etiqueta
+    - tardon
+    - manana
+    planos:
+    - dibujo: etiqueta
+portada:
+  texto: ESTOY LLEGANDO
+  dibujos:
+  - dibujo: tardon
+    texto: MENTIRA:|ESTÁ EN LA CAMA
+    fondo: lila
+  - dibujo: esqueleto
+    texto: ESPERANDO A|TU AMIGO
+    fondo: cielo
+  - dibujo: melon
+    texto: EL AMIGO|TARDÓN
+    fondo: menta
+pie: '«Estoy llegando» = sigue en la cama 🛌😂
+
+
+  Todos tenemos uno. Si no sabes quién es, eres tú 💀
+
+
+  Etiqueta al tardón de tu grupo 👇
+
+  (tranquilo, lo verá mañana)'
+descripcion: 'Humor: todos tenemos ese amigo que dice que está llegando y ni ha salido de casa. Etiquétalo.'
+fuentes:
+- 'Vídeo de humor: no contiene datos'
