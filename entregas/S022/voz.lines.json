@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes por qué se te arrugan los dedos en el agua? No es por el agua. Míralo antes de ducharte.",
+   "start": 0.06,
+   "end": 4.441,
+   "style": "narracion"
+  },
+  {
+   "text": "Casi todo el mundo cree que la piel se hincha porque chupa agua.",
+   "start": 4.506,
+   "end": 7.372,
+   "style": "narracion"
+  },
+  {
+   "text": "Pues hace casi un siglo, unos médicos vieron algo rarísimo.",
+   "start": 7.436,
+   "end": 10.164,
+   "style": "narracion"
+  },
+  {
+   "text": "A los pacientes con los nervios de la mano dañados no se les arrugaban los dedos.",
+   "start": 10.246,
+   "end": 13.867,
+   "style": "narracion"
+  },
+  {
+   "text": "O sea, que la orden la da tu cuerpo. Los nervios encogen los vasos sanguíneos y la piel se pliega.",
+   "start": 13.969,
+   "end": 18.68,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y para qué? Una teoría dice que funciona como el dibujo de una rueda.",
+   "start": 18.756,
+   "end": 22.048,
+   "style": "narracion"
+  },
+  {
+   "text": "El agua se escapa por los surcos y agarras mejor.",
+   "start": 22.136,
+   "end": 24.615,
+   "style": "narracion"
+  },
+  {
+   "text": "En un experimento, la gente cogía canicas mojadas más rápido con los dedos arrugados.",
+   "start": 24.697,
+   "end": 28.53,
+   "style": "narracion"
+  },
+  {
+   "text": "Pero otro estudio no vio ninguna diferencia, así que todavía se discute.",
+   "start": 28.636,
+   "end": 32.088,
+   "style": "narracion"
+  },
+  {
+   "text": "Etiqueta al que tarda una hora en la ducha.",
+   "start": 32.176,
+   "end": 34.055,
+   "style": "narracion"
+  }
+ ]
+}

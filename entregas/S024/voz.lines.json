@@ -1,0 +1,59 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Con quién vas a comerte las uvas? Decide antes de que tu madre coja el mando.",
+   "start": 0.06,
+   "end": 3.488,
+   "style": "narracion"
+  },
+  {
+   "text": "En La Uno, trío nuevo: Silvia Abril, Manuel Carrasco y Jesús Vázquez, desde la Puerta del Sol.",
+   "start": 3.586,
+   "end": 8.304,
+   "style": "narracion"
+  },
+  {
+   "text": "En Antena Tres y laSexta, los de siempre: Pedroche y Chicote, por undécimo año seguido.",
+   "start": 8.366,
+   "end": 12.479,
+   "style": "narracion"
+  },
+  {
+   "text": "Y la duda de cada año: ¿con qué vestido sale la Pedroche?",
+   "start": 12.566,
+   "end": 15.171,
+   "style": "narracion"
+  },
+  {
+   "text": "En Telecinco y Cuatro, Ion Aramendi y María Lamela.",
+   "start": 15.266,
+   "end": 17.746,
+   "style": "narracion"
+  },
+  {
+   "text": "Y ojo, que no las dan desde Madrid, sino desde Santiago de Compostela.",
+   "start": 17.826,
+   "end": 21.148,
+   "style": "narracion"
+  },
+  {
+   "text": "Y si eres de TV Tres, repiten Miki Núñez y Laura Escanes.",
+   "start": 21.231,
+   "end": 24.22,
+   "style": "narracion"
+  },
+  {
+   "text": "Resumen: un mando, un sofá y una bronca asegurada.",
+   "start": 24.316,
+   "end": 27.112,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Tú cuál pones? ¿La Uno, Antena Tres o Telecinco? Vota en comentarios.",
+   "start": 27.186,
+   "end": 31.187,
+   "style": "narracion"
+  }
+ ]
+}

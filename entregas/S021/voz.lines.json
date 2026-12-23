@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Sabes para qué sirve el agujero del tapón del boli? Te puede salvar la vida. Míralo antes de morderlo.",
+   "start": 0.06,
+   "end": 4.752,
+   "style": "narracion"
+  },
+  {
+   "text": "Todos hemos tenido un boli así, y casi todos hemos mordido el tapón.",
+   "start": 4.836,
+   "end": 8.079,
+   "style": "narracion"
+  },
+  {
+   "text": "El problema es que hay gente que se lo traga sin querer y se le queda atascado.",
+   "start": 8.146,
+   "end": 11.339,
+   "style": "narracion"
+  },
+  {
+   "text": "Por eso lleva un agujero arriba: para que pueda seguir pasando algo de aire.",
+   "start": 11.406,
+   "end": 14.889,
+   "style": "narracion"
+  },
+  {
+   "text": "Y lo dice la propia marca, BIC.",
+   "start": 15.017,
+   "end": 16.491,
+   "style": "narracion"
+  },
+  {
+   "text": "No es un capricho: hay una norma internacional de seguridad para los tapones.",
+   "start": 16.636,
+   "end": 20.178,
+   "style": "narracion"
+  },
+  {
+   "text": "O llevan agujero, o son tan grandes que no caben por la garganta.",
+   "start": 20.266,
+   "end": 23.121,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Y el otro agujerito, el del lateral del boli? Ese iguala la presión del aire para que la tinta baje bien.",
+   "start": 23.206,
+   "end": 28.004,
+   "style": "narracion"
+  },
+  {
+   "text": "Ojo, que el agujero ayuda, pero no hace milagros. Así que deja de morderlo.",
+   "start": 28.076,
+   "end": 31.955,
+   "style": "narracion"
+  },
+  {
+   "text": "Y mándaselo al que te devuelve los bolis mordidos.",
+   "start": 32.046,
+   "end": 34.481,
+   "style": "narracion"
+  }
+ ]
+}

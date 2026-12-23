@@ -1,0 +1,65 @@
+{
+ "provider": "edge",
+ "lines": [
+  {
+   "text": "¿Aguantas este vídeo sin bostezar? Seguro que pierdes antes de treinta segundos.",
+   "start": 0.06,
+   "end": 3.786,
+   "style": "narracion"
+  },
+  {
+   "text": "Empezamos flojito. Mira esta gallina.",
+   "start": 3.896,
+   "end": 6.315,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Nada todavía? Pues ahora, un perro.",
+   "start": 6.386,
+   "end": 8.572,
+   "style": "narracion"
+  },
+  {
+   "text": "Los bostezos se pegan. Según el estudio, les pasa a entre cuatro y siete de cada diez personas.",
+   "start": 8.656,
+   "end": 13.361,
+   "style": "narracion"
+  },
+  {
+   "text": "Y hasta se le pega a tu perro. En una prueba, veintiuno de veintinueve bostezaron al ver bostezar a una persona.",
+   "start": 13.466,
+   "end": 18.561,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Por qué? Nadie lo sabe seguro. Una teoría dice que es por empatía.",
+   "start": 18.646,
+   "end": 22.262,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que, si has caído, igual es que eres buena gente.",
+   "start": 22.346,
+   "end": 25.082,
+   "style": "narracion"
+  },
+  {
+   "text": "Último intento. Abre la boca. Despacito. Y coge aire.",
+   "start": 25.184,
+   "end": 28.844,
+   "style": "narracion"
+  },
+  {
+   "text": "¿Has bostezado? Pues has perdido. Escribe «he caído» en comentarios.",
+   "start": 28.956,
+   "end": 32.847,
+   "style": "narracion"
+  },
+  {
+   "text": "Y mándaselo a alguien que esté en clase.",
+   "start": 32.966,
+   "end": 34.911,
+   "style": "narracion"
+  }
+ ]
+}

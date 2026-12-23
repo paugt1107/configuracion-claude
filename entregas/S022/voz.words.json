@@ -1,0 +1,694 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.376
+  },
+  {
+   "text": "por",
+   "start": 0.386,
+   "end": 0.522
+  },
+  {
+   "text": "qué",
+   "start": 0.532,
+   "end": 0.626
+  },
+  {
+   "text": "se",
+   "start": 0.636,
+   "end": 0.73
+  },
+  {
+   "text": "te",
+   "start": 0.74,
+   "end": 0.813
+  },
+  {
+   "text": "arrugan",
+   "start": 0.824,
+   "end": 1.095
+  },
+  {
+   "text": "los",
+   "start": 1.105,
+   "end": 1.23
+  },
+  {
+   "text": "dedos",
+   "start": 1.24,
+   "end": 1.459
+  },
+  {
+   "text": "en",
+   "start": 1.47,
+   "end": 1.542
+  },
+  {
+   "text": "el",
+   "start": 1.553,
+   "end": 1.647
+  },
+  {
+   "text": "agua?",
+   "start": 1.657,
+   "end": 2.032
+  },
+  {
+   "text": "No",
+   "start": 2.086,
+   "end": 2.315
+  },
+  {
+   "text": "es",
+   "start": 2.326,
+   "end": 2.43
+  },
+  {
+   "text": "por",
+   "start": 2.44,
+   "end": 2.555
+  },
+  {
+   "text": "el",
+   "start": 2.565,
+   "end": 2.638
+  },
+  {
+   "text": "agua.",
+   "start": 2.649,
+   "end": 3.034
+  },
+  {
+   "text": "Míralo",
+   "start": 3.116,
+   "end": 3.504
+  },
+  {
+   "text": "antes",
+   "start": 3.514,
+   "end": 3.754
+  },
+  {
+   "text": "de",
+   "start": 3.764,
+   "end": 3.827
+  },
+  {
+   "text": "ducharte.",
+   "start": 3.837,
+   "end": 4.441
+  },
+  {
+   "text": "Casi",
+   "start": 4.506,
+   "end": 4.782
+  },
+  {
+   "text": "todo",
+   "start": 4.794,
+   "end": 4.974
+  },
+  {
+   "text": "el",
+   "start": 4.985,
+   "end": 5.053
+  },
+  {
+   "text": "mundo",
+   "start": 5.064,
+   "end": 5.323
+  },
+  {
+   "text": "cree",
+   "start": 5.334,
+   "end": 5.526
+  },
+  {
+   "text": "que",
+   "start": 5.537,
+   "end": 5.638
+  },
+  {
+   "text": "la",
+   "start": 5.649,
+   "end": 5.739
+  },
+  {
+   "text": "piel",
+   "start": 5.751,
+   "end": 5.965
+  },
+  {
+   "text": "se",
+   "start": 5.976,
+   "end": 6.089
+  },
+  {
+   "text": "hincha",
+   "start": 6.1,
+   "end": 6.37
+  },
+  {
+   "text": "porque",
+   "start": 6.381,
+   "end": 6.64
+  },
+  {
+   "text": "chupa",
+   "start": 6.652,
+   "end": 6.911
+  },
+  {
+   "text": "agua.",
+   "start": 6.922,
+   "end": 7.372
+  },
+  {
+   "text": "Pues",
+   "start": 7.436,
+   "end": 7.684
+  },
+  {
+   "text": "hace",
+   "start": 7.694,
+   "end": 7.857
+  },
+  {
+   "text": "casi",
+   "start": 7.867,
+   "end": 8.111
+  },
+  {
+   "text": "un",
+   "start": 8.121,
+   "end": 8.223
+  },
+  {
+   "text": "siglo,",
+   "start": 8.233,
+   "end": 8.528
+  },
+  {
+   "text": "unos",
+   "start": 8.69,
+   "end": 8.853
+  },
+  {
+   "text": "médicos",
+   "start": 8.863,
+   "end": 9.208
+  },
+  {
+   "text": "vieron",
+   "start": 9.219,
+   "end": 9.452
+  },
+  {
+   "text": "algo",
+   "start": 9.463,
+   "end": 9.615
+  },
+  {
+   "text": "rarísimo.",
+   "start": 9.625,
+   "end": 10.164
+  },
+  {
+   "text": "A",
+   "start": 10.246,
+   "end": 10.364
+  },
+  {
+   "text": "los",
+   "start": 10.376,
+   "end": 10.533
+  },
+  {
+   "text": "pacientes",
+   "start": 10.545,
+   "end": 10.972
+  },
+  {
+   "text": "con",
+   "start": 10.984,
+   "end": 11.108
+  },
+  {
+   "text": "los",
+   "start": 11.119,
+   "end": 11.254
+  },
+  {
+   "text": "nervios",
+   "start": 11.265,
+   "end": 11.603
+  },
+  {
+   "text": "de",
+   "start": 11.614,
+   "end": 11.671
+  },
+  {
+   "text": "la",
+   "start": 11.682,
+   "end": 11.761
+  },
+  {
+   "text": "mano",
+   "start": 11.772,
+   "end": 11.986
+  },
+  {
+   "text": "dañados",
+   "start": 11.997,
+   "end": 12.425
+  },
+  {
+   "text": "no",
+   "start": 12.436,
+   "end": 12.572
+  },
+  {
+   "text": "se",
+   "start": 12.583,
+   "end": 12.695
+  },
+  {
+   "text": "les",
+   "start": 12.707,
+   "end": 12.853
+  },
+  {
+   "text": "arrugaban",
+   "start": 12.864,
+   "end": 13.259
+  },
+  {
+   "text": "los",
+   "start": 13.27,
+   "end": 13.405
+  },
+  {
+   "text": "dedos.",
+   "start": 13.416,
+   "end": 13.867
+  },
+  {
+   "text": "O",
+   "start": 13.969,
+   "end": 14.101
+  },
+  {
+   "text": "sea,",
+   "start": 14.112,
+   "end": 14.386
+  },
+  {
+   "text": "que",
+   "start": 14.494,
+   "end": 14.561
+  },
+  {
+   "text": "la",
+   "start": 14.571,
+   "end": 14.662
+  },
+  {
+   "text": "orden",
+   "start": 14.673,
+   "end": 14.886
+  },
+  {
+   "text": "la",
+   "start": 14.896,
+   "end": 14.957
+  },
+  {
+   "text": "da",
+   "start": 14.967,
+   "end": 15.048
+  },
+  {
+   "text": "tu",
+   "start": 15.059,
+   "end": 15.15
+  },
+  {
+   "text": "cuerpo.",
+   "start": 15.16,
+   "end": 15.597
+  },
+  {
+   "text": "Los",
+   "start": 15.686,
+   "end": 15.91
+  },
+  {
+   "text": "nervios",
+   "start": 15.921,
+   "end": 16.247
+  },
+  {
+   "text": "encogen",
+   "start": 16.259,
+   "end": 16.675
+  },
+  {
+   "text": "los",
+   "start": 16.687,
+   "end": 16.822
+  },
+  {
+   "text": "vasos",
+   "start": 16.833,
+   "end": 17.114
+  },
+  {
+   "text": "sanguíneos",
+   "start": 17.126,
+   "end": 17.666
+  },
+  {
+   "text": "y",
+   "start": 17.678,
+   "end": 17.723
+  },
+  {
+   "text": "la",
+   "start": 17.734,
+   "end": 17.846
+  },
+  {
+   "text": "piel",
+   "start": 17.858,
+   "end": 18.06
+  },
+  {
+   "text": "se",
+   "start": 18.072,
+   "end": 18.184
+  },
+  {
+   "text": "pliega.",
+   "start": 18.196,
+   "end": 18.68
+  },
+  {
+   "text": "¿Y",
+   "start": 18.756,
+   "end": 18.891
+  },
+  {
+   "text": "para",
+   "start": 18.901,
+   "end": 19.085
+  },
+  {
+   "text": "qué?",
+   "start": 19.095,
+   "end": 19.376
+  },
+  {
+   "text": "Una",
+   "start": 19.486,
+   "end": 19.699
+  },
+  {
+   "text": "teoría",
+   "start": 19.71,
+   "end": 20.011
+  },
+  {
+   "text": "dice",
+   "start": 20.022,
+   "end": 20.248
+  },
+  {
+   "text": "que",
+   "start": 20.259,
+   "end": 20.356
+  },
+  {
+   "text": "funciona",
+   "start": 20.367,
+   "end": 20.787
+  },
+  {
+   "text": "como",
+   "start": 20.798,
+   "end": 20.981
+  },
+  {
+   "text": "el",
+   "start": 20.992,
+   "end": 21.057
+  },
+  {
+   "text": "dibujo",
+   "start": 21.067,
+   "end": 21.369
+  },
+  {
+   "text": "de",
+   "start": 21.38,
+   "end": 21.466
+  },
+  {
+   "text": "una",
+   "start": 21.477,
+   "end": 21.628
+  },
+  {
+   "text": "rueda.",
+   "start": 21.638,
+   "end": 22.048
+  },
+  {
+   "text": "El",
+   "start": 22.136,
+   "end": 22.318
+  },
+  {
+   "text": "agua",
+   "start": 22.329,
+   "end": 22.521
+  },
+  {
+   "text": "se",
+   "start": 22.532,
+   "end": 22.645
+  },
+  {
+   "text": "escapa",
+   "start": 22.656,
+   "end": 23.028
+  },
+  {
+   "text": "por",
+   "start": 23.039,
+   "end": 23.197
+  },
+  {
+   "text": "los",
+   "start": 23.208,
+   "end": 23.332
+  },
+  {
+   "text": "surcos",
+   "start": 23.343,
+   "end": 23.715
+  },
+  {
+   "text": "y",
+   "start": 23.726,
+   "end": 23.76
+  },
+  {
+   "text": "agarras",
+   "start": 23.771,
+   "end": 24.131
+  },
+  {
+   "text": "mejor.",
+   "start": 24.143,
+   "end": 24.615
+  },
+  {
+   "text": "En",
+   "start": 24.697,
+   "end": 24.88
+  },
+  {
+   "text": "un",
+   "start": 24.89,
+   "end": 24.972
+  },
+  {
+   "text": "experimento,",
+   "start": 24.982,
+   "end": 25.571
+  },
+  {
+   "text": "la",
+   "start": 25.705,
+   "end": 25.776
+  },
+  {
+   "text": "gente",
+   "start": 25.786,
+   "end": 26.03
+  },
+  {
+   "text": "cogía",
+   "start": 26.04,
+   "end": 26.335
+  },
+  {
+   "text": "canicas",
+   "start": 26.345,
+   "end": 26.68
+  },
+  {
+   "text": "mojadas",
+   "start": 26.691,
+   "end": 27.036
+  },
+  {
+   "text": "más",
+   "start": 27.046,
+   "end": 27.178
+  },
+  {
+   "text": "rápido",
+   "start": 27.188,
+   "end": 27.463
+  },
+  {
+   "text": "con",
+   "start": 27.473,
+   "end": 27.585
+  },
+  {
+   "text": "los",
+   "start": 27.595,
+   "end": 27.707
+  },
+  {
+   "text": "dedos",
+   "start": 27.717,
+   "end": 27.951
+  },
+  {
+   "text": "arrugados.",
+   "start": 27.961,
+   "end": 28.53
+  },
+  {
+   "text": "Pero",
+   "start": 28.636,
+   "end": 28.854
+  },
+  {
+   "text": "otro",
+   "start": 28.865,
+   "end": 29.034
+  },
+  {
+   "text": "estudio",
+   "start": 29.045,
+   "end": 29.428
+  },
+  {
+   "text": "no",
+   "start": 29.439,
+   "end": 29.574
+  },
+  {
+   "text": "vio",
+   "start": 29.586,
+   "end": 29.721
+  },
+  {
+   "text": "ninguna",
+   "start": 29.732,
+   "end": 30.036
+  },
+  {
+   "text": "diferencia,",
+   "start": 30.047,
+   "end": 30.611
+  },
+  {
+   "text": "así",
+   "start": 30.724,
+   "end": 30.906
+  },
+  {
+   "text": "que",
+   "start": 30.917,
+   "end": 31.03
+  },
+  {
+   "text": "todavía",
+   "start": 31.041,
+   "end": 31.413
+  },
+  {
+   "text": "se",
+   "start": 31.424,
+   "end": 31.537
+  },
+  {
+   "text": "discute.",
+   "start": 31.548,
+   "end": 32.088
+  },
+  {
+   "text": "Etiqueta",
+   "start": 32.176,
+   "end": 32.622
+  },
+  {
+   "text": "al",
+   "start": 32.633,
+   "end": 32.714
+  },
+  {
+   "text": "que",
+   "start": 32.724,
+   "end": 32.826
+  },
+  {
+   "text": "tarda",
+   "start": 32.836,
+   "end": 33.059
+  },
+  {
+   "text": "una",
+   "start": 33.07,
+   "end": 33.232
+  },
+  {
+   "text": "hora",
+   "start": 33.242,
+   "end": 33.425
+  },
+  {
+   "text": "en",
+   "start": 33.436,
+   "end": 33.496
+  },
+  {
+   "text": "la",
+   "start": 33.507,
+   "end": 33.578
+  },
+  {
+   "text": "ducha.",
+   "start": 33.588,
+   "end": 34.055
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "words": [
+  {
+   "text": "¿Con",
+   "start": 0.06,
+   "end": 0.198
+  },
+  {
+   "text": "quién",
+   "start": 0.209,
+   "end": 0.355
+  },
+  {
+   "text": "vas",
+   "start": 0.365,
+   "end": 0.511
+  },
+  {
+   "text": "a",
+   "start": 0.521,
+   "end": 0.563
+  },
+  {
+   "text": "comerte",
+   "start": 0.573,
+   "end": 0.886
+  },
+  {
+   "text": "las",
+   "start": 0.896,
+   "end": 1.042
+  },
+  {
+   "text": "uvas?",
+   "start": 1.052,
+   "end": 1.48
+  },
+  {
+   "text": "Decide",
+   "start": 1.546,
+   "end": 1.936
+  },
+  {
+   "text": "antes",
+   "start": 1.946,
+   "end": 2.196
+  },
+  {
+   "text": "de",
+   "start": 2.206,
+   "end": 2.269
+  },
+  {
+   "text": "que",
+   "start": 2.279,
+   "end": 2.373
+  },
+  {
+   "text": "tu",
+   "start": 2.384,
+   "end": 2.477
+  },
+  {
+   "text": "madre",
+   "start": 2.488,
+   "end": 2.748
+  },
+  {
+   "text": "coja",
+   "start": 2.759,
+   "end": 2.998
+  },
+  {
+   "text": "el",
+   "start": 3.009,
+   "end": 3.071
+  },
+  {
+   "text": "mando.",
+   "start": 3.081,
+   "end": 3.488
+  },
+  {
+   "text": "En",
+   "start": 3.586,
+   "end": 3.745
+  },
+  {
+   "text": "La",
+   "start": 3.757,
+   "end": 3.847
+  },
+  {
+   "text": "Uno,",
+   "start": 3.858,
+   "end": 4.151
+  },
+  {
+   "text": "trío",
+   "start": 4.214,
+   "end": 4.41
+  },
+  {
+   "text": "nuevo:",
+   "start": 4.421,
+   "end": 4.748
+  },
+  {
+   "text": "Silvia",
+   "start": 4.867,
+   "end": 5.182
+  },
+  {
+   "text": "Abril,",
+   "start": 5.193,
+   "end": 5.486
+  },
+  {
+   "text": "Manuel",
+   "start": 5.621,
+   "end": 5.88
+  },
+  {
+   "text": "Carrasco",
+   "start": 5.892,
+   "end": 6.32
+  },
+  {
+   "text": "y",
+   "start": 6.331,
+   "end": 6.365
+  },
+  {
+   "text": "Jesús",
+   "start": 6.376,
+   "end": 6.669
+  },
+  {
+   "text": "Vázquez,",
+   "start": 6.68,
+   "end": 7.097
+  },
+  {
+   "text": "desde",
+   "start": 7.167,
+   "end": 7.358
+  },
+  {
+   "text": "la",
+   "start": 7.37,
+   "end": 7.46
+  },
+  {
+   "text": "Puerta",
+   "start": 7.471,
+   "end": 7.741
+  },
+  {
+   "text": "del",
+   "start": 7.752,
+   "end": 7.899
+  },
+  {
+   "text": "Sol.",
+   "start": 7.91,
+   "end": 8.304
+  },
+  {
+   "text": "En",
+   "start": 8.366,
+   "end": 8.541
+  },
+  {
+   "text": "Antena",
+   "start": 8.551,
+   "end": 8.836
+  },
+  {
+   "text": "Tres",
+   "start": 8.846,
+   "end": 9.049
+  },
+  {
+   "text": "y",
+   "start": 9.059,
+   "end": 9.09
+  },
+  {
+   "text": "laSexta,",
+   "start": 9.1,
+   "end": 9.578
+  },
+  {
+   "text": "los",
+   "start": 9.721,
+   "end": 9.823
+  },
+  {
+   "text": "de",
+   "start": 9.833,
+   "end": 9.904
+  },
+  {
+   "text": "siempre:",
+   "start": 9.914,
+   "end": 10.249
+  },
+  {
+   "text": "Pedroche",
+   "start": 10.314,
+   "end": 10.689
+  },
+  {
+   "text": "y",
+   "start": 10.699,
+   "end": 10.739
+  },
+  {
+   "text": "Chicote,",
+   "start": 10.75,
+   "end": 11.207
+  },
+  {
+   "text": "por",
+   "start": 11.284,
+   "end": 11.381
+  },
+  {
+   "text": "undécimo",
+   "start": 11.392,
+   "end": 11.798
+  },
+  {
+   "text": "año",
+   "start": 11.808,
+   "end": 11.971
+  },
+  {
+   "text": "seguido.",
+   "start": 11.981,
+   "end": 12.479
+  },
+  {
+   "text": "Y",
+   "start": 12.566,
+   "end": 12.686
+  },
+  {
+   "text": "la",
+   "start": 12.697,
+   "end": 12.804
+  },
+  {
+   "text": "duda",
+   "start": 12.815,
+   "end": 12.998
+  },
+  {
+   "text": "de",
+   "start": 13.009,
+   "end": 13.085
+  },
+  {
+   "text": "cada",
+   "start": 13.095,
+   "end": 13.311
+  },
+  {
+   "text": "año:",
+   "start": 13.322,
+   "end": 13.591
+  },
+  {
+   "text": "¿con",
+   "start": 13.694,
+   "end": 13.824
+  },
+  {
+   "text": "qué",
+   "start": 13.835,
+   "end": 13.921
+  },
+  {
+   "text": "vestido",
+   "start": 13.932,
+   "end": 14.277
+  },
+  {
+   "text": "sale",
+   "start": 14.288,
+   "end": 14.482
+  },
+  {
+   "text": "la",
+   "start": 14.492,
+   "end": 14.589
+  },
+  {
+   "text": "Pedroche?",
+   "start": 14.6,
+   "end": 15.171
+  },
+  {
+   "text": "En",
+   "start": 15.266,
+   "end": 15.452
+  },
+  {
+   "text": "Telecinco",
+   "start": 15.463,
+   "end": 15.916
+  },
+  {
+   "text": "y",
+   "start": 15.927,
+   "end": 15.97
+  },
+  {
+   "text": "Cuatro,",
+   "start": 15.981,
+   "end": 16.315
+  },
+  {
+   "text": "Ion",
+   "start": 16.452,
+   "end": 16.571
+  },
+  {
+   "text": "Aramendi",
+   "start": 16.582,
+   "end": 16.959
+  },
+  {
+   "text": "y",
+   "start": 16.97,
+   "end": 17.002
+  },
+  {
+   "text": "María",
+   "start": 17.013,
+   "end": 17.261
+  },
+  {
+   "text": "Lamela.",
+   "start": 17.271,
+   "end": 17.746
+  },
+  {
+   "text": "Y",
+   "start": 17.826,
+   "end": 17.992
+  },
+  {
+   "text": "ojo,",
+   "start": 18.003,
+   "end": 18.33
+  },
+  {
+   "text": "que",
+   "start": 18.404,
+   "end": 18.464
+  },
+  {
+   "text": "no",
+   "start": 18.475,
+   "end": 18.576
+  },
+  {
+   "text": "las",
+   "start": 18.587,
+   "end": 18.745
+  },
+  {
+   "text": "dan",
+   "start": 18.756,
+   "end": 18.891
+  },
+  {
+   "text": "desde",
+   "start": 18.903,
+   "end": 19.083
+  },
+  {
+   "text": "Madrid,",
+   "start": 19.094,
+   "end": 19.421
+  },
+  {
+   "text": "sino",
+   "start": 19.503,
+   "end": 19.706
+  },
+  {
+   "text": "desde",
+   "start": 19.717,
+   "end": 19.931
+  },
+  {
+   "text": "Santiago",
+   "start": 19.943,
+   "end": 20.337
+  },
+  {
+   "text": "de",
+   "start": 20.348,
+   "end": 20.416
+  },
+  {
+   "text": "Compostela.",
+   "start": 20.427,
+   "end": 21.148
+  },
+  {
+   "text": "Y",
+   "start": 21.231,
+   "end": 21.374
+  },
+  {
+   "text": "si",
+   "start": 21.384,
+   "end": 21.526
+  },
+  {
+   "text": "eres",
+   "start": 21.536,
+   "end": 21.709
+  },
+  {
+   "text": "de",
+   "start": 21.719,
+   "end": 21.79
+  },
+  {
+   "text": "TV",
+   "start": 21.8,
+   "end": 22.034
+  },
+  {
+   "text": "Tres,",
+   "start": 22.044,
+   "end": 22.349
+  },
+  {
+   "text": "repiten",
+   "start": 22.432,
+   "end": 22.838
+  },
+  {
+   "text": "Miki",
+   "start": 22.848,
+   "end": 23.062
+  },
+  {
+   "text": "Núñez",
+   "start": 23.072,
+   "end": 23.397
+  },
+  {
+   "text": "y",
+   "start": 23.407,
+   "end": 23.438
+  },
+  {
+   "text": "Laura",
+   "start": 23.448,
+   "end": 23.661
+  },
+  {
+   "text": "Escanes.",
+   "start": 23.672,
+   "end": 24.22
+  },
+  {
+   "text": "Resumen:",
+   "start": 24.316,
+   "end": 24.861
+  },
+  {
+   "text": "un",
+   "start": 24.996,
+   "end": 25.075
+  },
+  {
+   "text": "mando,",
+   "start": 25.086,
+   "end": 25.412
+  },
+  {
+   "text": "un",
+   "start": 25.535,
+   "end": 25.636
+  },
+  {
+   "text": "sofá",
+   "start": 25.648,
+   "end": 25.941
+  },
+  {
+   "text": "y",
+   "start": 25.952,
+   "end": 26.031
+  },
+  {
+   "text": "una",
+   "start": 26.042,
+   "end": 26.166
+  },
+  {
+   "text": "bronca",
+   "start": 26.177,
+   "end": 26.447
+  },
+  {
+   "text": "asegurada.",
+   "start": 26.459,
+   "end": 27.112
+  },
+  {
+   "text": "¿Tú",
+   "start": 27.186,
+   "end": 27.325
+  },
+  {
+   "text": "cuál",
+   "start": 27.336,
+   "end": 27.519
+  },
+  {
+   "text": "pones?",
+   "start": 27.53,
+   "end": 27.939
+  },
+  {
+   "text": "¿La",
+   "start": 28.046,
+   "end": 28.248
+  },
+  {
+   "text": "Uno,",
+   "start": 28.259,
+   "end": 28.539
+  },
+  {
+   "text": "Antena",
+   "start": 28.624,
+   "end": 28.96
+  },
+  {
+   "text": "Tres",
+   "start": 28.971,
+   "end": 29.186
+  },
+  {
+   "text": "o",
+   "start": 29.197,
+   "end": 29.24
+  },
+  {
+   "text": "Telecinco?",
+   "start": 29.251,
+   "end": 29.876
+  },
+  {
+   "text": "Vota",
+   "start": 29.956,
+   "end": 30.286
+  },
+  {
+   "text": "en",
+   "start": 30.298,
+   "end": 30.37
+  },
+  {
+   "text": "comentarios.",
+   "start": 30.382,
+   "end": 31.187
+  }
+ ]
+}

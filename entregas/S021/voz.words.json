@@ -1,0 +1,704 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.386
+  },
+  {
+   "text": "para",
+   "start": 0.397,
+   "end": 0.542
+  },
+  {
+   "text": "qué",
+   "start": 0.553,
+   "end": 0.647
+  },
+  {
+   "text": "sirve",
+   "start": 0.657,
+   "end": 0.876
+  },
+  {
+   "text": "el",
+   "start": 0.886,
+   "end": 0.949
+  },
+  {
+   "text": "agujero",
+   "start": 0.959,
+   "end": 1.292
+  },
+  {
+   "text": "del",
+   "start": 1.303,
+   "end": 1.428
+  },
+  {
+   "text": "tapón",
+   "start": 1.438,
+   "end": 1.678
+  },
+  {
+   "text": "del",
+   "start": 1.688,
+   "end": 1.792
+  },
+  {
+   "text": "boli?",
+   "start": 1.803,
+   "end": 2.147
+  },
+  {
+   "text": "Te",
+   "start": 2.236,
+   "end": 2.383
+  },
+  {
+   "text": "puede",
+   "start": 2.393,
+   "end": 2.581
+  },
+  {
+   "text": "salvar",
+   "start": 2.591,
+   "end": 2.914
+  },
+  {
+   "text": "la",
+   "start": 2.925,
+   "end": 2.998
+  },
+  {
+   "text": "vida.",
+   "start": 3.008,
+   "end": 3.362
+  },
+  {
+   "text": "Míralo",
+   "start": 3.456,
+   "end": 3.846
+  },
+  {
+   "text": "antes",
+   "start": 3.856,
+   "end": 4.096
+  },
+  {
+   "text": "de",
+   "start": 4.106,
+   "end": 4.169
+  },
+  {
+   "text": "morderlo.",
+   "start": 4.179,
+   "end": 4.752
+  },
+  {
+   "text": "Todos",
+   "start": 4.836,
+   "end": 5.155
+  },
+  {
+   "text": "hemos",
+   "start": 5.166,
+   "end": 5.347
+  },
+  {
+   "text": "tenido",
+   "start": 5.358,
+   "end": 5.639
+  },
+  {
+   "text": "un",
+   "start": 5.651,
+   "end": 5.741
+  },
+  {
+   "text": "boli",
+   "start": 5.752,
+   "end": 5.955
+  },
+  {
+   "text": "así,",
+   "start": 5.966,
+   "end": 6.236
+  },
+  {
+   "text": "y",
+   "start": 6.379,
+   "end": 6.413
+  },
+  {
+   "text": "casi",
+   "start": 6.424,
+   "end": 6.661
+  },
+  {
+   "text": "todos",
+   "start": 6.672,
+   "end": 6.953
+  },
+  {
+   "text": "hemos",
+   "start": 6.965,
+   "end": 7.156
+  },
+  {
+   "text": "mordido",
+   "start": 7.167,
+   "end": 7.505
+  },
+  {
+   "text": "el",
+   "start": 7.516,
+   "end": 7.584
+  },
+  {
+   "text": "tapón.",
+   "start": 7.595,
+   "end": 8.079
+  },
+  {
+   "text": "El",
+   "start": 8.146,
+   "end": 8.32
+  },
+  {
+   "text": "problema",
+   "start": 8.33,
+   "end": 8.686
+  },
+  {
+   "text": "es",
+   "start": 8.696,
+   "end": 8.818
+  },
+  {
+   "text": "que",
+   "start": 8.828,
+   "end": 8.91
+  },
+  {
+   "text": "hay",
+   "start": 8.92,
+   "end": 9.011
+  },
+  {
+   "text": "gente",
+   "start": 9.021,
+   "end": 9.326
+  },
+  {
+   "text": "que",
+   "start": 9.337,
+   "end": 9.428
+  },
+  {
+   "text": "se",
+   "start": 9.438,
+   "end": 9.53
+  },
+  {
+   "text": "lo",
+   "start": 9.54,
+   "end": 9.621
+  },
+  {
+   "text": "traga",
+   "start": 9.631,
+   "end": 9.855
+  },
+  {
+   "text": "sin",
+   "start": 9.865,
+   "end": 10.028
+  },
+  {
+   "text": "querer",
+   "start": 10.038,
+   "end": 10.272
+  },
+  {
+   "text": "y",
+   "start": 10.282,
+   "end": 10.332
+  },
+  {
+   "text": "se",
+   "start": 10.343,
+   "end": 10.444
+  },
+  {
+   "text": "le",
+   "start": 10.454,
+   "end": 10.546
+  },
+  {
+   "text": "queda",
+   "start": 10.556,
+   "end": 10.739
+  },
+  {
+   "text": "atascado.",
+   "start": 10.749,
+   "end": 11.339
+  },
+  {
+   "text": "Por",
+   "start": 11.406,
+   "end": 11.584
+  },
+  {
+   "text": "eso",
+   "start": 11.595,
+   "end": 11.775
+  },
+  {
+   "text": "lleva",
+   "start": 11.787,
+   "end": 12.001
+  },
+  {
+   "text": "un",
+   "start": 12.012,
+   "end": 12.125
+  },
+  {
+   "text": "agujero",
+   "start": 12.136,
+   "end": 12.53
+  },
+  {
+   "text": "arriba:",
+   "start": 12.541,
+   "end": 12.902
+  },
+  {
+   "text": "para",
+   "start": 13.014,
+   "end": 13.154
+  },
+  {
+   "text": "que",
+   "start": 13.166,
+   "end": 13.278
+  },
+  {
+   "text": "pueda",
+   "start": 13.29,
+   "end": 13.503
+  },
+  {
+   "text": "seguir",
+   "start": 13.515,
+   "end": 13.819
+  },
+  {
+   "text": "pasando",
+   "start": 13.83,
+   "end": 14.202
+  },
+  {
+   "text": "algo",
+   "start": 14.213,
+   "end": 14.382
+  },
+  {
+   "text": "de",
+   "start": 14.393,
+   "end": 14.494
+  },
+  {
+   "text": "aire.",
+   "start": 14.506,
+   "end": 14.889
+  },
+  {
+   "text": "Y",
+   "start": 15.017,
+   "end": 15.088
+  },
+  {
+   "text": "lo",
+   "start": 15.098,
+   "end": 15.19
+  },
+  {
+   "text": "dice",
+   "start": 15.2,
+   "end": 15.403
+  },
+  {
+   "text": "la",
+   "start": 15.413,
+   "end": 15.495
+  },
+  {
+   "text": "propia",
+   "start": 15.505,
+   "end": 15.759
+  },
+  {
+   "text": "marca,",
+   "start": 15.769,
+   "end": 16.064
+  },
+  {
+   "text": "BIC.",
+   "start": 16.227,
+   "end": 16.491
+  },
+  {
+   "text": "No",
+   "start": 16.636,
+   "end": 16.839
+  },
+  {
+   "text": "es",
+   "start": 16.851,
+   "end": 16.963
+  },
+  {
+   "text": "un",
+   "start": 16.975,
+   "end": 17.065
+  },
+  {
+   "text": "capricho:",
+   "start": 17.076,
+   "end": 17.538
+  },
+  {
+   "text": "hay",
+   "start": 17.654,
+   "end": 17.779
+  },
+  {
+   "text": "una",
+   "start": 17.791,
+   "end": 17.903
+  },
+  {
+   "text": "norma",
+   "start": 17.914,
+   "end": 18.151
+  },
+  {
+   "text": "internacional",
+   "start": 18.162,
+   "end": 18.737
+  },
+  {
+   "text": "de",
+   "start": 18.748,
+   "end": 18.827
+  },
+  {
+   "text": "seguridad",
+   "start": 18.838,
+   "end": 19.3
+  },
+  {
+   "text": "para",
+   "start": 19.311,
+   "end": 19.446
+  },
+  {
+   "text": "los",
+   "start": 19.457,
+   "end": 19.581
+  },
+  {
+   "text": "tapones.",
+   "start": 19.592,
+   "end": 20.178
+  },
+  {
+   "text": "O",
+   "start": 20.266,
+   "end": 20.406
+  },
+  {
+   "text": "llevan",
+   "start": 20.416,
+   "end": 20.639
+  },
+  {
+   "text": "agujero,",
+   "start": 20.649,
+   "end": 21.086
+  },
+  {
+   "text": "o",
+   "start": 21.201,
+   "end": 21.231
+  },
+  {
+   "text": "son",
+   "start": 21.241,
+   "end": 21.414
+  },
+  {
+   "text": "tan",
+   "start": 21.424,
+   "end": 21.556
+  },
+  {
+   "text": "grandes",
+   "start": 21.566,
+   "end": 21.881
+  },
+  {
+   "text": "que",
+   "start": 21.892,
+   "end": 21.973
+  },
+  {
+   "text": "no",
+   "start": 21.983,
+   "end": 22.075
+  },
+  {
+   "text": "caben",
+   "start": 22.085,
+   "end": 22.349
+  },
+  {
+   "text": "por",
+   "start": 22.359,
+   "end": 22.471
+  },
+  {
+   "text": "la",
+   "start": 22.481,
+   "end": 22.542
+  },
+  {
+   "text": "garganta.",
+   "start": 22.552,
+   "end": 23.121
+  },
+  {
+   "text": "¿Y",
+   "start": 23.206,
+   "end": 23.352
+  },
+  {
+   "text": "el",
+   "start": 23.363,
+   "end": 23.46
+  },
+  {
+   "text": "otro",
+   "start": 23.471,
+   "end": 23.633
+  },
+  {
+   "text": "agujerito,",
+   "start": 23.643,
+   "end": 24.225
+  },
+  {
+   "text": "el",
+   "start": 24.322,
+   "end": 24.408
+  },
+  {
+   "text": "del",
+   "start": 24.419,
+   "end": 24.516
+  },
+  {
+   "text": "lateral",
+   "start": 24.526,
+   "end": 24.839
+  },
+  {
+   "text": "del",
+   "start": 24.85,
+   "end": 24.957
+  },
+  {
+   "text": "boli?",
+   "start": 24.968,
+   "end": 25.324
+  },
+  {
+   "text": "Ese",
+   "start": 25.406,
+   "end": 25.655
+  },
+  {
+   "text": "iguala",
+   "start": 25.666,
+   "end": 25.914
+  },
+  {
+   "text": "la",
+   "start": 25.925,
+   "end": 26.022
+  },
+  {
+   "text": "presión",
+   "start": 26.032,
+   "end": 26.334
+  },
+  {
+   "text": "del",
+   "start": 26.345,
+   "end": 26.463
+  },
+  {
+   "text": "aire",
+   "start": 26.474,
+   "end": 26.7
+  },
+  {
+   "text": "para",
+   "start": 26.711,
+   "end": 26.884
+  },
+  {
+   "text": "que",
+   "start": 26.894,
+   "end": 26.981
+  },
+  {
+   "text": "la",
+   "start": 26.991,
+   "end": 27.078
+  },
+  {
+   "text": "tinta",
+   "start": 27.088,
+   "end": 27.347
+  },
+  {
+   "text": "baje",
+   "start": 27.358,
+   "end": 27.595
+  },
+  {
+   "text": "bien.",
+   "start": 27.606,
+   "end": 28.004
+  },
+  {
+   "text": "Ojo,",
+   "start": 28.076,
+   "end": 28.496
+  },
+  {
+   "text": "que",
+   "start": 28.564,
+   "end": 28.64
+  },
+  {
+   "text": "el",
+   "start": 28.652,
+   "end": 28.731
+  },
+  {
+   "text": "agujero",
+   "start": 28.742,
+   "end": 29.125
+  },
+  {
+   "text": "ayuda,",
+   "start": 29.136,
+   "end": 29.485
+  },
+  {
+   "text": "pero",
+   "start": 29.594,
+   "end": 29.742
+  },
+  {
+   "text": "no",
+   "start": 29.753,
+   "end": 29.866
+  },
+  {
+   "text": "hace",
+   "start": 29.877,
+   "end": 30.046
+  },
+  {
+   "text": "milagros.",
+   "start": 30.057,
+   "end": 30.676
+  },
+  {
+   "text": "Así",
+   "start": 30.776,
+   "end": 31.04
+  },
+  {
+   "text": "que",
+   "start": 31.051,
+   "end": 31.142
+  },
+  {
+   "text": "deja",
+   "start": 31.152,
+   "end": 31.355
+  },
+  {
+   "text": "de",
+   "start": 31.366,
+   "end": 31.427
+  },
+  {
+   "text": "morderlo.",
+   "start": 31.437,
+   "end": 31.955
+  },
+  {
+   "text": "Y",
+   "start": 32.046,
+   "end": 32.183
+  },
+  {
+   "text": "mándaselo",
+   "start": 32.194,
+   "end": 32.735
+  },
+  {
+   "text": "al",
+   "start": 32.746,
+   "end": 32.836
+  },
+  {
+   "text": "que",
+   "start": 32.848,
+   "end": 32.96
+  },
+  {
+   "text": "te",
+   "start": 32.971,
+   "end": 33.062
+  },
+  {
+   "text": "devuelve",
+   "start": 33.073,
+   "end": 33.411
+  },
+  {
+   "text": "los",
+   "start": 33.422,
+   "end": 33.58
+  },
+  {
+   "text": "bolis",
+   "start": 33.591,
+   "end": 33.85
+  },
+  {
+   "text": "mordidos.",
+   "start": 33.861,
+   "end": 34.481
+  }
+ ]
+}

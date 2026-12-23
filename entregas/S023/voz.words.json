@@ -1,0 +1,569 @@
+{
+ "words": [
+  {
+   "text": "¿Aguantas",
+   "start": 0.06,
+   "end": 0.455
+  },
+  {
+   "text": "este",
+   "start": 0.465,
+   "end": 0.652
+  },
+  {
+   "text": "vídeo",
+   "start": 0.663,
+   "end": 0.913
+  },
+  {
+   "text": "sin",
+   "start": 0.923,
+   "end": 1.069
+  },
+  {
+   "text": "bostezar?",
+   "start": 1.08,
+   "end": 1.642
+  },
+  {
+   "text": "Seguro",
+   "start": 1.696,
+   "end": 2.099
+  },
+  {
+   "text": "que",
+   "start": 2.109,
+   "end": 2.224
+  },
+  {
+   "text": "pierdes",
+   "start": 2.234,
+   "end": 2.578
+  },
+  {
+   "text": "antes",
+   "start": 2.588,
+   "end": 2.849
+  },
+  {
+   "text": "de",
+   "start": 2.859,
+   "end": 2.942
+  },
+  {
+   "text": "treinta",
+   "start": 2.953,
+   "end": 3.213
+  },
+  {
+   "text": "segundos.",
+   "start": 3.224,
+   "end": 3.786
+  },
+  {
+   "text": "Empezamos",
+   "start": 3.896,
+   "end": 4.501
+  },
+  {
+   "text": "flojito.",
+   "start": 4.513,
+   "end": 5.054
+  },
+  {
+   "text": "Mira",
+   "start": 5.176,
+   "end": 5.51
+  },
+  {
+   "text": "esta",
+   "start": 5.522,
+   "end": 5.714
+  },
+  {
+   "text": "gallina.",
+   "start": 5.726,
+   "end": 6.315
+  },
+  {
+   "text": "¿Nada",
+   "start": 6.386,
+   "end": 6.664
+  },
+  {
+   "text": "todavía?",
+   "start": 6.675,
+   "end": 7.17
+  },
+  {
+   "text": "Pues",
+   "start": 7.266,
+   "end": 7.527
+  },
+  {
+   "text": "ahora,",
+   "start": 7.539,
+   "end": 7.863
+  },
+  {
+   "text": "un",
+   "start": 7.984,
+   "end": 8.116
+  },
+  {
+   "text": "perro.",
+   "start": 8.128,
+   "end": 8.572
+  },
+  {
+   "text": "Los",
+   "start": 8.656,
+   "end": 8.887
+  },
+  {
+   "text": "bostezos",
+   "start": 8.899,
+   "end": 9.379
+  },
+  {
+   "text": "se",
+   "start": 9.391,
+   "end": 9.499
+  },
+  {
+   "text": "pegan.",
+   "start": 9.512,
+   "end": 10.028
+  },
+  {
+   "text": "Según",
+   "start": 10.126,
+   "end": 10.453
+  },
+  {
+   "text": "el",
+   "start": 10.463,
+   "end": 10.534
+  },
+  {
+   "text": "estudio,",
+   "start": 10.544,
+   "end": 10.94
+  },
+  {
+   "text": "les",
+   "start": 11.064,
+   "end": 11.197
+  },
+  {
+   "text": "pasa",
+   "start": 11.207,
+   "end": 11.43
+  },
+  {
+   "text": "a",
+   "start": 11.44,
+   "end": 11.481
+  },
+  {
+   "text": "entre",
+   "start": 11.491,
+   "end": 11.674
+  },
+  {
+   "text": "cuatro",
+   "start": 11.684,
+   "end": 11.959
+  },
+  {
+   "text": "y",
+   "start": 11.969,
+   "end": 12.02
+  },
+  {
+   "text": "siete",
+   "start": 12.03,
+   "end": 12.274
+  },
+  {
+   "text": "de",
+   "start": 12.284,
+   "end": 12.365
+  },
+  {
+   "text": "cada",
+   "start": 12.375,
+   "end": 12.558
+  },
+  {
+   "text": "diez",
+   "start": 12.568,
+   "end": 12.751
+  },
+  {
+   "text": "personas.",
+   "start": 12.762,
+   "end": 13.361
+  },
+  {
+   "text": "Y",
+   "start": 13.466,
+   "end": 13.61
+  },
+  {
+   "text": "hasta",
+   "start": 13.622,
+   "end": 13.847
+  },
+  {
+   "text": "se",
+   "start": 13.858,
+   "end": 13.971
+  },
+  {
+   "text": "le",
+   "start": 13.982,
+   "end": 14.095
+  },
+  {
+   "text": "pega",
+   "start": 14.106,
+   "end": 14.342
+  },
+  {
+   "text": "a",
+   "start": 14.354,
+   "end": 14.399
+  },
+  {
+   "text": "tu",
+   "start": 14.41,
+   "end": 14.511
+  },
+  {
+   "text": "perro.",
+   "start": 14.523,
+   "end": 14.984
+  },
+  {
+   "text": "En",
+   "start": 15.046,
+   "end": 15.226
+  },
+  {
+   "text": "una",
+   "start": 15.236,
+   "end": 15.379
+  },
+  {
+   "text": "prueba,",
+   "start": 15.389,
+   "end": 15.673
+  },
+  {
+   "text": "veintiuno",
+   "start": 15.837,
+   "end": 16.234
+  },
+  {
+   "text": "de",
+   "start": 16.244,
+   "end": 16.315
+  },
+  {
+   "text": "veintinueve",
+   "start": 16.325,
+   "end": 16.732
+  },
+  {
+   "text": "bostezaron",
+   "start": 16.742,
+   "end": 17.209
+  },
+  {
+   "text": "al",
+   "start": 17.22,
+   "end": 17.311
+  },
+  {
+   "text": "ver",
+   "start": 17.321,
+   "end": 17.463
+  },
+  {
+   "text": "bostezar",
+   "start": 17.474,
+   "end": 17.85
+  },
+  {
+   "text": "a",
+   "start": 17.86,
+   "end": 17.89
+  },
+  {
+   "text": "una",
+   "start": 17.901,
+   "end": 18.043
+  },
+  {
+   "text": "persona.",
+   "start": 18.053,
+   "end": 18.561
+  },
+  {
+   "text": "¿Por",
+   "start": 18.646,
+   "end": 18.828
+  },
+  {
+   "text": "qué?",
+   "start": 18.839,
+   "end": 19.108
+  },
+  {
+   "text": "Nadie",
+   "start": 19.226,
+   "end": 19.599
+  },
+  {
+   "text": "lo",
+   "start": 19.611,
+   "end": 19.719
+  },
+  {
+   "text": "sabe",
+   "start": 19.731,
+   "end": 19.971
+  },
+  {
+   "text": "seguro.",
+   "start": 19.983,
+   "end": 20.536
+  },
+  {
+   "text": "Una",
+   "start": 20.616,
+   "end": 20.839
+  },
+  {
+   "text": "teoría",
+   "start": 20.849,
+   "end": 21.144
+  },
+  {
+   "text": "dice",
+   "start": 21.154,
+   "end": 21.378
+  },
+  {
+   "text": "que",
+   "start": 21.388,
+   "end": 21.489
+  },
+  {
+   "text": "es",
+   "start": 21.499,
+   "end": 21.601
+  },
+  {
+   "text": "por",
+   "start": 21.611,
+   "end": 21.723
+  },
+  {
+   "text": "empatía.",
+   "start": 21.733,
+   "end": 22.262
+  },
+  {
+   "text": "Así",
+   "start": 22.346,
+   "end": 22.645
+  },
+  {
+   "text": "que,",
+   "start": 22.656,
+   "end": 22.892
+  },
+  {
+   "text": "si",
+   "start": 22.991,
+   "end": 23.115
+  },
+  {
+   "text": "has",
+   "start": 23.126,
+   "end": 23.228
+  },
+  {
+   "text": "caído,",
+   "start": 23.239,
+   "end": 23.599
+  },
+  {
+   "text": "igual",
+   "start": 23.697,
+   "end": 23.911
+  },
+  {
+   "text": "es",
+   "start": 23.922,
+   "end": 24.035
+  },
+  {
+   "text": "que",
+   "start": 24.046,
+   "end": 24.159
+  },
+  {
+   "text": "eres",
+   "start": 24.17,
+   "end": 24.373
+  },
+  {
+   "text": "buena",
+   "start": 24.384,
+   "end": 24.609
+  },
+  {
+   "text": "gente.",
+   "start": 24.621,
+   "end": 25.082
+  },
+  {
+   "text": "Último",
+   "start": 25.184,
+   "end": 25.557
+  },
+  {
+   "text": "intento.",
+   "start": 25.569,
+   "end": 26.086
+  },
+  {
+   "text": "Abre",
+   "start": 26.226,
+   "end": 26.487
+  },
+  {
+   "text": "la",
+   "start": 26.499,
+   "end": 26.595
+  },
+  {
+   "text": "boca.",
+   "start": 26.607,
+   "end": 27.063
+  },
+  {
+   "text": "Despacito.",
+   "start": 27.146,
+   "end": 27.87
+  },
+  {
+   "text": "Y",
+   "start": 27.996,
+   "end": 28.135
+  },
+  {
+   "text": "coge",
+   "start": 28.147,
+   "end": 28.46
+  },
+  {
+   "text": "aire.",
+   "start": 28.472,
+   "end": 28.844
+  },
+  {
+   "text": "¿Has",
+   "start": 28.956,
+   "end": 29.135
+  },
+  {
+   "text": "bostezado?",
+   "start": 29.146,
+   "end": 29.727
+  },
+  {
+   "text": "Pues",
+   "start": 29.836,
+   "end": 30.087
+  },
+  {
+   "text": "has",
+   "start": 30.1,
+   "end": 30.232
+  },
+  {
+   "text": "perdido.",
+   "start": 30.244,
+   "end": 30.809
+  },
+  {
+   "text": "Escribe",
+   "start": 30.896,
+   "end": 31.399
+  },
+  {
+   "text": "«he",
+   "start": 31.524,
+   "end": 31.554
+  },
+  {
+   "text": "caído»",
+   "start": 31.564,
+   "end": 31.95
+  },
+  {
+   "text": "en",
+   "start": 32.055,
+   "end": 32.136
+  },
+  {
+   "text": "comentarios.",
+   "start": 32.146,
+   "end": 32.847
+  },
+  {
+   "text": "Y",
+   "start": 32.966,
+   "end": 33.109
+  },
+  {
+   "text": "mándaselo",
+   "start": 33.12,
+   "end": 33.65
+  },
+  {
+   "text": "a",
+   "start": 33.661,
+   "end": 33.695
+  },
+  {
+   "text": "alguien",
+   "start": 33.706,
+   "end": 33.976
+  },
+  {
+   "text": "que",
+   "start": 33.988,
+   "end": 34.066
+  },
+  {
+   "text": "esté",
+   "start": 34.078,
+   "end": 34.28
+  },
+  {
+   "text": "en",
+   "start": 34.292,
+   "end": 34.393
+  },
+  {
+   "text": "clase.",
+   "start": 34.404,
+   "end": 34.911
+  }
+ ]
+}

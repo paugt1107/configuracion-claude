@@ -1,0 +1,684 @@
+{
+ "words": [
+  {
+   "text": "¿Sabes",
+   "start": 0.06,
+   "end": 0.376
+  },
+  {
+   "text": "que",
+   "start": 0.386,
+   "end": 0.459
+  },
+  {
+   "text": "han",
+   "start": 0.47,
+   "end": 0.553
+  },
+  {
+   "text": "encontrado",
+   "start": 0.563,
+   "end": 1.022
+  },
+  {
+   "text": "un",
+   "start": 1.032,
+   "end": 1.115
+  },
+  {
+   "text": "mono",
+   "start": 1.126,
+   "end": 1.313
+  },
+  {
+   "text": "con",
+   "start": 1.324,
+   "end": 1.438
+  },
+  {
+   "text": "los",
+   "start": 1.449,
+   "end": 1.563
+  },
+  {
+   "text": "labios",
+   "start": 1.574,
+   "end": 1.824
+  },
+  {
+   "text": "naranjas?",
+   "start": 1.834,
+   "end": 2.417
+  },
+  {
+   "text": "Pasó",
+   "start": 2.49,
+   "end": 2.792
+  },
+  {
+   "text": "en",
+   "start": 2.802,
+   "end": 2.886
+  },
+  {
+   "text": "dos",
+   "start": 2.896,
+   "end": 3.042
+  },
+  {
+   "text": "mil",
+   "start": 3.052,
+   "end": 3.177
+  },
+  {
+   "text": "veintiséis.",
+   "start": 3.188,
+   "end": 3.813
+  },
+  {
+   "text": "Míralo",
+   "start": 3.906,
+   "end": 4.322
+  },
+  {
+   "text": "antes",
+   "start": 4.333,
+   "end": 4.614
+  },
+  {
+   "text": "de",
+   "start": 4.625,
+   "end": 4.708
+  },
+  {
+   "text": "que",
+   "start": 4.718,
+   "end": 4.802
+  },
+  {
+   "text": "acabe",
+   "start": 4.812,
+   "end": 5.062
+  },
+  {
+   "text": "el",
+   "start": 5.072,
+   "end": 5.145
+  },
+  {
+   "text": "año.",
+   "start": 5.156,
+   "end": 5.531
+  },
+  {
+   "text": "Uno.",
+   "start": 5.596,
+   "end": 5.965
+  },
+  {
+   "text": "Cuatro",
+   "start": 6.086,
+   "end": 6.385
+  },
+  {
+   "text": "astronautas",
+   "start": 6.395,
+   "end": 6.923
+  },
+  {
+   "text": "llegaron",
+   "start": 6.934,
+   "end": 7.218
+  },
+  {
+   "text": "más",
+   "start": 7.228,
+   "end": 7.381
+  },
+  {
+   "text": "lejos",
+   "start": 7.391,
+   "end": 7.686
+  },
+  {
+   "text": "que",
+   "start": 7.696,
+   "end": 7.777
+  },
+  {
+   "text": "nadie",
+   "start": 7.787,
+   "end": 7.991
+  },
+  {
+   "text": "en",
+   "start": 8.001,
+   "end": 8.062
+  },
+  {
+   "text": "la",
+   "start": 8.072,
+   "end": 8.133
+  },
+  {
+   "text": "historia:",
+   "start": 8.143,
+   "end": 8.539
+  },
+  {
+   "text": "a",
+   "start": 8.624,
+   "end": 8.684
+  },
+  {
+   "text": "más",
+   "start": 8.694,
+   "end": 8.836
+  },
+  {
+   "text": "de",
+   "start": 8.847,
+   "end": 8.918
+  },
+  {
+   "text": "cuatrocientos",
+   "start": 8.928,
+   "end": 9.456
+  },
+  {
+   "text": "mil",
+   "start": 9.466,
+   "end": 9.599
+  },
+  {
+   "text": "kilómetros",
+   "start": 9.609,
+   "end": 10.025
+  },
+  {
+   "text": "de",
+   "start": 10.036,
+   "end": 10.076
+  },
+  {
+   "text": "la",
+   "start": 10.086,
+   "end": 10.168
+  },
+  {
+   "text": "Tierra.",
+   "start": 10.178,
+   "end": 10.605
+  },
+  {
+   "text": "Dieron",
+   "start": 10.676,
+   "end": 10.996
+  },
+  {
+   "text": "la",
+   "start": 11.007,
+   "end": 11.097
+  },
+  {
+   "text": "vuelta",
+   "start": 11.109,
+   "end": 11.39
+  },
+  {
+   "text": "a",
+   "start": 11.401,
+   "end": 11.424
+  },
+  {
+   "text": "la",
+   "start": 11.435,
+   "end": 11.525
+  },
+  {
+   "text": "Luna",
+   "start": 11.537,
+   "end": 11.773
+  },
+  {
+   "text": "y",
+   "start": 11.784,
+   "end": 11.829
+  },
+  {
+   "text": "vieron",
+   "start": 11.841,
+   "end": 12.088
+  },
+  {
+   "text": "la",
+   "start": 12.1,
+   "end": 12.19
+  },
+  {
+   "text": "cara",
+   "start": 12.201,
+   "end": 12.449
+  },
+  {
+   "text": "que",
+   "start": 12.46,
+   "end": 12.573
+  },
+  {
+   "text": "desde",
+   "start": 12.584,
+   "end": 12.787
+  },
+  {
+   "text": "aquí",
+   "start": 12.798,
+   "end": 12.967
+  },
+  {
+   "text": "no",
+   "start": 12.978,
+   "end": 13.113
+  },
+  {
+   "text": "se",
+   "start": 13.124,
+   "end": 13.237
+  },
+  {
+   "text": "ve.",
+   "start": 13.248,
+   "end": 13.552
+  },
+  {
+   "text": "Dos.",
+   "start": 13.606,
+   "end": 14.147
+  },
+  {
+   "text": "En",
+   "start": 14.266,
+   "end": 14.435
+  },
+  {
+   "text": "el",
+   "start": 14.445,
+   "end": 14.526
+  },
+  {
+   "text": "Congo,",
+   "start": 14.537,
+   "end": 14.831
+  },
+  {
+   "text": "los",
+   "start": 14.965,
+   "end": 15.087
+  },
+  {
+   "text": "científicos",
+   "start": 15.097,
+   "end": 15.595
+  },
+  {
+   "text": "describieron",
+   "start": 15.605,
+   "end": 16.052
+  },
+  {
+   "text": "un",
+   "start": 16.062,
+   "end": 16.154
+  },
+  {
+   "text": "mono",
+   "start": 16.164,
+   "end": 16.337
+  },
+  {
+   "text": "nuevo.",
+   "start": 16.347,
+   "end": 16.733
+  },
+  {
+   "text": "Negro,",
+   "start": 16.806,
+   "end": 17.241
+  },
+  {
+   "text": "y",
+   "start": 17.358,
+   "end": 17.391
+  },
+  {
+   "text": "con",
+   "start": 17.403,
+   "end": 17.549
+  },
+  {
+   "text": "los",
+   "start": 17.56,
+   "end": 17.684
+  },
+  {
+   "text": "labios",
+   "start": 17.696,
+   "end": 17.977
+  },
+  {
+   "text": "naranjas.",
+   "start": 17.988,
+   "end": 18.675
+  },
+  {
+   "text": "Eso",
+   "start": 18.756,
+   "end": 19.016
+  },
+  {
+   "text": "sí,",
+   "start": 19.026,
+   "end": 19.229
+  },
+  {
+   "text": "la",
+   "start": 19.353,
+   "end": 19.424
+  },
+  {
+   "text": "gente",
+   "start": 19.434,
+   "end": 19.678
+  },
+  {
+   "text": "de",
+   "start": 19.688,
+   "end": 19.759
+  },
+  {
+   "text": "allí",
+   "start": 19.77,
+   "end": 19.932
+  },
+  {
+   "text": "ya",
+   "start": 19.942,
+   "end": 20.034
+  },
+  {
+   "text": "lo",
+   "start": 20.044,
+   "end": 20.115
+  },
+  {
+   "text": "conocía.",
+   "start": 20.125,
+   "end": 20.654
+  },
+  {
+   "text": "Lo",
+   "start": 20.736,
+   "end": 20.922
+  },
+  {
+   "text": "llaman",
+   "start": 20.934,
+   "end": 21.211
+  },
+  {
+   "text": "likweli.",
+   "start": 21.223,
+   "end": 21.824
+  },
+  {
+   "text": "Y",
+   "start": 21.896,
+   "end": 22.025
+  },
+  {
+   "text": "tres.",
+   "start": 22.037,
+   "end": 22.482
+  },
+  {
+   "text": "En",
+   "start": 22.596,
+   "end": 22.78
+  },
+  {
+   "text": "una",
+   "start": 22.791,
+   "end": 22.913
+  },
+  {
+   "text": "cueva",
+   "start": 22.923,
+   "end": 23.126
+  },
+  {
+   "text": "de",
+   "start": 23.136,
+   "end": 23.217
+  },
+  {
+   "text": "Indonesia",
+   "start": 23.228,
+   "end": 23.705
+  },
+  {
+   "text": "hay",
+   "start": 23.715,
+   "end": 23.837
+  },
+  {
+   "text": "una",
+   "start": 23.847,
+   "end": 23.949
+  },
+  {
+   "text": "mano",
+   "start": 23.959,
+   "end": 24.163
+  },
+  {
+   "text": "pintada",
+   "start": 24.173,
+   "end": 24.559
+  },
+  {
+   "text": "hace",
+   "start": 24.569,
+   "end": 24.752
+  },
+  {
+   "text": "al",
+   "start": 24.762,
+   "end": 24.833
+  },
+  {
+   "text": "menos",
+   "start": 24.843,
+   "end": 25.097
+  },
+  {
+   "text": "sesenta",
+   "start": 25.108,
+   "end": 25.413
+  },
+  {
+   "text": "y",
+   "start": 25.423,
+   "end": 25.474
+  },
+  {
+   "text": "siete",
+   "start": 25.484,
+   "end": 25.717
+  },
+  {
+   "text": "mil",
+   "start": 25.728,
+   "end": 25.89
+  },
+  {
+   "text": "ochocientos",
+   "start": 25.9,
+   "end": 26.388
+  },
+  {
+   "text": "años.",
+   "start": 26.398,
+   "end": 26.835
+  },
+  {
+   "text": "Es",
+   "start": 26.946,
+   "end": 27.115
+  },
+  {
+   "text": "la",
+   "start": 27.126,
+   "end": 27.216
+  },
+  {
+   "text": "pintura",
+   "start": 27.227,
+   "end": 27.588
+  },
+  {
+   "text": "en",
+   "start": 27.599,
+   "end": 27.666
+  },
+  {
+   "text": "una",
+   "start": 27.678,
+   "end": 27.813
+  },
+  {
+   "text": "cueva",
+   "start": 27.824,
+   "end": 28.049
+  },
+  {
+   "text": "más",
+   "start": 28.061,
+   "end": 28.23
+  },
+  {
+   "text": "antigua",
+   "start": 28.241,
+   "end": 28.579
+  },
+  {
+   "text": "que",
+   "start": 28.59,
+   "end": 28.68
+  },
+  {
+   "text": "conocemos.",
+   "start": 28.691,
+   "end": 29.378
+  },
+  {
+   "text": "Le",
+   "start": 29.466,
+   "end": 29.631
+  },
+  {
+   "text": "quitó",
+   "start": 29.641,
+   "end": 29.845
+  },
+  {
+   "text": "el",
+   "start": 29.855,
+   "end": 29.936
+  },
+  {
+   "text": "puesto",
+   "start": 29.946,
+   "end": 30.2
+  },
+  {
+   "text": "a",
+   "start": 30.21,
+   "end": 30.241
+  },
+  {
+   "text": "otra",
+   "start": 30.251,
+   "end": 30.424
+  },
+  {
+   "text": "mano",
+   "start": 30.434,
+   "end": 30.647
+  },
+  {
+   "text": "que",
+   "start": 30.658,
+   "end": 30.749
+  },
+  {
+   "text": "está",
+   "start": 30.759,
+   "end": 30.932
+  },
+  {
+   "text": "en",
+   "start": 30.942,
+   "end": 31.023
+  },
+  {
+   "text": "Cáceres.",
+   "start": 31.034,
+   "end": 31.582
+  },
+  {
+   "text": "¿Cuál",
+   "start": 31.656,
+   "end": 31.909
+  },
+  {
+   "text": "te",
+   "start": 31.92,
+   "end": 32.017
+  },
+  {
+   "text": "ha",
+   "start": 32.028,
+   "end": 32.06
+  },
+  {
+   "text": "volado",
+   "start": 32.071,
+   "end": 32.34
+  },
+  {
+   "text": "la",
+   "start": 32.351,
+   "end": 32.427
+  },
+  {
+   "text": "cabeza?",
+   "start": 32.437,
+   "end": 32.922
+  },
+  {
+   "text": "Dímelo",
+   "start": 32.996,
+   "end": 33.425
+  },
+  {
+   "text": "en",
+   "start": 33.437,
+   "end": 33.521
+  },
+  {
+   "text": "comentarios.",
+   "start": 33.533,
+   "end": 34.386
+  }
+ ]
+}
