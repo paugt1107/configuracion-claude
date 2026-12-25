@@ -265,7 +265,7 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
         voice.EDGE_STYLE["narracion"] = (spec["velocidad"], voice.EDGE_STYLE["narracion"][1])
     # sin suspense: el guion se narra entero de una tirada (frase a frase se perdía el hilo)
     corrida = spec.get("voz_corrida", not con_misterio)
-    frases = voice.actuar(lines, escenas) if corrida and spec.get("voz_viva", True) else None  # cada frase con su tono
+    frases = voice.actuar(lines, escenas) if corrida and spec.get("voz_viva", False) else None  # solo si el guion lo pide: al dueño le suena a dos voces distintas
     v = voice.produce(lines, work, provider=provider, styles=estilos, corrida=corrida, frases=frases)
     spans = v["lines"]
     import shutil

@@ -9,6 +9,7 @@
 - Equipo (agentes en .claude/agents): VALENTÍN radar/datos · PEDRO guiones · FERNANDA producción · TOMMY imágenes (banco EN PAUSA) · IRENE calidad/publicación.
 - Órdenes: `/canal N` (todo el ciclo) · `/guiones N` (solo guiones) · `/clip <ID> <fuente>`.
 - Mascota: DINO (pieza `dino`), no la gallina.
+- Voz: siempre la misma y de una tirada (sin tonos por frase ni segunda voz); pausas y comas recortadas.
 - Guion = `canal-youtube/guiones/SXXX.yaml` (PLANTILLA.yaml; ejemplo S006). Push → Actions produce en `entregas/SXXX/`.
 - Juego: `canal-youtube/fuentes/juego.yaml` · Fases: `canal-youtube/docs/fases.md` · Pendientes del dueño: `canal-youtube/datos/pendientes.md` (recordar en 1 línea).
 - Oficina: https://claude.ai/artifact/WpekPno864dqoiPW63BjzQ — actualizar al cerrar una tarea grande (`python3 -m clipfactory.oficina <json>` + ArtifactData set oficina/estado).
