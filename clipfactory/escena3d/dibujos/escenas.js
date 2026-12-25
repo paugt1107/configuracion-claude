@@ -2,6 +2,7 @@
 import * as D from "./piezas.js";
 const { T, C, lim, mez, suave, tramo, muelle, onda, azar, g, mv, p, c, e, r, sombra, txt, miembros, pastilla, mano, gallina, bola, estrella, rayos: rayosD, chispas, confeti, dado, moneda, persona, decimo, bolsa, bocaBolsa, ancho } = D;
 import { DECORADOS } from "./decorados.js";
+import { nuevas } from "./chica.js";
 let conDecorado = false; // con escenario detrás sobran los rayos
 const rayos = (...a) => conDecorado ? "" : rayosD(...a);
 const S = window.SPEC, svg = document.getElementById("s");
@@ -693,6 +694,7 @@ const PIEZA = {
   mecedora: (t) => g(`rotate(${onda(t, 0.7) * 6} 0 200)`, p("M-190 200 Q0 280 190 200", "none", 22, "#A9693B"), p("M-120 200 V20 M110 210 V20 M-130 20 H130 M110 20 L160 -260", "none", 26, "#A9693B")),
   noche: () => `<rect x="-1200" y="-1400" width="2400" height="2800" fill="#17133A" opacity=".45"/>`,
 };
+Object.assign(PIEZA, nuevas(PIEZA.ballena, (t) => habla(t + S0)));
 const EXTRA = {
   largo: () => [-1, 1].map((l) => g(`scale(${l} 1)`, p("M84 -330 C120 -300 132 -200 128 -90 C126 -20 112 10 84 22 C64 -10 62 -60 70 -120 C80 -190 84 -240 78 -300Z", "#E3B95C", 11) + p("M104 -250 C110 -170 106 -80 92 -16", "none", 8, "#FBE6A6"))).join(""),
   ovaladas: () => [-1, 1].map((l) => e(l * 40, -298, 34, 22, T, 7) + p(`M${l * 40 - 14} -306 l16 0`, "none", 6, "#ffffffcc")).join("") + p("M-8 -300 H8", "none", 9),

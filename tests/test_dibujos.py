@@ -20,6 +20,7 @@ def test_guiones_usan_dibujos_que_existen():
     js = Path("clipfactory/escena3d/dibujos/escenas.js").read_text(encoding="utf-8")
     hay = set(re.findall(r"^  (\w+)\(t, w, d(?:, q)?\)", js, re.M)) | set(re.findall(r"^E\.(\w+) = ", js, re.M))
     piezas, extras = (set(re.findall(r"(?:^  |, )(\w+): \((?:t|\)|k)", js.split(f"const {n} = {{")[1].split("\n};")[0], re.M)) for n in ("PIEZA", "EXTRA"))
+    piezas |= set(re.findall(r"^  (\w+): \((?:t|\))", Path("clipfactory/escena3d/dibujos/chica.js").read_text(encoding="utf-8").split("export const nuevas")[1], re.M))
     decorados = set(re.findall(r"^  (\w+): \(", Path("clipfactory/escena3d/dibujos/decorados.js").read_text(encoding="utf-8"), re.M))
     for f in Path("canal-youtube/guiones").glob("S*.yaml"):
         for e in yaml.safe_load(f.read_text(encoding="utf-8")).get("escenas") or []:
