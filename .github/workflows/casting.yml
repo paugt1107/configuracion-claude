@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       texto: {description: "ruta del .txt (una frase por línea)", required: true}
+      motores: {description: "lista JSON de modelos", default: '["qwen","vox"]'}
+      rama: {description: "rama donde guardar", default: "casting"}
 permissions:
   contents: write
 jobs:
@@ -13,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        motor: [qwen, vox]
+        motor: ${{ fromJSON(github.event.inputs.motores) }}
         voz: [abuelo-bar, abuelo-guason, narrador, vecino]
     steps:
       - uses: actions/checkout@v4
@@ -23,8 +25,8 @@ jobs:
           TEXTO: ${{ github.event.inputs.texto }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-fmt-all
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q ${{ matrix.motor == 'qwen' && 'qwen-tts' || 'voxcpm' }} faster-whisper soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q ${{ matrix.motor == 'qwen' && 'qwen-tts' || 'voxcpm torchcodec==0.7.0' }} torch==2.8.0 torchaudio==2.8.0 faster-whisper soundfile --extra-index-url https://download.pytorch.org/whl/cpu
           python3 -m clipfactory.casting "$TEXTO" ${{ matrix.motor }} ${{ matrix.voz }} out
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.motor }}-${{ matrix.voz }}", path: out}
@@ -37,6 +39,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: {path: /tmp/c, merge-multiple: true}
-      - run: |
+      - env:
+          RAMA: ${{ github.event.inputs.rama }}
+        run: |
           git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
-          git checkout -q --orphan casting && git rm -rfq . && cp /tmp/c/* . && git add -- *.wav *.json && git commit -q -m "Casting de voces" && git push -qf origin casting
+          git checkout -q --orphan "$RAMA" && git rm -rfq . && cp /tmp/c/* . && git add -- *.wav *.json && git commit -q -m "Casting de voces" && git push -qf origin "$RAMA"
