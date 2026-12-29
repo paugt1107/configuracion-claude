@@ -53,3 +53,4 @@ Reglas: solo lecciones con evidencia o error real; marca "hipótesis" lo no prob
 - 29-dic-2026 · S027 v2 (DGT): al dueño no le gustó la v1 (preguntas con entonación rara, gancho flojo, coches/policía de juguete, poca noticia). Regla: narrar en AFIRMACIONES (0-1 preguntas), historia seguida, y mezclar foto real a pantalla completa + 3D solo para pantallas/objetos. Música en local: rama `musica` (candidatas.yml accion=musica).
 
 - 2026-12-29 · Presentador elegido: NACHO «abuelo del bar». Canal hacia NOTICIAS diarias explicadas por él. TikTok retiró un vídeo (parece el de la DGT) a los pocos minutos: evitar webs oficiales imitadas, descargas falsas y encapuchados.
+- 2026-12-29 · La voz NO tiene que ir acorde con el personaje: atractiva, rápida, fluida y con mucha entonación. Nada de voces lentas ni de viejo.

@@ -13,12 +13,17 @@ from pathlib import Path
 from clipfactory.voz_humana import dicho, limpia, parecido
 
 ACENTO = "Native speaker of Castilian Spanish from Madrid, Spain (European Spanish, never Latin American). "
-NATURAL = " Sounds like a real person chatting with a friend: spontaneous, lively and varied intonation, flowing sentences without long pauses, never like an announcer reading a text."
+NATURAL = (
+    " Fast, fluid pace with no dead pauses. Very expressive and varied intonation: the pitch rises and falls a lot, key words are punched, "
+    "jokes are told with a smile. Sounds like a real human talking to a friend, spontaneous, never robotic, never monotone, never like reading aloud."
+)
+# la voz NO imita al personaje: tiene que enganchar (petición del dueño)
 VOCES = {
-    "abuelo-bar": "Man of about 68, warm, slightly raspy low voice, friendly and mischievous, telling a juicy story at the bar with a smile.",
-    "abuelo-guason": "Man of about 62, bright and expressive voice, witty and cheeky, very animated, amused by what he is telling, quick pace.",
-    "narrador": "Man of about 55, deep, rich and velvety voice, calm and trustworthy storyteller who keeps you hooked, medium pace.",
-    "vecino": "Man of about 50, natural medium-pitched everyday voice, close and down to earth, a bit indignant and funny, conversational pace.",
+    "creador": "Man of 30, bright, magnetic and energetic voice of a viral storyteller who hooks you from the first second.",
+    "colega": "Man of 27, warm, cheeky and funny voice, telling incredible gossip to his best friend, half laughing.",
+    "chica": "Woman of 28, clear, attractive and lively voice, charismatic, playful and full of energy.",
+    "intriga": "Man of 35, deep, attractive and gripping voice, full of intrigue and tension, quick and confident.",
+    "presentador": "Man of 40, charismatic prime-time host, warm resonant voice, dynamic, witty and surprising.",
 }
 MOTORES = ["qwen", "vox"]
 
@@ -70,6 +75,17 @@ def grabador(motor: str, voz: str):
     return graba
 
 
+def melodia(ruta: str) -> float:
+    """Cuánto sube y baja la voz, en semitonos (desviación típica): más alto = menos plana."""
+    import librosa
+    import numpy as np
+
+    y, sr = librosa.load(ruta, sr=16000)
+    f0, _, _ = librosa.pyin(y, fmin=65, fmax=500, sr=sr, hop_length=512)
+    f = f0[np.isfinite(f0)]
+    return float(np.std(12 * np.log2(f / np.median(f)))) if len(f) else 0.0
+
+
 def main(texto: str, motor: str, voz: str, salida: str, minutos: float = 38) -> None:
     import soundfile as sf
     from faster_whisper import WhisperModel
@@ -91,22 +107,32 @@ def main(texto: str, motor: str, voz: str, salida: str, minutos: float = 38) -> 
         seg, _ = w.transcribe(tmp, language="es", word_timestamps=True)
         oidas = [{"w": q.word, "a": q.start, "b": q.end} for s in seg for q in s.words]
         tarda = time.time() - t0
-        nota = parecido(" ".join(lineas), "".join(q["w"] for q in oidas))
+        entiende, st, ritmo = parecido(" ".join(lineas), "".join(q["w"] for q in oidas)), melodia(tmp), len(limpia(guion)) * sr / len(y)
+        nota = entiende + 0.03 * min(st, 5) + 0.01 * min(ritmo, 17)
         print(
             motor,
             voz,
             toma,
-            round(nota, 3),
-            f"{len(y) / sr:.1f}s",
-            f"{len(limpia(guion)) * sr / len(y):.1f} letras/s",
-            f"tardó {tarda:.0f}s",
+            f"entiende {entiende:.3f} · {st:.1f} semitonos · {len(y) / sr:.1f}s · {ritmo:.1f} letras/s · tardó {tarda:.0f}s",
             flush=True,
         )
         if nota > mejor:
             mejor, nom = nota, f"{motor}-{voz}"
             sf.write(out / f"{nom}.wav", y, sr)
             (out / f"{nom}.json").write_text(
-                json.dumps({"nota": nota, "archivo": f"{nom}.wav", "oidas": oidas, "dur": len(y) / sr, "texto": guion}, ensure_ascii=False),
+                json.dumps(
+                    {
+                        "nota": nota,
+                        "entiende": entiende,
+                        "semitonos": st,
+                        "ritmo": ritmo,
+                        "archivo": f"{nom}.wav",
+                        "oidas": oidas,
+                        "dur": len(y) / sr,
+                        "texto": guion,
+                    },
+                    ensure_ascii=False,
+                ),
                 encoding="utf-8",
             )
 

@@ -1,5 +1,5 @@
 name: Fernanda · Casting de voces
-# El mismo guion con 8 voces inventadas (Qwen3-TTS y VoxCPM2, Apache 2.0) para que el dueño elija. Resultado: rama `casting`.
+# El mismo guion con 10 voces inventadas (Qwen3-TTS y VoxCPM2, Apache 2.0) para que el dueño elija. Resultado: rama `casting`.
 on:
   workflow_dispatch:
     inputs:
@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       matrix:
         motor: ${{ fromJSON(github.event.inputs.motores) }}
-        voz: [abuelo-bar, abuelo-guason, narrador, vecino]
+        voz: [creador, colega, chica, intriga, presentador]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-fmt-all
           pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q ${{ matrix.motor == 'qwen' && 'qwen-tts' || 'voxcpm torchcodec==0.7.0' }} torch==2.8.0 torchaudio==2.8.0 faster-whisper soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q ${{ matrix.motor == 'qwen' && 'qwen-tts' || 'voxcpm torchcodec==0.7.0' }} torch==2.8.0 torchaudio==2.8.0 faster-whisper soundfile librosa --extra-index-url https://download.pytorch.org/whl/cpu
           python3 -m clipfactory.casting "$TEXTO" ${{ matrix.motor }} ${{ matrix.voz }} out
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.motor }}-${{ matrix.voz }}", path: out}
