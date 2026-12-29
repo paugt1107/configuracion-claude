@@ -16,5 +16,77 @@
   "credito": "Defense.gov News Photo 060620-A-3715G-005.jpg — Sgt. Jim Greenhill, U.S. Army — Public domain — https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_060620-A-3715G-005.jpg",
   "mime": "image/jpeg",
   "w": 3008
+ },
+ "hacker": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Anonymous_Hacker.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Anonymous Hacker.png — בר — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Anonymous_Hacker.png",
+  "mime": "image/png",
+  "w": 1024
+ },
+ "mascara": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Annonymos_hacker_mask_hooded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Annonymos hacker mask hooded.png — matankic — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Annonymos_hacker_mask_hooded.png",
+  "mime": "image/png",
+  "w": 1024
+ },
+ "servidores": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/CERN_Computer_Center_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "CERN Computer Center 03.jpg — SimonWaldherr — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_03.jpg",
+  "mime": "image/jpeg",
+  "w": 5579
+ },
+ "servidores-2": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "A view of the server room at The National Archives.jpg — The National Archives (UK) — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg",
+  "mime": "image/jpeg",
+  "w": 3600
+ },
+ "coches-fila": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Budget_cars_for_new_driver_uae.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Budget cars for new driver uae.webp — Menonsarath2424 — CC0 — https://commons.wikimedia.org/wiki/File:Budget_cars_for_new_driver_uae.webp",
+  "mime": "image/webp",
+  "w": 1200
+ },
+ "campa-noche": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Car_dealership.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Car dealership.webp — Wikideas1 — CC0 — https://commons.wikimedia.org/wiki/File:Car_dealership.webp",
+  "mime": "image/webp",
+  "w": 3992
+ },
+ "coches-aereo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/500px_photo_%2849820358%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "500px photo (49820358).jpeg — Fm Cx — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:500px_photo_(49820358).jpeg",
+  "mime": "image/jpeg",
+  "w": 2048
+ },
+ "radar-noche": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kiiruskaamera_Eestis_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Kiiruskaamera Eestis 2012.jpg — Annisi — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Kiiruskaamera_Eestis_2012.jpg",
+  "mime": "image/jpeg",
+  "w": 1743
+ },
+ "radar": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Zellweger_Radarkasten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Zellweger Radarkasten.jpg — BBCLCD — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Zellweger_Radarkasten.jpg",
+  "mime": "image/jpeg",
+  "w": 1781
+ },
+ "carpetas": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Archived_files_of_research_materials_from_the_creation_of_the_Dictionary_of_Old_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Archived files of research materials from the creation of the Dictionary of Old English.jpg — Alarichall — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Archived_files_of_research_materials_from_the_creation_of_the_Dictionary_of_Old_English.jpg",
+  "mime": "image/jpeg",
+  "w": 3648
+ },
+ "archivador": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Card_Filing_Cabinet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Card Filing Cabinet.jpg — Watty62 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Card_Filing_Cabinet.jpg",
+  "mime": "image/jpeg",
+  "w": 4032
+ },
+ "atasco": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Radar_Moratalaz_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Radar Moratalaz - panoramio.jpg — frankblacknoir — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Radar_Moratalaz_-_panoramio.jpg",
+  "mime": "image/jpeg",
+  "w": 2304
  }
 }
