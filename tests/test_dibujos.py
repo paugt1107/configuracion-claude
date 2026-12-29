@@ -22,6 +22,7 @@ def test_guiones_usan_dibujos_que_existen():
     piezas, extras = (set(re.findall(r"(?:^  |, )(\w+): \((?:t|\)|k)", js.split(f"const {n} = {{")[1].split("\n};")[0], re.M)) for n in ("PIEZA", "EXTRA"))
     piezas |= set(re.findall(r"^  (\w+): \((?:t|\))", Path("clipfactory/escena3d/dibujos/chica.js").read_text(encoding="utf-8").split("export const nuevas")[1], re.M))
     decorados = set(re.findall(r"^  (\w+): \(", Path("clipfactory/escena3d/dibujos/decorados.js").read_text(encoding="utf-8"), re.M))
+    cine = set(re.findall(r"^  (\w+)\(\) \{ const E = escena", Path("clipfactory/escena3d/dibujos/cine.js").read_text(encoding="utf-8"), re.M))
     for f in Path("canal-youtube/guiones").glob("S*.yaml"):
         for e in yaml.safe_load(f.read_text(encoding="utf-8")).get("escenas") or []:
             t = e.get("tarjeta") or {}
@@ -29,7 +30,7 @@ def test_guiones_usan_dibujos_que_existen():
                 continue
             planos = t.get("planos") or [{"dibujo": t.get("escena")}]
             for p in planos:
-                assert p.get("foto") or p.get("video") or p["dibujo"] in hay, f"{f.name}: falta el dibujo {p}"
+                assert p.get("foto") or p.get("video") or p.get("cine") in cine or p.get("dibujo") in hay, f"{f.name}: falta el dibujo {p}"
                 assert p.get("fondo", "noche") in decorados, f"{f.name}: falta el fondo {p['fondo']}"
                 for z in p.get("piezas") or []:
                     assert z["p"] in piezas and set(z.get("con") or []) <= extras, f"{f.name}: falta la pieza {z}"

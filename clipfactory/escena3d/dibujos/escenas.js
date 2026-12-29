@@ -6,6 +6,8 @@ import { nuevas } from "./chica.js";
 let conDecorado = false; // con escenario detrás sobran los rayos
 const rayos = (...a) => conDecorado ? "" : rayosD(...a);
 const S = window.SPEC, svg = document.getElementById("s");
+// decorados 3D realistas (cine.js): solo se cargan si el guion los pide
+const CINE = (S.portada && S.portada.cine) || (S.escenas || []).some((e) => (e.planos || []).some((q) => q.cine)) ? await import("./cine.js") : null;
 const limpio = (s) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
 const todas = S.escenas.flatMap((x) => x.palabras);
 const habla = (t) => { const w = todas.find((q) => t >= q.a && t <= q.b); return w ? 0.25 + 0.75 * Math.abs(Math.sin((t - w.a) * 15 + 0.6)) : 0; };
@@ -863,7 +865,8 @@ function titular(t) {
 function pinta(s, t) {
   const pl = s.planos ? plano(s, t) : null, nom = pl ? pl.q.dibujo : s.escena, ini = pl ? pl.ini : s.ini, fin = pl ? pl.fin : s.fin, l = t - ini, osc = OSCUROS.includes(nom), f = fondoDe(nom);
   S0 = ini; let m = ""; const deco = DECORADOS[(pl && pl.q.fondo) || DECO[nom]]; conDecorado = !!deco;
-  if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l); }
+  if (pl && pl.q.cine) { CINE.pintaCine(lz, pl.q, l + (s === S.escenas[0] && !pl.i ? 0.4 : 0), fin - ini, cuando({ ...s, ini, fin })); m = capa(pl.q, l); }
+  else if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l); }
   else {
     if (!deco) for (let i = 0; i < 15; i++) { const x = azar(i + 31) * 1080 + onda(t, 0.12, i) * 40, y = (azar(i + 77) * 1920 + t * 16) % 2000 - 40; m += `<circle cx="${x}" cy="${y}" r="${14 + azar(i) * 46}" fill="#fff" opacity="${osc ? 0.05 : 0.3}"/>`; }
     const pri = s === S.escenas[0] && (!pl || pl.i === 0) && S.arranque ? ADEL : 0, z = pri ? 1 + 0.1 * Math.exp(-t * 8) : pl ? 1 + 0.06 * Math.exp(-l * 13) : 1, cu = cuando({ ...s, ini, fin });
@@ -905,13 +908,13 @@ function portadaFoto(q) {
 }
 function portada(q) {
   if (q.foto) return portadaFoto(q);
-  let o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](q); if (!q.texto) return o; const L = q.texto.split("|");
+  let o = ""; if (q.cine) { CINE.pintaCine(lz, q, q.l ?? 1.5, q.d ?? 3, () => q.a ?? 0.3); o = capa(q, 3); } else o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](q); if (!q.texto) return o; const L = q.texto.split("|");
   L.forEach((s, i) => { const tam = Math.min(170, 170 * 940 / ancho(s, 170)), w = ancho(s, tam); o += g(mv(540, 1520 + i * 190, 1, -2), i === L.length - 1 ? r(-w / 2 - 36, -tam * 0.86, w + 72, tam * 1.18, 40, C.coral) : "", `<g stroke="${i === L.length - 1 ? "none" : "#fff"}" stroke-width="26" stroke-linejoin="round" paint-order="stroke">${txt(s, 0, 0, tam, i === L.length - 1 ? "#fff" : T)}</g>`); });
   return o;
 }
 window.frame = (t) => {
   if (S.portada) { svg.innerHTML = portada(S.portada); return; }
-  const i = Math.max(0, S.escenas.findLastIndex((q) => t >= q.ini)), s = S.escenas[i], TR = 0.36, pl = s.planos ? plano(s, t) : null, claro = pl ? !!pl.q.foto || OSCUROS.includes(pl.q.dibujo) : OSCUROS.includes(s.escena), k = i && !pl ? suave((t - s.ini) / TR) : 1; let h;
+  const i = Math.max(0, S.escenas.findLastIndex((q) => t >= q.ini)), s = S.escenas[i], TR = 0.36, pl = s.planos ? plano(s, t) : null, claro = pl ? !!pl.q.foto || !!pl.q.cine || OSCUROS.includes(pl.q.dibujo) : OSCUROS.includes(s.escena), k = i && !pl ? suave((t - s.ini) / TR) : 1; let h;
   if (k < 1) { // la escena nueva se abre como un círculo sobre la anterior
     const R = 1250 * k; h = pinta(S.escenas[i - 1], t) + `<clipPath id="tr"><circle cx="540" cy="820" r="${R}"/></clipPath><g clip-path="url(#tr)">${pinta(s, t)}</g>` + c(540, 820, R, "none", 16);
   } else h = pinta(s, t);

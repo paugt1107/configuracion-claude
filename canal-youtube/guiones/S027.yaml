@@ -1,0 +1,54 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +14%
+id: S027
+arranque: HAN ATACADO|LA DGT
+titulos:
+- ¿Han robado tus datos de la DGT? Esto es lo que se sabe
+- Ciberataque a la DGT explicado en 45 segundos
+- La DGT, atacada - qué ha pasado y qué tienes que hacer
+hashtags: ['#dgt', '#ciberataque', '#trafico', '#sabiasque']
+comentario: ¿Te ha pillado con algún trámite a medias? 👇
+escenas:
+- texto: ¿Han robado tus datos de la DGT? Míralo antes de abrir ese mensaje de multa.
+  tarjeta: {kind: dibujo, clave: [datos, dgt, multa], planos: [{cine: asalto}, {cine: sms, en: abrir}]}
+- texto: Tráfico guarda en un archivo gigante tu coche, tu carné y tus multas.
+  tarjeta: {kind: dibujo, clave: [coche, carne, multas], planos: [{cine: archivo}]}
+- texto: El veintiuno de diciembre confirmó un ciberataque. Y para protegerse, cierra sus trámites por internet.
+  tarjeta: {kind: dibujo, clave: [ciberataque, cierra], planos: [{cine: panel, panel: 21 DIC|CIBERATAQUE}, {cine: servidores, modo: apaga, en: ciberataque}, {cine: servidores, modo: cierra, en: para}]}
+- texto: De golpe, coches nuevos sin matricular. Y según algún medio, ni la policía puede consultar sus datos.
+  tarjeta: {kind: dibujo, clave: [matricular, policia], planos: [{cine: movil}, {cine: coches, en: coches}, {cine: policia, en: segun}]}
+- texto: ¿Se han llevado tus datos? La prensa habla de más de cien archivos de multas. Pero la DGT no lo ha confirmado.
+  tarjeta:
+    kind: dibujo
+    clave: [llevado, archivos, no]
+    planos:
+    - {cine: carpeta}
+    - {cine: zips, en: prensa, textos: [{t: LO DICE LA PRENSA, x: 540, y: 330, f: sol, tam: 74}]}
+    - {cine: atril, en: pero, textos: [{t: SIN CONFIRMAR, x: 540, y: 330, f: coral, tam: 92, s: 0.5}]}
+- texto: ¿Qué haces tú? Lleva el carné físico, que la aplicación puede fallar. Y tranquilo, que han ampliado los plazos.
+  tarjeta: {kind: dibujo, clave: [fisico, ampliado, plazos], planos: [{cine: carne}, {cine: calendario, en: tranquilo}]}
+- texto: Pero si te llega una multa por mensaje, no abras el enlace. Detrás puede haber un ladrón.
+  tarjeta: {kind: dibujo, clave: [no, enlace, ladron], planos: [{cine: sms}, {cine: puerta, en: 'no'}]}
+- texto: ¿Y cuándo vuelve todo? Todavía no hay fecha. ¿A ti te ha pillado? Cuéntamelo.
+  tarjeta: {kind: dibujo, clave: [cuando, fecha, cuentamelo], planos: [{cine: servidores, modo: vuelve}, {cine: panel, panel: VUELTA|SIN FECHA, en: todavia}, {cine: carne, modo: dino, en: ti}]}
+portada:
+  texto: DGT ATACADA
+  dibujos:
+  - {cine: asalto, texto: '¿Y TUS DATOS?|DGT ATACADA', l: 1.4}
+  - {cine: servidores, modo: cierra, texto: 'DGT: TRÁMITES|CERRADOS', l: 2.6}
+pie: ¿Han robado tus datos de la DGT? Lo confirmado, lo que no y qué hacer tú
+descripcion: |-
+  Qué se sabe del ciberataque a la DGT, qué ha confirmado el organismo y qué no, y qué puedes hacer tú.
+  Información a 29 de diciembre de 2026: puede cambiar. Consulta siempre dgt.es escribiéndolo tú, nunca desde un enlace.
+  Recreación en dibujos 3D. Este canal no tiene relación con la DGT.
+fuentes: |-
+  Comunicado oficial «Ciberataque», DGT / Ministerio del Interior, 21-dic-2026: https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/
+  Segundo comunicado de la DGT: https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./
+  Más de 100 archivos de denuncias (EFE, sin confirmar por la DGT): https://roams.es/actualidad/alarmas-seguridad/dgt-sufre-ciberataque-extraido-100-archivos-base-denuncias/
+  Matriculaciones paradas (Xataka): https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones
+  Policía sin acceso a datos (OKDIARIO, 28-dic-2026, un solo medio): https://okdiario.com/espana/ciberataque-dgt-desata-caos-policia-no-puede-consultar-datos-vehiculos-perseguir-delitos-21480748
+  Plazos ampliados (Autofácil): https://www.autofacil.es/el-ciberataque-a-la-dgt-cambia-los-plazos-de-multas-permisos-y-tramites-asi-te-afecta/
+  Mensajes falsos de multas (INCIBE): https://www.incibe.es/node/578824
