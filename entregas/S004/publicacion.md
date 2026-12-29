@@ -1,4 +1,4 @@
-📅 Publicar: Viernes 25-12 20:30 (hora de España) en YouTube Shorts, TikTok y Reels
+📅 Publicar: Viernes 01-01 20:30 (hora de España) en YouTube Shorts, TikTok y Reels
 
 # Publicación S004
 

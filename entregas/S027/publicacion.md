@@ -1,0 +1,1054 @@
+# Publicación S027
+
+Gancho (frase 1): «¿Han robado tus datos de la DGT? Míralo antes de abrir ese mensaje de multa.» → 56 VALE (CURIOSIDAD: quita la mitad que ya responde la pregunta; deja un hueco)
+
+## Títulos (elige uno)
+- **¿Han robado tus datos de la DGT? Esto es lo que se sabe** — en móvil se ven ~40 caracteres: lo importante al principio
+- **Ciberataque a la DGT explicado en 45 segundos** — en móvil se ven ~40 caracteres: lo importante al principio
+- **La DGT, atacada - qué ha pasado y qué tienes que hacer** — en móvil se ven ~40 caracteres: lo importante al principio; la portada repite palabras del título: atacada
+
+## Descripción YouTube (copiar)
+```
+Qué se sabe del ciberataque a la DGT, qué ha confirmado el organismo y qué no, y qué puedes hacer tú.
+Información a 29 de diciembre de 2026: puede cambiar. Consulta siempre dgt.es escribiéndolo tú, nunca desde un enlace.
+Recreación en dibujos 3D. Este canal no tiene relación con la DGT.
+
+Fuentes:
+- C
+- o
+- m
+- u
+- n
+- i
+- c
+- a
+- d
+- o
+-  
+- o
+- f
+- i
+- c
+- i
+- a
+- l
+-  
+- «
+- C
+- i
+- b
+- e
+- r
+- a
+- t
+- a
+- q
+- u
+- e
+- »
+- ,
+-  
+- D
+- G
+- T
+-  
+- /
+-  
+- M
+- i
+- n
+- i
+- s
+- t
+- e
+- r
+- i
+- o
+-  
+- d
+- e
+- l
+-  
+- I
+- n
+- t
+- e
+- r
+- i
+- o
+- r
+- ,
+-  
+- 2
+- 1
+- -
+- d
+- i
+- c
+- -
+- 2
+- 0
+- 2
+- 6
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- i
+- n
+- t
+- e
+- r
+- i
+- o
+- r
+- .
+- g
+- o
+- b
+- .
+- e
+- s
+- /
+- o
+- p
+- e
+- n
+- c
+- m
+- s
+- /
+- e
+- s
+- /
+- d
+- e
+- t
+- a
+- l
+- l
+- e
+- /
+- a
+- r
+- t
+- i
+- c
+- u
+- l
+- o
+- /
+- C
+- i
+- b
+- e
+- r
+- a
+- t
+- a
+- q
+- u
+- e
+- /
+- 
+
+- S
+- e
+- g
+- u
+- n
+- d
+- o
+-  
+- c
+- o
+- m
+- u
+- n
+- i
+- c
+- a
+- d
+- o
+-  
+- d
+- e
+-  
+- l
+- a
+-  
+- D
+- G
+- T
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- i
+- n
+- t
+- e
+- r
+- i
+- o
+- r
+- .
+- g
+- o
+- b
+- .
+- e
+- s
+- /
+- o
+- p
+- e
+- n
+- c
+- m
+- s
+- /
+- e
+- s
+- /
+- d
+- e
+- t
+- a
+- l
+- l
+- e
+- /
+- a
+- r
+- t
+- i
+- c
+- u
+- l
+- o
+- /
+- C
+- o
+- m
+- u
+- n
+- i
+- c
+- a
+- d
+- o
+- -
+- d
+- e
+- -
+- l
+- a
+- -
+- D
+- i
+- r
+- e
+- c
+- c
+- i
+- o
+- n
+- -
+- G
+- e
+- n
+- e
+- r
+- a
+- l
+- -
+- d
+- e
+- -
+- T
+- r
+- a
+- f
+- i
+- c
+- o
+- -
+- D
+- G
+- T
+- -
+- .
+- /
+- 
+
+- M
+- á
+- s
+-  
+- d
+- e
+-  
+- 1
+- 0
+- 0
+-  
+- a
+- r
+- c
+- h
+- i
+- v
+- o
+- s
+-  
+- d
+- e
+-  
+- d
+- e
+- n
+- u
+- n
+- c
+- i
+- a
+- s
+-  
+- (
+- E
+- F
+- E
+- ,
+-  
+- s
+- i
+- n
+-  
+- c
+- o
+- n
+- f
+- i
+- r
+- m
+- a
+- r
+-  
+- p
+- o
+- r
+-  
+- l
+- a
+-  
+- D
+- G
+- T
+- )
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- r
+- o
+- a
+- m
+- s
+- .
+- e
+- s
+- /
+- a
+- c
+- t
+- u
+- a
+- l
+- i
+- d
+- a
+- d
+- /
+- a
+- l
+- a
+- r
+- m
+- a
+- s
+- -
+- s
+- e
+- g
+- u
+- r
+- i
+- d
+- a
+- d
+- /
+- d
+- g
+- t
+- -
+- s
+- u
+- f
+- r
+- e
+- -
+- c
+- i
+- b
+- e
+- r
+- a
+- t
+- a
+- q
+- u
+- e
+- -
+- e
+- x
+- t
+- r
+- a
+- i
+- d
+- o
+- -
+- 1
+- 0
+- 0
+- -
+- a
+- r
+- c
+- h
+- i
+- v
+- o
+- s
+- -
+- b
+- a
+- s
+- e
+- -
+- d
+- e
+- n
+- u
+- n
+- c
+- i
+- a
+- s
+- /
+- 
+
+- M
+- a
+- t
+- r
+- i
+- c
+- u
+- l
+- a
+- c
+- i
+- o
+- n
+- e
+- s
+-  
+- p
+- a
+- r
+- a
+- d
+- a
+- s
+-  
+- (
+- X
+- a
+- t
+- a
+- k
+- a
+- )
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- x
+- a
+- t
+- a
+- k
+- a
+- .
+- c
+- o
+- m
+- /
+- m
+- o
+- v
+- i
+- l
+- i
+- d
+- a
+- d
+- /
+- e
+- s
+- p
+- a
+- n
+- a
+- -
+- s
+- e
+- -
+- q
+- u
+- e
+- d
+- a
+- -
+- e
+- s
+- t
+- r
+- e
+- n
+- a
+- r
+- -
+- c
+- o
+- c
+- h
+- e
+- s
+- -
+- c
+- i
+- b
+- e
+- r
+- a
+- t
+- a
+- q
+- u
+- e
+- -
+- a
+- -
+- d
+- g
+- t
+- -
+- f
+- r
+- e
+- n
+- a
+- -
+- m
+- a
+- t
+- r
+- i
+- c
+- u
+- l
+- a
+- c
+- i
+- o
+- n
+- e
+- s
+- 
+
+- P
+- o
+- l
+- i
+- c
+- í
+- a
+-  
+- s
+- i
+- n
+-  
+- a
+- c
+- c
+- e
+- s
+- o
+-  
+- a
+-  
+- d
+- a
+- t
+- o
+- s
+-  
+- (
+- O
+- K
+- D
+- I
+- A
+- R
+- I
+- O
+- ,
+-  
+- 2
+- 8
+- -
+- d
+- i
+- c
+- -
+- 2
+- 0
+- 2
+- 6
+- ,
+-  
+- u
+- n
+-  
+- s
+- o
+- l
+- o
+-  
+- m
+- e
+- d
+- i
+- o
+- )
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- o
+- k
+- d
+- i
+- a
+- r
+- i
+- o
+- .
+- c
+- o
+- m
+- /
+- e
+- s
+- p
+- a
+- n
+- a
+- /
+- c
+- i
+- b
+- e
+- r
+- a
+- t
+- a
+- q
+- u
+- e
+- -
+- d
+- g
+- t
+- -
+- d
+- e
+- s
+- a
+- t
+- a
+- -
+- c
+- a
+- o
+- s
+- -
+- p
+- o
+- l
+- i
+- c
+- i
+- a
+- -
+- n
+- o
+- -
+- p
+- u
+- e
+- d
+- e
+- -
+- c
+- o
+- n
+- s
+- u
+- l
+- t
+- a
+- r
+- -
+- d
+- a
+- t
+- o
+- s
+- -
+- v
+- e
+- h
+- i
+- c
+- u
+- l
+- o
+- s
+- -
+- p
+- e
+- r
+- s
+- e
+- g
+- u
+- i
+- r
+- -
+- d
+- e
+- l
+- i
+- t
+- o
+- s
+- -
+- 2
+- 1
+- 4
+- 8
+- 0
+- 7
+- 4
+- 8
+- 
+
+- P
+- l
+- a
+- z
+- o
+- s
+-  
+- a
+- m
+- p
+- l
+- i
+- a
+- d
+- o
+- s
+-  
+- (
+- A
+- u
+- t
+- o
+- f
+- á
+- c
+- i
+- l
+- )
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- a
+- u
+- t
+- o
+- f
+- a
+- c
+- i
+- l
+- .
+- e
+- s
+- /
+- e
+- l
+- -
+- c
+- i
+- b
+- e
+- r
+- a
+- t
+- a
+- q
+- u
+- e
+- -
+- a
+- -
+- l
+- a
+- -
+- d
+- g
+- t
+- -
+- c
+- a
+- m
+- b
+- i
+- a
+- -
+- l
+- o
+- s
+- -
+- p
+- l
+- a
+- z
+- o
+- s
+- -
+- d
+- e
+- -
+- m
+- u
+- l
+- t
+- a
+- s
+- -
+- p
+- e
+- r
+- m
+- i
+- s
+- o
+- s
+- -
+- y
+- -
+- t
+- r
+- a
+- m
+- i
+- t
+- e
+- s
+- -
+- a
+- s
+- i
+- -
+- t
+- e
+- -
+- a
+- f
+- e
+- c
+- t
+- a
+- /
+- 
+
+- M
+- e
+- n
+- s
+- a
+- j
+- e
+- s
+-  
+- f
+- a
+- l
+- s
+- o
+- s
+-  
+- d
+- e
+-  
+- m
+- u
+- l
+- t
+- a
+- s
+-  
+- (
+- I
+- N
+- C
+- I
+- B
+- E
+- )
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- i
+- n
+- c
+- i
+- b
+- e
+- .
+- e
+- s
+- /
+- n
+- o
+- d
+- e
+- /
+- 5
+- 7
+- 8
+- 8
+- 2
+- 4
+Música: "Investigations" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
+Voz generada con IA.
+#dgt #ciberataque #trafico #sabiasque #sabiasque
+```
+
+## TikTok (copiar)
+```
+¿Han robado tus datos de la DGT? Lo confirmado, lo que no y qué hacer tú
+
+#dgt #ciberataque #trafico #sabiasque #sabiasque
+```
+
+## Instagram Reels (copiar)
+```
+¿Han robado tus datos de la DGT? Lo confirmado, lo que no y qué hacer tú
+
+#dgt #ciberataque #trafico #sabiasque #sabiasque
+```
+
+## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)
+```
+Música: "Investigations" Kevin MacLeod (incompetech.com) · CC BY 4.0
+```
+
+## Comentario fijado
+¿Te ha pillado con algún trámite a medias? 👇
+
+## Al subir
+- Marca **contenido alterado o sintético** si la plataforma lo pide (voz IA).
+- Portada: `portada-1.png` / `-2` / `-3` (elige la que más destaque en pequeño).
+- Voz: edge. Revisa el vídeo entero antes de publicar.
