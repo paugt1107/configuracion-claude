@@ -1,9 +1,9 @@
 name: Tommy · Candidatas (fotos y vídeos reales libres)
-# buscar → miniaturas + montajes en la rama `candidatas` (no ensucia main) · bajar → las elegidas, en main (media/reales)
+# musica → temas CC BY del catálogo en la rama `musica` (para montar en local) · buscar → miniaturas + montajes en la rama `candidatas` (no ensucia main) · bajar → las elegidas, en main (media/reales)
 on:
   workflow_dispatch:
     inputs:
-      accion: {description: "buscar | bajar", default: "buscar"}
+      accion: {description: "buscar | bajar | musica", default: "buscar"}
       que: {description: "consultas separadas por ; — o ruta del .json de elegidas", required: true}
 permissions:
   contents: write
@@ -32,6 +32,12 @@ jobs:
             git add media/reales
             git diff --cached --quiet || git commit -q -m "Fotos y vídeos reales elegidos [skip ci]"
             for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+          elif [ "$ACCION" = "musica" ]; then
+            python3 -c "from clipfactory import musica as m; [print(t, m.bajar(t)) for t in m.CATALOGO['$QUE']]"
+            mkdir /tmp/mus && cp media/musica/*.mp3 /tmp/mus/
+            python3 -c "from clipfactory import musica as m; print('\n'.join(m.credito(t) for t in m.CATALOGO['$QUE']))" > /tmp/mus/CREDITOS.txt
+            git checkout -q --orphan musica && git rm -rfq . && rm -rf media && cp /tmp/mus/* .
+            git add -f -- *.mp3 CREDITOS.txt && git commit -q -m "Música CC BY (Kevin MacLeod)" && git push -qf origin musica
           else
             python3 -m clipfactory.candidatas buscar "$QUE" --salida /tmp/cand
             git checkout -q --orphan candidatas && git rm -rfq . && cp -r /tmp/cand/. . 
