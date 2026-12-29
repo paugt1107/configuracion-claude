@@ -1,0 +1,55 @@
+{
+ "provider": "chatterbox",
+ "lines": [
+  {
+   "text": "Entras en la web de la DGT a hacer un trámite, ¡y te sale un juego en tailandés!",
+   "start": 0.1,
+   "end": 4.95
+  },
+  {
+   "text": "Lo han contado varios periódicos, y yo pensaba que eran las gafas. Soy Nacho, y te lo explico fácil.",
+   "start": 5.19,
+   "end": 11.37
+  },
+  {
+   "text": "Imagina que la DGT es un armario enorme, con los papeles de todos los coches de España. Pues alguien se ha colado por la ventana del baño.",
+   "start": 11.61,
+   "end": 19.96
+  },
+  {
+   "text": "Según la prensa, esa ventana era el chat de la web. Habrían entrado el seis de diciembre, y no nos enteramos hasta el veintiuno.",
+   "start": 20.2,
+   "end": 27.94
+  },
+  {
+   "text": "Y dicen que se llevaron más de cien carpetas de multas. Dentro podría estar tu matrícula, y el sitio y la hora en que te pillaron. ¡Vamos, que igual saben más de ti que tu madre!",
+   "start": 28.18,
+   "end": 38.12
+  },
+  {
+   "text": "Pero ojo, la DGT no ha confirmado ningún robo. Lo que ha hecho es cerrar el armario con llave, hasta que lo arregle.",
+   "start": 38.36,
+   "end": 45.35
+  },
+  {
+   "text": "Por eso no puedes pagar una multa en su web, ni poner un coche a tu nombre. Hay gente con el coche comprado, y lo mira por el cristal.",
+   "start": 45.59,
+   "end": 53.61
+  },
+  {
+   "text": "Eso sí, los radares funcionan de maravilla. ¡Faltaría más!",
+   "start": 53.85,
+   "end": 58.07
+  },
+  {
+   "text": "Así que lleva el carné de plástico encima. Y si te llega una multa por mensaje, no pinches, que Tráfico nunca multa por mensaje.",
+   "start": 58.31,
+   "end": 66.58
+  },
+  {
+   "text": "Hazle caso a Nacho, que a mí ya me han timado dos veces.",
+   "start": 66.82,
+   "end": 70.47
+  }
+ ]
+}
