@@ -8,7 +8,7 @@
 # Canal ¿Sabías que…? GTA 6
 - Equipo (agentes en .claude/agents): VALENTÍN radar/datos · PEDRO guiones · FERNANDA producción · TOMMY imágenes (banco EN PAUSA) · IRENE calidad/publicación.
 - Órdenes: `/canal N` (todo el ciclo) · `/guiones N` (solo guiones) · `/clip <ID> <fuente>`.
-- Mascota: DINO (pieza `dino`), no la gallina.
+- Presentador: NACHO, abuelo del bar (`nacho` en los planos, aspecto `bar`); ni Dino ni gallina.
 - Voz: siempre la misma y de una tirada (sin tonos por frase ni segunda voz); pausas y comas recortadas.
 - Guion = `canal-youtube/guiones/SXXX.yaml` (PLANTILLA.yaml; ejemplo S006). Push → Actions produce en `entregas/SXXX/`.
 - Juego: `canal-youtube/fuentes/juego.yaml` · Fases: `canal-youtube/docs/fases.md` · Pendientes del dueño: `canal-youtube/datos/pendientes.md` (recordar en 1 línea).
