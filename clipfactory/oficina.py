@@ -155,7 +155,7 @@ def foto() -> dict:
         "tommy": {
             "estado": est["tommy"][0],
             "desde": est["tommy"][1],
-            "tarea": f"Banco: {banco['imagenes']} imágenes · {banco['animadas']} animadas en 3D",
+            "tarea": f"Banco (en pausa): {banco['imagenes']} imágenes · {banco['animadas']} animadas en 3D",
             "detalle": [f"{k}: {v}" for k, v in list(banco["temas"].items())[:4]],
             "cifras": {"imágenes": banco["imagenes"], "oficiales": banco["oficiales"], "libres": banco["libres"], "clips 3D": banco["animadas"]},
         },
