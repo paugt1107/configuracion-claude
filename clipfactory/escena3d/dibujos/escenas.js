@@ -865,7 +865,7 @@ function titular(t) {
 function pinta(s, t) {
   const pl = s.planos ? plano(s, t) : null, nom = pl ? pl.q.dibujo : s.escena, ini = pl ? pl.ini : s.ini, fin = pl ? pl.fin : s.fin, l = t - ini, osc = OSCUROS.includes(nom), f = fondoDe(nom);
   S0 = ini; let m = ""; const deco = DECORADOS[(pl && pl.q.fondo) || DECO[nom]]; conDecorado = !!deco;
-  if (pl && pl.q.cine) { CINE.pintaCine(lz, pl.q, l + (s === S.escenas[0] && !pl.i ? 0.4 : 0), fin - ini, cuando({ ...s, ini, fin })); m = capa(pl.q, l); }
+  if (pl && pl.q.cine) { CINE.pintaCine(lz, pl.q, l + (s === S.escenas[0] && !pl.i ? 0.4 : 0), fin - ini, cuando({ ...s, ini, fin }), pl.q.foto && IMG[pl.q.foto][0]); m = capa(pl.q, l); }
   else if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l); }
   else {
     if (!deco) for (let i = 0; i < 15; i++) { const x = azar(i + 31) * 1080 + onda(t, 0.12, i) * 40, y = (azar(i + 77) * 1920 + t * 16) % 2000 - 40; m += `<circle cx="${x}" cy="${y}" r="${14 + azar(i) * 46}" fill="#fff" opacity="${osc ? 0.05 : 0.3}"/>`; }
@@ -907,8 +907,8 @@ function portadaFoto(q) {
   return linea(a, q.y || 1180, C[q.color] || C.sol, T, -4, 250) + linea(b, (q.y || 1180) + 330, C.coral, "#fff", 3, 250) + (q.igual === false ? "" : g(mv(540, (q.y || 1180) + 82, 1, -3), c(0, 0, 74, "#fff", 12), r(-38, -26, 76, 18, 6, T, 0), r(-38, 10, 76, 18, 6, T, 0)));
 }
 function portada(q) {
-  if (q.foto) return portadaFoto(q);
-  let o = ""; if (q.cine) { CINE.pintaCine(lz, q, q.l ?? 1.5, q.d ?? 3, () => q.a ?? 0.3); o = capa(q, 3); } else o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](q); if (!q.texto) return o; const L = q.texto.split("|");
+  if (q.foto && !q.cine) return portadaFoto(q);
+  let o = ""; if (q.cine) { CINE.pintaCine(lz, q, q.l ?? 1.5, q.d ?? 3, () => q.a ?? 0.3, q.foto && IMG[q.foto][0]); o = capa(q, 3); } else o = `<rect width="1080" height="1920" fill="${C[q.fondo] || C.cielo}"/>` + rayos(540, 850, 1500, 0, "#fff", 0.45) + PORTADA[q.dibujo || "gallina"](q); if (!q.texto) return o; const L = q.texto.split("|");
   L.forEach((s, i) => { const tam = Math.min(170, 170 * 940 / ancho(s, 170)), w = ancho(s, tam); o += g(mv(540, 1520 + i * 190, 1, -2), i === L.length - 1 ? r(-w / 2 - 36, -tam * 0.86, w + 72, tam * 1.18, 40, C.coral) : "", `<g stroke="${i === L.length - 1 ? "none" : "#fff"}" stroke-width="26" stroke-linejoin="round" paint-order="stroke">${txt(s, 0, 0, tam, i === L.length - 1 ? "#fff" : T)}</g>`); });
   return o;
 }
@@ -920,6 +920,7 @@ window.frame = (t) => {
   } else h = pinta(s, t);
   svg.innerHTML = h + (S.arranque && t < TITULAR ? titular(t) : frase(t, claro && k > 0.6));
 };
+if (CINE) await document.fonts.load("700 80px Kanit", "เกม");
 await Promise.all(["700 80px Fredoka", "600 80px Fredoka"].map((f) => document.fonts.load(f, "Aá¿¡1")));
 for (const [k, u] of Object.entries(S.escudos || {})) { // viven fuera del svg que se repinta: siempre decodificados
   const m = new Image(); m.src = u; await m.decode();

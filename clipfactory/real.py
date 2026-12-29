@@ -39,7 +39,7 @@ def creditos(sc: dict) -> list[str]:
     tabla = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     nombres = []
     for p in sc.get("planos") or []:
-        if p.get("dibujo") or p.get("cine"):
+        if p.get("dibujo") or not (p.get("foto") or p.get("video")):
             continue
         nombres += [ruta(p["video"], ".mp4").name] if p.get("video") else [ruta(p["foto"]).name]
         if p.get("monedas"):

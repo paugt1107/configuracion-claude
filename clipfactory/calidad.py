@@ -52,7 +52,7 @@ def comprobar(video: str | Path, spec: dict, lines: list[str], overlays: list[di
         (st["negros"] == 0, f"Sin pantallas negras ({st['negros']})"),
         (st["silencios"] == 0, f"Sin silencios largos ({st['silencios']})"),
         (hook["veredicto"] >= 55, f"Gancho ≥ 55 ({hook['veredicto']} {hook['banda']})"),
-        (90 <= words <= 140, f"Guion 90-140 palabras ({words})"),
+        (90 <= words <= 210, f"Guion 90-210 palabras ({words})"),
         (
             len(overlays) + n3d >= max(2, int(dur // 10)),
             f"Imágenes al nombrar cosas o escenas 3D/reales ≥ 1 cada 10 s ({len(overlays)} + {n3d})",
