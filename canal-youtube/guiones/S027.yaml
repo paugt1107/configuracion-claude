@@ -4,7 +4,7 @@ misterio: false
 musica: true
 velocidad: +10%
 id: S027
-arranque: HACKEAN|LA DGT
+arranque: LA DGT, EN|TAILANDÉS
 titulos:
 - Entras en la DGT y acabas en un juego en tailandés
 - 'Ciberataque a la DGT: lo que se sabe en un minuto'
@@ -28,8 +28,16 @@ escenas:
     - cine: tailandes
       foto: granvia
       en: verdad
-    - cine: asalto
-      en: peor
+    - foto: hacker
+      de:
+      - 0.5
+      - 0.42
+      - 1.0
+      a:
+      - 0.5
+      - 0.4
+      - 1.35
+      en: eso
 - texto: El veintiuno de diciembre, Tráfico reconoció que había sufrido un ciberataque. Y a los pocos días, cerró sus servicios por internet.
   tarjeta:
     kind: dibujo
@@ -56,9 +64,22 @@ escenas:
       panel: 21 DIC|CIBERATAQUE
       foto: autopista
       en: ciberataque
-    - cine: servidores
-      modo: apaga
+    - foto: servidores
+      de:
+      - 0.5
+      - 0.5
+      - 1.0
+      a:
+      - 0.5
+      - 0.5
+      - 1.4
       en: cerro
+      textos:
+      - t: APAGADO
+        x: 540
+        y: 330
+        f: coral
+        tam: 110
 - texto: Desde entonces no puedes pagar una multa en su web, ni cambiar un coche de nombre, ni abrir el carné en el móvil.
   tarjeta:
     kind: dibujo
@@ -68,7 +89,7 @@ escenas:
     - carne
     planos:
     - cine: caida
-      foto: autopista
+      foto: atasco
 - texto: Hay concesionarios con coches ya vendidos que no pueden entregar, y no esperan matricular hasta pasado el siete de enero.
   tarjeta:
     kind: dibujo
@@ -77,7 +98,31 @@ escenas:
     - matricular
     - siete
     planos:
-    - cine: coches
+    - foto: coches-fila
+      de:
+      - 0.4
+      - 0.5
+      - 1.0
+      a:
+      - 0.55
+      - 0.5
+      - 1.2
+    - foto: campa-noche
+      de:
+      - 0.35
+      - 0.5
+      - 1.0
+      a:
+      - 0.6
+      - 0.5
+      - 1.2
+      en: entregar
+      textos:
+      - t: SIN MATRICULAR
+        x: 540
+        y: 330
+        f: coral
+        tam: 90
     - cine: fecha
       mes: ENERO
       fechas:
@@ -85,7 +130,7 @@ escenas:
       - '7'
       - siete
       pie: COMO PRONTO
-      foto: multitud
+      foto: coches-fila
       en: matricular
 - texto: Según la prensa, los atacantes habrían entrado el seis de diciembre por el chat de la propia web. Quince días antes de que nos enteráramos.
   tarjeta:
@@ -95,16 +140,32 @@ escenas:
     - chat
     - quince
     planos:
+    - foto: mascara
+      de:
+      - 0.5
+      - 0.45
+      - 1.0
+      a:
+      - 0.5
+      - 0.42
+      - 1.25
+      textos:
+      - t: SEGÚN LA PRENSA
+        x: 540
+        y: 330
+        f: sol
+        tam: 84
+    - cine: chat
+      foto: servidores-2
+      en: chat
     - cine: fecha
       fechas:
       - '6'
       - '21'
-      - quince
-      pie: SEGÚN LA PRENSA
+      - antes
+      pie: 15 DÍAS
       foto: multitud
-    - cine: chat
-      foto: granvia
-      en: chat
+      en: quince
 - texto: Y se habrían llevado más de cien archivos de denuncias. Ahí podría estar tu matrícula, y el sitio y la hora en que te multaron.
   tarjeta:
     kind: dibujo
@@ -113,15 +174,37 @@ escenas:
     - matricula
     - hora
     planos:
-    - cine: archivo
+    - foto: carpetas
+      de:
+      - 0.45
+      - 0.5
+      - 1.0
+      a:
+      - 0.55
+      - 0.5
+      - 1.2
       textos:
       - t: SIN CONFIRMAR
         x: 540
         y: 330
         f: coral
         tam: 84
-    - cine: zips
-      en: archivos
+    - foto: archivador
+      de:
+      - 0.4
+      - 0.5
+      - 1.0
+      a:
+      - 0.6
+      - 0.5
+      - 1.2
+      en: denuncias
+      textos:
+      - t: +100 ARCHIVOS
+        x: 540
+        y: 330
+        f: sol
+        tam: 84
     - cine: matricula
       foto: granvia
       en: matricula
@@ -136,7 +219,7 @@ escenas:
     - cine: comunicado
     - cine: panel
       panel: VUELTA|SIN FECHA
-      foto: autopista
+      foto: atasco
       en: volvera
 - texto: Lo que sí funciona son los radares. Esos, perfectamente.
   tarjeta:
@@ -144,15 +227,25 @@ escenas:
     clave:
     - radares
     planos:
-    - foto: autopista
+    - foto: radar
       de:
       - 0.5
       - 0.5
       - 1.0
       a:
       - 0.5
+      - 0.42
+      - 1.2
+    - foto: radar-noche
+      de:
+      - 0.75
       - 0.5
-      - 1.3
+      - 1.0
+      a:
+      - 0.8
+      - 0.5
+      - 1.25
+      en: esos
       textos:
       - t: 'RADARES: OK'
         x: 540
@@ -170,6 +263,22 @@ escenas:
     - cine: carne
     - cine: sms
       en: llega
+    - foto: hacker
+      de:
+      - 0.5
+      - 0.35
+      - 1.6
+      a:
+      - 0.5
+      - 0.35
+      - 1.9
+      en: porque
+      textos:
+      - t: ES UNA TRAMPA
+        x: 540
+        y: 330
+        f: coral
+        tam: 90
 - texto: Mándaselo a alguien que tenga coche, antes de que pique.
   tarjeta:
     kind: dibujo
@@ -188,7 +297,7 @@ portada:
     l: 1.4
   - cine: panel
     panel: DGT|HACKEADA
-    foto: autopista
+    foto: atasco
     texto: LLEVA DÍAS|APAGADA
     l: 1.4
 pie: 'Entras en la DGT y acabas en un juego en tailandés: lo que se sabe del ciberataque'
