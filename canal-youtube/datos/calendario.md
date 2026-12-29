@@ -1,6 +1,6 @@
 # Calendario de publicación
 
-Generado 29-12 13:24 (hora de España). Vídeos APTO sin publicar: 6. Importa `calendario.ics` en el móvil para tener un aviso 30 min antes.
+Generado 29-12 14:39 (hora de España). Vídeos APTO sin publicar: 6. Importa `calendario.ics` en el móvil para tener un aviso 30 min antes.
 
 | Cuándo | Vídeo | Título | Dónde |
 |---|---|---|---|
