@@ -397,6 +397,8 @@ def build(
                     lst.append(f"file '{clip}'")
                     continue
                 except Exception as e:  # sin navegador o fallo de WebGL: tarjeta plana equivalente
+                    if sc.get("tipo") in ("dibujos", "mundo"):  # es el vídeo entero: mejor parar que entregar una «?» fija
+                        raise RuntimeError(f"No se pudo dibujar el vídeo ({e})") from e
                     print(f"[3d] escena {i} en plano ({e})")
                     sc = {**escena3d.plana(sc), "dur": sc["dur"]}
             card(sc).save(png)

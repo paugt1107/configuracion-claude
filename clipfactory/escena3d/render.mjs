@@ -36,9 +36,12 @@ try {
   await page.waitForFunction(() => window.LISTO === true, null, { timeout: 60000 });
   const n = Math.max(1, Math.round(spec.dur * fps));
   const desde = Number(desdeArg || 0), hasta = Math.min(n, Number(hastaArg || n));
+  const t0 = Date.now();
   for (let i = desde; i < hasta; i++) {
     await page.evaluate((t) => window.frame(t), i / fps);
-    await page.screenshot({ path: path.join(outDir, `f${String(i).padStart(5, "0")}.jpg`), type: "jpeg", quality: 90 });
+    const foto = { path: path.join(outDir, `f${String(i).padStart(5, "0")}.jpg`), type: "jpeg", quality: 90, timeout: 120000 };
+    await page.screenshot(foto).catch(() => page.screenshot(foto)); // una máquina ocupada puede atascarse una vez
+    if ((i - desde) % 60 === 59) console.log(`[escena3d] ${desde}-${hasta}: ${i - desde + 1} (${Math.round((Date.now() - t0) / (i - desde + 1))} ms/fotograma)`);
   }
   console.log(`[escena3d] ${hasta - desde} fotogramas (${desde}-${hasta})`);
 } finally {

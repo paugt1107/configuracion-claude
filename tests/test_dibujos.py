@@ -53,3 +53,17 @@ def test_escudos_de_los_partidos_existen_todos():
     partidos = [p for e in escenas for p in e["planos"] if p.get("dibujo") == "partido"]
     dados = escena3d.escudos_de(escenas)
     assert len(partidos) == 9 and all(p["local"] in dados and p["visita"] in dados for p in partidos)
+
+
+def test_si_fallan_los_dibujos_no_hay_video(monkeypatch, tmp_path):
+    """Un fallo del navegador no puede acabar en un vídeo con una tarjeta fija dado por bueno."""
+    import pytest
+
+    from clipfactory import escena3d, motion
+
+    def falla(*a, **k):
+        raise TimeoutError("captura")
+
+    monkeypatch.setattr(escena3d, "clip", falla)
+    with pytest.raises(RuntimeError, match="No se pudo dibujar"):
+        motion.build([{"kind": "3d", "tipo": "dibujos", "escenas": [], "dur": 1.0}], [], tmp_path / "v.mp4", "x.wav", premixed=True)

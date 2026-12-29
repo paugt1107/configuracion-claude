@@ -7,7 +7,7 @@ id: S027
 arranque: HAN ATACADO|LA DGT
 titulos:
 - ¿Han robado tus datos de la DGT? Esto es lo que se sabe
-- Ciberataque a la DGT explicado en 45 segundos
+- Ciberataque a la DGT explicado en menos de un minuto
 - La DGT, atacada - qué ha pasado y qué tienes que hacer
 hashtags: ['#dgt', '#ciberataque', '#trafico', '#sabiasque']
 comentario: ¿Te ha pillado con algún trámite a medias? 👇
@@ -44,11 +44,11 @@ descripcion: |-
   Qué se sabe del ciberataque a la DGT, qué ha confirmado el organismo y qué no, y qué puedes hacer tú.
   Información a 29 de diciembre de 2026: puede cambiar. Consulta siempre dgt.es escribiéndolo tú, nunca desde un enlace.
   Recreación en dibujos 3D. Este canal no tiene relación con la DGT.
-fuentes: |-
-  Comunicado oficial «Ciberataque», DGT / Ministerio del Interior, 21-dic-2026: https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/
-  Segundo comunicado de la DGT: https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./
-  Más de 100 archivos de denuncias (EFE, sin confirmar por la DGT): https://roams.es/actualidad/alarmas-seguridad/dgt-sufre-ciberataque-extraido-100-archivos-base-denuncias/
-  Matriculaciones paradas (Xataka): https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones
-  Policía sin acceso a datos (OKDIARIO, 28-dic-2026, un solo medio): https://okdiario.com/espana/ciberataque-dgt-desata-caos-policia-no-puede-consultar-datos-vehiculos-perseguir-delitos-21480748
-  Plazos ampliados (Autofácil): https://www.autofacil.es/el-ciberataque-a-la-dgt-cambia-los-plazos-de-multas-permisos-y-tramites-asi-te-afecta/
-  Mensajes falsos de multas (INCIBE): https://www.incibe.es/node/578824
+fuentes:
+- 'Comunicado oficial «Ciberataque», DGT / Ministerio del Interior, 21-dic-2026: https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/'
+- 'Segundo comunicado de la DGT: https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./'
+- 'Más de 100 archivos de denuncias (EFE, sin confirmar por la DGT): https://roams.es/actualidad/alarmas-seguridad/dgt-sufre-ciberataque-extraido-100-archivos-base-denuncias/'
+- 'Matriculaciones paradas (Xataka): https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones'
+- 'Policía sin acceso a datos (OKDIARIO, 28-dic-2026, un solo medio): https://okdiario.com/espana/ciberataque-dgt-desata-caos-policia-no-puede-consultar-datos-vehiculos-perseguir-delitos-21480748'
+- 'Plazos ampliados (Autofácil): https://www.autofacil.es/el-ciberataque-a-la-dgt-cambia-los-plazos-de-multas-permisos-y-tramites-asi-te-afecta/'
+- 'Mensajes falsos de multas (INCIBE): https://www.incibe.es/node/578824'

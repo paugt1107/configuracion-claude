@@ -146,7 +146,7 @@ const HECHOS = {};
 export function pintaCine(lienzo, q, l, d, cu) { // pinta el decorado `q.cine` en el segundo l de su plano
   const E = (HECHOS[q.cine] ||= (D[q.cine] || (() => { throw new Error("No existe el decorado de cine " + q.cine); }))()); E.mueve(l, Math.max(d, 0.6), cu, q);
   const u = post.uniforms; u.foco.value = E.foco; u.ab.value = E.ab; u.ex.value = E.ex; u.br.value = E.br; u.tono.value.set(...E.tono); u.n.value = E.cam.near; u.f.value = E.cam.far; u.t.value = (l * 7.3) % 10;
-  re.setRenderTarget(rt); re.render(E.s, E.cam); re.setRenderTarget(null); re.render(pant, cq);
+  re.setRenderTarget(rt); re.render(E.s, E.cam); re.setRenderTarget(null); re.render(pant, cq); const gl = re.getContext(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4)); // espera a que el fotograma esté acabado (sin cola que haga saltar el límite de la captura)
   lienzo.save(); lienzo.imageSmoothingQuality = "high"; lienzo.drawImage(re.domElement, 0, 0, 1080, 1920); lienzo.restore();
 }
 export const DECORADOS_CINE = Object.keys(D);
