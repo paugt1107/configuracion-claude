@@ -1,664 +1,1044 @@
 {
  "words": [
   {
-   "text": "¿Han",
+   "text": "Entras",
    "start": 0.06,
-   "end": 0.206
-  },
-  {
-   "text": "robado",
-   "start": 0.217,
-   "end": 0.535
-  },
-  {
-   "text": "tus",
-   "start": 0.546,
-   "end": 0.7
-  },
-  {
-   "text": "datos",
-   "start": 0.711,
-   "end": 0.974
-  },
-  {
-   "text": "de",
-   "start": 0.985,
-   "end": 1.051
-  },
-  {
-   "text": "la",
-   "start": 1.061,
-   "end": 1.127
-  },
-  {
-   "text": "DGT?",
-   "start": 1.138,
-   "end": 1.643
-  },
-  {
-   "text": "Míralo",
-   "start": 1.736,
-   "end": 2.14
-  },
-  {
-   "text": "antes",
-   "start": 2.151,
-   "end": 2.436
-  },
-  {
-   "text": "de",
-   "start": 2.447,
-   "end": 2.513
-  },
-  {
-   "text": "abrir",
-   "start": 2.524,
-   "end": 2.732
-  },
-  {
-   "text": "ese",
-   "start": 2.743,
-   "end": 2.918
-  },
-  {
-   "text": "mensaje",
-   "start": 2.929,
-   "end": 3.335
-  },
-  {
-   "text": "de",
-   "start": 3.346,
-   "end": 3.434
-  },
-  {
-   "text": "multa.",
-   "start": 3.445,
-   "end": 3.938
-  },
-  {
-   "text": "Tráfico",
-   "start": 4.006,
-   "end": 4.415
-  },
-  {
-   "text": "guarda",
-   "start": 4.426,
-   "end": 4.667
+   "end": 0.353
   },
   {
    "text": "en",
-   "start": 4.678,
-   "end": 4.744
-  },
-  {
-   "text": "un",
-   "start": 4.755,
-   "end": 4.832
-  },
-  {
-   "text": "archivo",
-   "start": 4.843,
-   "end": 5.183
-  },
-  {
-   "text": "gigante",
-   "start": 5.194,
-   "end": 5.556
-  },
-  {
-   "text": "tu",
-   "start": 5.567,
-   "end": 5.665
-  },
-  {
-   "text": "coche,",
-   "start": 5.676,
-   "end": 6.071
-  },
-  {
-   "text": "tu",
-   "start": 6.134,
-   "end": 6.197
-  },
-  {
-   "text": "carné",
-   "start": 6.208,
-   "end": 6.493
-  },
-  {
-   "text": "y",
-   "start": 6.504,
-   "end": 6.548
-  },
-  {
-   "text": "tus",
-   "start": 6.559,
-   "end": 6.723
-  },
-  {
-   "text": "multas.",
-   "start": 6.734,
-   "end": 7.261
-  },
-  {
-   "text": "El",
-   "start": 7.346,
-   "end": 7.5
-  },
-  {
-   "text": "veintiuno",
-   "start": 7.511,
-   "end": 7.916
-  },
-  {
-   "text": "de",
-   "start": 7.927,
-   "end": 8.004
-  },
-  {
-   "text": "diciembre",
-   "start": 8.015,
-   "end": 8.421
-  },
-  {
-   "text": "confirmó",
-   "start": 8.432,
-   "end": 8.859
-  },
-  {
-   "text": "un",
-   "start": 8.87,
-   "end": 8.98
-  },
-  {
-   "text": "ciberataque.",
-   "start": 8.991,
-   "end": 9.638
-  },
-  {
-   "text": "Y",
-   "start": 9.726,
-   "end": 9.847
-  },
-  {
-   "text": "para",
-   "start": 9.858,
-   "end": 10.022
-  },
-  {
-   "text": "protegerse,",
-   "start": 10.033,
-   "end": 10.647
-  },
-  {
-   "text": "cierra",
-   "start": 10.734,
-   "end": 11.004
-  },
-  {
-   "text": "sus",
-   "start": 11.015,
-   "end": 11.179
-  },
-  {
-   "text": "trámites",
-   "start": 11.19,
-   "end": 11.596
-  },
-  {
-   "text": "por",
-   "start": 11.607,
-   "end": 11.727
-  },
-  {
-   "text": "internet.",
-   "start": 11.738,
-   "end": 12.21
-  },
-  {
-   "text": "De",
-   "start": 12.306,
-   "end": 12.473
-  },
-  {
-   "text": "golpe,",
-   "start": 12.484,
-   "end": 12.867
-  },
-  {
-   "text": "coches",
-   "start": 12.934,
-   "end": 13.225
-  },
-  {
-   "text": "nuevos",
-   "start": 13.236,
-   "end": 13.521
-  },
-  {
-   "text": "sin",
-   "start": 13.532,
-   "end": 13.641
-  },
-  {
-   "text": "matricular.",
-   "start": 13.652,
-   "end": 14.299
-  },
-  {
-   "text": "Y",
-   "start": 14.386,
-   "end": 14.518
-  },
-  {
-   "text": "según",
-   "start": 14.529,
-   "end": 14.782
-  },
-  {
-   "text": "algún",
-   "start": 14.793,
-   "end": 15.023
-  },
-  {
-   "text": "medio,",
-   "start": 15.034,
-   "end": 15.374
-  },
-  {
-   "text": "ni",
-   "start": 15.495,
-   "end": 15.572
+   "start": 0.364,
+   "end": 0.444
   },
   {
    "text": "la",
-   "start": 15.583,
-   "end": 15.67
+   "start": 0.455,
+   "end": 0.546
   },
   {
-   "text": "policía",
-   "start": 15.681,
-   "end": 16.109
-  },
-  {
-   "text": "puede",
-   "start": 16.12,
-   "end": 16.339
-  },
-  {
-   "text": "consultar",
-   "start": 16.35,
-   "end": 16.811
-  },
-  {
-   "text": "sus",
-   "start": 16.822,
-   "end": 16.975
-  },
-  {
-   "text": "datos.",
-   "start": 16.986,
-   "end": 17.469
-  },
-  {
-   "text": "¿Se",
-   "start": 17.566,
-   "end": 17.781
-  },
-  {
-   "text": "han",
-   "start": 17.792,
-   "end": 17.869
-  },
-  {
-   "text": "llevado",
-   "start": 17.88,
-   "end": 18.143
-  },
-  {
-   "text": "tus",
-   "start": 18.154,
-   "end": 18.297
-  },
-  {
-   "text": "datos?",
-   "start": 18.308,
-   "end": 18.768
-  },
-  {
-   "text": "La",
-   "start": 18.856,
-   "end": 19.034
-  },
-  {
-   "text": "prensa",
-   "start": 19.045,
-   "end": 19.341
-  },
-  {
-   "text": "habla",
-   "start": 19.352,
-   "end": 19.506
+   "text": "web",
+   "start": 0.557,
+   "end": 0.728
   },
   {
    "text": "de",
-   "start": 19.517,
-   "end": 19.604
-  },
-  {
-   "text": "más",
-   "start": 19.615,
-   "end": 19.769
-  },
-  {
-   "text": "de",
-   "start": 19.78,
-   "end": 19.867
-  },
-  {
-   "text": "cien",
-   "start": 19.878,
-   "end": 20.054
-  },
-  {
-   "text": "archivos",
-   "start": 20.065,
-   "end": 20.438
-  },
-  {
-   "text": "de",
-   "start": 20.449,
-   "end": 20.514
-  },
-  {
-   "text": "multas.",
-   "start": 20.525,
-   "end": 21.085
-  },
-  {
-   "text": "Pero",
-   "start": 21.176,
-   "end": 21.381
+   "start": 0.739,
+   "end": 0.807
   },
   {
    "text": "la",
-   "start": 21.392,
-   "end": 21.469
+   "start": 0.819,
+   "end": 0.898
   },
   {
    "text": "DGT",
-   "start": 21.48,
-   "end": 21.864
+   "start": 0.91,
+   "end": 1.285
   },
   {
-   "text": "no",
-   "start": 21.875,
-   "end": 22.017
+   "text": "a",
+   "start": 1.296,
+   "end": 1.33
   },
   {
-   "text": "lo",
-   "start": 22.028,
-   "end": 22.116
-  },
-  {
-   "text": "ha",
-   "start": 22.127,
-   "end": 22.171
-  },
-  {
-   "text": "confirmado.",
-   "start": 22.182,
-   "end": 22.905
-  },
-  {
-   "text": "¿Qué",
-   "start": 22.976,
-   "end": 23.139
-  },
-  {
-   "text": "haces",
-   "start": 23.15,
-   "end": 23.392
-  },
-  {
-   "text": "tú?",
-   "start": 23.403,
-   "end": 23.644
-  },
-  {
-   "text": "Lleva",
-   "start": 23.786,
-   "end": 24.096
-  },
-  {
-   "text": "el",
-   "start": 24.107,
-   "end": 24.173
-  },
-  {
-   "text": "carné",
-   "start": 24.184,
-   "end": 24.48
-  },
-  {
-   "text": "físico,",
-   "start": 24.491,
-   "end": 24.952
-  },
-  {
-   "text": "que",
-   "start": 25.024,
-   "end": 25.078
-  },
-  {
-   "text": "la",
-   "start": 25.089,
-   "end": 25.165
-  },
-  {
-   "text": "aplicación",
-   "start": 25.176,
-   "end": 25.648
-  },
-  {
-   "text": "puede",
-   "start": 25.659,
-   "end": 25.878
-  },
-  {
-   "text": "fallar.",
-   "start": 25.889,
-   "end": 26.317
-  },
-  {
-   "text": "Y",
-   "start": 26.396,
-   "end": 26.52
-  },
-  {
-   "text": "tranquilo,",
-   "start": 26.531,
-   "end": 27.046
-  },
-  {
-   "text": "que",
-   "start": 27.114,
-   "end": 27.191
-  },
-  {
-   "text": "han",
-   "start": 27.202,
-   "end": 27.29
-  },
-  {
-   "text": "ampliado",
-   "start": 27.301,
-   "end": 27.641
-  },
-  {
-   "text": "los",
-   "start": 27.652,
-   "end": 27.794
-  },
-  {
-   "text": "plazos.",
-   "start": 27.805,
-   "end": 28.343
-  },
-  {
-   "text": "Pero",
-   "start": 28.446,
-   "end": 28.649
-  },
-  {
-   "text": "si",
-   "start": 28.66,
-   "end": 28.77
-  },
-  {
-   "text": "te",
-   "start": 28.781,
-   "end": 28.869
-  },
-  {
-   "text": "llega",
-   "start": 28.88,
-   "end": 29.077
-  },
-  {
-   "text": "una",
-   "start": 29.088,
-   "end": 29.209
-  },
-  {
-   "text": "multa",
-   "start": 29.22,
-   "end": 29.461
-  },
-  {
-   "text": "por",
-   "start": 29.472,
-   "end": 29.614
-  },
-  {
-   "text": "mensaje,",
-   "start": 29.625,
-   "end": 30.097
-  },
-  {
-   "text": "no",
-   "start": 30.244,
-   "end": 30.343
-  },
-  {
-   "text": "abras",
-   "start": 30.354,
-   "end": 30.562
-  },
-  {
-   "text": "el",
-   "start": 30.573,
-   "end": 30.65
-  },
-  {
-   "text": "enlace.",
-   "start": 30.661,
-   "end": 31.187
-  },
-  {
-   "text": "Detrás",
-   "start": 31.246,
-   "end": 31.668
-  },
-  {
-   "text": "puede",
-   "start": 31.679,
-   "end": 31.888
-  },
-  {
-   "text": "haber",
-   "start": 31.898,
-   "end": 32.052
+   "text": "hacer",
+   "start": 1.341,
+   "end": 1.569
   },
   {
    "text": "un",
-   "start": 32.063,
-   "end": 32.14
+   "start": 1.58,
+   "end": 1.671
   },
   {
-   "text": "ladrón.",
-   "start": 32.151,
-   "end": 32.666
+   "text": "trámite,",
+   "start": 1.682,
+   "end": 2.091
   },
   {
-   "text": "¿Y",
-   "start": 32.736,
-   "end": 32.848
+   "text": "y",
+   "start": 2.23,
+   "end": 2.275
   },
   {
-   "text": "cuándo",
-   "start": 32.859,
-   "end": 33.111
+   "text": "acabas",
+   "start": 2.287,
+   "end": 2.628
   },
   {
-   "text": "vuelve",
-   "start": 33.122,
-   "end": 33.386
+   "text": "en",
+   "start": 2.639,
+   "end": 2.73
   },
   {
-   "text": "todo?",
-   "start": 33.397,
-   "end": 33.758
+   "text": "un",
+   "start": 2.741,
+   "end": 2.855
   },
   {
-   "text": "Todavía",
-   "start": 33.856,
-   "end": 34.28
+   "text": "juego",
+   "start": 2.866,
+   "end": 3.105
+  },
+  {
+   "text": "en",
+   "start": 3.116,
+   "end": 3.185
+  },
+  {
+   "text": "tailandés.",
+   "start": 3.196,
+   "end": 3.844
+  },
+  {
+   "text": "Ha",
+   "start": 3.936,
+   "end": 4.061
+  },
+  {
+   "text": "pasado",
+   "start": 4.072,
+   "end": 4.402
+  },
+  {
+   "text": "de",
+   "start": 4.413,
+   "end": 4.493
+  },
+  {
+   "text": "verdad,",
+   "start": 4.504,
+   "end": 4.834
+  },
+  {
+   "text": "y",
+   "start": 4.938,
+   "end": 5.006
+  },
+  {
+   "text": "eso",
+   "start": 5.017,
+   "end": 5.222
   },
   {
    "text": "no",
-   "start": 34.291,
-   "end": 34.39
+   "start": 5.233,
+   "end": 5.392
   },
   {
-   "text": "hay",
-   "start": 34.401,
-   "end": 34.5
+   "text": "es",
+   "start": 5.404,
+   "end": 5.506
   },
   {
-   "text": "fecha.",
-   "start": 34.511,
-   "end": 34.982
+   "text": "lo",
+   "start": 5.517,
+   "end": 5.608
   },
   {
-   "text": "¿A",
-   "start": 35.066,
-   "end": 35.201
+   "text": "peor.",
+   "start": 5.62,
+   "end": 6.063
   },
   {
-   "text": "ti",
-   "start": 35.212,
-   "end": 35.333
+   "text": "El",
+   "start": 6.126,
+   "end": 6.29
+  },
+  {
+   "text": "veintiuno",
+   "start": 6.301,
+   "end": 6.733
+  },
+  {
+   "text": "de",
+   "start": 6.745,
+   "end": 6.824
+  },
+  {
+   "text": "diciembre,",
+   "start": 6.835,
+   "end": 7.313
+  },
+  {
+   "text": "Tráfico",
+   "start": 7.414,
+   "end": 7.762
+  },
+  {
+   "text": "reconoció",
+   "start": 7.774,
+   "end": 8.251
+  },
+  {
+   "text": "que",
+   "start": 8.262,
+   "end": 8.342
+  },
+  {
+   "text": "había",
+   "start": 8.353,
+   "end": 8.535
+  },
+  {
+   "text": "sufrido",
+   "start": 8.546,
+   "end": 8.944
+  },
+  {
+   "text": "un",
+   "start": 8.955,
+   "end": 9.08
+  },
+  {
+   "text": "ciberataque.",
+   "start": 9.092,
+   "end": 9.762
+  },
+  {
+   "text": "Y",
+   "start": 9.856,
+   "end": 9.984
+  },
+  {
+   "text": "a",
+   "start": 9.995,
+   "end": 10.041
+  },
+  {
+   "text": "los",
+   "start": 10.052,
+   "end": 10.2
+  },
+  {
+   "text": "pocos",
+   "start": 10.211,
+   "end": 10.495
+  },
+  {
+   "text": "días,",
+   "start": 10.507,
+   "end": 10.848
+  },
+  {
+   "text": "cerró",
+   "start": 10.935,
+   "end": 11.208
+  },
+  {
+   "text": "sus",
+   "start": 11.219,
+   "end": 11.39
+  },
+  {
+   "text": "servicios",
+   "start": 11.401,
+   "end": 11.867
+  },
+  {
+   "text": "por",
+   "start": 11.878,
+   "end": 12.015
+  },
+  {
+   "text": "internet.",
+   "start": 12.026,
+   "end": 12.526
+  },
+  {
+   "text": "Desde",
+   "start": 12.606,
+   "end": 12.88
+  },
+  {
+   "text": "entonces",
+   "start": 12.892,
+   "end": 13.335
+  },
+  {
+   "text": "no",
+   "start": 13.346,
+   "end": 13.46
+  },
+  {
+   "text": "puedes",
+   "start": 13.471,
+   "end": 13.755
+  },
+  {
+   "text": "pagar",
+   "start": 13.767,
+   "end": 14.017
+  },
+  {
+   "text": "una",
+   "start": 14.028,
+   "end": 14.153
+  },
+  {
+   "text": "multa",
+   "start": 14.165,
+   "end": 14.403
+  },
+  {
+   "text": "en",
+   "start": 14.415,
+   "end": 14.494
+  },
+  {
+   "text": "su",
+   "start": 14.505,
+   "end": 14.608
+  },
+  {
+   "text": "web,",
+   "start": 14.619,
+   "end": 14.846
+  },
+  {
+   "text": "ni",
+   "start": 14.955,
+   "end": 15.046
+  },
+  {
+   "text": "cambiar",
+   "start": 15.057,
+   "end": 15.375
+  },
+  {
+   "text": "un",
+   "start": 15.387,
+   "end": 15.478
+  },
+  {
+   "text": "coche",
+   "start": 15.489,
+   "end": 15.716
+  },
+  {
+   "text": "de",
+   "start": 15.728,
+   "end": 15.807
+  },
+  {
+   "text": "nombre,",
+   "start": 15.819,
+   "end": 16.137
+  },
+  {
+   "text": "ni",
+   "start": 16.294,
+   "end": 16.385
+  },
+  {
+   "text": "abrir",
+   "start": 16.396,
+   "end": 16.601
+  },
+  {
+   "text": "el",
+   "start": 16.612,
+   "end": 16.68
+  },
+  {
+   "text": "carné",
+   "start": 16.692,
+   "end": 16.953
+  },
+  {
+   "text": "en",
+   "start": 16.965,
+   "end": 17.033
+  },
+  {
+   "text": "el",
+   "start": 17.044,
+   "end": 17.135
+  },
+  {
+   "text": "móvil.",
+   "start": 17.146,
+   "end": 17.567
+  },
+  {
+   "text": "Hay",
+   "start": 17.676,
+   "end": 17.865
+  },
+  {
+   "text": "concesionarios",
+   "start": 17.876,
+   "end": 18.569
+  },
+  {
+   "text": "con",
+   "start": 18.58,
+   "end": 18.74
+  },
+  {
+   "text": "coches",
+   "start": 18.751,
+   "end": 19.046
+  },
+  {
+   "text": "ya",
+   "start": 19.058,
+   "end": 19.16
+  },
+  {
+   "text": "vendidos",
+   "start": 19.171,
+   "end": 19.592
+  },
+  {
+   "text": "que",
+   "start": 19.603,
+   "end": 19.694
+  },
+  {
+   "text": "no",
+   "start": 19.705,
+   "end": 19.808
+  },
+  {
+   "text": "pueden",
+   "start": 19.819,
+   "end": 20.069
+  },
+  {
+   "text": "entregar,",
+   "start": 20.08,
+   "end": 20.535
+  },
+  {
+   "text": "y",
+   "start": 20.594,
+   "end": 20.644
+  },
+  {
+   "text": "no",
+   "start": 20.655,
+   "end": 20.769
+  },
+  {
+   "text": "esperan",
+   "start": 20.78,
+   "end": 21.11
+  },
+  {
+   "text": "matricular",
+   "start": 21.121,
+   "end": 21.599
+  },
+  {
+   "text": "hasta",
+   "start": 21.61,
+   "end": 21.815
+  },
+  {
+   "text": "pasado",
+   "start": 21.826,
+   "end": 22.155
+  },
+  {
+   "text": "el",
+   "start": 22.167,
+   "end": 22.258
+  },
+  {
+   "text": "siete",
+   "start": 22.269,
+   "end": 22.496
+  },
+  {
+   "text": "de",
+   "start": 22.508,
+   "end": 22.599
+  },
+  {
+   "text": "enero.",
+   "start": 22.61,
+   "end": 23.053
+  },
+  {
+   "text": "Según",
+   "start": 23.136,
+   "end": 23.494
+  },
+  {
+   "text": "la",
+   "start": 23.505,
+   "end": 23.596
+  },
+  {
+   "text": "prensa,",
+   "start": 23.607,
+   "end": 23.982
+  },
+  {
+   "text": "los",
+   "start": 24.155,
+   "end": 24.291
+  },
+  {
+   "text": "atacantes",
+   "start": 24.303,
+   "end": 24.78
+  },
+  {
+   "text": "habrían",
+   "start": 24.791,
+   "end": 25.053
+  },
+  {
+   "text": "entrado",
+   "start": 25.064,
+   "end": 25.394
+  },
+  {
+   "text": "el",
+   "start": 25.405,
+   "end": 25.485
+  },
+  {
+   "text": "seis",
+   "start": 25.496,
+   "end": 25.7
+  },
+  {
+   "text": "de",
+   "start": 25.712,
+   "end": 25.78
+  },
+  {
+   "text": "diciembre",
+   "start": 25.791,
+   "end": 26.223
+  },
+  {
+   "text": "por",
+   "start": 26.235,
+   "end": 26.382
+  },
+  {
+   "text": "el",
+   "start": 26.394,
+   "end": 26.473
+  },
+  {
+   "text": "chat",
+   "start": 26.485,
+   "end": 26.666
+  },
+  {
+   "text": "de",
+   "start": 26.678,
+   "end": 26.757
+  },
+  {
+   "text": "la",
+   "start": 26.769,
+   "end": 26.86
+  },
+  {
+   "text": "propia",
+   "start": 26.871,
+   "end": 27.155
+  },
+  {
+   "text": "web.",
+   "start": 27.166,
+   "end": 27.45
+  },
+  {
+   "text": "Quince",
+   "start": 27.576,
+   "end": 27.912
+  },
+  {
+   "text": "días",
+   "start": 27.923,
+   "end": 28.196
+  },
+  {
+   "text": "antes",
+   "start": 28.207,
+   "end": 28.491
+  },
+  {
+   "text": "de",
+   "start": 28.503,
+   "end": 28.571
+  },
+  {
+   "text": "que",
+   "start": 28.582,
+   "end": 28.673
+  },
+  {
+   "text": "nos",
+   "start": 28.685,
+   "end": 28.844
+  },
+  {
+   "text": "enteráramos.",
+   "start": 28.855,
+   "end": 29.605
+  },
+  {
+   "text": "Y",
+   "start": 29.696,
+   "end": 29.825
+  },
+  {
+   "text": "se",
+   "start": 29.836,
+   "end": 29.95
+  },
+  {
+   "text": "habrían",
+   "start": 29.961,
+   "end": 30.211
+  },
+  {
+   "text": "llevado",
+   "start": 30.222,
+   "end": 30.529
+  },
+  {
+   "text": "más",
+   "start": 30.54,
+   "end": 30.734
+  },
+  {
+   "text": "de",
+   "start": 30.745,
+   "end": 30.836
+  },
+  {
+   "text": "cien",
+   "start": 30.847,
+   "end": 31.029
+  },
+  {
+   "text": "archivos",
+   "start": 31.04,
+   "end": 31.45
+  },
+  {
+   "text": "de",
+   "start": 31.461,
+   "end": 31.529
+  },
+  {
+   "text": "denuncias.",
+   "start": 31.54,
+   "end": 32.256
+  },
+  {
+   "text": "Ahí",
+   "start": 32.356,
+   "end": 32.584
+  },
+  {
+   "text": "podría",
+   "start": 32.595,
+   "end": 32.925
+  },
+  {
+   "text": "estar",
+   "start": 32.936,
+   "end": 33.175
+  },
+  {
+   "text": "tu",
+   "start": 33.186,
+   "end": 33.277
+  },
+  {
+   "text": "matrícula,",
+   "start": 33.289,
+   "end": 33.811
+  },
+  {
+   "text": "y",
+   "start": 33.945,
+   "end": 33.98
+  },
+  {
+   "text": "el",
+   "start": 33.991,
+   "end": 34.093
+  },
+  {
+   "text": "sitio",
+   "start": 34.105,
+   "end": 34.377
+  },
+  {
+   "text": "y",
+   "start": 34.389,
+   "end": 34.411
+  },
+  {
+   "text": "la",
+   "start": 34.423,
+   "end": 34.525
+  },
+  {
+   "text": "hora",
+   "start": 34.536,
+   "end": 34.707
+  },
+  {
+   "text": "en",
+   "start": 34.718,
+   "end": 34.798
+  },
+  {
+   "text": "que",
+   "start": 34.809,
+   "end": 34.889
   },
   {
    "text": "te",
-   "start": 35.344,
-   "end": 35.443
+   "start": 34.9,
+   "end": 34.98
+  },
+  {
+   "text": "multaron.",
+   "start": 34.991,
+   "end": 35.605
+  },
+  {
+   "text": "La",
+   "start": 35.686,
+   "end": 35.856
+  },
+  {
+   "text": "DGT",
+   "start": 35.867,
+   "end": 36.254
+  },
+  {
+   "text": "no",
+   "start": 36.265,
+   "end": 36.379
   },
   {
    "text": "ha",
-   "start": 35.453,
-   "end": 35.497
+   "start": 36.39,
+   "end": 36.435
   },
   {
-   "text": "pillado?",
-   "start": 35.508,
-   "end": 35.991
+   "text": "confirmado",
+   "start": 36.447,
+   "end": 36.981
   },
   {
-   "text": "Cuéntamelo.",
-   "start": 36.096,
-   "end": 36.716
+   "text": "ningún",
+   "start": 36.992,
+   "end": 37.299
+  },
+  {
+   "text": "robo",
+   "start": 37.31,
+   "end": 37.538
+  },
+  {
+   "text": "de",
+   "start": 37.549,
+   "end": 37.629
+  },
+  {
+   "text": "datos.",
+   "start": 37.64,
+   "end": 38.151
+  },
+  {
+   "text": "Dice",
+   "start": 38.266,
+   "end": 38.61
+  },
+  {
+   "text": "que",
+   "start": 38.622,
+   "end": 38.713
+  },
+  {
+   "text": "lo",
+   "start": 38.724,
+   "end": 38.826
+  },
+  {
+   "text": "sigue",
+   "start": 38.838,
+   "end": 39.065
+  },
+  {
+   "text": "investigando,",
+   "start": 39.076,
+   "end": 39.713
+  },
+  {
+   "text": "y",
+   "start": 39.814,
+   "end": 39.848
+  },
+  {
+   "text": "que",
+   "start": 39.86,
+   "end": 39.962
+  },
+  {
+   "text": "volverá",
+   "start": 39.973,
+   "end": 40.291
+  },
+  {
+   "text": "poco",
+   "start": 40.303,
+   "end": 40.553
+  },
+  {
+   "text": "a",
+   "start": 40.564,
+   "end": 40.61
+  },
+  {
+   "text": "poco,",
+   "start": 40.621,
+   "end": 40.973
+  },
+  {
+   "text": "sin",
+   "start": 41.076,
+   "end": 41.247
+  },
+  {
+   "text": "dar",
+   "start": 41.258,
+   "end": 41.417
+  },
+  {
+   "text": "fecha.",
+   "start": 41.429,
+   "end": 41.917
+  },
+  {
+   "text": "Lo",
+   "start": 41.996,
+   "end": 42.169
+  },
+  {
+   "text": "que",
+   "start": 42.18,
+   "end": 42.271
+  },
+  {
+   "text": "sí",
+   "start": 42.282,
+   "end": 42.407
+  },
+  {
+   "text": "funciona",
+   "start": 42.419,
+   "end": 42.873
+  },
+  {
+   "text": "son",
+   "start": 42.885,
+   "end": 43.066
+  },
+  {
+   "text": "los",
+   "start": 43.078,
+   "end": 43.191
+  },
+  {
+   "text": "radares.",
+   "start": 43.203,
+   "end": 43.782
+  },
+  {
+   "text": "Esos,",
+   "start": 43.836,
+   "end": 44.296
+  },
+  {
+   "text": "perfectamente.",
+   "start": 44.364,
+   "end": 45.21
+  },
+  {
+   "text": "Así",
+   "start": 45.306,
+   "end": 45.576
+  },
+  {
+   "text": "que",
+   "start": 45.587,
+   "end": 45.678
+  },
+  {
+   "text": "lleva",
+   "start": 45.69,
+   "end": 45.883
+  },
+  {
+   "text": "encima",
+   "start": 45.894,
+   "end": 46.224
+  },
+  {
+   "text": "el",
+   "start": 46.235,
+   "end": 46.303
+  },
+  {
+   "text": "carné",
+   "start": 46.315,
+   "end": 46.61
+  },
+  {
+   "text": "físico.",
+   "start": 46.621,
+   "end": 47.201
+  },
+  {
+   "text": "Y",
+   "start": 47.266,
+   "end": 47.391
+  },
+  {
+   "text": "si",
+   "start": 47.403,
+   "end": 47.516
+  },
+  {
+   "text": "te",
+   "start": 47.528,
+   "end": 47.619
+  },
+  {
+   "text": "llega",
+   "start": 47.63,
+   "end": 47.835
+  },
+  {
+   "text": "una",
+   "start": 47.846,
+   "end": 47.971
+  },
+  {
+   "text": "multa",
+   "start": 47.982,
+   "end": 48.232
+  },
+  {
+   "text": "por",
+   "start": 48.244,
+   "end": 48.391
+  },
+  {
+   "text": "mensaje,",
+   "start": 48.403,
+   "end": 48.891
+  },
+  {
+   "text": "no",
+   "start": 49.044,
+   "end": 49.135
+  },
+  {
+   "text": "la",
+   "start": 49.146,
+   "end": 49.26
+  },
+  {
+   "text": "abras,",
+   "start": 49.271,
+   "end": 49.624
+  },
+  {
+   "text": "porque",
+   "start": 49.694,
+   "end": 49.905
+  },
+  {
+   "text": "Tráfico",
+   "start": 49.917,
+   "end": 50.28
+  },
+  {
+   "text": "nunca",
+   "start": 50.292,
+   "end": 50.565
+  },
+  {
+   "text": "multa",
+   "start": 50.576,
+   "end": 50.826
+  },
+  {
+   "text": "por",
+   "start": 50.837,
+   "end": 50.985
+  },
+  {
+   "text": "mensaje.",
+   "start": 50.996,
+   "end": 51.599
+  },
+  {
+   "text": "Mándaselo",
+   "start": 51.676,
+   "end": 52.299
+  },
+  {
+   "text": "a",
+   "start": 52.31,
+   "end": 52.345
+  },
+  {
+   "text": "alguien",
+   "start": 52.356,
+   "end": 52.595
+  },
+  {
+   "text": "que",
+   "start": 52.606,
+   "end": 52.708
+  },
+  {
+   "text": "tenga",
+   "start": 52.72,
+   "end": 52.97
+  },
+  {
+   "text": "coche,",
+   "start": 52.981,
+   "end": 53.356
+  },
+  {
+   "text": "antes",
+   "start": 53.499,
+   "end": 53.737
+  },
+  {
+   "text": "de",
+   "start": 53.749,
+   "end": 53.805
+  },
+  {
+   "text": "que",
+   "start": 53.817,
+   "end": 53.93
+  },
+  {
+   "text": "pique.",
+   "start": 53.942,
+   "end": 54.374
   }
  ]
 }

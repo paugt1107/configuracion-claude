@@ -2,51 +2,63 @@
  "provider": "edge",
  "lines": [
   {
-   "text": "¿Han robado tus datos de la DGT? Míralo antes de abrir ese mensaje de multa.",
+   "text": "Entras en la web de la DGT a hacer un trámite, y acabas en un juego en tailandés. Ha pasado de verdad, y eso no es lo peor.",
    "start": 0.06,
-   "end": 3.938,
+   "end": 6.063,
    "style": "narracion"
   },
   {
-   "text": "Tráfico guarda en un archivo gigante tu coche, tu carné y tus multas.",
-   "start": 4.006,
-   "end": 7.261,
+   "text": "El veintiuno de diciembre, Tráfico reconoció que había sufrido un ciberataque. Y a los pocos días, cerró sus servicios por internet.",
+   "start": 6.126,
+   "end": 12.526,
    "style": "narracion"
   },
   {
-   "text": "El veintiuno de diciembre confirmó un ciberataque. Y para protegerse, cierra sus trámites por internet.",
-   "start": 7.346,
-   "end": 12.21,
+   "text": "Desde entonces no puedes pagar una multa en su web, ni cambiar un coche de nombre, ni abrir el carné en el móvil.",
+   "start": 12.606,
+   "end": 17.567,
    "style": "narracion"
   },
   {
-   "text": "De golpe, coches nuevos sin matricular. Y según algún medio, ni la policía puede consultar sus datos.",
-   "start": 12.306,
-   "end": 17.469,
+   "text": "Hay concesionarios con coches ya vendidos que no pueden entregar, y no esperan matricular hasta pasado el siete de enero.",
+   "start": 17.676,
+   "end": 23.053,
    "style": "narracion"
   },
   {
-   "text": "¿Se han llevado tus datos? La prensa habla de más de cien archivos de multas. Pero la DGT no lo ha confirmado.",
-   "start": 17.566,
-   "end": 22.905,
+   "text": "Según la prensa, los atacantes habrían entrado el seis de diciembre por el chat de la propia web. Quince días antes de que nos enteráramos.",
+   "start": 23.136,
+   "end": 29.605,
    "style": "narracion"
   },
   {
-   "text": "¿Qué haces tú? Lleva el carné físico, que la aplicación puede fallar. Y tranquilo, que han ampliado los plazos.",
-   "start": 22.976,
-   "end": 28.343,
+   "text": "Y se habrían llevado más de cien archivos de denuncias. Ahí podría estar tu matrícula, y el sitio y la hora en que te multaron.",
+   "start": 29.696,
+   "end": 35.605,
    "style": "narracion"
   },
   {
-   "text": "Pero si te llega una multa por mensaje, no abras el enlace. Detrás puede haber un ladrón.",
-   "start": 28.446,
-   "end": 32.666,
+   "text": "La DGT no ha confirmado ningún robo de datos. Dice que lo sigue investigando, y que volverá poco a poco, sin dar fecha.",
+   "start": 35.686,
+   "end": 41.917,
    "style": "narracion"
   },
   {
-   "text": "¿Y cuándo vuelve todo? Todavía no hay fecha. ¿A ti te ha pillado? Cuéntamelo.",
-   "start": 32.736,
-   "end": 36.716,
+   "text": "Lo que sí funciona son los radares. Esos, perfectamente.",
+   "start": 41.996,
+   "end": 45.21,
+   "style": "narracion"
+  },
+  {
+   "text": "Así que lleva encima el carné físico. Y si te llega una multa por mensaje, no la abras, porque Tráfico nunca multa por mensaje.",
+   "start": 45.306,
+   "end": 51.599,
+   "style": "narracion"
+  },
+  {
+   "text": "Mándaselo a alguien que tenga coche, antes de que pique.",
+   "start": 51.676,
+   "end": 54.374,
    "style": "narracion"
   }
  ]

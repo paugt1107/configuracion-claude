@@ -110,12 +110,12 @@ escenas:
     - foto: campa-noche
       de:
       - 0.35
-      - 0.5
       - 1.0
+      - 2.7
       a:
       - 0.6
-      - 0.5
-      - 1.2
+      - 1.0
+      - 2.9
       en: entregar
       textos:
       - t: SIN MATRICULAR
@@ -126,7 +126,7 @@ escenas:
     - cine: fecha
       mes: ENERO
       fechas:
-      - '1'
+      - '7'
       - '7'
       - siete
       pie: COMO PRONTO
