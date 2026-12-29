@@ -3,6 +3,7 @@ import * as D from "./piezas.js";
 const { T, C, lim, mez, suave, tramo, muelle, onda, azar, g, mv, p, c, e, r, sombra, txt, miembros, pastilla, mano, gallina, bola, estrella, rayos: rayosD, chispas, confeti, dado, moneda, persona, decimo, bolsa, bocaBolsa, ancho } = D;
 import { DECORADOS } from "./decorados.js";
 import { nuevas } from "./chica.js";
+import { nacho, movilTai, ASPECTOS } from "./nacho.js";
 let conDecorado = false; // con escenario detrás sobran los rayos
 const rayos = (...a) => conDecorado ? "" : rayosD(...a);
 const S = window.SPEC, svg = document.getElementById("s");
@@ -11,6 +12,10 @@ const CINE = (S.portada && S.portada.cine) || (S.escenas || []).some((e) => (e.p
 const limpio = (s) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
 const todas = S.escenas.flatMap((x) => x.palabras);
 const habla = (t) => { const w = todas.find((q) => t >= q.a && t <= q.b); return w ? 0.25 + 0.75 * Math.abs(Math.sin((t - w.a) * 15 + 0.6)) : 0; };
+// boca según la letra que suena: a/e abren, o/u redondean, m/b/p cierran (con transición entre letras)
+const BOCA = { a: [1, 1.05], e: [0.62, 1.15], i: [0.34, 1.3], y: [0.34, 1.3], o: [0.78, 0.66], u: [0.42, 0.46], m: [0, 1], b: [0, 1], p: [0, 1], v: [0.12, 1], f: [0.12, 1] };
+const visema = (t) => { const w = todas.find((q) => t >= q.a - 0.03 && t <= q.b + 0.05); if (!w) return { ab: 0, an: 1 }; const L = limpio(w.w).replace(/h|(?<=q)u/g, "") || "a", u = lim((t - w.a) / Math.max(0.05, w.b - w.a)) * L.length - 0.5, i = Math.floor(u), f = (k) => k < 0 || k >= L.length ? [0.08, 1] : BOCA[L[k]] || [0.26, 1], A = f(i), Z = f(i + 1), k = suave(u - i); return { ab: mez(A[0], Z[0], k), an: mez(A[1], Z[1], k) }; };
+const NACHO = (q, t, l) => { const n = q.nacho, en = n.entra === false ? 1 : muelle(l, 0, 0.42), fx = n.entra === "lado" ? 700 : 0, fy = n.entra === "lado" ? 0 : 560; return g(mv((n.x ?? 540) + fx * (1 - en), (n.y ?? 1330) + fy * (1 - en), n.s ?? 1.25, n.giro || 0), nacho(t, { ...n, voz: n.calla ? null : visema(t), busto: n.busto !== false })); };
 // segundo (dentro de la escena) en que se dice una palabra; si no está, la fracción de respaldo
 const cuando = (s) => (pal, resp = 0.5, vez = 1) => { let n = 0; for (const q of s.palabras) if ((limpio(q.w).startsWith(pal) || (pal === "cien" && limpio(q.w) === "100000")) && ++n === vez) return q.a - s.ini; return resp * (s.fin - s.ini); };
 
@@ -872,10 +877,12 @@ function pinta(s, t) {
     const pri = s === S.escenas[0] && (!pl || pl.i === 0) && S.arranque ? ADEL : 0, z = pri ? 1 + 0.1 * Math.exp(-t * 8) : pl ? 1 + 0.06 * Math.exp(-l * 13) : 1, cu = cuando({ ...s, ini, fin });
     m = (deco ? `<g transform="translate(540 960) scale(${1.03 + 0.012 * l}) translate(-540 -960)">${deco(t)}</g>` : `<rect width="1080" height="1920" fill="${f}"/>`) + m + `<g transform="translate(540 850) scale(${z}) translate(-540 -850)">` + E[nom](l + pri, pri ? (...a) => cu(...a) + pri : cu, fin - ini + pri, pl ? pl.q : {}) + "</g>";
   }
+  if (pl && pl.q.nacho) m += NACHO(pl.q, t, l + (s === S.escenas[0] && !pl.i ? 0.8 : 0));
   const destello = pl && t > 0.1 ? 0.55 * Math.exp(-l * 22) : 0;
   return m + (s.etiqueta ? pastilla(s.etiqueta, 540, 270, muelle(l, 0.15, 0.5), osc ? "#fff" : T, osc ? T : "#fff", 44) : "") + (destello > 0.02 ? `<rect width="1080" height="1920" fill="#fff" opacity="${destello}"/>` : "") + numero(s, t);
 }
 const PORTADA = {
+nachos: (q) => Object.entries(ASPECTOS).filter(([k]) => k !== "joven").slice(q.de || 0, (q.de || 0) + 5).map(([k, a], i) => { const n = (q.de || 0) + i, x = [270, 810, 270, 810, 540][i], y = [0, 0, 640, 640, 1280][i], f = ["#CFE6FF", "#FFE3B8", "#D6F3E0", "#E6DBFF", "#FFD9D4"][(i + (q.de ? 2 : 0)) % 5], an = i === 4 ? 1080 : 540, po = ["explica", "senala", "encoge", "lado", "pulgar", "jarras", "explica", "pulgar", "encoge", "senala"][n]; return `<clipPath id="q${n}"><rect x="${x - an / 2}" y="${y}" width="${an}" height="640"/></clipPath><g clip-path="url(#q${n})"><rect x="${x - an / 2}" y="${y}" width="${an}" height="640" fill="${f}"/>` + rayosD(x, y + 330, 700, n, "#fff", 0.35) + g(mv(x, y + 440, 0.68), nacho(0.8 + n * 0.31, { aspecto: k, id: "q" + n, pose: po, cara: ["normal", "feliz", "flipa", "picaro", "normal", "harto", "normal", "feliz", "picaro", "flipa"][n], busto: true, voz: n % 2 ? { ab: 0.6, an: 1.05 } : null })) + r(x - an / 2, y + 556, an, 90, 0, T, 0) + txt(a.n.toUpperCase(), x + 34, y + 614, 32, "#fff") + c(x - ancho(a.n.toUpperCase(), 32) / 2 - 14, y + 602, 31, C.coral, 5, "#fff") + txt(n + 1, x - ancho(a.n.toUpperCase(), 32) / 2 - 14, y + 614, 36, "#fff") + "</g>"; }).join(""),
   libre: (q) => (DECORADOS[q.deco] ? DECORADOS[q.deco](1) : "") + E.libre(3, () => 0, 9, q),
   asalto: () => E.asalto(0.22, () => 9, 9),
   stickerhabla: () => E.stickerhabla(1.3, () => 0, 9),

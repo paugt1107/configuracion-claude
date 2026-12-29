@@ -1,0 +1,57 @@
+name: Fernanda · Voz de Nacho
+# Voz humana (Chatterbox, MIT): 5 máquinas a la vez, 3 tomas por frase y se guarda la mejor. Resultado: rama `voz-nacho`.
+on:
+  workflow_dispatch:
+    inputs:
+      texto: {description: "ruta del .txt (una frase por línea)", required: true}
+permissions:
+  contents: write
+env:
+  TEXTO: ${{ github.event.inputs.texto }}
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q edge-tts && python3 clipfactory/voz_humana.py ref ref.wav
+      - uses: actions/upload-artifact@v4
+        with: {name: ref, path: ref.wav}
+  frases:
+    needs: ref
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      matrix: {n: [0, 1, 2, 3, 4]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {name: ref}
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper "setuptools<81"
+          python3 clipfactory/voz_humana.py frases "$TEXTO" ref.wav out ${{ matrix.n }} 5
+      - uses: actions/upload-artifact@v4
+        with: {name: "frases-${{ matrix.n }}", path: out}
+  unir:
+    needs: frases
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "frases-*", path: /tmp/f, merge-multiple: true}
+      - run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q numpy && python3 clipfactory/voz_humana.py unir /tmp/f /tmp/v
+          git config user.name "banco-bot"; git config user.email "banco-bot@users.noreply.github.com"
+          git checkout -q --orphan voz-nacho && git rm -rfq . && cp /tmp/v/* . && mkdir tomas && cp /tmp/f/* tomas/
+          git add -- voz.* tomas && git commit -q -m "Voz de Nacho" && git push -qf origin voz-nacho
