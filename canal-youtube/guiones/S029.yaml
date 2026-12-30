@@ -78,15 +78,15 @@ escenas:
         s: 1.25
         mofletes: 1
         gorro: fiesta
-    - foto: brindis
+    - foto: sol-fiesta-1
       de:
-      - 0.5
+      - 0.3
       - 0.5
       - 1
       a:
-      - 0.55
-      - 0.5
-      - 1.3
+      - 0.25
+      - 0.45
+      - 1.25
       piezas:
       - p: uva
         x: 140
@@ -184,7 +184,7 @@ escenas:
         y: 1480
         s: 1.6
       piezas: []
-    - foto: brindis
+    - foto: uvas-plato
       de:
       - 0.5
       - 0.5
@@ -338,7 +338,7 @@ escenas:
         de: arriba
         a: 0.2
       en: ricos
-    - foto: brindis
+    - foto: uvas-2
       de:
       - 0.5
       - 0.5
@@ -847,7 +847,7 @@ escenas:
         txt: ¡ESPERA!
         tam: 96
         a: 0.05
-    - foto: brindis
+    - foto: vinas
       de:
       - 0.4
       - 0.5
@@ -866,7 +866,7 @@ escenas:
         tam: 170
         a: novecientos
       en: mil
-    - foto: brindis
+    - foto: alicante-antigua
       de:
       - 0.5
       - 0.5
@@ -884,7 +884,7 @@ escenas:
         f: sol
         tam: 140
       en: alicante
-    - foto: brindis
+    - foto: uvas-1
       de:
       - 0.4
       - 0.5
@@ -1001,7 +1001,7 @@ escenas:
         a: 0.1
         mov: bota
       en: sabian
-    - foto: brindis
+    - foto: uvas-2
       de:
       - 0.6
       - 0.5
@@ -1105,7 +1105,7 @@ escenas:
         f: coral
         tam: 150
         a: truco
-    - foto: brindis
+    - foto: sol-fiesta-2
       de:
       - 0.5
       - 0.5
@@ -1180,7 +1180,7 @@ escenas:
         s: 0.95
         a: 1.05
       en: luego
-    - foto: brindis
+    - foto: uvas-1
       de:
       - 0.5
       - 0.5
@@ -1275,7 +1275,7 @@ escenas:
     - cuartos
     - yo
     planos:
-    - foto: brindis
+    - foto: multitud
       de:
       - 0.5
       - 0.5
@@ -1373,11 +1373,11 @@ escenas:
       confeti: yo
       en: casa
 portada:
-  texto: ¿UNA BURLA?
+  texto: ¿UNA BROMA?
   dibujos:
   - dibujo: nacho
     deco: noche
-    texto: LAS 12 UVAS|¿UNA BURLA?
+    texto: LAS 12 UVAS|¿UNA BROMA?
     nacho:
       pose: coge
       cara: flipa

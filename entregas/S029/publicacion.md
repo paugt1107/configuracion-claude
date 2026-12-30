@@ -1,9 +1,9 @@
 # Publicación S029
 
-Gancho (frase 1): «En Nochevieja te comes doce uvas a toda prisa, y casi nadie sabe que esto pudo empezar como una burla a los ricos.» → 38 DÉBIL (BREVEDAD: 6-14 palabras: léelo en voz alta en menos de 3 s)
+Gancho (frase 1): «Doce uvas en treinta y seis segundos. Lo haces todos los años, y puede que sea una broma de hace más de un siglo.» → 23 DÉBIL (BREVEDAD: 6-14 palabras: léelo en voz alta en menos de 3 s)
 
 ## Títulos (elige uno)
-- **Las 12 uvas pudieron empezar como una burla a los ricos** — en móvil se ven ~40 caracteres: lo importante al principio; la portada repite palabras del título: burla
+- **Las 12 uvas pudieron empezar como una burla a los ricos** — en móvil se ven ~40 caracteres: lo importante al principio
 - **Por qué comemos 12 uvas en Nochevieja, explicado por Nacho** — en móvil se ven ~40 caracteres: lo importante al principio
 - **El truco para llegar a la uva 12 sin atragantarte** — en móvil se ven ~40 caracteres: lo importante al principio
 
@@ -19,6 +19,22 @@ Fuentes:
 - El Economista — https://www.eleconomista.es/evasion/noticias/13709083/12/25/por-que-comemos-doce-uvas-en-nochevieja-y-cual-es-el-origen-de-esta-tradicion-pocos-lo-saben.html
 - Consejos de seguridad — https://www.tucanaldesalud.com/es/tusaludaldia/articulos/evitar-atragantamientos-12-uvas-campanadas
 Música: "Spy Glass" Kevin MacLeod (incompetech.com) · Licencia Creative Commons: By Attribution 4.0 · http://creativecommons.org/licenses/by/4.0/
+Imagen: 117 Real Casa de Correos, Puerta del Sol 7 (Madrid), seu de la Comunidad de Madrid.jpg — Enric — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:117_Real_Casa_de_Correos,_Puerta_del_Sol_7_(Madrid),_seu_de_la_Comunidad_de_Madrid.jpg
+Imagen: Miles de personas participan en las “preúvas” de la Puerta del Sol 03.jpg — Diario de Madrid — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Miles_de_personas_participan_en_las_%E2%80%9Cpre%C3%BAvas%E2%80%9D_de_la_Puerta_del_Sol_03.jpg
+Imagen: 1878-03-30, La Ilustración Española y Americana, Paseos por Madrid, La Puerta del Sol iluminada con la luz eléctrica Paseos por Madrid, Pellicer (cropped).jpg — Josep Lluis Pellicer / Arturo Carretero — Public domain — https://commons.wikimedia.org/wiki/File:1878-03-30,_La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana,_Paseos_por_Madrid,_La_Puerta_del_Sol_iluminada_con_la_luz_el%C3%A9ctrica_Paseos_por_Madrid,_Pellicer_(cropped).jpg
+Imagen: Doce uvas de Nochevieja.jpg — Lobo — Public domain — https://commons.wikimedia.org/wiki/File:Doce_uvas_de_Nochevieja.jpg
+Imagen: La Puerta del Sol en la mañana del 29 de septiembre de 1868, de Urrabieta.jpg — Vicente Urrabieta / Enrique Laporta Valor — Public domain — https://commons.wikimedia.org/wiki/File:La_Puerta_del_Sol_en_la_ma%C3%B1ana_del_29_de_septiembre_de_1868,_de_Urrabieta.jpg
+Imagen: 2021-07-11 13 08 13 Green table grapes in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg — Famartin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021-07-11_13_08_13_Green_table_grapes_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg
+Imagen: Light-flower-sparkler-celebration-cup-drink.jpg — unbekannt — CC0 — https://commons.wikimedia.org/wiki/File:Light-flower-sparkler-celebration-cup-drink.jpg
+Imagen: Cabalgata Histórica (Madrid).jpg — Ricardo de Valderrama. — Public domain — https://commons.wikimedia.org/wiki/File:Cabalgata_Hist%C3%B3rica_(Madrid).jpg
+Imagen: Card Filing Cabinet.jpg — Watty62 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Card_Filing_Cabinet.jpg
+Imagen: A Girl Who Loves Wine Should Grow Her Own Grapes (4859404406).jpg — cogdogblog — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_Girl_Who_Loves_Wine_Should_Grow_Her_Own_Grapes_(4859404406).jpg
+Imagen: Playa (Alicante) (18192612860).jpg — Biblioteca de la Facultad de Empresa y Gestión Pública Universidad de Zaragoza f — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Playa_(Alicante)_(18192612860).jpg
+Imagen: "Grapes in Green-Salem".jpg — Thamizhpparithi Maari — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:%22Grapes_in_Green-Salem%22.jpg
+Imagen: Miles de personas participan en las “preúvas” de la Puerta del Sol 01.jpg — Diario de Madrid — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Miles_de_personas_participan_en_las_%E2%80%9Cpre%C3%BAvas%E2%80%9D_de_la_Puerta_del_Sol_01.jpg
+Imagen: Multitud III — Tupolev und seine Kamera — CC BY 2.0 — https://www.flickr.com/photos/14069557@N03/2309346965
+Imagen: 2026-01-01 Virada do ano em Angra dos Reis - 05.jpg — Minerva97 — CC0 — https://commons.wikimedia.org/wiki/File:2026-01-01_Virada_do_ano_em_Angra_dos_Reis_-_05.jpg
+Imagen: Puerta del Sol de Madrid, Navidad 2015.jpg — Pedro Otones — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_de_Madrid,_Navidad_2015.jpg
 Voz generada con IA.
 #nochevieja #uvas #curiosidades #sabiasque #shorts
 ```
@@ -47,6 +63,7 @@ Mándaselo al que siempre empieza en los cuartos 😂
 
 ## Créditos (pégalos en un comentario tuyo de TikTok/Instagram; así el texto queda limpio)
 ```
+Fotos (CC BY/BY-SA): Enric, Diario de Madrid, Famartin, Watty62, cogdogblog, Biblioteca de la Facultad de Empresa y Gestión Pública Universidad de Zaragoza f, Thamizhpparithi Maari, Tupolev und seine Kamera, Pedro Otones
 Música: "Spy Glass" Kevin MacLeod (incompetech.com) · CC BY 4.0
 ```
 

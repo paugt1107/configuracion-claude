@@ -55,3 +55,4 @@ Reglas: solo lecciones con evidencia o error real; marca "hipótesis" lo no prob
 - 2026-12-29 · Presentador elegido: NACHO «abuelo del bar». Canal hacia NOTICIAS diarias explicadas por él. TikTok retiró un vídeo (parece el de la DGT) a los pocos minutos: evitar webs oficiales imitadas, descargas falsas y encapuchados.
 - 2026-12-29 · La voz NO tiene que ir acorde con el personaje: atractiva, rápida, fluida y con mucha entonación. Nada de voces lentas ni de viejo.
 - 2026-12-30 · Voz elegida: la E (presentador), SIN GRITAR. En una sola tirada se iba de 250 a 420 Hz; se graba por bloques con molde fijo (`clipfactory/voz_nacho.py`, `media/voz/`).
+- 2026-12-30 · S029: el dueño rechazó a Nacho en todos los planos y la voz E bajada de tono («el peor vídeo»). Vale: voz E tal cual, ~1 plano por segundo, fotos y dibujos alternos, contador que avanza y el truco prometido al principio y dado al final.
