@@ -1,0 +1,50 @@
+{
+ "musk": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Elon_Musk_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Elon Musk (cropped).jpg — Debbie Rowe — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Elon_Musk_(cropped).jpg",
+  "mime": "image/jpeg",
+  "w": 1070
+ },
+ "satelites": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Starlink_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Starlink 01.webp — Wikideas1 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Starlink_01.webp",
+  "mime": "image/webp",
+  "w": 2400
+ },
+ "antena": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Cell_tower_antenna%2C_Zagreba%C4%8Dka_cesta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Cell tower antenna, Zagrebačka cesta.jpg — Mnalis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cell_tower_antenna,_Zagreba%C4%8Dka_cesta.jpg",
+  "mime": "image/jpeg",
+  "w": 2400
+ },
+ "bolsa-ny": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Trading_floor%2C_New_York_Stock_Exchange%2C_New_York%2C_New_York_LCCN2011630168.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Trading floor, New York Stock Exchange, New York, New York LCCN2011630168.tif — Carol M. Highsmith — Public domain — https://commons.wikimedia.org/wiki/File:Trading_floor,_New_York_Stock_Exchange,_New_York,_New_York_LCCN2011630168.tif",
+  "mime": "image/tiff",
+  "w": 2400
+ },
+ "pan": {
+  "url": "https://live.staticflickr.com/3233/3106274658_f2974a5121_b.jpg",
+  "credito": "WOW!!! The NYTimes/Sullivan Street Bakery bread — dionnedock — CC BY-SA 2.0 — https://www.flickr.com/photos/76981257@N00/3106274658",
+  "mime": "image/jpeg",
+  "w": 1024
+ },
+ "valladolid": {
+  "url": "https://live.staticflickr.com/2854/33641947122_3668b6a6e7_b.jpg",
+  "credito": "Valladolid Plaza Mayor — maravedi — Dominio público — https://www.flickr.com/photos/46187247@N08/33641947122",
+  "mime": "image/jpeg",
+  "w": 768
+ },
+ "tesla": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Tesla_Showroom_Dadeland_Mall%2C_27_November_2023_-_Red_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Tesla Showroom Dadeland Mall, 27 November 2023 - Red car.jpg — Phillip Pessar — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Tesla_Showroom_Dadeland_Mall,_27_November_2023_-_Red_car.jpg",
+  "mime": "image/jpeg",
+  "w": 2400
+ },
+ "cohete": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/45th_Space_Wing_Supports_Successful_Falcon_9_SAOCOM_1B_Launch_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "45th Space Wing Supports Successful Falcon 9 SAOCOM 1B Launch 02.jpg — U.S. Space Force photo by Joshua Conti — Public domain — https://commons.wikimedia.org/wiki/File:45th_Space_Wing_Supports_Successful_Falcon_9_SAOCOM_1B_Launch_02.jpg",
+  "mime": "image/jpeg",
+  "w": 2400
+ }
+}
