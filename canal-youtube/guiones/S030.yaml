@@ -13,7 +13,6 @@ hashtags:
 - '#negocios'
 - '#emprender'
 - '#negociosdigitales'
-- '#sabiasque'
 comentario: '¿Con cuál empezarías: 5, 4, 3, 2 o 1? 👇'
 escenas:
 - texto: ¿Qué negocio digital puedes montar hoy desde tu casa? Aquí van cinco, y el mejor lo dejo para el final.
@@ -69,7 +68,7 @@ escenas:
         y: 330
         s: 0.8
         fijo: 1
-    - foto: monitores
+    - foto: portatil
       de:
       - 0.5
       - 0.5
@@ -192,7 +191,7 @@ escenas:
     - poco
     - cerrando
     planos:
-    - foto: monitores
+    - foto: paquetes
       de:
       - 0.5
       - 0.5
@@ -242,7 +241,7 @@ escenas:
         txt: ¿Lo tienes?|¡Sí!|Lo quiero|Vendido
         t0: 0.05
       en: tienda
-    - foto: monitores
+    - foto: almacen
       de:
       - 0.5
       - 0.5
@@ -381,6 +380,15 @@ escenas:
     - encuentren
     planos:
     - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: portatil
+        x: 540
+        y: 840
+        s: 1.2
+        txt: EN VENTA|24 HORAS
+        de: arriba
+    - dibujo: libre
       fondo: biblioteca
       piezas:
       - p: libro
@@ -404,7 +412,8 @@ escenas:
         txt: CURSO
         f: verde
         a: cursos
-    - foto: monitores
+      en: plantillas
+    - foto: estudiar
       de:
       - 0.5
       - 0.5
@@ -613,7 +622,7 @@ escenas:
         y: 840
         s: 1.35
         rec: 1
-    - foto: monitores
+    - foto: grabando
       de:
       - 0.5
       - 0.5
@@ -674,7 +683,7 @@ escenas:
           - 190
           - -20
       en: solo
-    - foto: monitores
+    - foto: aro-luz
       de:
       - 0.5
       - 0.45
@@ -763,7 +772,7 @@ escenas:
       - 1.22
       piezas: []
       en: barrio
-    - foto: brindis
+    - foto: bar
       de:
       - 0.5
       - 0.5
@@ -782,7 +791,7 @@ escenas:
         tam: 130
       en: bar
       vez: 2
-    - foto: monitores
+    - foto: peluqueria
       de:
       - 0.5
       - 0.5
@@ -800,7 +809,7 @@ escenas:
         f: coral
         tam: 110
       en: peluqueria
-    - foto: monitores
+    - foto: taller
       de:
       - 0.5
       - 0.5
@@ -902,7 +911,7 @@ escenas:
         s: 0.8
         a: 0.05
       en: inteligencia
-    - foto: monitores
+    - foto: chat
       de:
       - 0.5
       - 0.5

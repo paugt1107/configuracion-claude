@@ -1,0 +1,50 @@
+{
+ "provider": "qwen",
+ "lines": [
+  {
+   "text": "¿Qué negocio digital puedes montar hoy desde tu casa? Aquí van cinco, y el mejor lo dejo para el final.",
+   "start": 0.098,
+   "end": 5.268
+  },
+  {
+   "text": "Número cinco. La tienda online sin almacén. Tú vendes, y el proveedor lo envía por ti. Es la más famosa, pero se gana poco en cada venta, y mucha gente acaba cerrando.",
+   "start": 5.711,
+   "end": 15.212
+  },
+  {
+   "text": "Número cuatro. Vender plantillas, guías o cursos. Lo haces una vez, y lo puedes vender mil. Lo difícil es que te encuentren.",
+   "start": 15.606,
+   "end": 23.305
+  },
+  {
+   "text": "Número tres. Grabar vídeos para marcas. No necesitas seguidores, solo un móvil y buena luz. Se suele pagar entre cincuenta y setenta y cinco euros por vídeo.",
+   "start": 23.66,
+   "end": 32.137
+  },
+  {
+   "text": "Número dos. Llevar las redes de los negocios de tu barrio. El bar, la peluquería, el taller. Son buenísimos en lo suyo, pero no tienen tiempo de grabar.",
+   "start": 32.531,
+   "end": 40.87
+  },
+  {
+   "text": "Y el número uno. Montarles asistentes con inteligencia artificial, que contesten mensajes y apunten citas. Cobras por montarlo, y luego cada mes por mantenerlo.",
+   "start": 41.224,
+   "end": 49.781
+  },
+  {
+   "text": "Y fíjate en esto. En España, dos de cada tres empresas con diez empleados o más, todavía no la usan.",
+   "start": 50.096,
+   "end": 56.003
+  },
+  {
+   "text": "Un consejo. No pagues un curso de mil euros. Consigue primero un cliente, aunque sea uno. Y desconfía de quien te prometa hacerte rico en una semana.",
+   "start": 56.318,
+   "end": 64.214
+  },
+  {
+   "text": "¿Con cuál empezarías tú? Te leo en comentarios.",
+   "start": 64.234,
+   "end": 66.164
+  }
+ ]
+}
