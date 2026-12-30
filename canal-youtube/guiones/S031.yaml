@@ -1,0 +1,879 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S031
+arranque: ELON MUSK|VA A POR TU MÓVIL
+titulos:
+- Elon Musk va a por tu móvil
+- ¿Elon Musk se va a comprar una operadora?
+- 2 de cada 3 satélites son de Elon Musk
+hashtags:
+- '#elonmusk'
+- '#starlink'
+- '#tecnologia'
+comentario: ¿Te cambiarías a una compañía de Elon Musk? 👇
+escenas:
+- texto: Dos de cada tres satélites que funcionan ahí arriba son de Elon Musk. Y ahora va a por tu móvil.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - dos
+    - tres
+    - satelites
+    - elon
+    - musk
+    - movil
+    planos:
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: mundo
+        x: 540
+        y: 1010
+        s: 1.35
+        fijo: 1
+      - p: satelite
+        x: 290
+        y: 480
+        s: 0.72
+        fijo: 1
+      - p: satelite
+        x: 800
+        y: 620
+        s: 0.62
+        fijo: 1
+      - p: satelite
+        x: 560
+        y: 300
+        s: 0.5
+        fijo: 1
+    - foto: servidores-2
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 420
+        s: 1
+        txt: 2 DE CADA 3
+        f: sol
+        tam: 140
+      en: satelites
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.4
+      - 1
+      a:
+      - 0.5
+      - 0.4
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 1080
+        s: 1
+        txt: ELON MUSK
+        f: coral
+        tam: 130
+        a: 0.1
+      en: elon
+    - dibujo: libre
+      fondo: noche
+      nacho:
+        pose: encoge
+        cara: flipa
+        x: 330
+        y: 1430
+        s: 1.35
+      piezas:
+      - p: smartphone
+        x: 800
+        y: 820
+        s: 1
+        f: sol
+      - p: satelite
+        x: 760
+        y: 360
+        s: 0.6
+        de: arriba
+        a: 0.1
+      en: ahora
+- texto: Ya ha pactado unos veintisiete mil millones de dólares en frecuencias. Son las autopistas invisibles por donde viaja tu cobertura.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - veintisiete
+    - frecuencias
+    - autopistas
+    - cobertura
+    planos:
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: billete
+        x: 200
+        y: 560
+        s: 0.85
+        a: 0.0
+        de: arriba
+        txt: $
+      - p: billete
+        x: 430
+        y: 560
+        s: 0.85
+        a: 0.05
+        de: arriba
+        txt: $
+      - p: billete
+        x: 660
+        y: 560
+        s: 0.85
+        a: 0.1
+        de: arriba
+        txt: $
+      - p: billete
+        x: 890
+        y: 560
+        s: 0.85
+        a: 0.15000000000000002
+        de: arriba
+        txt: $
+      - p: billete
+        x: 200
+        y: 750
+        s: 0.85
+        a: 0.2
+        de: arriba
+        txt: $
+      - p: billete
+        x: 430
+        y: 750
+        s: 0.85
+        a: 0.25
+        de: arriba
+        txt: $
+      - p: billete
+        x: 660
+        y: 750
+        s: 0.85
+        a: 0.30000000000000004
+        de: arriba
+        txt: $
+      - p: billete
+        x: 890
+        y: 750
+        s: 0.85
+        a: 0.35000000000000003
+        de: arriba
+        txt: $
+      - p: billete
+        x: 200
+        y: 940
+        s: 0.85
+        a: 0.4
+        de: arriba
+        txt: $
+      - p: billete
+        x: 430
+        y: 940
+        s: 0.85
+        a: 0.45
+        de: arriba
+        txt: $
+      - p: billete
+        x: 660
+        y: 940
+        s: 0.85
+        a: 0.5
+        de: arriba
+        txt: $
+      - p: billete
+        x: 890
+        y: 940
+        s: 0.85
+        a: 0.55
+        de: arriba
+        txt: $
+      - p: chapa
+        x: 540
+        y: 400
+        s: 1
+        txt: 27.000 MILLONES $
+        f: sol
+        tam: 106
+        a: veintisiete
+    - foto: radar
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 420
+        s: 1
+        txt: FRECUENCIAS
+        f: coral
+        tam: 120
+      en: dolares
+    - foto: autopista
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: smartphone
+        x: 240
+        y: 620
+        s: 0.36
+        a: 0.0
+        de: izq
+        txt: ''
+      - p: smartphone
+        x: 560
+        y: 820
+        s: 0.36
+        a: 0.08
+        de: izq
+        txt: ''
+      - p: smartphone
+        x: 860
+        y: 1020
+        s: 0.36
+        a: 0.16
+        de: izq
+        txt: ''
+      en: autopistas
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: antena
+        x: 270
+        y: 860
+        s: 1
+      - p: smartphone
+        x: 790
+        y: 880
+        s: 0.95
+        f: '#BDF5C6'
+        a: 0.1
+      - p: chapa
+        x: 540
+        y: 440
+        s: 1
+        txt: TU COBERTURA
+        f: verde
+        tam: 112
+        a: cobertura
+      en: viaja
+- texto: En octubre, al anunciar la última compra, las telecos se pegaron un tortazo en bolsa. Verizon tuvo su peor día desde dos mil dos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - octubre
+    - telecos
+    - tortazo
+    - bolsa
+    - verizon
+    - peor
+    - dos
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: hoja
+        x: 540
+        y: 820
+        s: 1.9
+        mes: OCT
+        dia: '9'
+        f: coral
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 300
+        y: 1040
+        s: 1.05
+        a: 0
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          pelo: '#4A3526'
+          ojos: chulo
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con: []
+      - p: billete
+        x: 790
+        y: 1000
+        s: 0.95
+        a: 0.0
+        de: arriba
+        txt: $
+      - p: billete
+        x: 790
+        y: 905
+        s: 0.95
+        a: 0.07
+        de: arriba
+        txt: $
+      - p: billete
+        x: 790
+        y: 810
+        s: 0.95
+        a: 0.14
+        de: arriba
+        txt: $
+      - p: billete
+        x: 790
+        y: 715
+        s: 0.95
+        a: 0.21000000000000002
+        de: arriba
+        txt: $
+      - p: billete
+        x: 790
+        y: 620
+        s: 0.95
+        a: 0.28
+        de: arriba
+        txt: $
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: OTRA COMPRA
+        f: verde
+        tam: 112
+        a: 0.1
+      en: anunciar
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: bolsa
+        x: 540
+        y: 800
+        s: 1.05
+        t0: 0.15
+      - p: antena
+        x: 190
+        y: 1130
+        s: 0.5
+      - p: antena
+        x: 890
+        y: 1130
+        s: 0.5
+      en: telecos
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: flecha
+        x: 540
+        y: 820
+        s: 1.7
+        gi: 180
+        f: coral
+        de: arriba
+      - p: chapa
+        x: 540
+        y: 440
+        s: 1
+        txt: ¡TORTAZO!
+        f: coral
+        tam: 140
+        a: tortazo
+      en: tortazo
+    - dibujo: libre
+      fondo: estadio
+      nacho:
+        pose: cabeza
+        cara: miedo
+        x: 540
+        y: 1450
+        s: 1.55
+      piezas: []
+      en: verizon
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: bolsa
+        x: 540
+        y: 850
+        s: 0.95
+      - p: chapa
+        x: 540
+        y: 450
+        s: 1
+        txt: VERIZON
+        f: sol
+        tam: 130
+      - p: sello
+        x: 540
+        y: 1080
+        s: 0.72
+        gi: -6
+        txt: PEOR DÍA DESDE 2002
+        f: coral
+        a: peor
+        chispas: 1
+      en: peor
+- texto: Y en noviembre soltó, tan tranquilo, que igual se compra una operadora entera. Como quien baja a por el pan.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - noviembre
+    - tranquilo
+    - operadora
+    - entera
+    - pan
+    planos:
+    - dibujo: libre
+      fondo: nieve
+      piezas:
+      - p: hoja
+        x: 540
+        y: 820
+        s: 1.9
+        mes: NOV
+        dia: '6'
+        f: azul
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: persona
+        x: 540
+        y: 1040
+        s: 1.2
+        a: 0
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          pelo: '#4A3526'
+          ojos: chulo
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - gafas
+      en: tan
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: persona
+        x: 280
+        y: 1040
+        s: 1
+        a: 0
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          pelo: '#4A3526'
+          ojos: chulo
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con: []
+      - p: antena
+        x: 790
+        y: 870
+        s: 1
+      - p: sello
+        x: 790
+        y: 900
+        s: 0.62
+        gi: -10
+        txt: ¿SE VENDE?
+        f: coral
+        a: operadora
+      en: igual
+    - foto: brindis
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: pan
+        x: 540
+        y: 760
+        s: 1.35
+        de: arriba
+      en: como
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: encoge
+        cara: flipa
+        x: 540
+        y: 1430
+        s: 1.45
+      piezas:
+      - p: pan
+        x: 540
+        y: 390
+        s: 0.8
+        a: 0.05
+      en: pan
+- texto: Ojo, que todavía no ha comprado ninguna, y la última compra se la tienen que aprobar.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ojo
+    - todavia
+    - ninguna
+    - aprobar
+    planos:
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: senala
+        cara: picaro
+        x: 540
+        y: 1440
+        s: 1.55
+      piezas:
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: ¡OJO!
+        f: coral
+        tam: 170
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: antena
+        x: 540
+        y: 860
+        s: 1.35
+      - p: cruz
+        x: 540
+        y: 840
+        s: 2
+        a: ninguna
+        chispas: 1
+      - p: chapa
+        x: 540
+        y: 400
+        s: 1
+        txt: 'COMPRADAS: 0'
+        f: sol
+        tam: 116
+        a: comprado
+      en: todavia
+    - dibujo: libre
+      fondo: hemiciclo
+      piezas:
+      - p: libro
+        x: 540
+        y: 860
+        s: 1.6
+        txt: COMPRA
+        sub: 8.000 M$
+        f: azul
+      - p: sello
+        x: 540
+        y: 1010
+        s: 0.75
+        gi: -7
+        txt: PENDIENTE
+        f: coral
+        a: aprobar
+        chispas: 1
+      en: ultima
+- texto: ¿Y en España? MasOrange ya firmó una prueba con sus satélites, en Valladolid.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - espana
+    - masorange
+    - prueba
+    - satelites
+    - valladolid
+    planos:
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: secreto
+        cara: picaro
+        x: 540
+        y: 1480
+        s: 1.6
+      piezas:
+      - p: chapa
+        x: 540
+        y: 370
+        s: 1
+        txt: ¿Y EN ESPAÑA?
+        f: sol
+        tam: 112
+        a: 0.05
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: satelite
+        x: 540
+        y: 480
+        s: 1
+      - p: antena
+        x: 250
+        y: 980
+        s: 0.8
+      - p: smartphone
+        x: 800
+        y: 960
+        s: 0.75
+        a: 0.1
+      - p: chapa
+        x: 540
+        y: 790
+        s: 1
+        txt: PRUEBA
+        f: verde
+        tam: 130
+        a: prueba
+      en: masorange
+    - foto: granvia
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: satelite
+        x: 540
+        y: 520
+        s: 0.85
+      - p: chapa
+        x: 540
+        y: 1060
+        s: 1
+        txt: VALLADOLID
+        f: coral
+        tam: 130
+        a: valladolid
+      en: satelites
+- texto: Coches, cohetes, una red social, y ahora tu cobertura. Dirigir el mundo, no. Pero igual acaba cobrándote la factura del móvil.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - coches
+    - cohetes
+    - red
+    - cobertura
+    - mundo
+    - 'no'
+    - cobrandote
+    - factura
+    planos:
+    - foto: coches-fila
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas: []
+      en: coches
+    - foto: fuegos-2
+      de:
+      - 0.5
+      - 0.6
+      - 1.1
+      a:
+      - 0.5
+      - 0.6
+      - 1.342
+      piezas: []
+      en: cohetes
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: smartphone
+        x: 540
+        y: 840
+        s: 1.35
+        txt: Hola|¿Quién es?|El jefe|...
+        t0: 0.02
+      en: red
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: satelite
+        x: 540
+        y: 520
+        s: 1
+      - p: smartphone
+        x: 540
+        y: 1010
+        s: 0.75
+        a: 0.05
+      en: ahora
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: mundo
+        x: 540
+        y: 980
+        s: 1.25
+      - p: persona
+        x: 540
+        y: 640
+        s: 0.7
+        a: 0
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          pelo: '#4A3526'
+          ojos: chulo
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - corona
+      en: dirigir
+    - dibujo: libre
+      fondo: noche
+      nacho:
+        pose: jarras
+        cara: enfado
+        x: 540
+        y: 1430
+        s: 1.45
+      piezas:
+      - p: cruz
+        x: 540
+        y: 400
+        s: 0.9
+        a: 'no'
+      en: mundo
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: libro
+        x: 540
+        y: 820
+        s: 1.75
+        txt: FACTURA
+        sub: MÓVIL
+        f: coral
+        de: arriba
+      - p: globo
+        x: 800
+        y: 440
+        s: 0.9
+        txt: ¡PAGA!
+        tam: 96
+        a: factura
+      en: igual
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: cabeza
+        cara: miedo
+        x: 540
+        y: 1450
+        s: 1.6
+      piezas: []
+      en: factura
+portada:
+  texto: MUSK A POR TU MÓVIL
+  dibujos:
+  - dibujo: nacho
+    deco: espacio
+    texto: MUSK VA A POR|TU MÓVIL
+    nacho:
+      pose: encoge
+      cara: flipa
+      x: 540
+      y: 1150
+      s: 1.35
+    piezas:
+    - p: satelite
+      x: 240
+      y: 330
+      s: 0.6
+    - p: satelite
+      x: 850
+      y: 360
+      s: 0.55
+  - dibujo: nacho
+    deco: noche
+    texto: ¿EL DUEÑO|DEL MUNDO?
+    nacho:
+      pose: senala
+      cara: picaro
+      x: 400
+      y: 1160
+      s: 1.35
+    piezas:
+    - p: mundo
+      x: 830
+      y: 480
+      s: 0.8
+    - p: corona
+      x: 830
+      y: 270
+      s: 1
+pie: '2 de cada 3 satélites son de Elon Musk 🛰️😳
+
+
+  Y ahora va a por tu móvil 📱
+
+
+  Mándaselo al que siempre se queja de la cobertura 😂'
+descripcion: 'Datos a 30-12-2026. SpaceX no ha comprado ninguna operadora: ha comprado o pactado frecuencias (EchoStar, unos 19.600 M$; Grain, unos 8.000 M$, pendiente de la FCC). Musk dijo el 6-11-2026
+  que podría comprar una operadora.'
+fuentes:
+- 'Satélites activos: 11.177 de 17.316 son Starlink (recuento de J. McDowell, 26-11-2026) — https://aerocorner.com/blog/how-many-satellites-are-in-space/'
+- Acuerdos de frecuencias con EchoStar y Grain — https://orbital-wire.com/satellite-infrastructure/spacex-buys-echostar-grain-spectrum-us-wireless-carrier/
+- Caída en bolsa, 9-10-2026 (CNBC) — https://www.cnbc.com/2026/10/09/verizon-att-tmobile-stocks-spacex-network.html
+- 'Musk: podría comprar una operadora, 6-11-2026 — https://247wallst.com/investing/2026/11/07/musk-says-spacex-could-buy-a-legacy-telco-and-use-its-spectrum-10-times-better/'
+- MasOrange y Starlink, prueba en Valladolid — https://www.merca2.es/2026/10/11/starlink-movil-espana-presiona-telecos-2471217/
+tema: Elon Musk y las telecos
