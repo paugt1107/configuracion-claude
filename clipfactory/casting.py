@@ -55,9 +55,7 @@ def grabador(motor: str, voz: str):
 
         def graba(lineas: list[str], semilla: int):
             torch.manual_seed(semilla)
-            y, sr = m.generate_voice_design(
-                text=" ".join(lineas), language="Spanish", instruct=ACENTO + describe(voz), max_new_tokens=1500
-            )
+            y, sr = m.generate_voice_design(text=" ".join(lineas), language="Spanish", instruct=ACENTO + describe(voz), max_new_tokens=1500)
             return np.asarray(y[0], np.float32), sr
 
         return graba
