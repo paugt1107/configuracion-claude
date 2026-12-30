@@ -1,0 +1,1421 @@
+juego: ninguno
+estilo: mezcla
+misterio: false
+musica: true
+velocidad: +16%
+id: S030
+arranque: 5 NEGOCIOS|DESDE CASA
+titulos:
+- 5 negocios digitales que puedes montar desde casa
+- El mejor negocio digital para empezar de cero
+- 'Negocios digitales: del más famoso al que más falta hace'
+hashtags:
+- '#negocios'
+- '#emprender'
+- '#negociosdigitales'
+- '#sabiasque'
+comentario: '¿Con cuál empezarías: 5, 4, 3, 2 o 1? 👇'
+escenas:
+- texto: ¿Qué negocio digital puedes montar hoy desde tu casa? Aquí van cinco, y el mejor lo dejo para el final.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - negocio
+    - digital
+    - hoy
+    - casa
+    - cinco
+    - final
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      nacho:
+        pose: encoge
+        cara: flipa
+        x: 540
+        y: 1300
+        s: 1.25
+      piezas:
+      - p: billete
+        x: 150
+        y: 380
+        s: 0.62
+        mov: bota
+        fijo: 1
+        gi: -14
+      - p: billete
+        x: 930
+        y: 360
+        s: 0.62
+        mov: bota
+        fijo: 1
+        gi: 12
+      - p: billete
+        x: 110
+        y: 760
+        s: 0.62
+        mov: bota
+        fijo: 1
+        gi: 10
+      - p: billete
+        x: 970
+        y: 740
+        s: 0.62
+        mov: bota
+        fijo: 1
+        gi: -10
+      - p: monedas
+        x: 540
+        y: 330
+        s: 0.8
+        fijo: 1
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: portatil
+        x: 540
+        y: 640
+        s: 1.25
+        txt: TU NEGOCIO|DESDE CASA
+        de: arriba
+      en: puedes
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: persona
+        x: 540
+        y: 1060
+        s: 1
+        a: 0
+        mov: bota
+        o:
+          ropa: '#2F8FE8'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      - p: casa
+        x: 540
+        y: 480
+        s: 1.1
+        luz: 1
+        de: arriba
+        a: 0.05
+      en: casa
+    - dibujo: libre
+      fondo: estadio
+      piezas:
+      - p: chapa
+        x: 150
+        y: 720
+        s: 1
+        txt: '5'
+        f: azul
+        tam: 150
+        a: 0.0
+      - p: chapa
+        x: 345
+        y: 670
+        s: 1
+        txt: '4'
+        f: verde
+        tam: 150
+        a: 0.09
+      - p: chapa
+        x: 540
+        y: 620
+        s: 1
+        txt: '3'
+        f: sol
+        tam: 150
+        a: 0.18
+      - p: chapa
+        x: 735
+        y: 670
+        s: 1
+        txt: '2'
+        f: coral
+        tam: 150
+        a: 0.27
+      - p: chapa
+        x: 930
+        y: 720
+        s: 1
+        txt: '1'
+        f: sol
+        tam: 150
+        a: 0.36
+      - p: persona
+        x: 540
+        y: 1080
+        s: 0.8
+        a: 0.1
+        mov: bota
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      en: cinco
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: secreto
+        cara: picaro
+        x: 540
+        y: 1480
+        s: 1.6
+      piezas: []
+      en: mejor
+- texto: Número cinco. La tienda online sin almacén. Tú vendes, y el proveedor lo envía por ti. Es la más famosa, pero se gana poco en cada venta, y mucha gente acaba cerrando.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - almacen
+    - vendes
+    - proveedor
+    - famosa
+    - poco
+    - cerrando
+    planos:
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: paquete
+        x: 140
+        y: 560
+        s: 0.8
+        de: arriba
+        a: 0.03
+      - p: paquete
+        x: 420
+        y: 730
+        s: 0.8
+        de: arriba
+        a: 0.1
+      - p: paquete
+        x: 700
+        y: 900
+        s: 0.8
+        de: arriba
+        a: 0.17
+      - p: paquete
+        x: 940
+        y: 560
+        s: 0.8
+        de: arriba
+        a: 0.24000000000000002
+      - p: paquete
+        x: 250
+        y: 730
+        s: 0.8
+        de: arriba
+        a: 0.31000000000000005
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: smartphone
+        x: 540
+        y: 820
+        s: 1.35
+        txt: ¿Lo tienes?|¡Sí!|Lo quiero|Vendido
+        t0: 0.05
+      en: tienda
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: cruz
+        x: 540
+        y: 840
+        s: 2
+        a: 0.15
+        chispas: 1
+      en: sin
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: persona
+        x: 300
+        y: 1060
+        s: 0.95
+        a: 0
+        mov: bota
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      - p: globo
+        x: 760
+        y: 620
+        s: 1
+        txt: ¡VENDIDO!
+        tam: 88
+        a: vendes
+      en: tu
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: paquete
+        x: 250
+        y: 900
+        s: 1.1
+        cara: 1
+        de: arriba
+      - p: flecha
+        x: 540
+        y: 880
+        s: 0.8
+        gi: 90
+        a: 0.12
+      - p: casa
+        x: 850
+        y: 880
+        s: 1.2
+        a: 0.2
+      en: proveedor
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: rayo
+        x: 540
+        y: 840
+        s: 1
+      - p: corona
+        x: 540
+        y: 640
+        s: 1.5
+        mov: bota
+      - p: paquete
+        x: 540
+        y: 900
+        s: 1.7
+        cara: 1
+      en: famosa
+    - foto: monedas-mano
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: monedas
+        x: 540
+        y: 820
+        s: 1.3
+        n: 2
+        de: arriba
+      - p: globo
+        x: 760
+        y: 560
+        s: 0.95
+        txt: ¿YA ESTÁ?
+        tam: 80
+        a: 0.25
+      en: gana
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: casa
+        x: 540
+        y: 900
+        s: 1.9
+      - p: sello
+        x: 540
+        y: 760
+        s: 0.95
+        gi: -8
+        txt: CERRADO
+        f: coral
+        a: cerrando
+        chispas: 1
+      en: mucha
+    num: 1
+    chapa: '5'
+    dato: TIENDA SIN ALMACÉN
+- texto: Número cuatro. Vender plantillas, guías o cursos. Lo haces una vez, y lo puedes vender mil. Lo difícil es que te encuentren.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - plantillas
+    - guias
+    - cursos
+    - vez
+    - mil
+    - dificil
+    - encuentren
+    planos:
+    - dibujo: libre
+      fondo: biblioteca
+      piezas:
+      - p: libro
+        x: 250
+        y: 860
+        s: 1.1
+        txt: GUÍA
+        f: coral
+        a: guias
+      - p: libro
+        x: 540
+        y: 780
+        s: 1.1
+        txt: PLANTILLA
+        f: azul
+        a: plantillas
+      - p: libro
+        x: 830
+        y: 860
+        s: 1.1
+        txt: CURSO
+        f: verde
+        a: cursos
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1.1
+      a:
+      - 0.5
+      - 0.5
+      - 1.342
+      piezas: []
+      en: lo
+    - dibujo: libre
+      fondo: habitacion
+      nacho:
+        pose: senala
+        cara: picaro
+        x: 540
+        y: 1430
+        s: 1.5
+      piezas: []
+      en: vez
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: libro
+        x: 180
+        y: 620
+        s: 0.62
+        txt: GUÍA
+        f: coral
+        a: 0.0
+      - p: libro
+        x: 420
+        y: 620
+        s: 0.62
+        txt: GUÍA
+        f: sol
+        a: 0.05
+      - p: libro
+        x: 660
+        y: 620
+        s: 0.62
+        txt: GUÍA
+        f: verde
+        a: 0.1
+      - p: libro
+        x: 900
+        y: 620
+        s: 0.62
+        txt: GUÍA
+        f: azul
+        a: 0.15000000000000002
+      - p: libro
+        x: 180
+        y: 870
+        s: 0.62
+        txt: GUÍA
+        f: coral
+        a: 0.2
+      - p: libro
+        x: 420
+        y: 870
+        s: 0.62
+        txt: GUÍA
+        f: sol
+        a: 0.25
+      - p: libro
+        x: 660
+        y: 870
+        s: 0.62
+        txt: GUÍA
+        f: verde
+        a: 0.30000000000000004
+      - p: libro
+        x: 900
+        y: 870
+        s: 0.62
+        txt: GUÍA
+        f: azul
+        a: 0.35000000000000003
+      - p: libro
+        x: 180
+        y: 1120
+        s: 0.62
+        txt: GUÍA
+        f: coral
+        a: 0.4
+      - p: libro
+        x: 420
+        y: 1120
+        s: 0.62
+        txt: GUÍA
+        f: sol
+        a: 0.45
+      - p: libro
+        x: 660
+        y: 1120
+        s: 0.62
+        txt: GUÍA
+        f: verde
+        a: 0.5
+      - p: libro
+        x: 900
+        y: 1120
+        s: 0.62
+        txt: GUÍA
+        f: azul
+        a: 0.55
+      en: puedes
+    - foto: billetes
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: monedas
+        x: 140
+        y: 560
+        s: 0.8
+        de: arriba
+        a: 0.03
+      - p: monedas
+        x: 420
+        y: 730
+        s: 0.8
+        de: arriba
+        a: 0.1
+      - p: monedas
+        x: 700
+        y: 900
+        s: 0.8
+        de: arriba
+        a: 0.17
+      - p: monedas
+        x: 940
+        y: 560
+        s: 0.8
+        de: arriba
+        a: 0.24000000000000002
+      - p: monedas
+        x: 250
+        y: 730
+        s: 0.8
+        de: arriba
+        a: 0.31000000000000005
+      en: mil
+    - dibujo: libre
+      fondo: espacio
+      piezas:
+      - p: libro
+        x: 540
+        y: 840
+        s: 0.7
+        txt: GUÍA
+        f: coral
+      - p: globo
+        x: 760
+        y: 620
+        s: 0.9
+        txt: ¿HOLA?
+        tam: 84
+        a: 0.2
+      en: dificil
+    - foto: multitud
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: libro
+        x: 540
+        y: 840
+        s: 0.8
+        txt: GUÍA
+        f: coral
+        mov: bota
+      en: encuentren
+    num: 2
+    chapa: '4'
+    dato: PLANTILLAS Y CURSOS
+- texto: Número tres. Grabar vídeos para marcas. No necesitas seguidores, solo un móvil y buena luz. Se suele pagar entre cincuenta y setenta y cinco euros por vídeo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - videos
+    - marcas
+    - seguidores
+    - movil
+    - luz
+    - cincuenta
+    - setenta
+    - video
+    planos:
+    - dibujo: libre
+      fondo: estadio
+      piezas:
+      - p: smartphone
+        x: 540
+        y: 840
+        s: 1.35
+        rec: 1
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas: []
+      en: marcas
+    - dibujo: libre
+      fondo: noche
+      nacho:
+        pose: jarras
+        cara: enfado
+        x: 330
+        y: 1420
+        s: 1.3
+      piezas:
+      - p: corazon
+        x: 800
+        y: 800
+        s: 0.9
+      - p: cruz
+        x: 800
+        y: 800
+        s: 1.4
+        a: seguidores
+        chispas: 1
+      en: 'no'
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: smartphone
+        x: 330
+        y: 880
+        s: 1.05
+        rec: 1
+        a: movil
+      - p: rayo
+        x: 780
+        y: 860
+        s: 0.75
+        a: luz
+      - p: persona
+        x: 780
+        y: 1040
+        s: 0.7
+        a: luz
+        mov: bota
+        o:
+          ropa: '#8E63E8'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      en: solo
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.45
+      - 1
+      a:
+      - 0.5
+      - 0.45
+      - 1.22
+      piezas: []
+      en: buena
+    - dibujo: libre
+      fondo: peluqueria
+      piezas:
+      - p: rayo
+        x: 540
+        y: 860
+        s: 1
+      - p: billete
+        x: 540
+        y: 980
+        s: 1.5
+        mov: bota
+      - p: chapa
+        x: 540
+        y: 700
+        s: 1
+        txt: 50-75 €
+        f: sol
+        tam: 170
+        a: cincuenta
+      en: suele
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: smartphone
+        x: 300
+        y: 900
+        s: 0.9
+        rec: 1
+      - p: flecha
+        x: 540
+        y: 880
+        s: 0.7
+        gi: 90
+        a: 0.1
+      - p: billete
+        x: 820
+        y: 900
+        s: 1
+        a: 0.2
+      en: euros
+    num: 3
+    chapa: '3'
+    dato: VÍDEOS PARA MARCAS
+- texto: Número dos. Llevar las redes de los negocios de tu barrio. El bar, la peluquería, el taller. Son buenísimos en lo suyo, pero no tienen tiempo de grabar.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - redes
+    - negocios
+    - barrio
+    - bar
+    - peluqueria
+    - taller
+    - buenisimos
+    - tiempo
+    - grabar
+    planos:
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: smartphone
+        x: 540
+        y: 840
+        s: 1.3
+        txt: ¡Qué rico!|Gracias|¿Abrís hoy?|¡Sí!
+        t0: 0.1
+    - foto: granvia
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas: []
+      en: barrio
+    - foto: brindis
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 1000
+        s: 1
+        txt: EL BAR
+        f: sol
+        tam: 130
+      en: bar
+      vez: 2
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 1000
+        s: 1
+        txt: LA PELUQUERÍA
+        f: coral
+        tam: 110
+      en: peluqueria
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 1000
+        s: 1
+        txt: EL TALLER
+        f: verde
+        tam: 130
+      en: taller
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: pulgar
+        cara: picaro
+        x: 540
+        y: 1430
+        s: 1.5
+      piezas: []
+      en: son
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: cabeza
+        cara: miedo
+        x: 540
+        y: 1450
+        s: 1.55
+      piezas:
+      - p: smartphone
+        x: 880
+        y: 760
+        s: 0.6
+        rec: 1
+        a: 0.15
+      en: pero
+    num: 4
+    chapa: '2'
+    dato: REDES DE TU BARRIO
+- texto: Y el número uno. Montarles asistentes con inteligencia artificial, que contesten mensajes y apunten citas. Cobras por montarlo, y luego cada mes por mantenerlo.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - uno
+    - asistentes
+    - inteligencia
+    - mensajes
+    - citas
+    - cobras
+    - cada
+    - mantenerlo
+    planos:
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: rayo
+        x: 540
+        y: 840
+        s: 1
+      - p: robot
+        x: 540
+        y: 840
+        s: 1.35
+        mov: bota
+    - foto: servidores-2
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: robot
+        x: 540
+        y: 860
+        s: 1.2
+      en: asistentes
+    - dibujo: libre
+      fondo: espacio
+      nacho:
+        pose: senala
+        cara: flipa
+        x: 330
+        y: 1430
+        s: 1.35
+      piezas:
+      - p: robot
+        x: 800
+        y: 900
+        s: 0.8
+        a: 0.05
+      en: inteligencia
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: smartphone
+        x: 540
+        y: 850
+        s: 1.2
+        txt: ¿Hay hueco?|Sí, a las 5|¡Perfecto!|Apuntado
+        t0: 0.05
+      en: contesten
+    - dibujo: libre
+      fondo: peluqueria
+      piezas:
+      - p: robot
+        x: 300
+        y: 900
+        s: 0.85
+      - p: hoja
+        x: 760
+        y: 860
+        s: 1.3
+        mes: CITA
+        dia: 17h
+        f: coral
+        a: citas
+      en: apunten
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: robot
+        x: 270
+        y: 900
+        s: 0.8
+      - p: billete
+        x: 760
+        y: 980
+        s: 1
+        a: 0.0
+        de: arriba
+      - p: billete
+        x: 760
+        y: 890
+        s: 1
+        a: 0.06
+        de: arriba
+      - p: billete
+        x: 760
+        y: 800
+        s: 1
+        a: 0.12
+        de: arriba
+      - p: billete
+        x: 760
+        y: 710
+        s: 1
+        a: 0.18
+        de: arriba
+      en: cobras
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: hoja
+        x: 240
+        y: 840
+        s: 1
+        mes: ENE
+        dia: €
+        f: coral
+        a: 0.0
+      - p: hoja
+        x: 540
+        y: 840
+        s: 1
+        mes: FEB
+        dia: €
+        f: azul
+        a: 0.12
+      - p: hoja
+        x: 840
+        y: 840
+        s: 1
+        mes: MAR
+        dia: €
+        f: verde
+        a: 0.24
+      en: luego
+    num: 5
+    chapa: '1'
+    dato: ASISTENTES CON IA
+- texto: Y fíjate en esto. En España, dos de cada tres empresas con diez empleados o más, todavía no la usan.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - fijate
+    - espana
+    - dos
+    - tres
+    - diez
+    - todavia
+    - 'no'
+    planos:
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: secreto
+        cara: picaro
+        x: 540
+        y: 1480
+        s: 1.6
+      piezas: []
+    - dibujo: libre
+      fondo: ciudad
+      piezas:
+      - p: casa
+        x: 220
+        y: 860
+        s: 1.25
+        a: 0.0
+        luz: 1
+      - p: casa
+        x: 540
+        y: 860
+        s: 1.25
+        a: 0.08
+        luz: 1
+      - p: casa
+        x: 860
+        y: 860
+        s: 1.25
+        a: 0.16
+        luz: 1
+      - p: chapa
+        x: 540
+        y: 420
+        s: 1
+        txt: 2 DE CADA 3
+        f: coral
+        tam: 130
+        a: dos
+      - p: cruz
+        x: 220
+        y: 860
+        s: 1.3
+        a: tres
+        chispas: 1
+      - p: cruz
+        x: 540
+        y: 860
+        s: 1.3
+        a: tres
+        chispas: 1
+      en: en
+    - foto: monitores
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: chapa
+        x: 540
+        y: 420
+        s: 1
+        txt: SIN IA
+        f: coral
+        tam: 150
+      - p: chapa
+        x: 540
+        y: 1000
+        s: 1
+        txt: INE 2026 · 10+ EMPLEADOS
+        f: sol
+        tam: 62
+        a: 0.1
+      en: empresas
+    - dibujo: libre
+      fondo: noche
+      piezas:
+      - p: robot
+        x: 540
+        y: 860
+        s: 1.2
+      - p: globo
+        x: 800
+        y: 520
+        s: 0.9
+        txt: ¿Y YO?
+        tam: 90
+        a: 0.15
+      en: todavia
+- texto: Un consejo. No pagues un curso de mil euros. Consigue primero un cliente, aunque sea uno. Y desconfía de quien te prometa hacerte rico en una semana.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - consejo
+    - curso
+    - mil
+    - cliente
+    - uno
+    - desconfia
+    - rico
+    - semana
+    planos:
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: senala
+        cara: picaro
+        x: 540
+        y: 1440
+        s: 1.5
+      piezas:
+      - p: chapa
+        x: 540
+        y: 370
+        s: 1
+        txt: CONSEJO
+        f: coral
+        tam: 140
+        a: consejo
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: libro
+        x: 540
+        y: 820
+        s: 1.7
+        txt: CURSO
+        sub: 1.000 €
+        f: azul
+      - p: cruz
+        x: 540
+        y: 820
+        s: 2.2
+        a: mil
+        chispas: 1
+      en: 'no'
+    - dibujo: libre
+      fondo: jardin
+      piezas:
+      - p: persona
+        x: 320
+        y: 1060
+        s: 0.95
+        a: 0
+        mov: bota
+        o:
+          ropa: '#2F8FE8'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      - p: persona
+        x: 780
+        y: 1060
+        s: 0.95
+        a: 0.12
+        mov: bota
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      - p: chapa
+        x: 540
+        y: 400
+        s: 1
+        txt: 1 CLIENTE
+        f: verde
+        tam: 150
+        a: cliente
+      en: consigue
+    - dibujo: libre
+      fondo: estadio
+      nacho:
+        pose: pulgar
+        cara: picaro
+        x: 540
+        y: 1430
+        s: 1.5
+      piezas: []
+      en: aunque
+    - dibujo: libre
+      fondo: playa
+      piezas:
+      - p: persona
+        x: 540
+        y: 1040
+        s: 1.1
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: chulo
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+      - p: globo
+        x: 760
+        y: 430
+        s: 0.95
+        txt: ¡RICO YA!
+        tam: 88
+        a: 0.1
+      - p: billete
+        x: 170
+        y: 560
+        s: 0.6
+        a: 0.1
+      - p: billete
+        x: 920
+        y: 760
+        s: 0.6
+        a: 0.1
+      - p: billete
+        x: 160
+        y: 860
+        s: 0.6
+        a: 0.1
+      en: desconfia
+    - dibujo: libre
+      fondo: noche
+      nacho:
+        pose: jarras
+        cara: enfado
+        x: 540
+        y: 1430
+        s: 1.45
+      piezas:
+      - p: sello
+        x: 540
+        y: 400
+        s: 0.9
+        gi: -6
+        txt: MENTIRA
+        f: coral
+        a: rico
+        chispas: 1
+      en: hacerte
+- texto: ¿Con cuál empezarías tú? Te leo en comentarios.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - cual
+    - tu
+    - comentarios
+    planos:
+    - dibujo: libre
+      fondo: estadio
+      piezas:
+      - p: chapa
+        x: 150
+        y: 480
+        s: 1
+        txt: '5'
+        f: azul
+        tam: 130
+        a: 0.0
+      - p: chapa
+        x: 345
+        y: 480
+        s: 1
+        txt: '4'
+        f: verde
+        tam: 130
+        a: 0.05
+      - p: chapa
+        x: 540
+        y: 480
+        s: 1
+        txt: '3'
+        f: sol
+        tam: 130
+        a: 0.1
+      - p: chapa
+        x: 735
+        y: 480
+        s: 1
+        txt: '2'
+        f: coral
+        tam: 130
+        a: 0.15000000000000002
+      - p: chapa
+        x: 930
+        y: 480
+        s: 1
+        txt: '1'
+        f: sol
+        tam: 130
+        a: 0.2
+      - p: persona
+        x: 300
+        y: 1050
+        s: 0.85
+        a: 0
+        mov: bota
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      - p: persona
+        x: 780
+        y: 1050
+        s: 0.85
+        a: 0.1
+        mov: bota
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+    - dibujo: libre
+      fondo: bar
+      nacho:
+        pose: senala
+        cara: flipa
+        x: 540
+        y: 1440
+        s: 1.55
+      piezas:
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: ¿CUÁL?
+        f: sol
+        tam: 160
+      confeti: leo
+      en: te
+portada:
+  texto: 5 NEGOCIOS DESDE CASA
+  dibujos:
+  - dibujo: nacho
+    deco: habitacion
+    texto: 5 NEGOCIOS|DESDE CASA
+    nacho:
+      pose: encoge
+      cara: flipa
+      x: 540
+      y: 1130
+      s: 1.35
+    piezas:
+    - p: billete
+      x: 190
+      y: 330
+      s: 0.9
+      gi: -12
+    - p: billete
+      x: 890
+      y: 330
+      s: 0.9
+      gi: 12
+  - dibujo: nacho
+    deco: atardecer
+    texto: EL MEJOR|NEGOCIO DIGITAL
+    nacho:
+      pose: senala
+      cara: picaro
+      x: 430
+      y: 1160
+      s: 1.4
+    piezas:
+    - p: robot
+      x: 860
+      y: 560
+      s: 0.6
+pie: '5 negocios digitales que puedes montar desde casa 💻
+
+
+  5️⃣ Tienda sin almacén
+
+  4️⃣ Plantillas y cursos
+
+  3️⃣ Vídeos para marcas
+
+  2️⃣ Redes de tu barrio
+
+  1️⃣ Asistentes con IA 🤖
+
+
+  Guárdatelo y mándaselo al que siempre dice «voy a montar algo» 😂'
+descripcion: 'El orden es una opinión. El pago por vídeo es orientativo (una sola plataforma). El dato de IA es del INE: empresas de 10 o más empleados, primer trimestre de 2026.'
+fuentes:
+- 'INE, uso de TIC en las empresas, 22-10-2026: el 33,6 % de las empresas de 10 o más empleados usa IA — https://www.ine.es/dyngs/Prensa/es/ETICCE20251T2026.htm'
+- Precio medio de un vídeo para marcas en España, 49-74 € (Influee) — https://influee.co/es/blog/ugc-price
+- 'Tiendas sin almacén: muchas cierran (dato orientativo) — https://affmaven.com/dropshipping-statistics/'
+tema: Mejores negocios digitales para empezar desde casa
