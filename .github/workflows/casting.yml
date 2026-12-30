@@ -5,6 +5,7 @@ on:
     inputs:
       texto: {description: "ruta del .txt (una frase por línea)", required: true}
       motores: {description: "lista JSON de modelos", default: '["qwen","vox"]'}
+      voces: {description: "lista JSON de voces", default: '["cercano","documental","narradora","joven"]'}
       rama: {description: "rama donde guardar", default: "casting"}
 permissions:
   contents: write
@@ -16,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         motor: ${{ fromJSON(github.event.inputs.motores) }}
-        voz: [creador, colega, chica, intriga, presentador]
+        voz: ${{ fromJSON(github.event.inputs.voces) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

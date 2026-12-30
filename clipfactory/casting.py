@@ -25,7 +25,23 @@ VOCES = {
     "intriga": "Man of 35, deep, attractive and gripping voice, full of intrigue and tension, quick and confident.",
     "presentador": "Man of 40, charismatic prime-time host, warm resonant voice, dynamic, witty and surprising.",
 }
+# voces tranquilas para explicar (petición del dueño: ni rápida ni a gritos)
+TRANQUILO = (
+    " Calm, relaxed and unhurried pace, clear diction, close to the microphone at a normal conversational volume. NEVER shouting, never shrill, never excited. "
+    "The pitch stays in the same comfortable low-mid range from beginning to end. Natural, warm intonation, small smiles, short breaths. "
+    "Sounds like a real human explaining something interesting to a friend at a table, never robotic, never like an advert."
+)
+VOCES_TRANQUILAS = {
+    "cercano": "Man of 35, warm, friendly and natural voice, medium-low pitch, easy to listen to.",
+    "documental": "Man of 45, deep, velvety and elegant voice of a documentary narrator, intimate and engaging.",
+    "narradora": "Woman of 35, warm, soft and elegant voice of a podcast host, medium-low pitch, close and engaging.",
+    "joven": "Man of 28, relaxed, clear and pleasant voice of a podcast host, medium pitch, slightly amused.",
+}
 MOTORES = ["qwen", "vox"]
+
+
+def describe(voz: str) -> str:
+    return VOCES_TRANQUILAS[voz] + TRANQUILO if voz in VOCES_TRANQUILAS else VOCES[voz] + NATURAL
 
 
 def grabador(motor: str, voz: str):
@@ -40,7 +56,7 @@ def grabador(motor: str, voz: str):
         def graba(lineas: list[str], semilla: int):
             torch.manual_seed(semilla)
             y, sr = m.generate_voice_design(
-                text=" ".join(lineas), language="Spanish", instruct=ACENTO + VOCES[voz] + NATURAL, max_new_tokens=1500
+                text=" ".join(lineas), language="Spanish", instruct=ACENTO + describe(voz), max_new_tokens=1500
             )
             return np.asarray(y[0], np.float32), sr
 
@@ -57,7 +73,7 @@ def grabador(motor: str, voz: str):
         for i in range(0, len(lineas), 2):  # la primera parte inventa la voz; las demás la continúan
             t = " ".join(lineas[i : i + 2])
             if i == 0:
-                y = m.generate(text=f"({ACENTO}{VOCES[voz]}{NATURAL}){t}", cfg_value=2.0, inference_timesteps=10)
+                y = m.generate(text=f"({ACENTO}{describe(voz)}){t}", cfg_value=2.0, inference_timesteps=10)
                 sf.write("/tmp/ref.wav", y, sr)
                 primera = t
             else:
@@ -87,8 +103,11 @@ def melodia(ruta: str) -> float:
 
 
 def main(texto: str, motor: str, voz: str, salida: str, minutos: float = 38) -> None:
+    import numpy as np
     import soundfile as sf
     from faster_whisper import WhisperModel
+
+    from clipfactory.voz_nacho import tono
 
     ini = time.time()
     lineas = [dicho(x.strip()) for x in Path(texto).read_text(encoding="utf-8").splitlines() if x.strip()]
@@ -109,6 +128,10 @@ def main(texto: str, motor: str, voz: str, salida: str, minutos: float = 38) -> 
         tarda = time.time() - t0
         entiende, st, ritmo = parecido(" ".join(lineas), "".join(q["w"] for q in oidas)), melodia(tmp), len(limpia(guion)) * sr / len(y)
         nota = entiende + 0.03 * min(st, 5) + 0.01 * min(ritmo, 17)
+        if voz in VOCES_TRANQUILAS:  # aquí correr no puntúa, y subir el tono hasta gritar resta
+            medios = [tono(z, sr)[0] for z in np.array_split(y, 4)]
+            print("   tono por cuartos", [round(q) for q in medios], flush=True)
+            nota = entiende + 0.02 * min(st, 4) - 0.01 * abs(ritmo - 14) - 0.3 * max(0, medios[3] / medios[0] - 1)
         print(
             motor,
             voz,
