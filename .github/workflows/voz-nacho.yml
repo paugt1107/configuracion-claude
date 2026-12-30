@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       id: {description: "ID del guion (usa canal-youtube/guiones/<ID>.narracion.txt)", required: true}
-      versiones: {description: "lista JSON", default: '["3-molde"]'}
+      versiones: {description: "lista JSON", default: '["5-timbre"]'}
 permissions:
   contents: write
 jobs:

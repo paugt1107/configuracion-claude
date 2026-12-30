@@ -93,5 +93,35 @@ def main(texto: str, version: str, salida: str, tomas: int = 2) -> None:
         (out / f"{i:02d}.json").write_text(json.dumps(mejor, ensure_ascii=False), encoding="utf-8")
 
 
+def montar(texto: str, carpeta: str, salida: str, ritmo: float = 15.2) -> dict:
+    """Une los bloques sin parones, ajusta el ritmo (letras/s, como mucho un 15 % más rápido) y deja voz.wav + tiempos por frase y por palabra."""
+    import subprocess
+
+    from clipfactory.voz_humana import limpia, unir
+
+    out = Path(salida)
+    d = unir(carpeta, salida)
+    lineas = [x.strip() for x in Path(texto).read_text(encoding="utf-8").splitlines() if x.strip()]
+    ws = json.loads((out / "voz.words.json").read_text(encoding="utf-8"))["words"]
+    if [w["text"] for w in ws] != " ".join(lineas).split():
+        raise RuntimeError("La voz grabada no corresponde a este guion")
+    k = min(1.15, max(1.0, ritmo * d["dur"] / len(limpia(" ".join(lineas)))))
+    cruda = out / "cruda.wav"
+    (out / "voz.wav").rename(cruda)
+    af = f"rubberband=tempo={k:.4f}:formant=preserved:pitchq=quality,loudnorm=I=-14:TP=-1.5:LRA=11"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(cruda), "-af", af, "-ar", "48000", "-ac", "1", str(out / "voz.wav")], check=True)
+    cruda.unlink()
+    for w in ws:
+        w["start"], w["end"] = round(w["start"] / k, 3), round(w["end"] / k, 3)
+    spans, i = [], 0
+    for x in lineas:
+        n = len(x.split())
+        spans.append({"text": x, "start": ws[i]["start"], "end": ws[i + n - 1]["end"]})
+        i += n
+    (out / "voz.words.json").write_text(json.dumps({"words": ws}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "voz.lines.json").write_text(json.dumps({"provider": "qwen", "lines": spans}, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"dur": round(d["dur"] / k, 2), "tempo": round(k, 3)}
+
+
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    print(montar(*sys.argv[2:5])) if sys.argv[1] == "montar" else main(*sys.argv[1:4])
