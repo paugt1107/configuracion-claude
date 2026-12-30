@@ -865,6 +865,14 @@ function plano(s, t) { // corte vigente de la escena
   const L = s.planos.map((q) => ({ ...q, t: typeof q.en === "string" ? cuando(s)(q.en, 0.5, q.vez || 1) - 0.08 : (q.en || 0) })), l = t - s.ini; let i = 0; L.forEach((q, n) => { if (l >= q.t) i = n; });
   return { q: L[i], i, ini: s.ini + L[i].t, fin: i + 1 < L.length ? s.ini + L[i + 1].t : s.fin };
 }
+// las 12 uvas de arriba: cae una en cada doceavo del vídeo y la última es la del final (dan ganas de llegar)
+function contador(t) {
+  const fin = S.escenas[S.escenas.length - 1].fin - 0.9, paso = fin / 12, n = Math.min(12, Math.floor(t / paso)); let o = r(66, 92, 948, 96, 48, "rgba(26,18,52,.62)", 0);
+  for (let i = 0; i < 12; i++) { const x = 118 + i * 76.7, d = t - (i + 1) * paso;
+    if (d < 0) o += g(mv(x, 140, (i === n ? 0.36 + 0.03 * Math.abs(onda(t, 1.6)) : 0.31)), PIEZA.uva(t, {}));
+    else { o += c(x, 140, 13, "#ffffff44", 0); if (d < 0.45) for (let j = 0; j < 7; j++) { const w = j * 0.9 + i, k = d / 0.45; o += c(x + Math.cos(w) * 80 * k, 140 + Math.sin(w) * 80 * k, 13 * (1 - k), "#B8E05A", 0); } } }
+  const u = t - n * paso; return o + (n && n < 12 && u < 0.5 ? pastilla(String(n), 118 + (n - 1) * 76.7, 226, muelle(u, 0, 0.3), C.sol, T, 60) : "");
+}
 const ADEL = 0.75, TITULAR = 1.7; // la primera escena empieza ya colocada; el titular ocupa el sitio de los subtítulos
 function titular(t) {
   const L = S.arranque.split("|"), f = 1 + 0.07 * Math.exp(-t * 7), sal = lim((t - TITULAR + 0.14) / 0.14);
@@ -874,7 +882,7 @@ function pinta(s, t) {
   const pl = s.planos ? plano(s, t) : null, nom = pl ? pl.q.dibujo : s.escena, ini = pl ? pl.ini : s.ini, fin = pl ? pl.fin : s.fin, l = t - ini, osc = OSCUROS.includes(nom), f = fondoDe(nom);
   S0 = ini; let m = ""; const deco = DECORADOS[(pl && pl.q.fondo) || DECO[nom]]; conDecorado = !!deco;
   if (pl && pl.q.cine) { CINE.pintaCine(lz, pl.q, l + (s === S.escenas[0] && !pl.i ? 0.4 : 0), fin - ini, cuando({ ...s, ini, fin }), pl.q.foto && IMG[pl.q.foto][0]); m = capa(pl.q, l); }
-  else if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l); }
+  else if (pl && pl.q.foto) { foto(pl.q, l, fin - ini); m = capa(pl.q, l) + (pl.q.piezas ? E.libre(l + (s === S.escenas[0] && !pl.i ? ADEL : 0), cuando({ ...s, ini, fin }), fin - ini, pl.q) : ""); }
   else {
     if (!deco) for (let i = 0; i < 15; i++) { const x = azar(i + 31) * 1080 + onda(t, 0.12, i) * 40, y = (azar(i + 77) * 1920 + t * 16) % 2000 - 40; m += `<circle cx="${x}" cy="${y}" r="${14 + azar(i) * 46}" fill="#fff" opacity="${osc ? 0.05 : 0.3}"/>`; }
     const pri = s === S.escenas[0] && (!pl || pl.i === 0) && S.arranque ? ADEL : 0, z = pri ? 1 + 0.1 * Math.exp(-t * 8) : pl ? 1 + 0.06 * Math.exp(-l * 13) : 1, cu = cuando({ ...s, ini, fin });
@@ -929,7 +937,7 @@ window.frame = (t) => {
   if (k < 1) { // la escena nueva se abre como un círculo sobre la anterior
     const R = 1250 * k; h = pinta(S.escenas[i - 1], t) + `<clipPath id="tr"><circle cx="540" cy="820" r="${R}"/></clipPath><g clip-path="url(#tr)">${pinta(s, t)}</g>` + c(540, 820, R, "none", 16);
   } else h = pinta(s, t);
-  svg.innerHTML = h + (S.arranque && t < TITULAR ? titular(t) : frase(t, claro && k > 0.6));
+  svg.innerHTML = h + (S.contador ? contador(t) : "") + (S.arranque && t < TITULAR ? titular(t) : frase(t, claro && k > 0.6));
 };
 if (CINE) await document.fonts.load("700 80px Kanit", "เกม");
 await Promise.all(["700 80px Fredoka", "600 80px Fredoka"].map((f) => document.fonts.load(f, "Aá¿¡1")));

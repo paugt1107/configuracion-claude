@@ -301,6 +301,8 @@ def produce(spec_path: str | Path, provider: str = "auto", out_root: str | Path 
         scenes = unir_dibujos(scenes, v["words"], starts, end)
         if spec.get("arranque"):  # titular gigante y escena ya completa desde el fotograma 0
             scenes[0]["arranque"] = spec["arranque"]
+        if spec.get("contador"):  # las 12 uvas de arriba, que se van comiendo
+            scenes[0]["contador"] = True
     # efectos: un impacto suave al empezar y un whoosh en cada CAMBIO de plano (en el mundo, solo cuando la cámara vuela)
     cues = [(0.0, "impacto")]
     t = 0.0

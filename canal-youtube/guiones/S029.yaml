@@ -4,7 +4,7 @@ misterio: false
 musica: true
 velocidad: +16%
 id: S029
-arranque: LAS 12 UVAS|¿UNA BURLA?
+arranque: 12 UVAS EN|36 SEGUNDOS
 titulos:
 - Las 12 uvas pudieron empezar como una burla a los ricos
 - Por qué comemos 12 uvas en Nochevieja, explicado por Nacho
@@ -15,55 +15,147 @@ hashtags:
 - '#curiosidades'
 comentario: ¿Llegas a las 12 o te rindes en la 7? 👇
 escenas:
-- texto: En Nochevieja te comes doce uvas a toda prisa, y casi nadie sabe que esto pudo empezar como una burla a los ricos.
+- texto: Doce uvas en treinta y seis segundos. Lo haces todos los años, y puede que sea una broma de hace más de un siglo.
   tarjeta:
     kind: dibujo
     clave:
     - doce
-    - uvas
-    - burla
-    - ricos
+    - treinta
+    - broma
+    - siglo
     planos:
-    - dibujo: libre
-      fondo: noche
-      nacho:
-        pose: coge
-        cara: flipa
-        x: 400
-        y: 1340
-        s: 1.22
-        coge: racimo
-        gorro: fiesta
+    - foto: reloj-sol
+      de:
+      - 0.5
+      - 0.3
+      - 1.25
+      a:
+      - 0.5
+      - 0.24
+      - 1.6
       piezas:
-      - p: torre
-        x: 850
-        y: 720
-        s: 0.9
-        fijo: 1
       - p: uva
-        x: 120
-        y: 330
-        s: 0.5
+        x: 110
+        y: 520
+        s: 0.62
         mov: bota
         fijo: 1
       - p: uva
+        x: 260
+        y: 340
+        s: 0.62
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 840
+        y: 350
+        s: 0.62
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 980
+        y: 560
+        s: 0.62
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 960
+        y: 860
+        s: 0.62
+        mov: bota
+        fijo: 1
+      - p: uva
+        x: 110
+        y: 880
+        s: 0.62
+        mov: bota
+        fijo: 1
+      nacho:
+        pose: cabeza
+        cara: flipa
+        x: 540
+        y: 1300
+        s: 1.25
+        mofletes: 1
+        gorro: fiesta
+    - foto: fuegos-1
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: copa
         x: 300
-        y: 240
-        s: 0.5
-        mov: bota
-        fijo: 1
-      - p: uva
-        x: 480
-        y: 330
-        s: 0.5
-        mov: bota
-        fijo: 1
-      - p: uva
-        x: 640
-        y: 220
-        s: 0.5
-        mov: bota
-        fijo: 1
+        y: 820
+        s: 1.3
+        de: arriba
+      - p: copa
+        x: 780
+        y: 820
+        s: 1.3
+        de: arriba
+        a: 0.08
+      en: haces
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 540
+        y: 1010
+        s: 1.05
+        a: 0
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: cerrados
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - bigote
+      - p: chapa
+        x: 540
+        y: 370
+        s: 1
+        txt: ¿UNA BROMA?
+        f: coral
+        tam: 120
+        a: broma
+      en: puede
+    - foto: sol-1878
+      de:
+      - 0.42
+      - 0.5
+      - 1
+      a:
+      - 0.4
+      - 0.5
+      - 1.35
+      piezas:
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: +100 AÑOS
+        f: sol
+        tam: 130
+      en: hace
+- texto: Quédate, que al final va el truco para no atragantarte.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - quedate
+    - truco
+    - atragantarte
+    planos:
     - dibujo: libre
       fondo: bar
       nacho:
@@ -73,30 +165,104 @@ escenas:
         y: 1480
         s: 1.6
       piezas: []
-      en: casi
-    - dibujo: libre
-      fondo: palacio
-      nacho:
-        pose: explica
-        cara: harto
+    - foto: brindis
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: candado
         x: 540
-        y: 1340
-        s: 1.15
-        gorro: chistera
+        y: 820
+        s: 1.7
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: EL TRUCO
+        f: sol
+        tam: 140
+      en: final
+    - dibujo: libre
+      fondo: atardecer
+      nacho:
+        pose: cabeza
+        cara: miedo
+        x: 540
+        y: 1400
+        s: 1.45
+        mofletes: 1
+      piezas:
+      - p: uva
+        x: 140
+        y: 330
+        s: 0.75
+        de: arriba
+        a: 0.03
+      - p: uva
+        x: 420
+        y: 520
+        s: 0.75
+        de: arriba
+        a: 0.1
+      - p: uva
+        x: 700
+        y: 710
+        s: 0.75
+        de: arriba
+        a: 0.17
+      - p: uva
+        x: 940
+        y: 330
+        s: 0.75
+        de: arriba
+        a: 0.24000000000000002
+      - p: uva
+        x: 250
+        y: 520
+        s: 0.75
+        de: arriba
+        a: 0.31000000000000005
+      en: para
+- texto: Madrid, siglo diecinueve. Los ricos despedían el año en su casa, con uvas y champán. Los demás, ni para el corcho.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - madrid
+    - ricos
+    - uvas
+    - champan
+    - corcho
+    planos:
+    - foto: sol-1868
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.6
+      - 0.6
+      - 1.7
       piezas:
       - p: chapa
         x: 540
-        y: 250
+        y: 380
         s: 1
-        txt: ¿UNA BURLA?
-        f: coral
-        tam: 120
-        a: burla
+        txt: MADRID, 1868
+        f: sol
+        tam: 110
+    - dibujo: libre
+      fondo: palacio
+      piezas:
       - p: persona
-        x: 150
-        y: 930
-        s: 0.5
-        a: 0.05
+        x: 230
+        y: 1040
+        s: 0.8
+        a: 0
         o:
           ropa: '#26242E'
           pant: '#26242E'
@@ -111,9 +277,9 @@ escenas:
         - chistera
         - bigote
       - p: persona
-        x: 930
-        y: 930
-        s: 0.5
+        x: 850
+        y: 1040
+        s: 0.8
         a: 0.12
         o:
           ropa: '#26242E'
@@ -128,271 +294,66 @@ escenas:
         con:
         - chistera
         - bigote
-      en: pudo
-- texto: Soy Nacho, y te lo cuento rápido, antes de que te atragantes.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - nacho
-    - rapido
-    - atragantes
-    planos:
-    - dibujo: libre
-      fondo: bar
-      nacho:
-        pose: pulgar
-        cara: feliz
-        x: 540
-        y: 1330
-        s: 1.25
-        entra: abajo
-      piezas:
-      - p: chapa
-        x: 540
-        y: 330
-        s: 1
-        txt: NACHO
-        f: coral
-        tam: 130
-        a: nacho
-    - dibujo: libre
-      fondo: atardecer
-      nacho:
-        pose: cabeza
-        cara: flipa
-        x: 540
-        y: 1330
-        s: 1.3
-        mofletes: 1
-      piezas:
-      - p: uva
-        x: 130
-        y: 420
-        s: 0.7
-        mov: bota
-        a: 0.0
-      - p: uva
-        x: 330
-        y: 280
-        s: 0.7
-        mov: bota
-        a: 0.05
-      - p: uva
-        x: 750
-        y: 280
-        s: 0.7
-        mov: bota
-        a: 0.1
-      - p: uva
-        x: 950
-        y: 420
-        s: 0.7
-        mov: bota
-        a: 0.15000000000000002
-      - p: uva
-        x: 110
-        y: 760
-        s: 0.7
-        mov: bota
-        a: 0.2
-      - p: uva
-        x: 970
-        y: 760
-        s: 0.7
-        mov: bota
-        a: 0.25
-      en: antes
-- texto: A finales del siglo diecinueve, la gente fina de Madrid despedía el año en su casa, con uvas y champán.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - madrid
-    - casa
-    - uvas
-    - champan
-    planos:
-    - dibujo: libre
-      fondo: palacio
-      nacho:
-        pose: senala
-        cara: picaro
-        x: 540
-        y: 1340
-        s: 1.12
-        gorro: chistera
-      piezas:
-      - p: chapa
-        x: 540
-        y: 250
-        s: 1
-        txt: MADRID, SIGLO XIX
-        f: sol
-        tam: 96
-        a: siglo
       - p: persona
-        x: 160
-        y: 930
-        s: 0.55
-        a: 0.1
-        o:
-          ropa: '#26242E'
-          pant: '#26242E'
-          ojos: cerrados
-          md:
-          - 200
-          - -80
-          cd:
-          - 200
-          - 30
-        con:
-        - chistera
-        - bigote
-      - p: persona
-        x: 930
-        y: 930
-        s: 0.55
-        a: 0.2
-        o:
-          ropa: '#26242E'
-          pant: '#26242E'
-          ojos: cerrados
-          md:
-          - 200
-          - -80
-          cd:
-          - 200
-          - 30
-        con:
-        - chistera
-        - bigote
-    - dibujo: libre
-      fondo: palacio
-      nacho:
-        pose: coge
-        cara: feliz
-        x: 400
-        y: 1340
-        s: 1.3
-        coge: copa
-        gorro: chistera
-      piezas:
-      - p: racimo
-        x: 840
-        y: 620
-        s: 0.95
-        de: arriba
-      - p: copa
-        x: 840
+        x: 540
         y: 1010
         s: 1
-      en: despedia
-- texto: Los demás, ni para el corcho. Y encima, en mil ochocientos ochenta y dos, el alcalde cobraba un duro por salir a celebrar la noche de Reyes.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - corcho
-    - alcalde
-    - duro
-    - reyes
-    planos:
-    - dibujo: libre
-      fondo: bar
-      nacho:
-        pose: encoge
-        cara: triste
+        a: 0.06
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: cerrados
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - bigote
+      - p: monedas
         x: 540
-        y: 1340
-        s: 1.2
+        y: 470
+        s: 1
+        de: arriba
+        a: 0.2
+      en: ricos
+    - foto: brindis
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: racimo
+        x: 540
+        y: 760
+        s: 1.7
+        de: arriba
+      en: uvas
+    - foto: brindis
+      de:
+      - 0.62
+      - 0.5
+      - 1
+      a:
+      - 0.68
+      - 0.45
+      - 1.4
       piezas: []
+      en: champan
     - dibujo: libre
       fondo: ciudad
-      nacho:
-        pose: jarras
-        cara: enfado
-        x: 540
-        y: 1340
-        s: 1.25
       piezas:
-      - p: chapa
-        x: 540
-        y: 250
-        s: 1
-        txt: '1882'
-        f: coral
-        tam: 150
-        a: ochocientos
-      en: encima
-    - dibujo: libre
-      fondo: nieve
-      nacho:
-        pose: coge
-        cara: enfado
-        x: 400
-        y: 1340
-        s: 1.25
-        coge: duro
-      piezas:
-      - p: chapa
-        x: 540
-        y: 250
-        s: 1
-        txt: 1 DURO
-        f: sol
-        tam: 140
-        a: duro
-      - p: duro
-        x: 850
-        y: 640
-        s: 1.5
-        a: duro
-        chispas: 1
-      en: alcalde
-    - dibujo: libre
-      fondo: noche
-      nacho:
-        pose: frente
-        cara: harto
-        x: 540
-        y: 1340
-        s: 1.25
-      piezas: []
-      en: celebrar
-- texto: Así que cuentan que la gente se plantó en la Puerta del Sol en Nochevieja, a comer uvas con las campanadas, para reírse de los señoritos.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - sol
-    - uvas
-    - campanadas
-    - reirse
-    planos:
-    - dibujo: libre
-      fondo: bar
-      nacho:
-        pose: secreto
-        cara: picaro
-        x: 540
-        y: 1420
-        s: 1.45
-      piezas: []
-    - dibujo: libre
-      fondo: ciudad
-      nacho:
-        pose: lado
-        cara: normal
-        x: 290
-        y: 1340
-        s: 1.08
-      piezas:
-      - p: torre
-        x: 800
-        y: 560
-        s: 0.82
       - p: persona
-        x: 600
-        y: 900
-        s: 0.5
-        a: 0.15
+        x: 270
+        y: 1000
+        s: 0.62
+        a: 0
         mov: bota
         o:
           ropa: '#FF6B5E'
@@ -407,10 +368,10 @@ escenas:
         con:
         - boina
       - p: persona
-        x: 780
-        y: 900
-        s: 0.5
-        a: 0.25
+        x: 540
+        y: 1000
+        s: 0.62
+        a: 0.08
         mov: bota
         o:
           ropa: '#23B99A'
@@ -425,10 +386,10 @@ escenas:
         con:
         - boina
       - p: persona
-        x: 960
-        y: 900
-        s: 0.5
-        a: 0.35
+        x: 810
+        y: 1000
+        s: 0.62
+        a: 0.16
         mov: bota
         o:
           ropa: '#FF9A3D'
@@ -442,249 +403,683 @@ escenas:
           - -20
         con:
         - boina
-      en: planto
+      - p: copa
+        x: 540
+        y: 470
+        s: 1.5
+        a: 0.1
+      - p: cruz
+        x: 540
+        y: 470
+        s: 1.2
+        a: corcho
+        chispas: 1
+      en: los
+      vez: 2
+- texto: Y en mil ochocientos ochenta y dos, el alcalde cobraba un duro por salir de fiesta la noche de Reyes.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ochocientos
+    - alcalde
+    - duro
+    - reyes
+    planos:
+    - foto: sol-1878
+      de:
+      - 0.75
+      - 0.55
+      - 1.3
+      a:
+      - 0.7
+      - 0.5
+      - 1.05
+      piezas:
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: '1882'
+        f: coral
+        tam: 170
+        a: ochocientos
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 400
+        y: 1020
+        s: 1.15
+        a: 0
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: cerrados
+          md:
+          - 200
+          - -80
+          cd:
+          - 200
+          - 30
+        con:
+        - chistera
+        - bigote
+      - p: globo
+        x: 770
+        y: 420
+        s: 1
+        txt: ¡A PAGAR!
+        tam: 88
+        a: 0.12
+      en: alcalde
+    - dibujo: libre
+      fondo: nieve
+      piezas:
+      - p: rayo
+        x: 540
+        y: 800
+        s: 1
+      - p: duro
+        x: 540
+        y: 800
+        s: 2.7
+      - p: chapa
+        x: 540
+        y: 400
+        s: 1
+        txt: 1 DURO
+        f: sol
+        tam: 150
+      en: duro
     - dibujo: libre
       fondo: noche
+      piezas:
+      - p: persona
+        x: 220
+        y: 1000
+        s: 0.68
+        a: 0
+        mov: bota
+        o:
+          ropa: '#8E63E8'
+          pant: '#8E63E8'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - corona
+        - barba
+      - p: persona
+        x: 540
+        y: 1000
+        s: 0.68
+        a: 0.07
+        mov: bota
+        o:
+          ropa: '#FF6B5E'
+          pant: '#FF6B5E'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - corona
+        - barba
+      - p: persona
+        x: 860
+        y: 1000
+        s: 0.68
+        a: 0.14
+        mov: bota
+        o:
+          ropa: '#2F8FE8'
+          pant: '#2F8FE8'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - corona
+        - barba
+      - p: billete
+        x: 540
+        y: 450
+        s: 1.3
+        a: 0.25
+      en: salir
+- texto: Así que cuentan que la gente se plantó en la Puerta del Sol, a comer uvas con las campanadas, para reírse de los ricos.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - planto
+    - sol
+    - uvas
+    - campanadas
+    - reirse
+    planos:
+    - dibujo: libre
+      fondo: bar
       nacho:
-        pose: coge
-        cara: feliz
+        pose: secreto
+        cara: picaro
+        x: 430
+        y: 1420
+        s: 1.45
+      piezas:
+      - p: persona
+        x: 880
+        y: 960
+        s: 0.5
+        a: 0.1
+        mov: bota
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
+    - foto: sol-gentio
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.45
+      - 0.6
+      - 1.55
+      piezas:
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: PUERTA DEL SOL
+        f: sol
+        tam: 112
+        a: 0.1
+      en: planto
+    - foto: sol-gentio
+      de:
+      - 0.75
+      - 0.6
+      - 1.5
+      a:
+      - 0.4
+      - 0.6
+      - 1.7
+      piezas:
+      - p: racimo
+        x: 140
+        y: 330
+        s: 0.72
+        de: arriba
+        a: 0.03
+      - p: racimo
         x: 420
-        y: 1340
-        s: 1.25
-        coge: uva
+        y: 520
+        s: 0.72
+        de: arriba
+        a: 0.1
+      - p: racimo
+        x: 700
+        y: 710
+        s: 0.72
+        de: arriba
+        a: 0.17
+      - p: racimo
+        x: 940
+        y: 330
+        s: 0.72
+        de: arriba
+        a: 0.24000000000000002
+      - p: racimo
+        x: 250
+        y: 520
+        s: 0.72
+        de: arriba
+        a: 0.31000000000000005
+      - p: racimo
+        x: 820
+        y: 710
+        s: 0.72
+        de: arriba
+        a: 0.38
+      - p: racimo
+        x: 560
+        y: 330
+        s: 0.72
+        de: arriba
+        a: 0.45000000000000007
+      en: comer
+    - foto: reloj-sol
+      de:
+      - 0.5
+      - 0.2
+      - 1.9
+      a:
+      - 0.5
+      - 0.16
+      - 2.6
       piezas:
       - p: campana
-        x: 820
-        y: 520
-        s: 1
-      - p: racimo
-        x: 860
-        y: 900
-        s: 0.7
-      en: comer
+        x: 200
+        y: 560
+        s: 1.1
+      - p: campana
+        x: 880
+        y: 560
+        s: 1.1
+        a: 0.08
+      en: campanadas
     - dibujo: libre
-      fondo: atardecer
-      nacho:
-        pose: senala
-        cara: feliz
-        x: 540
-        y: 1420
-        s: 1.5
+      fondo: jardin
       piezas:
+      - p: persona
+        x: 250
+        y: 1040
+        s: 0.8
+        a: 0
+        mov: bota
+        o:
+          ropa: '#23B99A'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
+      - p: persona
+        x: 830
+        y: 1040
+        s: 0.8
+        a: 0.08
+        mov: bota
+        o:
+          ropa: '#FF9A3D'
+          pant: '#4A4668'
+          pelo: '#2B2333'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+        con:
+        - boina
       - p: globo
         x: 300
-        y: 300
+        y: 420
+        s: 0.95
+        txt: ¡JA, JA!
+        tam: 96
+        a: reirse
+      - p: globo
+        x: 790
+        y: 560
         s: 0.95
         txt: ¡JA, JA, JA!
-        tam: 84
-        a: reirse
+        tam: 80
+        a: 0.35
       en: para
-- texto: Pruebas de esa burla no hay, te lo digo como es. Pero en mil ochocientos noventa y cuatro, los periódicos de Madrid ya hablaban de las uvas.
+    - dibujo: libre
+      fondo: palacio
+      piezas:
+      - p: persona
+        x: 540
+        y: 1020
+        s: 1.2
+        o:
+          ropa: '#26242E'
+          pant: '#26242E'
+          ojos: sorpresa
+          md:
+          - 150
+          - -300
+          cd:
+          - 150
+          - -300
+        con:
+        - chistera
+        - bigote
+      - p: uva
+        x: 140
+        y: 400
+        s: 0.8
+        de: arriba
+        a: 0.03
+      - p: uva
+        x: 420
+        y: 590
+        s: 0.8
+        de: arriba
+        a: 0.1
+      - p: uva
+        x: 700
+        y: 780
+        s: 0.8
+        de: arriba
+        a: 0.17
+      - p: uva
+        x: 940
+        y: 400
+        s: 0.8
+        de: arriba
+        a: 0.24000000000000002
+      en: ricos
+- texto: Pruebas de esa burla no hay, te lo digo como es.
   tarjeta:
     kind: dibujo
     clave:
     - pruebas
-    - noventa
-    - periodicos
-    - uvas
+    - 'no'
+    - digo
     planos:
+    - foto: archivador
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.45
+      - 1.4
+      piezas:
+      - p: sello
+        x: 540
+        y: 700
+        s: 1.05
+        gi: -8
+        txt: SIN PRUEBAS
+        f: coral
+        a: 0.25
+        chispas: 1
     - dibujo: libre
       fondo: bar
       nacho:
         pose: encoge
         cara: normal
         x: 540
-        y: 1340
-        s: 1.2
-      piezas:
-      - p: sello
-        x: 540
-        y: 330
-        s: 0.85
-        gi: -6
-        txt: SIN PRUEBAS
-        f: coral
-        a: 'no'
-        chispas: 1
-    - dibujo: libre
-      fondo: biblioteca
-      nacho:
-        pose: coge
-        cara: flipa
-        x: 390
-        y: 1340
-        s: 1.22
-        coge: periodico
-      piezas:
-      - p: chapa
-        x: 540
-        y: 250
-        s: 1
-        txt: '1894'
-        f: verde
-        tam: 150
-        a: noventa
-      en: pero
-    - dibujo: libre
-      fondo: bar
-      nacho:
-        pose: coge
-        cara: feliz
-        x: 430
         y: 1420
         s: 1.45
-        coge: uva
       piezas: []
-      en: hablaban
-- texto: Luego, en mil novecientos nueve, en Alicante recogieron tantas que no sabían qué hacer con ellas. Y las vendieron como las uvas de la suerte.
+      en: digo
+- texto: Pero espera, que en mil novecientos nueve, en Alicante recogieron tantas uvas que no sabían qué hacer con ellas. Y las vendieron como las uvas de la suerte. Negocio redondo.
   tarjeta:
     kind: dibujo
     clave:
+    - espera
+    - novecientos
     - alicante
+    - tantas
     - suerte
+    - redondo
     planos:
     - dibujo: libre
-      fondo: playa
+      fondo: estadio
       nacho:
-        pose: explica
-        cara: normal
+        pose: senala
+        cara: flipa
         x: 540
-        y: 1340
-        s: 1.15
+        y: 1450
+        s: 1.55
+      piezas:
+      - p: globo
+        x: 300
+        y: 420
+        s: 0.95
+        txt: ¡ESPERA!
+        tam: 96
+        a: 0.05
+    - foto: brindis
+      de:
+      - 0.4
+      - 0.5
+      - 1
+      a:
+      - 0.6
+      - 0.5
+      - 1.3
       piezas:
       - p: chapa
         x: 540
-        y: 250
+        y: 380
         s: 1
-        txt: ALICANTE, 1909
+        txt: '1909'
+        f: coral
+        tam: 170
+        a: novecientos
+      en: mil
+    - foto: brindis
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.45
+      - 1.35
+      piezas:
+      - p: chapa
+        x: 540
+        y: 380
+        s: 1
+        txt: ALICANTE
         f: sol
-        tam: 104
-        a: alicante
+        tam: 140
+      en: alicante
+    - foto: brindis
+      de:
+      - 0.4
+      - 0.5
+      - 1.1
+      a:
+      - 0.6
+      - 0.5
+      - 1.5
+      piezas:
       - p: racimo
         x: 140
-        y: 640
-        s: 0.7
+        y: 330
+        s: 0.85
+        de: arriba
+        a: 0.03
+      - p: racimo
+        x: 420
+        y: 520
+        s: 0.85
         de: arriba
         a: 0.1
       - p: racimo
-        x: 940
-        y: 640
-        s: 0.7
+        x: 700
+        y: 710
+        s: 0.85
         de: arriba
-        a: 0.2
+        a: 0.17
+      - p: racimo
+        x: 940
+        y: 330
+        s: 0.85
+        de: arriba
+        a: 0.24000000000000002
+      - p: racimo
+        x: 250
+        y: 520
+        s: 0.85
+        de: arriba
+        a: 0.31000000000000005
+      - p: racimo
+        x: 820
+        y: 710
+        s: 0.85
+        de: arriba
+        a: 0.38
+      - p: racimo
+        x: 560
+        y: 330
+        s: 0.85
+        de: arriba
+        a: 0.45000000000000007
+      en: recogieron
     - dibujo: libre
       fondo: playa
-      nacho:
-        pose: cabeza
-        cara: miedo
-        x: 540
-        y: 1340
-        s: 1.2
       piezas:
       - p: racimo
-        x: 130
-        y: 330
-        s: 0.68
+        x: 170
+        y: 1130
+        s: 1
         de: arriba
-        a: 0.05
+        a: 0.0
       - p: racimo
         x: 400
-        y: 260
-        s: 0.68
+        y: 1180
+        s: 1
         de: arriba
-        a: 0.13
+        a: 0.03
       - p: racimo
-        x: 680
-        y: 260
-        s: 0.68
+        x: 640
+        y: 1160
+        s: 1
         de: arriba
-        a: 0.21000000000000002
+        a: 0.06
       - p: racimo
-        x: 950
-        y: 330
-        s: 0.68
+        x: 880
+        y: 1130
+        s: 1
         de: arriba
-        a: 0.29
+        a: 0.09
       - p: racimo
-        x: 120
-        y: 720
-        s: 0.68
+        x: 280
+        y: 940
+        s: 1
         de: arriba
-        a: 0.37
+        a: 0.12
       - p: racimo
-        x: 960
-        y: 720
-        s: 0.68
+        x: 530
+        y: 960
+        s: 1
         de: arriba
-        a: 0.45
-      en: tantas
-    - dibujo: libre
-      fondo: jardin
-      nacho:
-        pose: coge
-        cara: picaro
-        x: 420
-        y: 1340
-        s: 1.28
-        coge: racimo
+        a: 0.15
+      - p: racimo
+        x: 790
+        y: 930
+        s: 1
+        de: arriba
+        a: 0.18
+      - p: persona
+        x: 540
+        y: 760
+        s: 0.75
+        o:
+          ropa: '#2F8FE8'
+          pant: '#2F8FE8'
+          ojos: sorpresa
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -190
+        con:
+        - boina
+        a: 0.1
+        mov: bota
+      en: sabian
+    - foto: brindis
+      de:
+      - 0.6
+      - 0.5
+      - 1.4
+      a:
+      - 0.5
+      - 0.5
+      - 1.1
       piezas:
+      - p: billete
+        x: 250
+        y: 560
+        s: 1.4
+        de: arriba
+        a: 0.05
+      - p: billete
+        x: 820
+        y: 700
+        s: 1.4
+        de: arriba
+        a: 0.15
+      en: vendieron
+    - dibujo: libre
+      fondo: atardecer
+      piezas:
+      - p: rayo
+        x: 540
+        y: 800
+        s: 1
+      - p: racimo
+        x: 540
+        y: 860
+        s: 1.9
       - p: sello
         x: 540
-        y: 330
-        s: 0.72
+        y: 410
+        s: 0.85
         gi: -6
         txt: DE LA SUERTE
         f: verde
         a: suerte
         chispas: 1
-      en: vendieron
-- texto: Doce campanadas, doce uvas, y un negocio redondo.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - campanadas
-    - uvas
-    - negocio
-    planos:
+      en: como
     - dibujo: libre
-      fondo: noche
-      nacho:
-        pose: explica
-        cara: normal
-        x: 540
-        y: 1340
-        s: 1.15
+      fondo: nieve
       piezas:
-      - p: campana
-        x: 190
-        y: 480
-        s: 0.95
-      - p: campana
-        x: 890
-        y: 480
-        s: 0.95
-        a: 0.1
-    - dibujo: libre
-      fondo: bar
-      nacho:
-        pose: coge
-        cara: picaro
-        x: 540
-        y: 1440
+      - p: monedas
+        x: 250
+        y: 1080
         s: 1.5
-        coge: duro
-      piezas: []
+        o: 0
+        n: 9
+        de: arriba
+      - p: monedas
+        x: 540
+        y: 1080
+        s: 1.5
+        n: 13
+        de: arriba
+        a: 0.08
+      - p: monedas
+        x: 830
+        y: 1080
+        s: 1.5
+        n: 7
+        de: arriba
+        a: 0.16
       confeti: negocio
       en: negocio
-- texto: Ahora, el truco. Primero suenan los cuartos, y ahí no se come. Luego van las doce, una cada tres segundos.
+- texto: Y ahora, el truco. En los cuartos no se come. Luego, una uva cada tres segundos, sin piel y sin pepitas.
   tarjeta:
     kind: dibujo
     clave:
     - truco
     - cuartos
     - 'no'
-    - doce
     - tres
+    - piel
+    - pepitas
     planos:
     - dibujo: libre
       fondo: plato
@@ -692,170 +1087,279 @@ escenas:
         pose: senala
         cara: picaro
         x: 540
-        y: 1340
-        s: 1.25
+        y: 1440
+        s: 1.5
       piezas:
       - p: chapa
         x: 540
-        y: 250
+        y: 370
         s: 1
         txt: EL TRUCO
         f: coral
-        tam: 140
+        tam: 150
         a: truco
-    - dibujo: libre
-      fondo: noche
-      nacho:
-        pose: lado
-        cara: normal
-        x: 300
-        y: 1340
-        s: 1.1
+    - foto: sol-arbol
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
       piezas:
       - p: campana
-        x: 740
-        y: 470
-        s: 0.8
+        x: 300
+        y: 640
+        s: 1.35
       - p: campana
-        x: 950
-        y: 470
-        s: 0.8
-        a: 0.1
+        x: 780
+        y: 640
+        s: 1.35
+        a: 0.08
       - p: chapa
         x: 540
-        y: 250
+        y: 380
         s: 1
         txt: LOS CUARTOS
         f: sol
-        tam: 110
-        a: cuartos
-      en: primero
+        tam: 116
+      en: en
     - dibujo: libre
       fondo: noche
-      nacho:
-        pose: frente
-        cara: harto
-        x: 330
-        y: 1340
-        s: 1.15
       piezas:
       - p: uva
-        x: 830
-        y: 640
-        s: 1.7
+        x: 540
+        y: 780
+        s: 3
       - p: cruz
-        x: 830
-        y: 640
-        s: 1.2
+        x: 540
+        y: 780
+        s: 2.2
         a: 'no'
         chispas: 1
-      en: ahi
-    - dibujo: libre
-      fondo: atardecer
-      nacho:
-        pose: pulgar
-        cara: feliz
-        x: 330
-        y: 1340
-        s: 1.15
+      en: 'no'
+    - foto: reloj-sol
+      de:
+      - 0.5
+      - 0.17
+      - 2.2
+      a:
+      - 0.5
+      - 0.17
+      - 2.7
       piezas:
-      - p: torre
-        x: 840
-        y: 720
-        s: 0.85
-        h: 0
       - p: chapa
         x: 540
-        y: 250
+        y: 400
         s: 1
         txt: 1 CADA 3 SEGUNDOS
         f: coral
-        tam: 92
-        a: tres
+        tam: 96
+        a: 0.1
+      - p: uva
+        x: 250
+        y: 860
+        s: 0.95
+        a: 0.15
+      - p: uva
+        x: 540
+        y: 860
+        s: 0.95
+        a: 0.6
+      - p: uva
+        x: 830
+        y: 860
+        s: 0.95
+        a: 1.05
       en: luego
-- texto: Quítales la piel y las pepitas, y a los niños pequeños no se las des enteras.
-  tarjeta:
-    kind: dibujo
-    clave:
-    - piel
-    - pepitas
-    - ninos
-    planos:
+    - foto: brindis
+      de:
+      - 0.5
+      - 0.5
+      - 1.5
+      a:
+      - 0.5
+      - 0.5
+      - 2
+      piezas:
+      - p: chapa
+        x: 540
+        y: 400
+        s: 1
+        txt: SIN PIEL
+        f: verde
+        tam: 130
+      en: piel
     - dibujo: libre
       fondo: bar
       nacho:
         pose: coge
-        cara: normal
-        x: 400
-        y: 1340
-        s: 1.25
+        cara: feliz
+        x: 430
+        y: 1440
+        s: 1.5
         coge: uva
       piezas:
       - p: chapa
         x: 540
-        y: 250
+        y: 370
         s: 1
-        txt: SIN PIEL NI PEPITAS
+        txt: SIN PEPITAS
         f: verde
-        tam: 92
-        a: piel
-      - p: plato
-        x: 850
-        y: 700
-        s: 0.85
+        tam: 116
+      en: pepitas
+- texto: Y a los niños pequeños, nunca enteras.
+  tarjeta:
+    kind: dibujo
+    clave:
+    - ninos
+    - nunca
+    - enteras
+    planos:
+    - dibujo: libre
+      fondo: habitacion
+      piezas:
+      - p: persona
+        x: 330
+        y: 1080
+        s: 0.72
+        mov: bota
+        o:
+          ropa: '#FFC93C'
+          pant: '#2F8FE8'
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -20
+      - p: uva
+        x: 790
+        y: 760
+        s: 2.4
     - dibujo: libre
       fondo: habitacion
       nacho:
         pose: senala
         cara: enfado
-        x: 400
-        y: 1340
-        s: 1.2
+        x: 330
+        y: 1420
+        s: 1.35
       piezas:
       - p: uva
-        x: 850
-        y: 560
-        s: 1.6
+        x: 800
+        y: 760
+        s: 2.4
+        fijo: 1
       - p: cruz
-        x: 850
-        y: 560
-        s: 1.15
-        a: enteras
+        x: 800
+        y: 760
+        s: 1.8
+        a: nunca
         chispas: 1
-      en: ninos
-- texto: Y mándaselo al que siempre empieza en los cuartos. En mi casa soy yo.
+      en: nunca
+- texto: Mándaselo al que siempre empieza en los cuartos. En mi casa soy yo.
   tarjeta:
     kind: dibujo
     clave:
     - mandaselo
+    - empieza
     - cuartos
     - yo
     planos:
-    - dibujo: libre
-      fondo: ciudad
-      nacho:
-        pose: lado
-        cara: picaro
-        x: 420
-        y: 1340
-        s: 1.25
+    - foto: multitud
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.4
+      - 0.6
+      - 1.5
       piezas:
       - p: chapa
         x: 540
-        y: 250
+        y: 400
         s: 1
         txt: ¡MÁNDASELO!
-        f: coral
-        tam: 120
-        a: mandaselo
+        f: sol
+        tam: 126
+    - foto: fuegos-2
+      de:
+      - 0.5
+      - 0.5
+      - 1
+      a:
+      - 0.5
+      - 0.5
+      - 1.22
+      piezas:
+      - p: persona
+        x: 540
+        y: 1040
+        s: 1.05
+        mov: bota
+        o:
+          ropa: '#FF6B5E'
+          pant: '#4A4668'
+          ojos: sorpresa
+          md:
+          - 190
+          - -190
+          cd:
+          - 190
+          - -190
+        con:
+        - chistera
+      - p: uva
+        x: 140
+        y: 330
+        s: 0.7
+        de: arriba
+        a: 0.03
+      - p: uva
+        x: 420
+        y: 520
+        s: 0.7
+        de: arriba
+        a: 0.1
+      - p: uva
+        x: 700
+        y: 710
+        s: 0.7
+        de: arriba
+        a: 0.17
+      - p: uva
+        x: 940
+        y: 330
+        s: 0.7
+        de: arriba
+        a: 0.24000000000000002
+      en: empieza
+    - foto: sol-arbol
+      de:
+      - 0.5
+      - 0.6
+      - 1.2
+      a:
+      - 0.5
+      - 0.6
+      - 1.464
+      piezas:
+      - p: campana
+        x: 540
+        y: 640
+        s: 1.9
+      en: los
     - dibujo: libre
       fondo: bar
       nacho:
         pose: cabeza
         cara: miedo
         x: 540
-        y: 1420
-        s: 1.5
+        y: 1450
+        s: 1.6
         mofletes: 1
         gorro: fiesta
       piezas: []
@@ -910,3 +1414,4 @@ fuentes:
 - Newtral/info-veritas — https://info-veritas.com/explicativos-origen-12-uvas-nochevieja/
 - El Economista — https://www.eleconomista.es/evasion/noticias/13709083/12/25/por-que-comemos-doce-uvas-en-nochevieja-y-cual-es-el-origen-de-esta-tradicion-pocos-lo-saben.html
 - Consejos de seguridad — https://www.tucanaldesalud.com/es/tusaludaldia/articulos/evitar-atragantamientos-12-uvas-campanadas
+contador: true
