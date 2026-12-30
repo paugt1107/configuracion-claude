@@ -93,6 +93,35 @@ def main(texto: str, version: str, salida: str, tomas: int = 2) -> None:
         (out / f"{i:02d}.json").write_text(json.dumps(mejor, ensure_ascii=False), encoding="utf-8")
 
 
+def sin_eco(carpeta: str) -> int:
+    """El molde acaba en «veintiuno» y a veces se cuela un «uno» al empezar el bloque: se corta en el silencio que le sigue."""
+    import numpy as np
+    import soundfile as sf
+
+    from clipfactory.voz_humana import limpia
+
+    n = 0
+    for f in sorted(Path(carpeta).glob("[0-9][0-9].json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if limpia(d["oidas"][0]["w"]) not in ("uno", "1") or limpia(d["texto"].split()[0]) in ("uno", "1"):
+            continue
+        y, sr = sf.read(f.with_suffix(".wav"), dtype="float32")
+        p = sr // 100
+        e = np.array([np.sqrt((y[i : i + p] ** 2).mean()) for i in range(0, int(sr * 1.6), p)])
+        voz = e > 0.04 * e.max()
+        fin = int(np.flatnonzero(voz)[0])
+        while voz[fin : fin + 12].any():  # hasta el primer silencio de 0,12 s
+            fin += 1
+        sigue = fin + int(np.flatnonzero(voz[fin:])[0])
+        c = (sigue - 4) / 100
+        sf.write(f.with_suffix(".wav"), y[int(c * sr) :], sr)
+        d["oidas"] = [{"w": q["w"], "a": max(0.04, q["a"] - c), "b": max(0.08, q["b"] - c)} for q in d["oidas"][1:]]
+        d["dur"] -= c
+        f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        n += 1
+    return n
+
+
 def montar(texto: str, carpeta: str, salida: str, ritmo: float = 15.2) -> dict:
     """Une los bloques sin parones, ajusta el ritmo (letras/s, como mucho un 15 % más rápido) y deja voz.wav + tiempos por frase y por palabra."""
     import subprocess
@@ -100,6 +129,7 @@ def montar(texto: str, carpeta: str, salida: str, ritmo: float = 15.2) -> dict:
     from clipfactory.voz_humana import limpia, unir
 
     out = Path(salida)
+    print("ecos cortados:", sin_eco(carpeta))
     d = unir(carpeta, salida)
     lineas = [x.strip() for x in Path(texto).read_text(encoding="utf-8").splitlines() if x.strip()]
     ws = json.loads((out / "voz.words.json").read_text(encoding="utf-8"))["words"]
