@@ -122,8 +122,8 @@ def sin_eco(carpeta: str) -> int:
     return n
 
 
-def montar(texto: str, carpeta: str, salida: str, ritmo: float = 15.2) -> dict:
-    """Une los bloques sin parones, ajusta el ritmo (letras/s, como mucho un 15 % más rápido) y deja voz.wav + tiempos por frase y por palabra."""
+def montar(texto: str, carpeta: str, salida: str, ritmo: float = 13.7) -> dict:
+    """Une los bloques sin parones, ajusta el ritmo (letras/s, entre un 6 % más lento y un 15 % más rápido) y deja voz.wav + tiempos por frase y por palabra."""
     import subprocess
 
     from clipfactory.voz_humana import limpia, unir
@@ -135,7 +135,7 @@ def montar(texto: str, carpeta: str, salida: str, ritmo: float = 15.2) -> dict:
     ws = json.loads((out / "voz.words.json").read_text(encoding="utf-8"))["words"]
     if [w["text"] for w in ws] != " ".join(lineas).split():
         raise RuntimeError("La voz grabada no corresponde a este guion")
-    k = min(1.15, max(1.0, ritmo * d["dur"] / len(limpia(" ".join(lineas)))))
+    k = min(1.15, max(0.94, float(ritmo) * d["dur"] / len(limpia(" ".join(lineas)))))
     cruda = out / "cruda.wav"
     (out / "voz.wav").rename(cruda)
     af = f"rubberband=tempo={k:.4f}:formant=preserved:pitchq=quality,loudnorm=I=-14:TP=-1.5:LRA=11"
@@ -154,4 +154,4 @@ def montar(texto: str, carpeta: str, salida: str, ritmo: float = 15.2) -> dict:
 
 
 if __name__ == "__main__":
-    print(montar(*sys.argv[2:5])) if sys.argv[1] == "montar" else main(*sys.argv[1:4])
+    print(montar(*sys.argv[2:6])) if sys.argv[1] == "montar" else main(*sys.argv[1:4])

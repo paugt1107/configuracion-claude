@@ -1,14 +1,14 @@
 # Control de calidad S029 · ⚠️ REVISAR
 
 - ✅ Formato vertical 1080x1920 (1080x1920)
-- ✅ Duración 15-60 s (48.5 s)
+- ✅ Duración 15-60 s (56.7 s)
 - ✅ Tiene audio
 - ✅ Volumen ≈ -14 LUFS (-14.0)
 - ✅ Sin pantallas negras (0)
 - ✅ Sin silencios largos (0)
-- ⚠️ Gancho ≥ 55 (23 DÉBIL)
-- ✅ Guion 90-210 palabras (181)
-- ✅ Imágenes al nombrar cosas o escenas 3D/reales ≥ 1 cada 10 s (0 + 10)
+- ⚠️ Gancho ≥ 55 (26 DÉBIL)
+- ✅ Guion 90-210 palabras (184)
+- ✅ Imágenes al nombrar cosas o escenas 3D/reales ≥ 1 cada 10 s (0 + 8)
 - ✅ 3 títulos propuestos (3)
 - ✅ Portada definida
 - ✅ Fuentes citadas

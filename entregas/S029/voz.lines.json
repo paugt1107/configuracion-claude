@@ -2,54 +2,44 @@
  "provider": "qwen",
  "lines": [
   {
-   "text": "Doce uvas en treinta y seis segundos. Lo haces todos los años, y puede que sea una broma de hace más de un siglo.",
-   "start": 0.14,
-   "end": 5.462
+   "text": "¿Por qué en España comemos doce uvas en Nochevieja? La historia empieza con los ricos, y termina con un montón de uvas que sobraban.",
+   "start": 0.105,
+   "end": 8.011
   },
   {
-   "text": "Quédate, que al final va el truco para no atragantarte.",
-   "start": 5.462,
-   "end": 7.644
+   "text": "A finales del siglo diecinueve, las familias ricas de Madrid despedían el año en casa, con uvas y champán. Era lo más elegante.",
+   "start": 8.022,
+   "end": 15.353
   },
   {
-   "text": "Madrid, siglo diecinueve. Los ricos despedían el año en su casa, con uvas y champán. Los demás, ni para el corcho.",
-   "start": 8.069,
-   "end": 14.4
+   "text": "La gente normal lo celebraba en la calle. Pero en mil ochocientos ochenta y dos, el alcalde puso un impuesto de un duro por salir de fiesta la noche de Reyes.",
+   "start": 15.353,
+   "end": 23.291
   },
   {
-   "text": "Y en mil ochocientos ochenta y dos, el alcalde cobraba un duro por salir de fiesta la noche de Reyes.",
-   "start": 14.418,
-   "end": 18.725
+   "text": "A la gente no le hizo ninguna gracia. Y cuentan que por eso se fueron a la Puerta del Sol en Nochevieja, a comer uvas con las campanadas, imitando a los ricos para reírse de ellos.",
+   "start": 23.291,
+   "end": 33.008
   },
   {
-   "text": "Así que cuentan que la gente se plantó en la Puerta del Sol, a comer uvas con las campanadas, para reírse de los ricos.",
-   "start": 19.114,
-   "end": 24.761
+   "text": "La costumbre fue creciendo, y en mil novecientos nueve llegó el empujón. En Alicante hubo una cosecha enorme, sobraban uvas, y las vendieron como las uvas de la suerte.",
+   "start": 33.008,
+   "end": 42.87
   },
   {
-   "text": "Pruebas de esa burla no hay, te lo digo como es.",
-   "start": 24.761,
-   "end": 27.256
+   "text": "Doce uvas, una por cada campanada. Y así, hasta hoy.",
+   "start": 42.933,
+   "end": 46.897
   },
   {
-   "text": "Pero espera, que en mil novecientos nueve, en Alicante recogieron tantas uvas que no sabían qué hacer con ellas. Y las vendieron como las uvas de la suerte. Negocio redondo.",
-   "start": 27.626,
-   "end": 35.778
+   "text": "Un consejo. En los cuartos no se come, y a los niños pequeños, nunca se las des enteras.",
+   "start": 46.897,
+   "end": 52.157
   },
   {
-   "text": "Y ahora, el truco. En los cuartos no se come. Luego, una uva cada tres segundos, sin piel y sin pepitas.",
-   "start": 36.166,
-   "end": 42.137
-  },
-  {
-   "text": "Y a los niños pequeños, nunca enteras.",
-   "start": 42.155,
-   "end": 44.447
-  },
-  {
-   "text": "Mándaselo al que siempre empieza en los cuartos. En mi casa soy yo.",
-   "start": 44.466,
-   "end": 47.516
+   "text": "Y ahora ya lo sabes. Cuéntaselo a tu familia antes de las campanadas.",
+   "start": 52.157,
+   "end": 55.567
   }
  ]
 }
