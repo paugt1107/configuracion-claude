@@ -1,4 +1,4 @@
-"""FERNANDA · La voz fija de NACHO (la «E» que eligió el dueño, sin gritar). Corre en GitHub (voz-nacho.yml).
+"""FERNANDA · La voz fija de NACHO («cercano», tranquila; la «0» era la E, descartada). Corre en GitHub (voz-nacho.yml).
 
 Qwen3-TTS (Apache 2.0) con un molde propio (media/voz/nacho-*.wav, voz inventada, no es de nadie). Se graba en bloques de 2-3 frases
 con el mismo molde: si se graba todo seguido, la voz se va subiendo de tono hasta gritar. De cada bloque se guarda la toma más natural.
@@ -13,6 +13,9 @@ from pathlib import Path
 from clipfactory.voz_humana import dicho, parecido
 
 MOLDE = "Pues alguien se ha colado por la ventana del baño. Según la prensa, esa ventana era el chat de la web. Habrían entrado el seis de diciembre, y no nos enteramos hasta el veintiuno."
+CERCANO = (
+    "¿Por qué en España comemos doce uvas en Nochevieja? La historia empieza con los ricos, y termina con un montón de uvas que sobraban."
+)
 CALMA = (
     "Native speaker of Castilian Spanish from Madrid, Spain. Charismatic man of 40 with a warm, resonant, low chest voice. He talks calmly to a friend sitting "
     "next to him, at a normal indoor volume, never shouting, never shrill. Fluid pace, natural varied intonation, a smile in the voice, dry humour. Low pitch throughout."
@@ -46,12 +49,14 @@ def main(texto: str, version: str, salida: str, tomas: int = 2) -> None:
     from faster_whisper import WhisperModel
     from qwen_tts import Qwen3TTSModel
 
-    molde, _, modo = version.partition("-")  # "3-molde", "5-timbre" o "0-calma"
+    molde, _, modo = version.partition("-")  # "cercano-molde", "0-molde" (la E), "5-timbre" o "0-calma"
     m = Qwen3TTSModel.from_pretrained(
         f"Qwen/Qwen3-TTS-12Hz-1.7B-{'VoiceDesign' if modo == 'calma' else 'Base'}", device_map="cpu", dtype=torch.float32
     )
     if modo != "calma":
-        ficha = m.create_voice_clone_prompt(ref_audio=f"media/voz/nacho-{molde}.wav", ref_text=MOLDE, x_vector_only_mode=modo == "timbre")
+        ficha = m.create_voice_clone_prompt(
+            ref_audio=f"media/voz/nacho-{molde}.wav", ref_text=CERCANO if molde == "cercano" else MOLDE, x_vector_only_mode=modo == "timbre"
+        )
     w = WhisperModel("small", device="cpu", compute_type="int8")
     out = Path(salida)
     out.mkdir(parents=True, exist_ok=True)
@@ -139,7 +144,9 @@ def montar(texto: str, carpeta: str, salida: str, ritmo: float = 13.7) -> dict:
     cruda = out / "cruda.wav"
     (out / "voz.wav").rename(cruda)
     af = f"rubberband=tempo={k:.4f}:formant=preserved:pitchq=quality,loudnorm=I=-14:TP=-1.5:LRA=11"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(cruda), "-af", af, "-ar", "48000", "-ac", "1", str(out / "voz.wav")], check=True)
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(cruda), "-af", af, "-ar", "48000", "-ac", "1", str(out / "voz.wav")], check=True
+    )
     cruda.unlink()
     for w in ws:
         w["start"], w["end"] = round(w["start"] / k, 3), round(w["end"] / k, 3)
