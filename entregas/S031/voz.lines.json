@@ -1,0 +1,40 @@
+{
+ "provider": "qwen",
+ "lines": [
+  {
+   "text": "Dos de cada tres satélites que funcionan ahí arriba son de Elon Musk. Y ahora va a por tu móvil.",
+   "start": 0.101,
+   "end": 6.093
+  },
+  {
+   "text": "Ya ha pactado unos veintisiete mil millones de dólares en frecuencias. Son las autopistas invisibles por donde viaja tu cobertura.",
+   "start": 6.113,
+   "end": 12.428
+  },
+  {
+   "text": "En octubre, al anunciar la última compra, las telecos se pegaron un tortazo en bolsa. Verizon tuvo su peor día desde dos mil dos.",
+   "start": 12.842,
+   "end": 19.885
+  },
+  {
+   "text": "Y en noviembre soltó, tan tranquilo, que igual se compra una operadora entera. Como quien baja a por el pan.",
+   "start": 20.481,
+   "end": 26.554
+  },
+  {
+   "text": "Ojo, que todavía no ha comprado ninguna, y la última compra se la tienen que aprobar.",
+   "start": 26.554,
+   "end": 30.918
+  },
+  {
+   "text": "¿Y en España? MasOrange ya firmó una prueba con sus satélites, en Valladolid.",
+   "start": 31.292,
+   "end": 35.829
+  },
+  {
+   "text": "Coches, cohetes, una red social, y ahora tu cobertura. Dirigir el mundo, no. Pero igual acaba cobrándote la factura del móvil.",
+   "start": 35.849,
+   "end": 43.306
+  }
+ ]
+}

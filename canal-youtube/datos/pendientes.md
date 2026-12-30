@@ -15,3 +15,4 @@ Marca con [x] cuando lo hagas. Claude revisa esta lista al empezar cada sesión.
 - [ ] (Pausa) **Banco de imágenes**: retomarlo cuando digas (workflow «Tommy · Banco de imágenes», programación desactivada).
 - [ ] **Vídeos y fotos sin créditos (gratis):** crea una clave en pexels.com/api y guárdala en GitHub → Settings → Secrets → Actions como `PEXELS_API_KEY`. Da clips reales y quita la obligación de poner autores.
 - [ ] **Apelar en TikTok la retirada del S009** (motivo: bienes y servicios regulados, decisión automática) y contarme qué responden. El dueño ha decidido volver a subirlo: versión sin décimos reales, mejor cuando respondan a la apelación.
+- [ ] **Publicar desde aquí:** crear cuenta gratis en Buffer, conectar TikTok y activar el conector Buffer en claude.ai (10 en cola por red). Primera prueba con un solo vídeo y visto bueno del dueño.

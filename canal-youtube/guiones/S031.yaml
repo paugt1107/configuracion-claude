@@ -49,15 +49,15 @@ escenas:
         y: 300
         s: 0.5
         fijo: 1
-    - foto: servidores-2
+    - foto: satelites
       de:
+      - 0.42
       - 0.5
-      - 0.5
-      - 1
+      - 1.05
       a:
+      - 0.42
       - 0.5
-      - 0.5
-      - 1.22
+      - 1.281
       piezas:
       - p: chapa
         x: 540
@@ -67,7 +67,7 @@ escenas:
         f: sol
         tam: 140
       en: satelites
-    - foto: monitores
+    - foto: musk
       de:
       - 0.5
       - 0.4
@@ -79,7 +79,7 @@ escenas:
       piezas:
       - p: chapa
         x: 540
-        y: 1080
+        y: 1230
         s: 1
         txt: ELON MUSK
         f: coral
@@ -211,7 +211,7 @@ escenas:
         f: sol
         tam: 106
         a: veintisiete
-    - foto: radar
+    - foto: antena
       de:
       - 0.5
       - 0.5
@@ -386,7 +386,7 @@ escenas:
         y: 1130
         s: 0.5
       en: telecos
-    - foto: monitores
+    - foto: bolsa-ny
       de:
       - 0.5
       - 0.5
@@ -521,7 +521,7 @@ escenas:
         f: coral
         a: operadora
       en: igual
-    - foto: brindis
+    - foto: pan
       de:
       - 0.5
       - 0.5
@@ -671,7 +671,7 @@ escenas:
         tam: 130
         a: prueba
       en: masorange
-    - foto: granvia
+    - foto: valladolid
       de:
       - 0.5
       - 0.5
@@ -707,7 +707,7 @@ escenas:
     - cobrandote
     - factura
     planos:
-    - foto: coches-fila
+    - foto: tesla
       de:
       - 0.5
       - 0.5
@@ -718,15 +718,15 @@ escenas:
       - 1.22
       piezas: []
       en: coches
-    - foto: fuegos-2
+    - foto: cohete
       de:
-      - 0.5
-      - 0.6
-      - 1.1
+      - 0.27
+      - 0.45
+      - 1.02
       a:
-      - 0.5
-      - 0.6
-      - 1.342
+      - 0.27
+      - 0.45
+      - 1.2444
       piezas: []
       en: cohetes
     - dibujo: libre

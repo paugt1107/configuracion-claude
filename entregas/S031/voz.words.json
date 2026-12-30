@@ -1,0 +1,674 @@
+{
+ "words": [
+  {
+   "text": "Dos",
+   "start": 0.101,
+   "end": 0.364
+  },
+  {
+   "text": "de",
+   "start": 0.384,
+   "end": 0.586
+  },
+  {
+   "text": "cada",
+   "start": 0.606,
+   "end": 0.727
+  },
+  {
+   "text": "tres",
+   "start": 0.748,
+   "end": 1.01
+  },
+  {
+   "text": "satélites",
+   "start": 1.031,
+   "end": 1.536
+  },
+  {
+   "text": "que",
+   "start": 1.556,
+   "end": 1.718
+  },
+  {
+   "text": "funcionan",
+   "start": 1.738,
+   "end": 2.243
+  },
+  {
+   "text": "ahí",
+   "start": 2.263,
+   "end": 2.425
+  },
+  {
+   "text": "arriba",
+   "start": 2.445,
+   "end": 2.769
+  },
+  {
+   "text": "son",
+   "start": 2.789,
+   "end": 3.314
+  },
+  {
+   "text": "de",
+   "start": 3.334,
+   "end": 3.516
+  },
+  {
+   "text": "Elon",
+   "start": 3.536,
+   "end": 3.779
+  },
+  {
+   "text": "Musk.",
+   "start": 3.799,
+   "end": 4.648
+  },
+  {
+   "text": "Y",
+   "start": 4.668,
+   "end": 4.719
+  },
+  {
+   "text": "ahora",
+   "start": 4.729,
+   "end": 4.931
+  },
+  {
+   "text": "va",
+   "start": 4.951,
+   "end": 5.052
+  },
+  {
+   "text": "a",
+   "start": 5.072,
+   "end": 5.123
+  },
+  {
+   "text": "por",
+   "start": 5.113,
+   "end": 5.335
+  },
+  {
+   "text": "tu",
+   "start": 5.355,
+   "end": 5.476
+  },
+  {
+   "text": "móvil.",
+   "start": 5.497,
+   "end": 6.093
+  },
+  {
+   "text": "Ya",
+   "start": 6.113,
+   "end": 6.315
+  },
+  {
+   "text": "ha",
+   "start": 6.335,
+   "end": 6.436
+  },
+  {
+   "text": "pactado",
+   "start": 6.457,
+   "end": 6.84
+  },
+  {
+   "text": "unos",
+   "start": 6.861,
+   "end": 6.987
+  },
+  {
+   "text": "veintisiete",
+   "start": 7.007,
+   "end": 7.427
+  },
+  {
+   "text": "mil",
+   "start": 7.447,
+   "end": 7.75
+  },
+  {
+   "text": "millones",
+   "start": 7.77,
+   "end": 8.154
+  },
+  {
+   "text": "de",
+   "start": 8.174,
+   "end": 8.295
+  },
+  {
+   "text": "dólares",
+   "start": 8.316,
+   "end": 8.558
+  },
+  {
+   "text": "en",
+   "start": 8.578,
+   "end": 8.78
+  },
+  {
+   "text": "frecuencias.",
+   "start": 8.801,
+   "end": 9.68
+  },
+  {
+   "text": "Son",
+   "start": 9.7,
+   "end": 9.902
+  },
+  {
+   "text": "las",
+   "start": 9.922,
+   "end": 10.043
+  },
+  {
+   "text": "autopistas",
+   "start": 10.064,
+   "end": 10.569
+  },
+  {
+   "text": "invisibles",
+   "start": 10.589,
+   "end": 11.135
+  },
+  {
+   "text": "por",
+   "start": 11.155,
+   "end": 11.357
+  },
+  {
+   "text": "donde",
+   "start": 11.377,
+   "end": 11.559
+  },
+  {
+   "text": "viaja",
+   "start": 11.579,
+   "end": 11.882
+  },
+  {
+   "text": "tu",
+   "start": 11.903,
+   "end": 11.983
+  },
+  {
+   "text": "cobertura.",
+   "start": 12.004,
+   "end": 12.428
+  },
+  {
+   "text": "En",
+   "start": 12.842,
+   "end": 12.913
+  },
+  {
+   "text": "octubre,",
+   "start": 12.933,
+   "end": 13.691
+  },
+  {
+   "text": "al",
+   "start": 13.711,
+   "end": 13.762
+  },
+  {
+   "text": "anunciar",
+   "start": 13.772,
+   "end": 14.196
+  },
+  {
+   "text": "la",
+   "start": 14.216,
+   "end": 14.297
+  },
+  {
+   "text": "última",
+   "start": 14.317,
+   "end": 14.56
+  },
+  {
+   "text": "compra,",
+   "start": 14.58,
+   "end": 15.368
+  },
+  {
+   "text": "las",
+   "start": 15.389,
+   "end": 15.51
+  },
+  {
+   "text": "telecos",
+   "start": 15.53,
+   "end": 15.954
+  },
+  {
+   "text": "se",
+   "start": 15.975,
+   "end": 16.116
+  },
+  {
+   "text": "pegaron",
+   "start": 16.136,
+   "end": 16.46
+  },
+  {
+   "text": "un",
+   "start": 16.48,
+   "end": 16.581
+  },
+  {
+   "text": "tortazo",
+   "start": 16.601,
+   "end": 17.005
+  },
+  {
+   "text": "en",
+   "start": 17.025,
+   "end": 17.126
+  },
+  {
+   "text": "bolsa.",
+   "start": 17.147,
+   "end": 17.702
+  },
+  {
+   "text": "Verizon",
+   "start": 17.723,
+   "end": 18.026
+  },
+  {
+   "text": "tuvo",
+   "start": 18.046,
+   "end": 18.45
+  },
+  {
+   "text": "su",
+   "start": 18.47,
+   "end": 18.632
+  },
+  {
+   "text": "peor",
+   "start": 18.652,
+   "end": 18.915
+  },
+  {
+   "text": "día",
+   "start": 18.935,
+   "end": 19.117
+  },
+  {
+   "text": "desde",
+   "start": 19.137,
+   "end": 19.369
+  },
+  {
+   "text": "dos",
+   "start": 19.389,
+   "end": 19.54
+  },
+  {
+   "text": "mil",
+   "start": 19.56,
+   "end": 19.713
+  },
+  {
+   "text": "dos.",
+   "start": 19.733,
+   "end": 19.885
+  },
+  {
+   "text": "Y",
+   "start": 20.481,
+   "end": 20.582
+  },
+  {
+   "text": "en",
+   "start": 20.602,
+   "end": 20.683
+  },
+  {
+   "text": "noviembre",
+   "start": 20.703,
+   "end": 21.087
+  },
+  {
+   "text": "soltó,",
+   "start": 21.107,
+   "end": 21.532
+  },
+  {
+   "text": "tan",
+   "start": 21.552,
+   "end": 22.007
+  },
+  {
+   "text": "tranquilo,",
+   "start": 22.027,
+   "end": 22.674
+  },
+  {
+   "text": "que",
+   "start": 22.694,
+   "end": 22.967
+  },
+  {
+   "text": "igual",
+   "start": 22.987,
+   "end": 23.189
+  },
+  {
+   "text": "se",
+   "start": 23.209,
+   "end": 23.371
+  },
+  {
+   "text": "compra",
+   "start": 23.391,
+   "end": 23.613
+  },
+  {
+   "text": "una",
+   "start": 23.633,
+   "end": 23.836
+  },
+  {
+   "text": "operadora",
+   "start": 23.856,
+   "end": 24.321
+  },
+  {
+   "text": "entera.",
+   "start": 24.341,
+   "end": 24.745
+  },
+  {
+   "text": "Como",
+   "start": 24.765,
+   "end": 25.149
+  },
+  {
+   "text": "quien",
+   "start": 25.169,
+   "end": 25.351
+  },
+  {
+   "text": "baja",
+   "start": 25.371,
+   "end": 25.634
+  },
+  {
+   "text": "a",
+   "start": 25.654,
+   "end": 25.705
+  },
+  {
+   "text": "por",
+   "start": 25.695,
+   "end": 25.937
+  },
+  {
+   "text": "el",
+   "start": 25.957,
+   "end": 26.079
+  },
+  {
+   "text": "pan.",
+   "start": 26.099,
+   "end": 26.554
+  },
+  {
+   "text": "Ojo,",
+   "start": 26.554,
+   "end": 26.907
+  },
+  {
+   "text": "que",
+   "start": 26.927,
+   "end": 27.352
+  },
+  {
+   "text": "todavía",
+   "start": 27.372,
+   "end": 27.715
+  },
+  {
+   "text": "no",
+   "start": 27.736,
+   "end": 27.877
+  },
+  {
+   "text": "ha",
+   "start": 27.897,
+   "end": 27.948
+  },
+  {
+   "text": "comprado",
+   "start": 27.958,
+   "end": 28.281
+  },
+  {
+   "text": "ninguna,",
+   "start": 28.302,
+   "end": 28.645
+  },
+  {
+   "text": "y",
+   "start": 28.665,
+   "end": 29.14
+  },
+  {
+   "text": "la",
+   "start": 29.16,
+   "end": 29.261
+  },
+  {
+   "text": "última",
+   "start": 29.282,
+   "end": 29.524
+  },
+  {
+   "text": "compra",
+   "start": 29.544,
+   "end": 29.888
+  },
+  {
+   "text": "se",
+   "start": 29.908,
+   "end": 30.07
+  },
+  {
+   "text": "la",
+   "start": 30.09,
+   "end": 30.171
+  },
+  {
+   "text": "tienen",
+   "start": 30.191,
+   "end": 30.393
+  },
+  {
+   "text": "que",
+   "start": 30.413,
+   "end": 30.595
+  },
+  {
+   "text": "aprobar.",
+   "start": 30.615,
+   "end": 30.918
+  },
+  {
+   "text": "¿Y",
+   "start": 31.292,
+   "end": 31.383
+  },
+  {
+   "text": "en",
+   "start": 31.403,
+   "end": 31.484
+  },
+  {
+   "text": "España?",
+   "start": 31.505,
+   "end": 32.161
+  },
+  {
+   "text": "MasOrange",
+   "start": 32.182,
+   "end": 32.747
+  },
+  {
+   "text": "ya",
+   "start": 32.768,
+   "end": 33.01
+  },
+  {
+   "text": "firmó",
+   "start": 33.03,
+   "end": 33.313
+  },
+  {
+   "text": "una",
+   "start": 33.333,
+   "end": 33.414
+  },
+  {
+   "text": "prueba",
+   "start": 33.434,
+   "end": 33.677
+  },
+  {
+   "text": "con",
+   "start": 33.697,
+   "end": 33.919
+  },
+  {
+   "text": "sus",
+   "start": 33.94,
+   "end": 34.061
+  },
+  {
+   "text": "satélites,",
+   "start": 34.081,
+   "end": 34.99
+  },
+  {
+   "text": "en",
+   "start": 35.011,
+   "end": 35.061
+  },
+  {
+   "text": "Valladolid.",
+   "start": 35.071,
+   "end": 35.829
+  },
+  {
+   "text": "Coches,",
+   "start": 35.849,
+   "end": 36.557
+  },
+  {
+   "text": "cohetes,",
+   "start": 36.577,
+   "end": 37.365
+  },
+  {
+   "text": "una",
+   "start": 37.385,
+   "end": 37.486
+  },
+  {
+   "text": "red",
+   "start": 37.506,
+   "end": 37.688
+  },
+  {
+   "text": "social,",
+   "start": 37.708,
+   "end": 38.072
+  },
+  {
+   "text": "y",
+   "start": 38.092,
+   "end": 38.557
+  },
+  {
+   "text": "ahora",
+   "start": 38.577,
+   "end": 38.759
+  },
+  {
+   "text": "tu",
+   "start": 38.779,
+   "end": 38.921
+  },
+  {
+   "text": "cobertura.",
+   "start": 38.941,
+   "end": 39.729
+  },
+  {
+   "text": "Dirigir",
+   "start": 39.749,
+   "end": 40.093
+  },
+  {
+   "text": "el",
+   "start": 40.113,
+   "end": 40.214
+  },
+  {
+   "text": "mundo,",
+   "start": 40.234,
+   "end": 40.74
+  },
+  {
+   "text": "no.",
+   "start": 40.76,
+   "end": 41.285
+  },
+  {
+   "text": "Pero",
+   "start": 41.305,
+   "end": 41.366
+  },
+  {
+   "text": "igual",
+   "start": 41.386,
+   "end": 41.588
+  },
+  {
+   "text": "acaba",
+   "start": 41.609,
+   "end": 41.851
+  },
+  {
+   "text": "cobrándote",
+   "start": 41.871,
+   "end": 42.417
+  },
+  {
+   "text": "la",
+   "start": 42.437,
+   "end": 42.538
+  },
+  {
+   "text": "factura",
+   "start": 42.558,
+   "end": 42.882
+  },
+  {
+   "text": "del",
+   "start": 42.902,
+   "end": 43.003
+  },
+  {
+   "text": "móvil.",
+   "start": 43.023,
+   "end": 43.306
+  }
+ ]
+}

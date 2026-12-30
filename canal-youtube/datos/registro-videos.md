@@ -31,3 +31,4 @@ Estados: idea → guion → audio → escenas → listo → publicado → analiz
 | S027 | Ciberataque a la DGT: lo confirmado, lo que no y qué hacer. Datos a 29-dic; caduca en cuanto vuelvan los servicios | "¿Han robado tus datos de la DGT? Míralo antes de abrir ese mensaje de multa." (56) | guion | - | - | - | - | Estilo CINE (decorados 3D realistas, `cine:` en los planos). |
 | S029 | Las 12 uvas, explicado por Nacho (estreno de personaje y voz) | producido 2026-12-30 |
 | S030 | 5 negocios digitales desde casa (cuenta atrás, Nacho a ratos, voz cercano) | hecho 2026-12-30 |
+| S031 | Elon Musk va a por tu móvil (frecuencias, telecos y MasOrange) | Dos de cada tres satélites que funcionan ahí arriba son de Elon Musk… | producido 30-12 | |
